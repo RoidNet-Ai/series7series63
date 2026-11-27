@@ -767,6 +767,84 @@
    "answer": 0,
    "explanation": "Section 220.1(b)(1) says so.",
    "source": "12 CFR 220.1(b)(1)"
+  },
+  {
+   "id": "s7_rules-060",
+   "q": "Under SEC Rule 147, for a period of how long from the date of the issuer's sale may a resale be made only to persons resident in the issuer's state?",
+   "choices": [
+    "Six months",
+    "Nine months",
+    "One year",
+    "90 days"
+   ],
+   "answer": 0,
+   "explanation": "Rule 147(e) limits resales to in-state residents for six months from the date of the sale by the issuer.",
+   "source": "17 CFR 230.147(e)"
+  },
+  {
+   "id": "s7_rules-061",
+   "q": "Under SEC Rule 147, intrastate offers and sales may be made only to:",
+   "choices": [
+    "Persons resident within the same state or territory in which the issuer is resident and doing business",
+    "Any US resident",
+    "Accredited investors only",
+    "Any foreign buyer"
+   ],
+   "answer": 0,
+   "explanation": "Rule 147(b) limits offers and sales to persons resident in the issuer's state or territory.",
+   "source": "17 CFR 230.147(b)"
+  },
+  {
+   "id": "s7_rules-062",
+   "q": "Under SEC Rule 147(f), the issuer must place on the certificate a prominent legend stating the securities:",
+   "choices": [
+    "Were sold under an exemption, are unregistered, and may be resold only to in-state residents for six months",
+    "Are guaranteed",
+    "Are insured",
+    "Have been approved by the SEC"
+   ],
+   "answer": 0,
+   "explanation": "Rule 147(f)(1)(i) requires a legend about the exemption, non-registration and the six-month resale limit.",
+   "source": "17 CFR 230.147(f)"
+  },
+  {
+   "id": "s7_rules-063",
+   "q": "Under SEC Rule 10b5-1(b), a purchase or sale is \"on the basis of\" material nonpublic information if the person was:",
+   "choices": [
+    "Aware of the material nonpublic information when making the purchase or sale",
+    "Employed by the issuer",
+    "An officer",
+    "Making a profit"
+   ],
+   "answer": 0,
+   "explanation": "Rule 10b5-1(b) uses awareness at the time of the trade, subject to the affirmative defenses in paragraph (c).",
+   "source": "17 CFR 240.10b5-1(b)"
+  },
+  {
+   "id": "s7_rules-064",
+   "q": "Under SEC Rule 10b5-1(c), one affirmative defense requires that the person, before becoming aware of the information, had entered into:",
+   "choices": [
+    "A binding contract to purchase or sell the security, instructed another person to do so, or adopted a written plan",
+    "A verbal promise",
+    "A tip",
+    "A margin agreement"
+   ],
+   "answer": 0,
+   "explanation": "Rule 10b5-1(c)(1)(i)(A) lists a binding contract, an instruction to another person, or a written plan, among its conditions.",
+   "source": "17 CFR 240.10b5-1(c)(1)"
+  },
+  {
+   "id": "s7_rules-065",
+   "q": "Under SEC Regulation NMS Rule 611, a trading center must establish, maintain and enforce written policies and procedures reasonably designed to prevent:",
+   "choices": [
+    "Trade-throughs of protected quotations in NMS stocks",
+    "Short sales",
+    "Margin calls",
+    "Mergers"
+   ],
+   "answer": 0,
+   "explanation": "Rule 611(a)(1) requires policies reasonably designed to prevent trade-throughs, subject to the exceptions in paragraph (b).",
+   "source": "17 CFR 242.611(a)(1)"
   }
  ]
 }

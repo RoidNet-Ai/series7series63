@@ -208,6 +208,162 @@
    "answer": 0,
    "explanation": "A full power of attorney lets the agent trade and withdraw assets. A limited power of attorney allows trading only.",
    "source": "FINRA Series 7 outline, Function 2"
+  },
+  {
+   "id": "s7_accounts-017",
+   "q": "Under SEC Rule 15c3-1, the basic standard limits a broker-dealer's aggregate indebtedness to what percentage of its net capital?",
+   "choices": [
+    "1500 percent (15 to 1)",
+    "800 percent",
+    "500 percent",
+    "2,500 percent"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-1(a)(1)(i) limits aggregate indebtedness to 1500 percent of net capital.",
+   "source": "17 CFR 240.15c3-1(a)(1)(i)"
+  },
+  {
+   "id": "s7_accounts-018",
+   "q": "Under SEC Rule 15c3-1, for the first 12 months after a firm begins business as a broker-dealer, aggregate indebtedness may not exceed what percentage of net capital?",
+   "choices": [
+    "800 percent (8 to 1)",
+    "1500 percent",
+    "400 percent",
+    "100 percent"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-1(a)(1)(i) applies 800 percent for 12 months after commencing business.",
+   "source": "17 CFR 240.15c3-1(a)(1)(i)"
+  },
+  {
+   "id": "s7_accounts-019",
+   "q": "Under the alternative standard in Rule 15c3-1(a)(1)(ii), a broker-dealer's net capital may not be less than the greater of \\$250,000 or what share of aggregate debit items?",
+   "choices": [
+    "2 percent",
+    "5 percent",
+    "10 percent",
+    "15 percent"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-1(a)(1)(ii) sets the greater of \\$250,000 or 2 percent of aggregate debit items.",
+   "source": "17 CFR 240.15c3-1(a)(1)(ii)"
+  },
+  {
+   "id": "s7_accounts-020",
+   "q": "A broker-dealer that carries customer accounts and holds customer funds or securities must maintain net capital of at least:",
+   "choices": [
+    "\\$250,000",
+    "\\$100,000",
+    "\\$50,000",
+    "\\$5,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-1(a)(2)(i) sets \\$250,000 for a firm that carries customer accounts and receives or holds funds or securities for them.",
+   "source": "17 CFR 240.15c3-1(a)(2)(i)"
+  },
+  {
+   "id": "s7_accounts-021",
+   "q": "Under Rule 15c3-1(a)(2)(iii), a dealer must maintain net capital of at least:",
+   "choices": [
+    "\\$100,000",
+    "\\$250,000",
+    "\\$50,000",
+    "\\$5,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-1(a)(2)(iii) sets \\$100,000.",
+   "source": "17 CFR 240.15c3-1(a)(2)(iii)"
+  },
+  {
+   "id": "s7_accounts-022",
+   "q": "A broker-dealer that introduces customer accounts to another broker-dealer on a fully disclosed basis, and receives but does not hold customer securities, must maintain net capital of at least:",
+   "choices": [
+    "\\$50,000",
+    "\\$250,000",
+    "\\$100,000",
+    "\\$5,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-1(a)(2)(iv) sets \\$50,000 for that kind of introducing firm.",
+   "source": "17 CFR 240.15c3-1(a)(2)(iv)"
+  },
+  {
+   "id": "s7_accounts-023",
+   "q": "A broker-dealer that does not hold customer funds or securities and does not carry customer accounts, and has no other listed activity, must maintain net capital of at least:",
+   "choices": [
+    "\\$5,000",
+    "\\$50,000",
+    "\\$100,000",
+    "\\$250,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-1(a)(2)(vi) sets \\$5,000.",
+   "source": "17 CFR 240.15c3-1(a)(2)(vi)"
+  },
+  {
+   "id": "s7_accounts-024",
+   "q": "Under SEC Rule 15c3-3(b), a broker-dealer must promptly obtain and then maintain the physical possession or control of:",
+   "choices": [
+    "All fully paid and excess margin securities carried for customers",
+    "Only margin securities",
+    "Only bonds",
+    "Only municipal securities"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-3(b)(1) requires possession or control of all fully paid securities and excess margin securities carried for customer accounts.",
+   "source": "17 CFR 240.15c3-3(b)(1)"
+  },
+  {
+   "id": "s7_accounts-025",
+   "q": "Under SEC Rule 15c3-3(e), a broker-dealer must maintain a special reserve bank account for the exclusive benefit of:",
+   "choices": [
+    "Customers",
+    "Shareholders of the firm",
+    "Officers",
+    "The SEC"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-3(e)(1) requires a Special Reserve Bank Account for the Exclusive Benefit of Customers.",
+   "source": "17 CFR 240.15c3-3(e)(1)"
+  },
+  {
+   "id": "s7_accounts-026",
+   "q": "Under SEC Rule 15c3-3(e), the reserve computation to determine the required deposit is generally made:",
+   "choices": [
+    "Weekly",
+    "Daily",
+    "Quarterly",
+    "Yearly"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-3(e)(3)(i)(A) requires weekly computations, with stated exceptions.",
+   "source": "17 CFR 240.15c3-3(e)(3)(i)"
+  },
+  {
+   "id": "s7_accounts-027",
+   "q": "Under SEC Rule 15c3-3(d), a broker-dealer must determine its fully paid and excess margin securities held in possession or control and take required action by:",
+   "choices": [
+    "Not later than the next business day",
+    "Within 30 days",
+    "Within a year",
+    "Within an hour"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-3(d) requires a determination as of the close of the preceding business day, not later than the next business day.",
+   "source": "17 CFR 240.15c3-3(d)"
+  },
+  {
+   "id": "s7_accounts-028",
+   "q": "Under SEC Rule 15c3-3(d)(2), if securities appear on the books as failed to receive for more than how many calendar days, the firm must take prompt steps to obtain possession or control?",
+   "choices": [
+    "30",
+    "5",
+    "10",
+    "90"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c3-3(d)(2) refers to securities failed to receive more than 30 calendar days.",
+   "source": "17 CFR 240.15c3-3(d)(2)"
   }
  ]
 }

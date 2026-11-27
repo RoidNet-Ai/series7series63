@@ -116,17 +116,17 @@ def save(base, name):
 T = {
  "en": {
   "h": [("Three exams.", "One place."), ("Every answer", "explained"), ("Practice at", "exam pace"), ("See where", "you are weak"), ("Worked out,", "step by step"), ("Real sources.", "Real prep.")],
-  "c1": [("623", "original questions")],
-  "t6": [("623", "original practice questions"), ("A source", "cited for every answer"), ("Works offline", "no account needed"), ("SIE · 7 · 63", "all three exams")],
+  "c1": [("711", "original questions")],
+  "t6": [("711", "original practice questions"), ("A source", "cited for every answer"), ("Works offline", "no account needed"), ("SIE · 7 · 63", "all three exams")],
   "note": "Original practice questions. Not official exam questions.",
-  "fg1": "SIE, Series 7, Series 63", "fg2": "623 original practice questions",
+  "fg1": "SIE, Series 7, Series 63", "fg2": "711 original practice questions",
  },
  "ar": {
   "h": [("ثلاثة اختبارات.", "مكان واحد."), ("كل إجابة", "مع شرحها"), ("تدرّب على", "إيقاع الاختبار"), ("اعرف أين", "نقاط ضعفك"), ("الحل", "خطوة بخطوة"), ("مصادر حقيقية.", "تحضير حقيقي.")],
-  "c1": [("623", "سؤال تدريب أصلي")],
-  "t6": [("623", "سؤال تدريب أصلي"), ("مصدر", "مذكور لكل إجابة"), ("بدون إنترنت", "ولا حاجة لحساب"), ("SIE · 7 · 63", "الاختبارات الثلاثة")],
+  "c1": [("711", "سؤال تدريب أصلي")],
+  "t6": [("711", "سؤال تدريب أصلي"), ("مصدر", "مذكور لكل إجابة"), ("بدون إنترنت", "ولا حاجة لحساب"), ("SIE · 7 · 63", "الاختبارات الثلاثة")],
   "note": "أسئلة تدريب أصلية وليست أسئلة الاختبار الرسمية.",
-  "fg1": "SIE وSeries 7 وSeries 63", "fg2": "623 سؤال تدريب أصلي",
+  "fg1": "SIE وSeries 7 وSeries 63", "fg2": "711 سؤال تدريب أصلي",
  },
 }
 
@@ -136,7 +136,7 @@ def frames(lang):
     t = T[lang]; sfx = lang
     b = bg(); headline(b, t["h"][0], lang)
     phone(b, "01_home.png", py=470)
-    card(b, (40 if lang == "ar" else 0), 1445, *t["c1"][0], lang, accent=BLUE, bigsize=64, smallsize=32)
+    card(b, (40 if lang == "ar" else 0), 1434, *t["c1"][0], lang, accent=BLUE, bigsize=64, smallsize=32)
     save(b, f"{sfx}_1_hook.png")
     b = bg(); headline(b, t["h"][1], lang)
     phone(b, "02_quiz_answered.png", py=450, src_top=285)

@@ -845,6 +845,97 @@
    "answer": 0,
    "explanation": "Rule 611(a)(1) requires policies reasonably designed to prevent trade-throughs, subject to the exceptions in paragraph (b).",
    "source": "17 CFR 242.611(a)(1)"
+  },
+  {
+   "id": "s7_rules-066",
+   "q": "Under SEC Rule 15g-2, a broker-dealer may not effect a penny stock transaction for a customer less than how long after sending the penny stock risk disclosure document?",
+   "choices": [
+    "Two business days",
+    "One hour",
+    "Ten days",
+    "Thirty days"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15g-2(b) bars the transaction less than two business days after the document is sent, and 15g-2(a) also requires a signed and dated acknowledgment of receipt.",
+   "source": "17 CFR 240.15g-2(a)-(b)"
+  },
+  {
+   "id": "s7_rules-067",
+   "q": "Under SEC Rule 15g-2(a), before effecting a penny stock transaction for a customer, the broker-dealer must obtain the customer's:",
+   "choices": [
+    "Signed and dated acknowledgment of receipt of the risk disclosure document",
+    "Tax return",
+    "Bank statement",
+    "Court approval"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15g-2(a) requires the Schedule 15G document and a signed and dated acknowledgment.",
+   "source": "17 CFR 240.15g-2(a)"
+  },
+  {
+   "id": "s7_rules-068",
+   "q": "Under SEC Rule 15g-9, before selling a penny stock to a person, the broker-dealer must generally have approved the account for penny stock transactions and received the person's:",
+   "choices": [
+    "Written agreement to the transaction identifying the stock and quantity",
+    "Annual report request",
+    "Margin agreement",
+    "Power of attorney"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15g-9(a)(2) requires account approval and an agreement identifying the identity and quantity of the penny stock, with two business days after the agreement is sent.",
+   "source": "17 CFR 240.15g-9(a)(2)"
+  },
+  {
+   "id": "s7_rules-069",
+   "q": "Penny stock sales to an established customer of the broker-dealer are:",
+   "choices": [
+    "Exempt from the Rule 15g-9 approval and agreement requirements",
+    "Always prohibited",
+    "Limited to 100 shares",
+    "Subject to a 30 day delay"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15g-9(c)(3) exempts transactions where the purchaser is an established customer.",
+   "source": "17 CFR 240.15g-9(c)(3)"
+  },
+  {
+   "id": "s7_rules-070",
+   "q": "Under SEC Rule 10b-18, the total volume of an issuer's repurchases on a single day must not exceed what share of the security's ADTV (in the ordinary case, without the block purchase provision)?",
+   "choices": [
+    "25 percent of ADTV",
+    "10 percent of ADTV",
+    "50 percent of ADTV",
+    "100 percent of ADTV"
+   ],
+   "answer": 0,
+   "explanation": "Rule 10b-18(b)(4) (the volume condition) sets 25 percent of ADTV.",
+   "source": "17 CFR 240.10b-18(b)(4)"
+  },
+  {
+   "id": "s7_rules-071",
+   "q": "Rule 10b-18 offers an issuer repurchasing its common stock in the market:",
+   "choices": [
+    "A voluntary safe harbor from manipulation liability under Section 9(a)(2) and Rule 10b-5 based on manner, timing, price and volume",
+    "A guarantee of profit",
+    "An exemption from all SEC reporting",
+    "A requirement to buy only at the close"
+   ],
+   "answer": 0,
+   "explanation": "Preliminary Note 1 describes a voluntary safe harbor based on manner, timing, price and volume.",
+   "source": "17 CFR 240.10b-18, Prelim. Note 1"
+  },
+  {
+   "id": "s7_rules-072",
+   "q": "Under Rule 10b-18, repurchases must be effected from or through how many broker-dealers on any single day (subject to the stated exceptions)?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "As many as needed"
+   ],
+   "answer": 0,
+   "explanation": "Rule 10b-18(b)(1) is the one broker or dealer condition.",
+   "source": "17 CFR 240.10b-18(b)(1)"
   }
  ]
 }

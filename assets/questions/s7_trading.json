@@ -338,6 +338,227 @@
    "answer": 0,
    "explanation": "In a long margin account, equity = market value - debit balance = 80,000 - 30,000 = $50,000.",
    "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
+  },
+  {
+   "id": "s7_trading-027",
+   "q": "Under Regulation T, the required margin for a margin equity security held long in a margin account is at least what percentage of current market value?",
+   "choices": [
+    "50 percent",
+    "25 percent",
+    "75 percent",
+    "100 percent"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.12(a) sets 50 percent of the current market value, or the percentage set by the regulatory authority where the trade occurs, whichever is greater.",
+   "source": "12 CFR 220.12(a)"
+  },
+  {
+   "id": "s7_trading-028",
+   "q": "Under Regulation T, the required margin for a short sale of a nonexempted equity security is what percentage of its current market value?",
+   "choices": [
+    "150 percent",
+    "50 percent",
+    "100 percent",
+    "200 percent"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.12(c)(1) sets 150 percent of the current market value, which covers the sale proceeds plus 50 percent.",
+   "source": "12 CFR 220.12(c)(1)"
+  },
+  {
+   "id": "s7_trading-029",
+   "q": "Under Regulation T, a nonmargin, nonexempted equity security must be paid for with how much of its current market value?",
+   "choices": [
+    "100 percent",
+    "50 percent",
+    "150 percent",
+    "25 percent"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.12(e) sets 100 percent for a nonmargin, nonexempted equity security.",
+   "source": "12 CFR 220.12(e)"
+  },
+  {
+   "id": "s7_trading-030",
+   "q": "Under Regulation T, the \"payment period\" is the number of business days in the standard US settlement cycle plus:",
+   "choices": [
+    "Two business days",
+    "One business day",
+    "Five business days",
+    "Ten business days"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.2 defines it as the number of business days in the standard settlement cycle under SEC Rule 15c6-1(a), plus two business days.",
+   "source": "12 CFR 220.2"
+  },
+  {
+   "id": "s7_trading-031",
+   "q": "Under Regulation T, a margin call must be satisfied within:",
+   "choices": [
+    "One payment period after the margin deficiency was created or increased",
+    "30 days",
+    "One year",
+    "The next calendar day only"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.4(c)(3)(i) sets one payment period.",
+   "source": "12 CFR 220.4(c)(3)"
+  },
+  {
+   "id": "s7_trading-032",
+   "q": "When a margin call is not met in full within the required time, Regulation T requires the creditor to:",
+   "choices": [
+    "Liquidate securities sufficient to meet the call or eliminate the deficiency, whichever is less",
+    "Do nothing",
+    "Call the SEC",
+    "Wait 90 days"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.4(d) requires liquidation of enough securities to meet the call or eliminate the deficiency, whichever is less.",
+   "source": "12 CFR 220.4(d)"
+  },
+  {
+   "id": "s7_trading-033",
+   "q": "In a Regulation T cash account, a creditor must obtain full cash payment for a customer purchase of a nonexempted security within:",
+   "choices": [
+    "One payment period of the purchase date",
+    "90 days",
+    "The next month",
+    "Five years"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.8(b)(1)(i) requires full payment within one payment period.",
+   "source": "12 CFR 220.8(b)(1)"
+  },
+  {
+   "id": "s7_trading-034",
+   "q": "Under Regulation T, a creditor may disregard a sum due from a cash account customer that does not exceed:",
+   "choices": [
+    "$1,000",
+    "$100",
+    "$10,000",
+    "$5,000"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.8(b)(4) lets the creditor disregard a sum of $1,000 or less.",
+   "source": "12 CFR 220.8(b)(4)"
+  },
+  {
+   "id": "s7_trading-035",
+   "q": "Under Regulation T, if a customer sells a nonexempted security in a cash account without having paid for it in full, the privilege of delaying payment is withdrawn for:",
+   "choices": [
+    "90 calendar days",
+    "30 calendar days",
+    "One year",
+    "10 days"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.8(c)(1) provides a 90 calendar day freeze following the date of sale.",
+   "source": "12 CFR 220.8(c)(1)"
+  },
+  {
+   "id": "s7_trading-036",
+   "q": "Excess margin in a margin account may be withdrawn or transferred to the:",
+   "choices": [
+    "Special memorandum account",
+    "Cash account",
+    "Trust account",
+    "Retirement account"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.4(e)(2) allows margin excess to be withdrawn or transferred to the special memorandum account.",
+   "source": "12 CFR 220.4(e)(2)"
+  },
+  {
+   "id": "s7_trading-037",
+   "q": "Regulation T provides a margin account and how many special purpose accounts?",
+   "choices": [
+    "Four",
+    "Two",
+    "Six",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.1(b)(1) provides a margin account and four special purpose accounts.",
+   "source": "12 CFR 220.1(b)(1)"
+  },
+  {
+   "id": "s7_trading-038",
+   "q": "Under Regulation T, margin on an exempted security or a non-equity security is the margin required by the creditor:",
+   "choices": [
+    "In good faith, or the percentage set by the regulatory authority where the trade occurs, whichever is greater",
+    "At 50 percent",
+    "At 100 percent",
+    "At 25 percent"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.12(b) uses a good faith standard.",
+   "source": "12 CFR 220.12(b)"
+  },
+  {
+   "id": "s7_trading-039",
+   "q": "Under Regulation SHO Rule 201, the short sale circuit breaker is triggered when a covered security's price falls from the prior day's close by at least:",
+   "choices": [
+    "10 percent",
+    "5 percent",
+    "20 percent",
+    "50 percent"
+   ],
+   "answer": 0,
+   "explanation": "Rule 201(b)(1)(i) addresses a price decrease of 10 percent or more from the closing price set by the listing market at the end of regular trading hours the prior day.",
+   "source": "17 CFR 242.201(b)(1)"
+  },
+  {
+   "id": "s7_trading-040",
+   "q": "Under Regulation SHO Rule 200(g), a broker-dealer must mark every sell order of an equity security as:",
+   "choices": [
+    "Long, short, or short exempt",
+    "Buy or sell only",
+    "Long or short only",
+    "Odd or round"
+   ],
+   "answer": 0,
+   "explanation": "Rule 200(g) requires each sell order to be marked long, short, or short exempt.",
+   "source": "17 CFR 242.200(g)"
+  },
+  {
+   "id": "s7_trading-041",
+   "q": "Under Regulation SHO Rule 203(b)(1), before accepting a short sale order, a broker-dealer must have borrowed the security, arranged a bona fide borrow, or have reasonable grounds to believe it can be borrowed, and must:",
+   "choices": [
+    "Document its compliance",
+    "Notify the issuer",
+    "Obtain a court order",
+    "Wait one week"
+   ],
+   "answer": 0,
+   "explanation": "Rule 203(b)(1)(iii) requires documented compliance.",
+   "source": "17 CFR 242.203(b)(1)"
+  },
+  {
+   "id": "s7_trading-042",
+   "q": "Under Regulation SHO Rule 203(c)(6), a threshold security has a fail to deliver position for five consecutive settlement days of at least 10,000 shares and equal to at least what share of shares outstanding?",
+   "choices": [
+    "0.5 percent",
+    "5 percent",
+    "10 percent",
+    "1 percent"
+   ],
+   "answer": 0,
+   "explanation": "Rule 203(c)(6)(i) sets 10,000 shares or more and at least 0.5 percent of total shares outstanding.",
+   "source": "17 CFR 242.203(c)(6)(i)"
+  },
+  {
+   "id": "s7_trading-043",
+   "q": "Under Regulation SHO Rule 203(b)(3), a participant must close out a fail to deliver position in a threshold security that persists for how many consecutive settlement days?",
+   "choices": [
+    "Thirteen",
+    "Three",
+    "Five",
+    "Thirty"
+   ],
+   "answer": 0,
+   "explanation": "Rule 203(b)(3) requires close out after thirteen consecutive settlement days.",
+   "source": "17 CFR 242.203(b)(3)"
   }
  ]
 }

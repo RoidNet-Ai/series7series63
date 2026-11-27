@@ -624,6 +624,396 @@
    "answer": 0,
    "explanation": "Section 402(c) says no person is considered to have violated Section 301 or 403 by an offer or sale after the order if he sustains the burden of proving he did not know and could not have known of the order with reasonable care.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(c)"
+  },
+  {
+   "id": "s63_secs-049",
+   "q": "Under Section 301, it is unlawful to offer or sell a security in the state unless the security is registered, the security or transaction is exempt under Section 402, or the security is:",
+   "choices": [
+    "A federal covered security",
+    "An unrated security",
+    "Sold at a discount",
+    "Issued by a startup"
+   ],
+   "answer": 0,
+   "explanation": "Section 301 allows an offer or sale if the security is registered, exempt under Section 402, or a federal covered security.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 301"
+  },
+  {
+   "id": "s63_secs-050",
+   "q": "Section 301 forbids offers as well as sales of unregistered, non-exempt securities. A promoter's statement that the issuer is about to register:",
+   "choices": [
+    "Does not allow an offer before the registration is effective, unless an exemption applies",
+    "Allows offers but not sales",
+    "Allows both",
+    "Is required by law"
+   ],
+   "answer": 0,
+   "explanation": "Section 301 reaches any offer or sale in the state of a security that is not registered, exempt or federal covered.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 301"
+  },
+  {
+   "id": "s63_secs-051",
+   "q": "Under Section 302(a)(1), registration by filing requires that the issuer has actively engaged in business operations in the United States for at least:",
+   "choices": [
+    "36 consecutive calendar months before the federal filing",
+    "12 months",
+    "24 months",
+    "60 months"
+   ],
+   "answer": 0,
+   "explanation": "Section 302(a)(1)(B) requires at least 36 consecutive calendar months of active business operations in the United States immediately before the filing.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(B)"
+  },
+  {
+   "id": "s63_secs-052",
+   "q": "For registration by filing, the issuer must have a registered class of equity securities held of record by:",
+   "choices": [
+    "500 or more persons",
+    "100 or more persons",
+    "50 or more persons",
+    "5,000 or more persons"
+   ],
+   "answer": 0,
+   "explanation": "Section 302(a)(1)(C) requires a class registered under Section 12(b) or 12(g) held of record by 500 or more persons.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(C)"
+  },
+  {
+   "id": "s63_secs-053",
+   "q": "For registration by filing, the issuer must have total net worth of at least $4,000,000, or total net worth of $2,000,000 plus:",
+   "choices": [
+    "Net pretax income from operations in at least 2 of the 3 preceding fiscal years",
+    "Net income in the last year only",
+    "No debt",
+    "A listing on a regional exchange"
+   ],
+   "answer": 0,
+   "explanation": "Section 302(a)(1)(D)(i) uses either a $4,000,000 net worth, or $2,000,000 with pretax operating income for at least 2 of the 3 preceding fiscal years.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(D)"
+  },
+  {
+   "id": "s63_secs-054",
+   "q": "For registration by filing, there must be not less than how many units of the class held by the public, excluding officers, directors, underwriters and 10 percent owners?",
+   "choices": [
+    "400,000",
+    "100,000",
+    "1,000,000",
+    "40,000"
+   ],
+   "answer": 0,
+   "explanation": "Section 302(a)(1)(D)(ii) requires at least 400,000 units of the class held by the public, with those exclusions.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(D)"
+  },
+  {
+   "id": "s63_secs-055",
+   "q": "For registration by filing, the aggregate underwriters' commissions or discounts may not exceed what percentage of the aggregate public offering price?",
+   "choices": [
+    "10%",
+    "5%",
+    "20%",
+    "25%"
+   ],
+   "answer": 0,
+   "explanation": "Section 302(a)(1)(H) caps aggregate commissions or discounts at 10% of the aggregate price to the public.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(H)"
+  },
+  {
+   "id": "s63_secs-056",
+   "q": "For registration by filing, for at least 30 days during the 3 months before the offering there must have been at least how many market makers in the class?",
+   "choices": [
+    "4",
+    "2",
+    "10",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "Section 302(a)(1)(F) requires at least four market makers for at least 30 days during the 3 months before the offering.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(F)"
+  },
+  {
+   "id": "s63_secs-057",
+   "q": "Registration by coordination is available for a security for which a registration statement:",
+   "choices": [
+    "Has been filed under the Securities Act of 1933 for the same offering",
+    "Has not been filed federally",
+    "Is exempt from the 1933 Act",
+    "Is for a bank"
+   ],
+   "answer": 0,
+   "explanation": "Section 303(a) allows coordination for a security with a Securities Act of 1933 registration statement filed for the same offering.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 303(a)"
+  },
+  {
+   "id": "s63_secs-058",
+   "q": "A coordination filing must include how many copies of the latest federal prospectus?",
+   "choices": [
+    "Three",
+    "One",
+    "Five",
+    "Ten"
+   ],
+   "answer": 0,
+   "explanation": "Section 303(b)(1) requires three copies of the latest form of prospectus filed under the Securities Act of 1933.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 303(b)(1)"
+  },
+  {
+   "id": "s63_secs-059",
+   "q": "A registration by coordination automatically becomes effective when the federal registration statement does, if no stop order is in effect and the state registration statement has been on file for at least:",
+   "choices": [
+    "Ten days",
+    "Thirty days",
+    "Five days",
+    "Ninety days"
+   ],
+   "answer": 0,
+   "explanation": "Section 303(c)(2) requires the statement to have been on file with the administrator for at least ten days. A statement of maximum and minimum offering prices must also have been on file for two full business days.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 303(c)"
+  },
+  {
+   "id": "s63_secs-060",
+   "q": "For automatic effectiveness of registration by coordination, a statement of the maximum and minimum proposed offering prices and maximum underwriting discounts must have been on file for:",
+   "choices": [
+    "Two full business days, or a shorter period the administrator permits",
+    "Thirty days",
+    "Ten days",
+    "One year"
+   ],
+   "answer": 0,
+   "explanation": "Section 303(c)(3) requires two full business days or a shorter period permitted by rule or otherwise.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 303(c)(3)"
+  },
+  {
+   "id": "s63_secs-061",
+   "q": "Under Section 303(b)(4), a registrant by coordination must forward future federal prospectus amendments to the administrator no later than:",
+   "choices": [
+    "The first business day after they are forwarded to or filed with the SEC, whichever first occurs",
+    "30 days after filing",
+    "The end of the month",
+    "The next renewal date"
+   ],
+   "answer": 0,
+   "explanation": "The undertaking requires forwarding promptly and in any event not later than the first business day after the amendments are forwarded to or filed with the SEC, whichever occurs first.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 303(b)(4)"
+  },
+  {
+   "id": "s63_secs-062",
+   "q": "Any security may be registered by qualification under Section 304(a). The registration statement includes information on every director and officer, such as:",
+   "choices": [
+    "Name, address and principal occupation for the past five years",
+    "Only the name",
+    "Only the address",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "Section 304(b)(2) requires name, address and principal occupation for the past five years, among other items.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 304(b)(2)"
+  },
+  {
+   "id": "s63_secs-063",
+   "q": "Under Section 304(b), a qualification filing includes information on any person owning of record or beneficially 10 percent or more of any class of:",
+   "choices": [
+    "Equity security of the issuer",
+    "Debt of the issuer",
+    "Preferred only",
+    "Warrants only"
+   ],
+   "answer": 0,
+   "explanation": "Section 304(b)(4) refers to persons owning ten percent or more of the outstanding shares of any class of equity security of the issuer.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 304(b)(4)"
+  },
+  {
+   "id": "s63_secs-064",
+   "q": "Under Section 304(b)(5), information about promoters is required if the issuer was organized within the past:",
+   "choices": [
+    "Three years",
+    "One year",
+    "Ten years",
+    "Twenty years"
+   ],
+   "answer": 0,
+   "explanation": "Section 304(b)(5) applies if the issuer was organized within the past three years.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 304(b)(5)"
+  },
+  {
+   "id": "s63_secs-065",
+   "q": "Under Section 305(a), a registration statement may be filed by the issuer, another person on whose behalf the offering is made, or:",
+   "choices": [
+    "A registered broker-dealer",
+    "Any investor",
+    "Any agent of the issuer's bank",
+    "The press"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(a) allows filing by the issuer, any other person on whose behalf the offering is to be made, or a registered broker-dealer.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(a)"
+  },
+  {
+   "id": "s63_secs-066",
+   "q": "Under Section 305(g), the administrator may require as a condition of registration that securities issued within the past three years to a promoter for a substantially different consideration be:",
+   "choices": [
+    "Deposited in escrow",
+    "Cancelled",
+    "Sold at once",
+    "Registered twice"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(g) allows the administrator to require escrow of such securities and impounding of proceeds until the issuer receives a specified amount.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(g)"
+  },
+  {
+   "id": "s63_secs-067",
+   "q": "Under Section 305(g), the administrator may require that proceeds from the sale of the registered security in the state be:",
+   "choices": [
+    "Impounded until the issuer receives a specified amount",
+    "Paid to the administrator",
+    "Refunded to buyers",
+    "Paid as commissions"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(g)(2) allows impounding of proceeds until the issuer receives a specified amount from sales in the state or elsewhere.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(g)"
+  },
+  {
+   "id": "s63_secs-068",
+   "q": "Under Section 305(h), signed copies of subscription or sale contracts may be required to be filed or preserved for any period up to:",
+   "choices": [
+    "Three years",
+    "One year",
+    "Ten years",
+    "Six months"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(h) allows a requirement that signed or conformed copies be filed or preserved for any period up to three years.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(h)"
+  },
+  {
+   "id": "s63_secs-069",
+   "q": "Under Section 305(i), a registration statement is effective for one year from its effective date, or longer while:",
+   "choices": [
+    "The security is being offered or distributed in a non-exempted transaction by or for the issuer or an underwriter or broker-dealer with an unsold allotment",
+    "The issuer is profitable",
+    "The administrator is on holiday",
+    "The stock is listed"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(i) extends effectiveness while the security is still being offered or distributed in a non-exempted transaction, except during a stop order.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(i)"
+  },
+  {
+   "id": "s63_secs-070",
+   "q": "Under Section 305(i), a registration statement may not be withdrawn for one year from its effective date if:",
+   "choices": [
+    "Any securities of the same class are outstanding",
+    "The issuer asks",
+    "The price rises",
+    "The agent leaves"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(i) bars withdrawal for one year from the effective date if any securities of the class are outstanding. Otherwise withdrawal is at the administrator's discretion.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(i)"
+  },
+  {
+   "id": "s63_secs-071",
+   "q": "Under Section 305(j), while a registration statement is effective, the administrator may require reports to be filed no more often than:",
+   "choices": [
+    "Quarterly",
+    "Daily",
+    "Weekly",
+    "Monthly"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(j) says reports may be required not more often than quarterly.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(j)"
+  },
+  {
+   "id": "s63_secs-072",
+   "q": "Under Section 306(a), the administrator may issue a stop order only if the order is in the public interest and:",
+   "choices": [
+    "One of the listed grounds applies, such as an incomplete or false and misleading registration statement",
+    "A competitor complains",
+    "The issuer is foreign",
+    "The offering is large"
+   ],
+   "answer": 0,
+   "explanation": "Section 306(a) requires a public interest finding plus a listed ground such as material incompleteness or a false or misleading statement.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)"
+  },
+  {
+   "id": "s63_secs-073",
+   "q": "Which of these is a ground for a stop order under Section 306(a)?",
+   "choices": [
+    "The offering has worked or tended to work a fraud upon purchasers",
+    "The issuer has many shareholders",
+    "The issuer is profitable",
+    "The issuer pays dividends"
+   ],
+   "answer": 0,
+   "explanation": "Section 306(a)(2)(E) lists an offering that has worked or tended to work a fraud upon purchasers.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)(2)(E)"
+  },
+  {
+   "id": "s63_secs-074",
+   "q": "Which of these is a ground for a stop order under Section 306(a)?",
+   "choices": [
+    "Unreasonable amounts of underwriters' and sellers' discounts, commissions or promoters' profits",
+    "Low commissions",
+    "A fixed price",
+    "A large offering"
+   ],
+   "answer": 0,
+   "explanation": "Section 306(a)(2)(F) lists unreasonable amounts of underwriter and seller compensation or promoters' profits.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)(2)(F)"
+  },
+  {
+   "id": "s63_secs-075",
+   "q": "Under Section 306(a)(2)(I), failure to pay the proper filing fee allows the administrator to enter:",
+   "choices": [
+    "Only a denial order, which must be vacated when the deficiency is corrected",
+    "A revocation",
+    "A bar",
+    "A fine"
+   ],
+   "answer": 0,
+   "explanation": "The fee ground limits the remedy to a denial order, vacated once the deficiency is corrected.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)(2)(I)"
+  },
+  {
+   "id": "s63_secs-076",
+   "q": "Under Section 306(a)(2)(C), the administrator may not start a proceeding against an effective registration on the basis of another agency's order or an injunction more than how long after that order or injunction?",
+   "choices": [
+    "One year",
+    "Ten years",
+    "Thirty days",
+    "Five years"
+   ],
+   "answer": 0,
+   "explanation": "Section 306(a)(2)(C)(i) bars a proceeding against an effective registration statement more than one year from the date of the order or injunction relied on.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)(2)(C)"
+  },
+  {
+   "id": "s63_secs-077",
+   "q": "Under Section 307(b), the administrator may require the issuer of a Rule 506 covered security to file SEC Form D and a consent to service of process no later than:",
+   "choices": [
+    "15 days after the first sale in the state",
+    "30 days before the first sale",
+    "6 months after the first sale",
+    "One year"
+   ],
+   "answer": 0,
+   "explanation": "Section 307(b) refers to a covered security under Section 18(b)(4)(D) and sets a deadline of 15 days after the first sale in the state.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 307(b)"
+  },
+  {
+   "id": "s63_secs-078",
+   "q": "Under Section 307(d), the administrator may issue a stop order suspending the offer and sale of a covered security, except one under Section 18(b)(1), if the order is in the public interest and:",
+   "choices": [
+    "There is a failure to comply with a condition established under Section 307",
+    "The issuer is large",
+    "The price falls",
+    "The issuer is a bank"
+   ],
+   "answer": 0,
+   "explanation": "Section 307(d) requires a public interest finding and a failure to comply with a condition established under that section.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 307(d)"
   }
  ]
 }

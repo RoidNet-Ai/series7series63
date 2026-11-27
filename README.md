@@ -5,7 +5,7 @@ SIE, Series 7 and Series 63. Flutter, offline-first, English.
 
 - Topic practice for each exam, per-exam mock exams at the published question
   count, time limit and pass mark (SIE 75 q / 105 min / 70%, Series 7 125 q /
-  225 min / 72%, Series 63 60 q / 75 min / 72%; see `AppConfig.tracks`).
+  225 min / 72%, Series 63 60 q / 75 min / 43 of 60; see `AppConfig.tracks`).
 - Missed-question queue, bookmarks, search, diagnostic test, stats by topic.
 - No pass-probability claims anywhere: the app shows the user's own accuracy
   next to the pass mark.

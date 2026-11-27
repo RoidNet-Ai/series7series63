@@ -1014,6 +1014,188 @@
    "answer": 0,
    "explanation": "Section 307(d) requires a public interest finding and a failure to comply with a condition established under that section.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 307(d)"
+  },
+  {
+   "id": "s63_secs-079",
+   "q": "How many questions are on each Series 63 exam, and how many are scored?",
+   "choices": [
+    "65 questions, 60 scored",
+    "60 questions, all scored",
+    "75 questions, 65 scored",
+    "100 questions, 90 scored"
+   ],
+   "answer": 0,
+   "explanation": "The study guide says the exam has 65 multiple-choice questions, of which 60 count toward the score and five are pretest questions.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-080",
+   "q": "Series 63 candidates are allowed how long to complete the exam?",
+   "choices": [
+    "75 minutes",
+    "60 minutes",
+    "3 hours",
+    "105 minutes"
+   ],
+   "answer": 0,
+   "explanation": "The study guide allows 75 minutes.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-081",
+   "q": "To pass the Series 63, a candidate must correctly answer at least how many of the 60 scored questions?",
+   "choices": [
+    "43",
+    "36",
+    "50",
+    "55"
+   ],
+   "answer": 0,
+   "explanation": "The study guide says at least 43 of the 60 scored questions.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-082",
+   "q": "Can a Series 63 candidate tell which of the 65 questions are the five unscored pretest questions?",
+   "choices": [
+    "No, candidates do not know which are scored",
+    "Yes, they appear last",
+    "Yes, they are marked",
+    "Yes, they are shorter"
+   ],
+   "answer": 0,
+   "explanation": "The study guide says applicants will not know which questions are scored and which are pretest.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-083",
+   "q": "The Series 63 exam is administered by:",
+   "choices": [
+    "FINRA, while NASAA develops and owns the content",
+    "The SEC",
+    "The Federal Reserve",
+    "The state treasurer"
+   ],
+   "answer": 0,
+   "explanation": "The study guide says NASAA developed the exam and FINRA administers it to test takers.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-084",
+   "q": "After failing the Series 63 for the first time, a candidate must wait at least how long before retaking it?",
+   "choices": [
+    "30 days",
+    "7 days",
+    "90 days",
+    "180 days"
+   ],
+   "answer": 0,
+   "explanation": "The study guide sets a minimum of 30 days after the first and the second failure.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-085",
+   "q": "After failing the Series 63 a third time, a candidate must wait at least how long before the fourth attempt?",
+   "choices": [
+    "180 days",
+    "30 days",
+    "60 days",
+    "1 year"
+   ],
+   "answer": 0,
+   "explanation": "The study guide sets a minimum of 180 days after the third failure.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-086",
+   "q": "Once a Series 63 candidate is registered for the exam, FINRA opens a testing window of:",
+   "choices": [
+    "120 days",
+    "30 days",
+    "60 days",
+    "One year"
+   ],
+   "answer": 0,
+   "explanation": "The study guide says FINRA opens a 120-day window in which the candidate must schedule and take the exam.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-087",
+   "q": "The Series 63 exam is conducted as:",
+   "choices": [
+    "A closed book test",
+    "An open book test",
+    "An oral test",
+    "A take-home test"
+   ],
+   "answer": 0,
+   "explanation": "The study guide describes a closed book test.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-088",
+   "q": "Which Series 63 subject matter has the largest weighting?",
+   "choices": [
+    "Ethical practices and obligations at 25%",
+    "Regulation of broker-dealers at 12%",
+    "Remedies at 11%",
+    "Securities and issuers at 9%"
+   ],
+   "answer": 0,
+   "explanation": "The study guide table gives ethical practices and obligations 25% (15 questions).",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 2"
+  },
+  {
+   "id": "s63_secs-089",
+   "q": "How many of the 60 scored Series 63 questions cover communication with customers and prospects (20%)?",
+   "choices": [
+    "12",
+    "5",
+    "15",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "The study guide lists 12 questions for 20%.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 2"
+  },
+  {
+   "id": "s63_secs-090",
+   "q": "NASAA model acts, model rules and statements of policy:",
+   "choices": [
+    "Have legal force only when adopted by a jurisdiction",
+    "Are binding in every state",
+    "Are federal law",
+    "Are SEC rules"
+   ],
+   "answer": 0,
+   "explanation": "The study guide says they do not have legal force standing alone and gain it through adoption by particular jurisdictions.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.2"
+  },
+  {
+   "id": "s63_secs-091",
+   "q": "Passing the Series 63 examination:",
+   "choices": [
+    "Does not in itself confer the right to transact securities business in any state",
+    "Licenses the candidate in every state",
+    "Replaces Form U4",
+    "Replaces the Series 7"
+   ],
+   "answer": 0,
+   "explanation": "The study guide says passage does not by itself confer that right, and the state's licensing requirements must still be met.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-092",
+   "q": "Which version of the Uniform Securities Act does the Series 63 test?",
+   "choices": [
+    "The 1956 Act as amended by NASAA",
+    "The 2002 Act",
+    "The 1933 Act",
+    "The 1940 Act"
+   ],
+   "answer": 0,
+   "explanation": "The study guide says the Series 63 does not test the Uniform Securities Act of 2002.",
+   "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   }
  ]
 }

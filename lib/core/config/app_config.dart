@@ -81,8 +81,7 @@ class AppConfig {
       short: 'Series 63',
       questions: 60,
       minutes: 75,
-      passScore: 0.72,
-      passOfficial: false,
+      passScore: 43 / 60, // NASAA: at least 43 of 60 scored questions
     ),
   ];
 

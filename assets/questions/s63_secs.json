@@ -234,6 +234,396 @@
    "answer": 0,
    "explanation": "Rule 506 offerings are federal covered, so states can require notice filings and fees only.",
    "source": "National Securities Markets Improvement Act of 1996"
+  },
+  {
+   "id": "s63_secs-019",
+   "q": "Under Section 402(a)(1), a security issued or guaranteed by the United States or by any state or its political subdivision is:",
+   "choices": [
+    "Exempt from the registration requirement",
+    "Subject to registration by coordination",
+    "Subject to registration by qualification",
+    "Exempt only if rated investment grade"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(a)(1) exempts securities issued or guaranteed by the United States, any state, any political subdivision of a state, or their agencies and instrumentalities.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(1)"
+  },
+  {
+   "id": "s63_secs-020",
+   "q": "Under Section 402(a)(2), a security issued or guaranteed by Canada or a Canadian province is exempt if it:",
+   "choices": [
+    "Is recognized as a valid obligation by the issuer or guarantor",
+    "Is rated AAA",
+    "Is sold only to residents of Canada",
+    "Matures within one year"
+   ],
+   "answer": 0,
+   "explanation": "The Canadian and foreign government exemption applies if the security is recognized as a valid obligation by the issuer or guarantor.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(2)"
+  },
+  {
+   "id": "s63_secs-021",
+   "q": "Under Section 402(a)(3), a security issued by a bank organized under federal law, or a state-supervised bank, savings institution or trust company, is:",
+   "choices": [
+    "Exempt from registration",
+    "Subject to qualification",
+    "Subject to coordination",
+    "Exempt only for one year"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(a)(3) exempts securities issued by and representing an interest in or debt of, or guaranteed by, those institutions.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(3)"
+  },
+  {
+   "id": "s63_secs-022",
+   "q": "A security issued by an insurance company authorized in the state is exempt under Section 402(a)(5), but the exemption does NOT apply to:",
+   "choices": [
+    "A variable annuity whose payments depend substantially on the results of a segregated fund invested in securities",
+    "A fixed annuity paying fixed dollar amounts",
+    "A certificate of deposit",
+    "A bank note"
+   ],
+   "answer": 0,
+   "explanation": "The text excludes an annuity, investment contract or similar security where the promised payments are not fixed in dollars but substantially depend on the investment results of a segregated fund.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(5)"
+  },
+  {
+   "id": "s63_secs-023",
+   "q": "Under Section 402(a)(7), a security issued by a public utility or railroad is exempt if the issuer is, among other options:",
+   "choices": [
+    "Regulated in respect of its rates and charges by a governmental authority",
+    "Located in the state",
+    "Listed on NASDAQ",
+    "A new company"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(a)(7) lists several categories, including issuers regulated as to rates and charges or as to the issuance of the security by a governmental authority.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(7)"
+  },
+  {
+   "id": "s63_secs-024",
+   "q": "Under Section 402(a)(8), a security listed on the New York Stock Exchange is exempt, and so is:",
+   "choices": [
+    "Another security of the same issuer of senior or substantially equal rank",
+    "Any security of any affiliate",
+    "Any bond of any customer",
+    "Any private placement"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(a)(8) also covers other securities of the same issuer of senior or substantially equal rank, subscription rights and warrants so listed, and warrants or rights to purchase them.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(8)"
+  },
+  {
+   "id": "s63_secs-025",
+   "q": "Under Section 402(a)(9), a security issued by a nonprofit religious, educational, benevolent, charitable, fraternal, social, athletic or reformatory organization is:",
+   "choices": [
+    "Exempt from registration",
+    "Subject to coordination",
+    "Subject to qualification",
+    "Exempt only if sold in the state"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(a)(9) exempts securities issued by organizations operated not for private profit exclusively for those purposes, and chambers of commerce and trade or professional associations.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(9)"
+  },
+  {
+   "id": "s63_secs-026",
+   "q": "Under Section 402(a)(10), a promissory note or bankers' acceptance is exempt if it evidences an obligation to pay cash within:",
+   "choices": [
+    "9 months after the date of issuance",
+    "12 months",
+    "24 months",
+    "5 years"
+   ],
+   "answer": 0,
+   "explanation": "The exemption requires payment within 9 months of issuance (exclusive of days of grace), denominations of at least $50,000, and a rating in one of the 3 highest categories.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(10)"
+  },
+  {
+   "id": "s63_secs-027",
+   "q": "Under Section 402(a)(10), the exempt note or draft must be issued in denominations of at least:",
+   "choices": [
+    "$50,000",
+    "$1,000",
+    "$5,000",
+    "$500,000"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(a)(10) requires denominations of at least $50,000 along with the 9-month maturity and a top-three rating.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(10)"
+  },
+  {
+   "id": "s63_secs-028",
+   "q": "Under Section 402(a)(10), the exempt note or bankers' acceptance must receive a rating in one of the:",
+   "choices": [
+    "3 highest rating categories from a nationally recognized statistical rating organization",
+    "Single highest category only",
+    "5 highest categories",
+    "Lowest 3 categories"
+   ],
+   "answer": 0,
+   "explanation": "The text requires a rating in one of the 3 highest rating categories from an NRSRO.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(10)"
+  },
+  {
+   "id": "s63_secs-029",
+   "q": "An investment contract issued in connection with an employees' stock purchase, savings, pension or profit-sharing plan is exempt under Section 402(a)(11) if the administrator is notified in writing:",
+   "choices": [
+    "30 days before the inception of the plan",
+    "90 days after the plan starts",
+    "5 days before",
+    "Only if the administrator asks"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(a)(11) requires written notice thirty days before the inception of the plan.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(11)"
+  },
+  {
+   "id": "s63_secs-030",
+   "q": "Under Section 402(b)(1), an isolated non-issuer transaction is exempt:",
+   "choices": [
+    "Whether or not it is effected through a broker-dealer",
+    "Only if effected through a broker-dealer",
+    "Only if effected by the issuer",
+    "Only if the customer is an institution"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(1) exempts any isolated non-issuer transaction, whether effected through a broker-dealer or not.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(1)"
+  },
+  {
+   "id": "s63_secs-031",
+   "q": "Under Section 402(b)(2), the non-issuer exemption for a registered agent of a registered broker-dealer requires the security's class to have been outstanding in the hands of the public for at least:",
+   "choices": [
+    "90 days",
+    "30 days",
+    "180 days",
+    "1 year"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(2) requires a class that has been outstanding in the hands of the public for at least 90 days, along with other conditions such as a price reasonably related to the market.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(2)"
+  },
+  {
+   "id": "s63_secs-032",
+   "q": "Under Section 402(b)(2), a condition of that non-issuer transaction exemption is that the security is sold at:",
+   "choices": [
+    "A price reasonably related to the current market price",
+    "A discount of at least 10 percent",
+    "Par value",
+    "The issuer's cost"
+   ],
+   "answer": 0,
+   "explanation": "Condition (B) requires a price reasonably related to the current market price of the security.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(2)(B)"
+  },
+  {
+   "id": "s63_secs-033",
+   "q": "Under Section 402(b)(2), the issuer must NOT be:",
+   "choices": [
+    "A blank check, blind pool or shell company whose primary plan is to merge with or acquire an unidentified person",
+    "Engaged in business",
+    "Listed on NASDAQ",
+    "A corporation"
+   ],
+   "answer": 0,
+   "explanation": "Condition (A) requires an issuer actually engaged in business and not in the organizational stage, bankruptcy or receivership, nor a blank check, blind pool or shell company with a plan to combine with an unidentified person.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(2)(A)"
+  },
+  {
+   "id": "s63_secs-034",
+   "q": "Under Section 402(b)(2.2), a non-issuer transaction is exempt if the issuer has been subject to the Exchange Act reporting requirements for not less than:",
+   "choices": [
+    "180 days before the transaction",
+    "30 days",
+    "1 year",
+    "5 years"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(2.2) refers to a class registered under Section 12 and subject to Section 13 or 15(d) reporting for not less than 180 days before the transaction.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(2.2)"
+  },
+  {
+   "id": "s63_secs-035",
+   "q": "A non-issuer transaction effected by or through a registered broker-dealer pursuant to an unsolicited order or offer to buy is:",
+   "choices": [
+    "Exempt under Section 402(b)(3)",
+    "Subject to registration",
+    "Always prohibited",
+    "Exempt only for institutions"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(3) exempts it, but the administrator may by rule require the customer to acknowledge on a specified form that the sale was unsolicited.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(3)"
+  },
+  {
+   "id": "s63_secs-036",
+   "q": "A transaction between an issuer and an underwriter, or among underwriters, is:",
+   "choices": [
+    "Exempt under Section 402(b)(4)",
+    "Subject to qualification",
+    "Subject to coordination",
+    "Prohibited"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(4) exempts any transaction between the issuer or other person on whose behalf the offering is made and an underwriter, or among underwriters.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(4)"
+  },
+  {
+   "id": "s63_secs-037",
+   "q": "A transaction by an executor, sheriff, receiver, trustee in bankruptcy, guardian or conservator is:",
+   "choices": [
+    "Exempt under Section 402(b)(6)",
+    "Subject to registration",
+    "Allowed only with consent of the issuer",
+    "Prohibited"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(6) lists these fiduciaries and officials.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(6)"
+  },
+  {
+   "id": "s63_secs-038",
+   "q": "An offer or sale to a bank, insurance company, investment company, pension trust or broker-dealer is:",
+   "choices": [
+    "Exempt under Section 402(b)(8), whether the purchaser acts for itself or in a fiduciary capacity",
+    "Exempt only if the buyer is a bank",
+    "Subject to registration",
+    "Allowed only with an acknowledgement form"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(8) exempts offers or sales to these financial institutions and institutional buyers, and to broker-dealers.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(8)"
+  },
+  {
+   "id": "s63_secs-039",
+   "q": "Under Section 402(b)(9), the private offering exemption applies to an offer directed to not more than how many persons (other than institutional buyers) in the state during any 12 consecutive months?",
+   "choices": [
+    "10",
+    "5",
+    "25",
+    "35"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(9) allows not more than ten persons in the state in any period of twelve consecutive months, if the seller reasonably believes they buy for investment and no commission is paid for soliciting them.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(9)"
+  },
+  {
+   "id": "s63_secs-040",
+   "q": "Under Section 402(b)(9), the private offering exemption requires that no commission or other remuneration is paid for:",
+   "choices": [
+    "Soliciting any prospective buyer in the state, other than institutional buyers",
+    "Preparing documents",
+    "Filing the notice",
+    "Shipping certificates"
+   ],
+   "answer": 0,
+   "explanation": "Condition (B) says no commission or other remuneration is paid directly or indirectly for soliciting any prospective buyer in the state, other than institutional buyers.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(9)"
+  },
+  {
+   "id": "s63_secs-041",
+   "q": "Under Section 402(b)(9), the administrator may by rule or order:",
+   "choices": [
+    "Withdraw or further condition the exemption or change the number of offerees",
+    "Not change anything",
+    "Only approve it",
+    "Only extend it"
+   ],
+   "answer": 0,
+   "explanation": "The text lets the administrator withdraw or further condition the exemption, or increase or decrease the number of offerees, as to any security or transaction.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(9)"
+  },
+  {
+   "id": "s63_secs-042",
+   "q": "Under Section 402(b)(10), a preorganization certificate or subscription is exempt only if the number of subscribers does not exceed:",
+   "choices": [
+    "10",
+    "5",
+    "25",
+    "100"
+   ],
+   "answer": 0,
+   "explanation": "The exemption requires no commission for soliciting, no more than ten subscribers, and no payment made by any subscriber.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(10)"
+  },
+  {
+   "id": "s63_secs-043",
+   "q": "Under Section 402(b)(10), a preorganization subscription is exempt only if:",
+   "choices": [
+    "No payment is made by any subscriber",
+    "Each subscriber pays in full",
+    "The administrator approves",
+    "The issuer is listed"
+   ],
+   "answer": 0,
+   "explanation": "Condition (C) requires that no payment is made by any subscriber.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(10)"
+  },
+  {
+   "id": "s63_secs-044",
+   "q": "An offer to existing security holders of an issuer is exempt under Section 402(b)(11) if no commission is paid for soliciting holders in the state, or if the issuer files a notice and the administrator does not disallow the exemption within:",
+   "choices": [
+    "5 full business days",
+    "30 days",
+    "10 days",
+    "90 days"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(11) says the administrator must not disallow the exemption by order within the next five full business days after the notice.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(11)"
+  },
+  {
+   "id": "s63_secs-045",
+   "q": "Under Section 402(b)(12), an offer (but not a sale) of a security is exempt if registration statements have been filed under both this Act and the Securities Act of 1933 and:",
+   "choices": [
+    "No stop order or refusal order is in effect and no public proceeding looking toward one is pending",
+    "The security is a bond",
+    "The issuer is a bank",
+    "The price is fixed"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(b)(12) covers offers only, and only while no stop or refusal order is in effect and no public proceeding is pending under either act.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(12)"
+  },
+  {
+   "id": "s63_secs-046",
+   "q": "Under Section 402(d), in any proceeding under the Act, the burden of proving an exemption or an exception from a definition is on:",
+   "choices": [
+    "The person claiming it",
+    "The administrator",
+    "The customer",
+    "The issuer's auditor"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(d) puts the burden of proof on the person claiming the exemption or exception.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(d)"
+  },
+  {
+   "id": "s63_secs-047",
+   "q": "Under Section 402(c), the administrator may deny or revoke an exemption under clause (8), (9) or (11) of subsection (a) or under subsection (b):",
+   "choices": [
+    "With respect to a specific security or transaction, after notice and opportunity for hearing and written findings",
+    "Only by a court order",
+    "For all securities at once",
+    "Retroactively"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(c) allows an order for a specific security or transaction, with notice, opportunity for hearing and written findings, though the administrator may summarily deny or revoke pending final determination. No order operates retroactively.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(c)"
+  },
+  {
+   "id": "s63_secs-048",
+   "q": "Under Section 402(c), a person who offers or sells after the entry of an order denying an exemption has not violated Sections 301 or 403 if the person proves that he:",
+   "choices": [
+    "Did not know, and in the exercise of reasonable care could not have known, of the order",
+    "Acted on advice of an agent",
+    "Sold to an institution",
+    "Paid the filing fee"
+   ],
+   "answer": 0,
+   "explanation": "Section 402(c) says no person is considered to have violated Section 301 or 403 by an offer or sale after the order if he sustains the burden of proving he did not know and could not have known of the order with reasonable care.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(c)"
   }
  ]
 }

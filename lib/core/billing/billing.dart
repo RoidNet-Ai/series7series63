@@ -1,4 +1,3 @@
-import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -30,27 +29,11 @@ class BillingConfig {
 
   /// Store product ids follow com.roidnet.series7series63.`<product>`. Matching is done
   /// with "contains" because Google appends the base plan to subscription ids.
-  static const String pass1Day = 'pass_1day';
-  static const String pass1Week = 'pass_1week';
-  static const String pass1Month = 'pass_1month';
+  /// Monthly and yearly are auto-renewing subscriptions; lifetime is a
+  /// one-time purchase.
+  static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
   static const String lifetime = 'pro_lifetime';
-
-  /// Pass lengths in days. Passes are non-renewing. On iOS a non-renewing
-  /// subscription has no store duration and RevenueCat never expires it, so
-  /// the app computes expiry itself: purchase date + days.
-  static const Map<String, int> passDays = {
-    pass1Day: 1,
-    pass1Week: 7,
-    pass1Month: 30,
-  };
-
-  static int? daysFor(String productId) {
-    for (final e in passDays.entries) {
-      if (productId.contains(e.key)) return e.value;
-    }
-    return null;
-  }
 }
 
 class BillingState {
@@ -94,7 +77,6 @@ class BillingState {
 
 class BillingNotifier extends Notifier<BillingState> {
   static const _proKey = 'pro_cached';
-  static const _passKey = 'pass_expiry_ms';
   static const _lifeKey = 'lifetime_owned';
   static const _subKey = 'sub_entitled';
 
@@ -104,10 +86,7 @@ class BillingNotifier extends Notifier<BillingState> {
     Future.microtask(_init);
     final lifetime = prefs.getBool(_lifeKey) ?? false;
     final sub = prefs.getBool(_subKey) ?? false;
-    final pass = prefs.getInt(_passKey) ?? 0;
-    final pro = lifetime ||
-        sub ||
-        pass > DateTime.now().millisecondsSinceEpoch;
+    final pro = lifetime || sub;
     return BillingState(pro: pro);
   }
 
@@ -127,62 +106,31 @@ class BillingNotifier extends Notifier<BillingState> {
 
   void _apply(CustomerInfo info) {
     final prefs = ref.read(prefsProvider);
-    final now = DateTime.now();
     var lifetime = false;
     var sub = false;
-    DateTime? passEnd;
-
-    void addPass(String productId, String? date) {
-      final days = BillingConfig.daysFor(productId);
-      if (days == null || date == null) return;
-      final bought = DateTime.tryParse(date);
-      if (bought == null) return;
-      final end = bought.add(Duration(days: days));
-      if (passEnd == null || end.isAfter(passEnd!)) passEnd = end;
-    }
 
     for (final t in info.nonSubscriptionTransactions) {
-      if (t.productIdentifier.contains(BillingConfig.lifetime)) {
-        lifetime = true;
-      } else {
-        addPass(t.productIdentifier, t.purchaseDate);
-      }
+      if (t.productIdentifier.contains(BillingConfig.lifetime)) lifetime = true;
     }
-    final purchaseDates = info.allPurchaseDates;
     for (final id in info.allPurchasedProductIdentifiers) {
       if (id.contains(BillingConfig.lifetime)) lifetime = true;
-      addPass(id, purchaseDates[id]);
     }
     for (final id in info.activeSubscriptions) {
-      if (id.contains(BillingConfig.yearly)) sub = true;
+      if (id.contains(BillingConfig.monthly) ||
+          id.contains(BillingConfig.yearly)) {
+        sub = true;
+      }
     }
-    // An active entitlement from any non-pass product also counts, so new
-    // subscription products keep working. Pass products are decided only by
-    // the local expiry above.
-    final ent = info.entitlements.active[BillingConfig.entitlement];
-    if (ent != null && BillingConfig.daysFor(ent.productIdentifier) == null) {
-      sub = true;
-    }
+    // Any active entitlement also counts, so the store state stays the
+    // source of truth for renewals, cancellations and expiry.
+    if (info.entitlements.active[BillingConfig.entitlement] != null) sub = true;
 
     prefs.setBool(_lifeKey, lifetime);
     prefs.setBool(_subKey, sub);
-    if (passEnd != null) {
-      prefs.setInt(_passKey, passEnd!.millisecondsSinceEpoch);
-    }
-    final passActive = passEnd != null && passEnd!.isAfter(now);
-    final pro = lifetime || sub || passActive;
+    final pro = lifetime || sub;
     prefs.setBool(_proKey, pro);
     state = state.copyWith(pro: pro);
-    _expiryTimer?.cancel();
-    if (!lifetime && !sub && passActive) {
-      _expiryTimer = Timer(passEnd!.difference(now), () {
-        state = state.copyWith(pro: false);
-        prefs.setBool(_proKey, false);
-      });
-    }
   }
-
-  Timer? _expiryTimer;
 
   Future<void> refreshOfferings() async {
     if (!state.configured) return;

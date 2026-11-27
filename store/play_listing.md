@@ -13,5 +13,5 @@ pass-probability claims, no claim that questions match the real exam, exam
 facts (question counts, times, pass marks) taken from finra.org exam pages.
 
 Open items for the owner: AdMob units, RevenueCat offering and product ids
-(passes without auto-renew, one-time lifetime), screenshots per language
+(auto-renewing monthly and yearly subscriptions plus one-time lifetime), screenshots per language
 (English only today).

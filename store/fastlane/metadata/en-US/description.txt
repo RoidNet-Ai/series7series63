@@ -21,3 +21,6 @@ Good to know
 The app currently has 415 questions: 106 for the SIE, 236 for Series 7 and 73 for Series 63. That is smaller than the real exam pools, and the bank keeps growing. A full mock uses as many questions as the bank allows, up to the real exam length. Your practice accuracy shows how you are doing in this app. It does not predict your result on the real exam.
 
 Series & SIE Prep is an independent app. It is not affiliated with or endorsed by FINRA, NASAA, the SEC or any exam provider. The app does not give investment, legal or tax advice. Rules and exam formats change, so confirm details with the current FINRA and NASAA content outlines before you rely on them.
+
+Free and Pro
+Core practice is free. Pro removes the daily limits on mock exams and ads. Pro is offered as a monthly or yearly subscription, or as a one-time lifetime purchase. Subscriptions renew automatically at the price shown in the store until you cancel. You can manage or cancel them in your store account settings. Prices are set by the store for your country.

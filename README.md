@@ -22,3 +22,19 @@ SIE, Series 7 and Series 63. Flutter, offline-first, English.
   a release build without ids shows no ads.
 - CI: `ci.yml` (analyze, test, build), `android_release.yml` (manual signed
   release), `screenshots.yml` (renders screenshots).
+
+## Monetization (RevenueCat)
+
+Entitlement id: `pro`. Offering: `default` (current), plus optional `welcome`.
+
+| Package | Store product id contains | Type |
+| --- | --- | --- |
+| Monthly | `pro_monthly` | auto-renewing subscription |
+| Yearly | `pro_yearly` | auto-renewing subscription |
+| Lifetime | `pro_lifetime` | one-time (non-consumable) purchase |
+
+Full product ids are `com.roidnet.series7series63.<product>`; Google appends the base plan id to subscription ids, which is why matching uses "contains". All three attach to the `pro` entitlement. Prices come from the store at runtime; none are hardcoded.
+
+Plan set choice, from competitor listings read on 2026-11-27: Tuli "Series 7 Exam Center" App Store lists an all-exams subscription at $9.99 per month; Cargo Teleport "Series 7 Exam Pro" lists a monthly subscription at $9.99 and a lifetime version at $24.99; Learnzapp offers 1, 3, 6 and 12 month plans at $24.99, $59.99, $99.99 and $149.99 (App Store). No weekly plan was seen on these competitors, so none is included. Exam prep is short-term, so monthly is the default; the paywall pre-selects it when the user says the test is soon.
+
+Renewal terms are shown on the paywall (store price, automatic renewal, cancel in store settings). The paywall never says "free trial" itself; any introductory price comes from the store and its terms are shown by the store before purchase.

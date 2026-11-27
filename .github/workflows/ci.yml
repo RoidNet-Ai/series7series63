@@ -28,6 +28,11 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
+      - name: Fetch google-services.json (not committed)
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          if [ -n "$FIREBASE_SA_JSON" ]; then bash .github/scripts/fetch_google_services.sh; else echo "No Firebase secret, building without Firebase"; fi
       - run: flutter analyze
       - run: flutter test test/widget_test.dart
       - run: flutter build apk --release --target-platform android-arm64

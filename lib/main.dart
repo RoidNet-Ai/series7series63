@@ -11,10 +11,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app.dart';
 import 'core/ads/ad_config.dart';
 import 'core/config/app_config.dart';
+import 'core/services/firebase_boot.dart';
 import 'core/state/app_state.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await FirebaseBoot.init();
   final prefs = await SharedPreferences.getInstance();
 
   // Smart review prompt: on the 2nd open, 3 seconds after launch.
@@ -57,8 +59,10 @@ Future<void> main() async {
     );
   }
 
-  runApp(ProviderScope(
-    overrides: [prefsProvider.overrideWithValue(prefs)],
-    child: const SeriesPrepApp(),
-  ));
+  runApp(
+    ProviderScope(
+      overrides: [prefsProvider.overrideWithValue(prefs)],
+      child: const SeriesPrepApp(),
+    ),
+  );
 }

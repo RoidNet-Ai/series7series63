@@ -46,10 +46,14 @@ class AppTheme {
     final base = ThemeData(brightness: brightness).textTheme;
     final textTheme = base.copyWith(
       titleLarge: base.titleLarge?.copyWith(fontSize: 24, height: 1.35),
-      titleMedium: base.titleMedium
-          ?.copyWith(fontSize: 18, fontWeight: FontWeight.w600),
-      titleSmall: base.titleSmall
-          ?.copyWith(fontSize: 16, fontWeight: FontWeight.w600),
+      titleMedium: base.titleMedium?.copyWith(
+        fontSize: 18,
+        fontWeight: FontWeight.w600,
+      ),
+      titleSmall: base.titleSmall?.copyWith(
+        fontSize: 16,
+        fontWeight: FontWeight.w600,
+      ),
       bodyLarge: base.bodyLarge?.copyWith(fontSize: 18, height: 1.4),
       bodyMedium: base.bodyMedium?.copyWith(fontSize: 17, height: 1.4),
       bodySmall: base.bodySmall?.copyWith(fontSize: 14, height: 1.35),

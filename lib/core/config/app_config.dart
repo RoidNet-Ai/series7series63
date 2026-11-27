@@ -26,7 +26,6 @@ class ExamTrack {
   final bool passOfficial;
 
   int get passPct => (passScore * 100).round();
-
 }
 
 /// Central app configuration. All app-wide values flow through here;
@@ -61,27 +60,30 @@ class AppConfig {
   /// (Series 63). Order is the display order.
   static const List<ExamTrack> tracks = [
     ExamTrack(
-        id: 'sie',
-        name: 'Securities Industry Essentials (SIE)',
-        short: 'SIE',
-        questions: 75,
-        minutes: 105,
-        passScore: 0.70),
+      id: 'sie',
+      name: 'Securities Industry Essentials (SIE)',
+      short: 'SIE',
+      questions: 75,
+      minutes: 105,
+      passScore: 0.70,
+    ),
     ExamTrack(
-        id: 's7',
-        name: 'General Securities Representative (Series 7)',
-        short: 'Series 7',
-        questions: 125,
-        minutes: 225,
-        passScore: 0.72),
+      id: 's7',
+      name: 'General Securities Representative (Series 7)',
+      short: 'Series 7',
+      questions: 125,
+      minutes: 225,
+      passScore: 0.72,
+    ),
     ExamTrack(
-        id: 's63',
-        name: 'Uniform Securities Agent State Law (Series 63)',
-        short: 'Series 63',
-        questions: 60,
-        minutes: 75,
-        passScore: 0.72,
-        passOfficial: false),
+      id: 's63',
+      name: 'Uniform Securities Agent State Law (Series 63)',
+      short: 'Series 63',
+      questions: 60,
+      minutes: 75,
+      passScore: 0.72,
+      passOfficial: false,
+    ),
   ];
 
   static ExamTrack track(String id) =>

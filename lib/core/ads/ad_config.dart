@@ -13,10 +13,12 @@ class AdConfig {
       'ca-app-pub-3940256099942544/6300978111';
   static const String _testBannerIos = 'ca-app-pub-3940256099942544/2934735716';
 
-  static const String _prodBannerAndroid =
-      String.fromEnvironment('ADMOB_BANNER_ANDROID');
-  static const String _prodBannerIos =
-      String.fromEnvironment('ADMOB_BANNER_IOS');
+  static const String _prodBannerAndroid = String.fromEnvironment(
+    'ADMOB_BANNER_ANDROID',
+  );
+  static const String _prodBannerIos = String.fromEnvironment(
+    'ADMOB_BANNER_IOS',
+  );
 
   /// Set once the consent flow allows ads and the SDK is initialised.
   static final ValueNotifier<bool> adsReady = ValueNotifier<bool>(false);

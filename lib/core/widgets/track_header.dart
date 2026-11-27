@@ -17,9 +17,7 @@ final orderedCategoriesProvider = Provider<List<QuizCategory>>((ref) {
     for (final t in AppConfig.tracks)
       if (t.id != primary) t.id,
   ];
-  return [
-    for (final id in order) ...cats.where((c) => c.track == id),
-  ];
+  return [for (final id in order) ...cats.where((c) => c.track == id)];
 });
 
 /// Section title for one exam track with its real exam facts.

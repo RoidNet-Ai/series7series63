@@ -1,4 +1,3 @@
-
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -64,15 +63,14 @@ class BillingState {
     bool? loading,
     String? error,
     bool clearError = false,
-  }) =>
-      BillingState(
-        configured: configured ?? this.configured,
-        pro: pro ?? this.pro,
-        current: current ?? this.current,
-        welcome: welcome ?? this.welcome,
-        loading: loading ?? this.loading,
-        error: clearError ? null : (error ?? this.error),
-      );
+  }) => BillingState(
+    configured: configured ?? this.configured,
+    pro: pro ?? this.pro,
+    current: current ?? this.current,
+    welcome: welcome ?? this.welcome,
+    loading: loading ?? this.loading,
+    error: clearError ? null : (error ?? this.error),
+  );
 }
 
 class BillingNotifier extends Notifier<BillingState> {
@@ -181,5 +179,6 @@ class BillingNotifier extends Notifier<BillingState> {
   }
 }
 
-final billingProvider =
-    NotifierProvider<BillingNotifier, BillingState>(BillingNotifier.new);
+final billingProvider = NotifierProvider<BillingNotifier, BillingState>(
+  BillingNotifier.new,
+);

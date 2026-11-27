@@ -10,7 +10,8 @@ class Strings {
       Strings(Localizations.localeOf(context).languageCode);
 
   String t(String key, [Map<String, String> args = const {}]) {
-    var value = (_table[code] ?? _table['en']!)[key] ?? _table['en']![key] ?? key;
+    var value =
+        (_table[code] ?? _table['en']!)[key] ?? _table['en']![key] ?? key;
     args.forEach((k, v) => value = value.replaceAll('{$k}', v));
     return value;
   }
@@ -24,7 +25,8 @@ class Strings {
       'settingsLanguage': 'Language',
       'langSystem': 'Device language',
       'translatedNote': 'The app is translated. Questions, answer choices and explanations stay in English, like the real exam.',
-      'questionsEnglishNote': 'Questions and explanations are in English, like the real exam.',
+      'questionsEnglishNote':
+          'Questions and explanations are in English, like the real exam.',
       'tabHome': 'Home',
       'tabPractice': 'Practice',
       'tabExam': 'Exam',
@@ -32,6 +34,10 @@ class Strings {
       'tabStats': 'Stats',
       'tabSettings': 'Settings',
       'pressBackAgain': 'Press back again to exit',
+      'updateTitle': 'Update available',
+      'updateMsg': 'Version {v} is available with improvements. Please update.',
+      'updateLater': 'Later',
+      'updateNow': 'Update now',
 
       // Onboarding
       'onboardingTitle': 'Which exam are you preparing for?',
@@ -45,8 +51,10 @@ class Strings {
       'homeContinue': 'Continue',
       'homeDailyGoal': 'Daily goal',
       'homeAccuracy': 'Accuracy: {acc}% (pass mark {pass})',
-      'homeAccuracyNeed': 'Answer 20 questions to see your accuracy against the pass mark.',
-      'homeAccuracyNote': 'Your own practice accuracy, not a prediction of your exam result.',
+      'homeAccuracyNeed':
+          'Answer 20 questions to see your accuracy against the pass mark.',
+      'homeAccuracyNote':
+          'Your own practice accuracy, not a prediction of your exam result.',
       'trackHeader': '{name}',
       'trackExamInfo': '{n} questions, {min} min, pass mark {pct}',
       'examFull': 'Full mock exam',
@@ -75,7 +83,8 @@ class Strings {
       'smartSaved': 'Saved questions',
       'smartSavedSub': 'Your bookmarks',
       'smartDiagnostic': 'Diagnostic test',
-      'smartDiagnosticSub': '30 mixed questions from your exam, timed, no feedback until the end',
+      'smartDiagnosticSub':
+          '30 mixed questions from your exam, timed, no feedback until the end',
       'smartEmpty': 'Nothing here yet. Answer some questions first.',
       'practiceStart': 'Start practice',
       'practiceAll': 'All questions',
@@ -123,7 +132,8 @@ class Strings {
       'reviewMissed': 'Missed questions',
       'reviewBookmarks': 'Bookmarked',
       'reviewEmptyMissed': 'No missed questions. Nice work.',
-      'reviewEmptyBookmarks': 'No bookmarks yet. Tap the bookmark icon on any question.',
+      'reviewEmptyBookmarks':
+          'No bookmarks yet. Tap the bookmark icon on any question.',
       'reviewCleared': 'Removed from missed after two correct answers in a row',
 
       // Search
@@ -151,15 +161,15 @@ class Strings {
       'settingsDailyGoal': 'Daily goal',
       'settingsDailyGoalSub': '{n} questions per day',
       'settingsReset': 'Reset all progress',
-      'settingsResetConfirm': 'This deletes every answer, streak and exam result. Sure?',
+      'settingsResetConfirm':
+          'This deletes every answer, streak and exam result. Sure?',
       'settingsResetYes': 'Reset everything',
       'cancel': 'Cancel',
       'settingsShare': 'Share this app',
       'settingsRate': 'Rate the app',
       'settingsAbout': 'About & disclaimer',
       'settingsPrivacy': 'Privacy',
-      'settingsPrivacyBody':
-          'Questions, answers and progress are stored on your phone and are not uploaded. No account is needed. The app shows ads through Google AdMob, which may use device identifiers and, where you allow it, personalized ads. In some regions you can change your ad choices when asked. Purchases are handled by the app store and RevenueCat; we do not see your payment details.',
+      'settingsPrivacyBody': 'Questions, answers and progress are stored on your phone and are not uploaded. No account is needed. The app shows ads through Google AdMob, which may use device identifiers and, where you allow it, personalized ads. In some regions you can change your ad choices when asked. Purchases are handled by the app store and RevenueCat; we do not see your payment details.',
       'developedBy': 'Developed by RoidNet',
       'customAppPitch': 'Request a custom mobile app for your business',
       'contactWhatsapp': 'WhatsApp',
@@ -195,7 +205,8 @@ class Strings {
       'welcomeTitle': 'Prepare for the SIE, Series 7 and Series 63',
       'welcomeSub': 'Practice that follows your progress, with every answer explained and sourced.',
       'welcomeB1': 'Original questions with a full explanation for each answer',
-      'welcomeB2': 'Timed mock exams with the real question count and pass mark',
+      'welcomeB2':
+          'Timed mock exams with the real question count and pass mark',
       'welcomeB3': 'See your accuracy and weak topics',
       'dateTitle': 'When is your test?',
       'dateSub': 'We use this to set your study pace.',
@@ -214,7 +225,8 @@ class Strings {
       'paywallB2': 'Weak-area drills built from your mistakes',
       'paywallB3': 'Remove ads',
       'paywallB4': 'Everything works offline',
-      'plansUnavailable': 'Plans could not be loaded. Check your connection and try again.',
+      'plansUnavailable':
+          'Plans could not be loaded. Check your connection and try again.',
       'perWeek': '{price} per week',
       'perMonth': '{price} per month',
       'plan_pro_monthly': 'Monthly',
@@ -224,12 +236,14 @@ class Strings {
       'planMonthlyNote': 'Renews every month until you cancel',
       'planRecommended': 'Recommended',
       'ctaContinue': 'Continue',
-      'purchaseFailed': 'The purchase did not go through. You have not been charged.',
+      'purchaseFailed':
+          'The purchase did not go through. You have not been charged.',
       'restorePurchases': 'Restore purchases',
       'restoreOk': 'Purchases restored',
       'restoreNone': 'No purchases found to restore',
       'legalSub': 'Monthly and yearly plans are subscriptions. They renew automatically at the price shown, in the same period, until you cancel. Payment is charged to your store account at confirmation and again at each renewal. If the store shows an introductory price or free period, its terms and the date of the first full charge appear before you confirm. Manage or cancel any time in your store account settings; deleting the app does not cancel a subscription.',
-      'legalOneOff': 'One-time payment charged to your store account. It does not renew.',
+      'legalOneOff':
+          'One-time payment charged to your store account. It does not renew.',
       'welcomeOffer': 'One-time welcome offer',
       'proUpgrade': 'Upgrade to Pro',
       'proActive': 'Pro is active',
@@ -244,7 +258,8 @@ class Strings {
       'settingsLanguage': 'اللغة',
       'langSystem': 'لغة الجهاز',
       'translatedNote': 'واجهة التطبيق مترجمة. تبقى الأسئلة والخيارات والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
-      'questionsEnglishNote': 'الأسئلة والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
+      'questionsEnglishNote':
+          'الأسئلة والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
       'appName': 'Series & SIE Prep',
       'tabHome': 'الرئيسية',
       'tabPractice': 'التدريب',
@@ -253,6 +268,10 @@ class Strings {
       'tabStats': 'الإحصاءات',
       'tabSettings': 'الإعدادات',
       'pressBackAgain': 'اضغط رجوع مرة أخرى للخروج',
+      'updateTitle': 'يتوفر تحديث',
+      'updateMsg': 'يتوفر الإصدار {v} مع تحسينات. يرجى التحديث.',
+      'updateLater': 'لاحقاً',
+      'updateNow': 'تحديث الآن',
       'onboardingTitle': 'لأي اختبار تستعد؟',
       'onboardingSubtitle': 'اختر اختبارك الأول. تأتي مواضيعه أولاً، ويمكنك دراسة الاختبارات الأخرى في أي وقت.',
       'onboardingDone': 'أنشئ خطتي',
@@ -263,7 +282,8 @@ class Strings {
       'homeDailyGoal': 'الهدف اليومي',
       'homeAccuracy': 'الدقة: {acc}% (درجة النجاح {pass})',
       'homeAccuracyNeed': 'أجب عن 20 سؤالاً لترى دقتك مقارنة بدرجة النجاح.',
-      'homeAccuracyNote': 'هذه دقتك في التدريب فقط، وليست توقعاً لنتيجتك في الاختبار.',
+      'homeAccuracyNote':
+          'هذه دقتك في التدريب فقط، وليست توقعاً لنتيجتك في الاختبار.',
       'trackHeader': '{name}',
       'trackExamInfo': '{n} سؤالاً، {min} دقيقة، درجة النجاح {pct}',
       'examFull': 'اختبار تجريبي كامل',
@@ -290,7 +310,8 @@ class Strings {
       'smartSaved': 'الأسئلة المحفوظة',
       'smartSavedSub': 'إشاراتك المرجعية',
       'smartDiagnostic': 'اختبار تشخيصي',
-      'smartDiagnosticSub': '30 سؤالاً متنوعاً من اختبارك، بوقت محدد ودون ملاحظات حتى النهاية',
+      'smartDiagnosticSub':
+          '30 سؤالاً متنوعاً من اختبارك، بوقت محدد ودون ملاحظات حتى النهاية',
       'smartEmpty': 'لا شيء هنا بعد. أجب عن بعض الأسئلة أولاً.',
       'practiceStart': 'ابدأ التدريب',
       'practiceAll': 'كل الأسئلة',
@@ -329,7 +350,8 @@ class Strings {
       'reviewMissed': 'الأسئلة الخاطئة',
       'reviewBookmarks': 'المحفوظة',
       'reviewEmptyMissed': 'لا توجد أسئلة خاطئة. عمل ممتاز.',
-      'reviewEmptyBookmarks': 'لا توجد أسئلة محفوظة بعد. اضغط على أيقونة الحفظ في أي سؤال.',
+      'reviewEmptyBookmarks':
+          'لا توجد أسئلة محفوظة بعد. اضغط على أيقونة الحفظ في أي سؤال.',
       'reviewCleared': 'يُزال من الخاطئة بعد إجابتين صحيحتين متتاليتين',
       'searchHint': 'ابحث في الأسئلة والمواضيع والقواعد...',
       'searchEmpty': 'لا نتائج. جرّب كلمة أخرى.',
@@ -351,7 +373,8 @@ class Strings {
       'settingsDailyGoal': 'الهدف اليومي',
       'settingsDailyGoalSub': '{n} سؤالاً يومياً',
       'settingsReset': 'مسح كل التقدم',
-      'settingsResetConfirm': 'سيحذف هذا كل الإجابات والسلسلة ونتائج الاختبارات. هل أنت متأكد؟',
+      'settingsResetConfirm':
+          'سيحذف هذا كل الإجابات والسلسلة ونتائج الاختبارات. هل أنت متأكد؟',
       'settingsResetYes': 'امسح كل شيء',
       'cancel': 'إلغاء',
       'settingsShare': 'شارك التطبيق',
@@ -378,7 +401,8 @@ class Strings {
       'welcomeTitle': 'استعد لاختبارات SIE وSeries 7 وSeries 63',
       'welcomeSub': 'تدريب يتبع تقدمك، مع شرح لكل إجابة ومصدرها.',
       'welcomeB1': 'أسئلة أصلية مع شرح كامل لكل إجابة',
-      'welcomeB2': 'اختبارات تجريبية بوقت محدد بعدد الأسئلة ودرجة النجاح الحقيقيين',
+      'welcomeB2':
+          'اختبارات تجريبية بوقت محدد بعدد الأسئلة ودرجة النجاح الحقيقيين',
       'welcomeB3': 'اطلع على دقتك ومواضيع ضعفك',
       'dateTitle': 'متى اختبارك؟',
       'dateSub': 'نستخدم ذلك لضبط وتيرة دراستك.',
@@ -427,7 +451,6 @@ extension Tr on BuildContext {
   /// Pass mark text, marked when the figure is not from an official source.
   String passLabel(int pct, bool official) =>
       official ? '$pct%' : tr('passCommon', {'pct': '$pct'});
-
 
   String tr(String key, [Map<String, String> args = const {}]) =>
       Strings.of(this).t(key, args);

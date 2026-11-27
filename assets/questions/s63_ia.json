@@ -429,6 +429,123 @@
    "answer": 0,
    "explanation": "Section 201(d)(ii) makes it unlawful for a federal covered adviser to employ, supervise or associate with an investment adviser representative with a place of business in the state unless the representative is registered or exempt.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(d)"
+  },
+  {
+   "id": "s63_ia-034",
+   "q": "Under Section 401(f), an investment adviser is a person who, for compensation, engages in the business of advising others about:",
+   "choices": [
+    "The value of securities or the advisability of investing in, purchasing or selling securities",
+    "Only real estate",
+    "Only commodities futures",
+    "Only insurance products"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(f) covers advising others, directly or through publications or writings, as to the value of securities or the advisability of investing in, purchasing or selling them, for compensation.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)"
+  },
+  {
+   "id": "s63_ia-035",
+   "q": "Under Section 401(f), the term investment adviser also includes:",
+   "choices": [
+    "Financial planners who provide investment advice as an integral part of other financially related services for compensation",
+    "Only registered banks",
+    "Only issuers",
+    "Only exchange specialists"
+   ],
+   "answer": 0,
+   "explanation": "The definition expressly includes financial planners and others who provide the advice as an integral component of other financial services, or who hold themselves out as providing it.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)"
+  },
+  {
+   "id": "s63_ia-036",
+   "q": "Which of the following is excluded from the definition of investment adviser in Section 401(f)?",
+   "choices": [
+    "A lawyer whose investment advice is solely incidental to the practice of the profession",
+    "A financial planner",
+    "A person paid to manage client accounts",
+    "A person who sells a paid advisory newsletter tailored to each client"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(f)(3) excludes a lawyer, accountant, engineer or teacher whose advice is solely incidental to the profession.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)(3)"
+  },
+  {
+   "id": "s63_ia-037",
+   "q": "A broker-dealer is excluded from the investment adviser definition when its advice is:",
+   "choices": [
+    "Solely incidental to its brokerage business and it receives no special compensation for the advice",
+    "Given for a separate fee",
+    "Its main business",
+    "Given in a newsletter for a fee"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(f)(4) excludes a broker-dealer or its agent whose advice is solely incidental to its business and who receives no special compensation.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)(4)"
+  },
+  {
+   "id": "s63_ia-038",
+   "q": "A publisher of a bona fide newspaper, newsletter or financial publication is excluded from the investment adviser definition if the publication:",
+   "choices": [
+    "Does not render advice on the basis of the specific investment situation of each client",
+    "Gives personal advice to each subscriber",
+    "Is only sold to institutions",
+    "Charges more than $100"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(f)(5) excludes a bona fide publication that does not consist of advice based on the specific investment situation of each client.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)(5)"
+  },
+  {
+   "id": "s63_ia-039",
+   "q": "Under Section 401(f), which of the following is NOT an investment adviser?",
+   "choices": [
+    "An investment adviser representative",
+    "A person paid for portfolio management",
+    "A financial planner who gives paid investment advice",
+    "A person paid to give investment advice about specific securities"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(f)(1) says investment adviser does not include an investment adviser representative. Representatives are covered by their own definition in 401(g).",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)(1)"
+  },
+  {
+   "id": "s63_ia-040",
+   "q": "Under Section 401(g), an investment adviser representative is an individual associated with an investment adviser who does which of the following?",
+   "choices": [
+    "Makes recommendations or renders advice regarding securities",
+    "Cleans the office",
+    "Prints brochures only",
+    "Pays the rent"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(g) lists making recommendations or rendering advice, managing accounts, determining advice, soliciting or selling advisory services, and supervising those who do so.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(g)"
+  },
+  {
+   "id": "s63_ia-041",
+   "q": "An individual who supervises employees who give investment advice for a registered adviser is, under Section 401(g):",
+   "choices": [
+    "An investment adviser representative",
+    "An agent",
+    "A broker-dealer",
+    "An issuer"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(g)(5) includes an individual who supervises employees who perform the listed advisory functions.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(g)"
+  },
+  {
+   "id": "s63_ia-042",
+   "q": "An individual who solicits or sells investment advisory services for a registered adviser is, under Section 401(g):",
+   "choices": [
+    "An investment adviser representative",
+    "An issuer",
+    "A non-issuer",
+    "A bank"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(g)(4) lists soliciting, offering or negotiating for the sale of, or selling, investment advisory services.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(g)"
   }
  ]
 }

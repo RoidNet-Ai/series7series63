@@ -494,6 +494,214 @@
    "answer": 0,
    "explanation": "Section 204(a) lists bar, censure, and restriction or limitation of a function or activity as available orders.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)"
+  },
+  {
+   "id": "s63_bd-039",
+   "q": "Under Section 401(b), an agent is an individual other than a broker-dealer who:",
+   "choices": [
+    "Represents a broker-dealer or issuer in effecting or attempting to effect purchases or sales of securities",
+    "Manages only real estate",
+    "Audits a broker-dealer",
+    "Publishes a newsletter"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(b) defines an agent as an individual other than a broker-dealer who represents a broker-dealer or issuer in effecting or attempting to effect purchases or sales of securities.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(b)"
+  },
+  {
+   "id": "s63_bd-040",
+   "q": "Under Section 401(b), an individual who represents an issuer in effecting transactions in an exempt security under 402(a)(1), (2), (3), (10) or (11) is:",
+   "choices": [
+    "Not an agent",
+    "An agent only if paid a bonus",
+    "Always an agent",
+    "An investment adviser"
+   ],
+   "answer": 0,
+   "explanation": "The definition of agent excludes an individual who represents an issuer in effecting transactions in those exempt securities.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(b)"
+  },
+  {
+   "id": "s63_bd-041",
+   "q": "An issuer's employee sells the issuer's securities to existing employees, partners or directors and is paid no commission or other remuneration for soliciting anyone in the state. Under Section 401(b), the employee is:",
+   "choices": [
+    "Not an agent",
+    "An agent",
+    "A broker-dealer",
+    "An investment adviser"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(b)(1)(D) excludes an individual who represents an issuer in transactions with existing employees, partners or directors if no commission or other remuneration is paid for soliciting any person in the state.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(b)"
+  },
+  {
+   "id": "s63_bd-042",
+   "q": "Under Section 401(b), a director or officer of a broker-dealer is an agent:",
+   "choices": [
+    "Only if the person otherwise comes within the agent definition",
+    "Always",
+    "Never",
+    "Only if the person owns stock"
+   ],
+   "answer": 0,
+   "explanation": "The last sentence of 401(b) says a partner, officer or director of a broker-dealer or issuer is an agent only if the person otherwise comes within the definition.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(b)"
+  },
+  {
+   "id": "s63_bd-043",
+   "q": "Under Section 401(c), a broker-dealer is any person engaged in the business of effecting transactions in securities:",
+   "choices": [
+    "For the account of others or for his own account",
+    "Only for the account of others",
+    "Only for his own account",
+    "Only on an exchange"
+   ],
+   "answer": 0,
+   "explanation": "The definition covers effecting transactions in securities for the account of others or for the person's own account.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c)"
+  },
+  {
+   "id": "s63_bd-044",
+   "q": "Which of the following is excluded from the definition of broker-dealer in Section 401(c)?",
+   "choices": [
+    "A bank, savings institution or trust company",
+    "A person who sells securities to retail customers",
+    "A firm with a branch office in the state",
+    "An individual who solicits retail orders as a business"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(c) excludes an agent, an issuer, and a bank, savings institution or trust company.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c)"
+  },
+  {
+   "id": "s63_bd-045",
+   "q": "A person with no place of business in the state is not a broker-dealer under Section 401(c) if the person effects transactions in the state exclusively with:",
+   "choices": [
+    "Issuers, other broker-dealers, or institutions such as banks and insurance companies",
+    "Any retail customer who asks",
+    "Residents of the state who are new customers",
+    "Retirees only"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(c)(4)(A) lists issuers of the securities, other broker-dealers, and financial institutions or institutional buyers.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c)"
+  },
+  {
+   "id": "s63_bd-046",
+   "q": "Under Section 401(c)(4)(B), a person licensed in a state where it has a place of business is not a broker-dealer in this state if it sells to:",
+   "choices": [
+    "An existing customer whose residence is not in this state",
+    "Any new customer in this state",
+    "Only issuers",
+    "Only agents"
+   ],
+   "answer": 0,
+   "explanation": "The exclusion covers offers and sales to a person who is an existing customer and whose residence is not in the state.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c)(4)(B)"
+  },
+  {
+   "id": "s63_bd-047",
+   "q": "Under Section 401(c1), a federal covered adviser is a person registered under:",
+   "choices": [
+    "Section 203 of the Investment Advisers Act of 1940",
+    "The Trust Indenture Act",
+    "Section 12 of the Exchange Act",
+    "Rule 144"
+   ],
+   "answer": 0,
+   "explanation": "The definition refers to a person registered under section 203 of the Investment Advisers Act of 1940.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c1)"
+  },
+  {
+   "id": "s63_bd-048",
+   "q": "Under Section 401(d), the terms fraud, deceit and defraud are:",
+   "choices": [
+    "Not limited to common-law deceit",
+    "Limited to common-law deceit",
+    "Limited to criminal cases",
+    "Limited to written statements"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(d) says these terms are not limited to common-law deceit.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(d)"
+  },
+  {
+   "id": "s63_bd-049",
+   "q": "Under Section 401(e), the term guaranteed means guaranteed as to payment of:",
+   "choices": [
+    "Principal, interest or dividends",
+    "Market price only",
+    "Commissions",
+    "Account value only"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(e) defines guaranteed as guaranteed as to payment of principal, interest or dividends.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(e)"
+  },
+  {
+   "id": "s63_bd-050",
+   "q": "Under Section 401(i), non-issuer means:",
+   "choices": [
+    "Not directly or indirectly for the benefit of the issuer",
+    "Any bank",
+    "Any federal agency",
+    "Any registered adviser"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(i) defines non-issuer as not directly or indirectly for the benefit of the issuer.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(i)"
+  },
+  {
+   "id": "s63_bd-051",
+   "q": "Under Section 401(k), a sale includes every contract of sale, contract to sell, or disposition of a security or interest in a security:",
+   "choices": [
+    "For value",
+    "Only for cash",
+    "Only on an exchange",
+    "Only in writing"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(k)(1) includes every contract of sale or disposition for value.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(1)"
+  },
+  {
+   "id": "s63_bd-052",
+   "q": "Under Section 401(k)(3), a security given as a bonus with the purchase of another security is:",
+   "choices": [
+    "Considered part of the purchase and offered and sold for value",
+    "A free gift outside the Act",
+    "Exempt automatically",
+    "Not a sale"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(k)(3) treats a security given with, or as a bonus on account of, a purchase as part of the subject of the purchase and as offered and sold for value.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(3)"
+  },
+  {
+   "id": "s63_bd-053",
+   "q": "Under Section 401(k)(4), a purported gift of assessable stock is considered to involve:",
+   "choices": [
+    "An offer and sale",
+    "A private gift",
+    "An exempt transaction",
+    "A pledge"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(k)(4) says a purported gift of assessable stock is considered to involve an offer and sale.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(4)"
+  },
+  {
+   "id": "s63_bd-054",
+   "q": "Under Section 401(k)(5), an offer of a convertible security is considered to include an offer of:",
+   "choices": [
+    "The security into which it converts",
+    "Nothing else",
+    "A bank loan",
+    "A margin account"
+   ],
+   "answer": 0,
+   "explanation": "Section 401(k)(5) says an offer of a warrant, right or convertible security includes an offer of the other security.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(5)"
   }
  ]
 }

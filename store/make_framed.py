@@ -116,17 +116,17 @@ def save(base, name):
 T = {
  "en": {
   "h": [("Three exams.", "One place."), ("Every answer", "explained"), ("Practice at", "exam pace"), ("See where", "you are weak"), ("Worked out,", "step by step"), ("Real sources.", "Real prep.")],
-  "c1": [("415", "original questions")],
-  "t6": [("415", "original practice questions"), ("A source", "cited for every answer"), ("Works offline", "no account needed"), ("SIE · 7 · 63", "all three exams")],
+  "c1": [("583", "original questions")],
+  "t6": [("583", "original practice questions"), ("A source", "cited for every answer"), ("Works offline", "no account needed"), ("SIE · 7 · 63", "all three exams")],
   "note": "Original practice questions. Not official exam questions.",
-  "fg1": "SIE, Series 7, Series 63", "fg2": "415 original practice questions",
+  "fg1": "SIE, Series 7, Series 63", "fg2": "583 original practice questions",
  },
  "ar": {
   "h": [("ثلاثة اختبارات.", "مكان واحد."), ("كل إجابة", "مع شرحها"), ("تدرّب على", "إيقاع الاختبار"), ("اعرف أين", "نقاط ضعفك"), ("الحل", "خطوة بخطوة"), ("مصادر حقيقية.", "تحضير حقيقي.")],
-  "c1": [("415", "سؤال تدريب أصلي")],
-  "t6": [("415", "سؤال تدريب أصلي"), ("مصدر", "مذكور لكل إجابة"), ("بدون إنترنت", "ولا حاجة لحساب"), ("SIE · 7 · 63", "الاختبارات الثلاثة")],
+  "c1": [("583", "سؤال تدريب أصلي")],
+  "t6": [("583", "سؤال تدريب أصلي"), ("مصدر", "مذكور لكل إجابة"), ("بدون إنترنت", "ولا حاجة لحساب"), ("SIE · 7 · 63", "الاختبارات الثلاثة")],
   "note": "أسئلة تدريب أصلية وليست أسئلة الاختبار الرسمية.",
-  "fg1": "SIE وSeries 7 وSeries 63", "fg2": "415 سؤال تدريب أصلي",
+  "fg1": "SIE وSeries 7 وSeries 63", "fg2": "583 سؤال تدريب أصلي",
  },
 }
 

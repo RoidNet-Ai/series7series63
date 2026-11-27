@@ -1,6 +1,6 @@
 # Google Play listing notes (Series & SIE Prep)
 
-Written with flutter-android-store-listing, as the user chose (keyword density, emoji headers, check-mark bullets). Claims stay factual: counts are real (415 questions: 106 SIE, 236 Series 7, 73 Series 63), no pass-rate or "best" claims.
+Written with flutter-android-store-listing, as the user chose (keyword density, emoji headers, check-mark bullets). Claims stay factual: counts are real (583 questions: 106 SIE, 236 Series 7, 241 Series 63), no pass-rate or "best" claims.
 
 Keywords (volumes from keywords.roidnet.com, Google Ads data, US, monthly, fetched 2026-11-27):
 - Primary: "series 7 exam" 22,200 (CPC 9.22, LOW)

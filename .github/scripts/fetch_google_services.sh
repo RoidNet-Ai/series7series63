@@ -22,5 +22,6 @@ APP=$(curl -sS --fail-with-body -H "Authorization: Bearer $TOKEN" "$API/projects
 [ -n "$APP" ] || { echo "Android app $PKG is not registered in Firebase project $PROJECT"; exit 1; }
 curl -sS --fail-with-body -H "Authorization: Bearer $TOKEN" "$API/projects/$PROJECT/androidApps/$APP/config" \
   | jq -r '.configFileContents' | base64 -d > android/app/google-services.json
-jq -e --arg p "$PKG" '.client[0].client_info.android_client_info.package_name == $p' android/app/google-services.json >/dev/null
+# The file holds one client per app in the shared project, so look for ours, not client[0].
+jq -e --arg p "$PKG" 'any(.client[]; .client_info.android_client_info.package_name == $p)' android/app/google-services.json >/dev/null || { echo "No client for $PKG in the fetched config"; exit 1; }
 echo "google-services.json written for $PKG (project $PROJECT)"

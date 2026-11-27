@@ -1,0 +1,317 @@
+{
+ "category": "s7_packaged",
+ "questions": [
+  {
+   "id": "s7_packaged-001",
+   "q": "A mutual fund's net asset value per share is calculated:",
+   "choices": [
+    "Total assets minus liabilities, divided by shares outstanding",
+    "Total assets divided by shares",
+    "Only at the open",
+    "By the SEC"
+   ],
+   "answer": 0,
+   "explanation": "NAV equals fund assets minus liabilities divided by shares outstanding, and is calculated once per day after the market close.",
+   "source": "Investment Company Act of 1940"
+  },
+  {
+   "id": "s7_packaged-002",
+   "q": "A customer places an open-end fund buy order at 11 a.m. The order is priced at:",
+   "choices": [
+    "The 11 a.m. price",
+    "The next calculated NAV (forward pricing)",
+    "The prior day NAV",
+    "A negotiated price"
+   ],
+   "answer": 1,
+   "explanation": "Open-end funds use forward pricing, so orders receive the next NAV computed after receipt.",
+   "source": "SEC Rule 22c-1"
+  },
+  {
+   "id": "s7_packaged-003",
+   "q": "The public offering price of a load fund equals:",
+   "choices": [
+    "NAV plus the sales charge",
+    "NAV minus the sales charge",
+    "NAV only",
+    "Par"
+   ],
+   "answer": 0,
+   "explanation": "POP is NAV plus the sales charge.",
+   "source": "FINRA Rule 2341"
+  },
+  {
+   "id": "s7_packaged-004",
+   "q": "A fund has NAV 20 and a POP 21.05. The sales charge percentage of the POP is about:",
+   "choices": [
+    "5%",
+    "10%",
+    "2%",
+    "8.5%"
+   ],
+   "answer": 0,
+   "explanation": "The charge is 1.05 divided by 21.05, which is about 5.0%.",
+   "source": "FINRA Rule 2341"
+  },
+  {
+   "id": "s7_packaged-005",
+   "q": "The maximum sales charge on an open-end mutual fund under FINRA rules is:",
+   "choices": [
+    "5%",
+    "8.5%",
+    "10%",
+    "15%"
+   ],
+   "answer": 1,
+   "explanation": "FINRA limits front-end sales charges to 8.5% of the offering price, with lower caps if certain features are missing.",
+   "source": "FINRA Rule 2341"
+  },
+  {
+   "id": "s7_packaged-006",
+   "q": "Which share class usually has a contingent deferred sales charge that declines over time?",
+   "choices": [
+    "Class A",
+    "Class B",
+    "Class C only",
+    "Class F"
+   ],
+   "answer": 1,
+   "explanation": "Class B shares charged a back-end load that declined each year, often converting to Class A. Class C often has a level load and a short CDSC.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-007",
+   "q": "A letter of intent for a fund lets the customer:",
+   "choices": [
+    "Reach a breakpoint by committing to invest over 13 months, with a backdate of up to 90 days",
+    "Avoid sales charges",
+    "Redeem early",
+    "Switch funds freely"
+   ],
+   "answer": 0,
+   "explanation": "An LOI allows the lower sales charge for the intended total, valid for 13 months, with a possible 90-day backdate.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-008",
+   "q": "Selling shares of a fund just below a breakpoint to earn a higher commission is:",
+   "choices": [
+    "Breakpoint selling, a violation",
+    "Normal practice",
+    "Rights of accumulation",
+    "A switch"
+   ],
+   "answer": 0,
+   "explanation": "Selling just below a breakpoint deprives the customer of a reduced sales charge and is prohibited.",
+   "source": "FINRA Rule 2341"
+  },
+  {
+   "id": "s7_packaged-009",
+   "q": "A mutual fund distribution of capital gains is taxed as:",
+   "choices": [
+    "A return of capital",
+    "Long-term or short-term capital gain based on how long the fund held the securities",
+    "Ordinary income always",
+    "Tax-free"
+   ],
+   "answer": 1,
+   "explanation": "The holding period of the fund determines the character of the gain, regardless of how long the shareholder held the fund.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-010",
+   "q": "A unit investment trust (UIT) has which features?",
+   "choices": [
+    "Actively managed portfolio",
+    "Fixed portfolio, redeemable units, no board of directors",
+    "Trades like stock",
+    "Variable leverage"
+   ],
+   "answer": 1,
+   "explanation": "A UIT holds a fixed portfolio with a fixed life and issues redeemable units.",
+   "source": "Investment Company Act of 1940"
+  },
+  {
+   "id": "s7_packaged-011",
+   "q": "A fund that invests at least 80% in the type of investment suggested by its name must follow which rule?",
+   "choices": [
+    "Names rule",
+    "Reg D",
+    "Reg SHO",
+    "Rule 144"
+   ],
+   "answer": 0,
+   "explanation": "The SEC names rule requires 80% of assets in the investments suggested by the fund's name, for funds subject to it.",
+   "source": "Investment Company Act Rule 35d-1"
+  },
+  {
+   "id": "s7_packaged-012",
+   "q": "An actively managed equity fund charges 1.2% annually. Compared with an index fund charging 0.1%, the extra cost is:",
+   "choices": [
+    "Higher expense ratio reduces net return",
+    "Irrelevant",
+    "A load",
+    "Tax"
+   ],
+   "answer": 0,
+   "explanation": "Expenses reduce net returns every year whatever the performance.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-013",
+   "q": "A fixed annuity differs from a variable annuity because it:",
+   "choices": [
+    "Guarantees principal and a minimum interest, with the insurer bearing investment risk",
+    "Invests in stocks",
+    "Is a security",
+    "Has no insurer"
+   ],
+   "answer": 0,
+   "explanation": "Fixed annuities are insurance products with the insurer bearing the risk. Variable annuities pass the risk to the owner and are securities.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-014",
+   "q": "During the annuitization stage, the payout from a variable annuity depends on:",
+   "choices": [
+    "The assumed interest rate and subaccount performance",
+    "A fixed rate",
+    "Only the purchase price",
+    "Inflation only"
+   ],
+   "answer": 0,
+   "explanation": "Variable payouts compare actual performance with the assumed interest rate. If the return is higher, payments rise.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-015",
+   "q": "A person must hold which license to sell variable annuities?",
+   "choices": [
+    "Series 6 or 7 plus an insurance license",
+    "Only an insurance license",
+    "Only Series 63",
+    "No license"
+   ],
+   "answer": 0,
+   "explanation": "Variable annuities are securities and insurance products, so both a securities registration and state insurance licence are needed.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-016",
+   "q": "The tax treatment of an annuity's earnings during accumulation is:",
+   "choices": [
+    "Taxed each year",
+    "Tax-deferred until withdrawn",
+    "Tax-free forever",
+    "Taxed at capital gains"
+   ],
+   "answer": 1,
+   "explanation": "Earnings grow tax deferred, and are taxed as ordinary income when withdrawn.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-017",
+   "q": "A direct participation program investor typically:",
+   "choices": [
+    "Receives flow-through of income, gains and losses",
+    "Has no liquidity risk",
+    "Holds shares that trade daily",
+    "Gets a guarantee"
+   ],
+   "answer": 0,
+   "explanation": "Limited partners receive pass-through tax items, and interests are illiquid.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-018",
+   "q": "A limited partner's liability is generally limited to:",
+   "choices": [
+    "The amount invested (with a few exceptions)",
+    "Unlimited",
+    "The partnership debts",
+    "Zero"
+   ],
+   "answer": 0,
+   "explanation": "Limited partners risk the capital invested, but lose limited liability if they take part in management.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-019",
+   "q": "Which of these is a general partner's responsibility?",
+   "choices": [
+    "Management and unlimited liability",
+    "Passive ownership only",
+    "Limited liability",
+    "Tax-exempt status"
+   ],
+   "answer": 0,
+   "explanation": "General partners manage the business and carry unlimited liability.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-020",
+   "q": "A traditional IRA contribution is:",
+   "choices": [
+    "Possibly tax deductible, and withdrawals are taxed",
+    "Never deductible",
+    "Always tax free at withdrawal",
+    "Not allowed for employees"
+   ],
+   "answer": 0,
+   "explanation": "Traditional IRA contributions may be deductible depending on income and plan coverage, and distributions are taxed as ordinary income.",
+   "source": "IRS Publication 590"
+  },
+  {
+   "id": "s7_packaged-021",
+   "q": "A qualified Roth IRA withdrawal is:",
+   "choices": [
+    "Tax-free, if holding period and age requirements are met",
+    "Taxed as income",
+    "Always taxed 10%",
+    "Not allowed"
+   ],
+   "answer": 0,
+   "explanation": "Contributions are after tax, and qualified distributions are tax free.",
+   "source": "IRS Publication 590"
+  },
+  {
+   "id": "s7_packaged-022",
+   "q": "A distribution from a traditional IRA before age 59½ may be subject to:",
+   "choices": [
+    "A 10% additional tax, unless an exception applies",
+    "No tax",
+    "A 50% tax",
+    "A 1% tax"
+   ],
+   "answer": 0,
+   "explanation": "The early withdrawal penalty is 10% on the taxable part, with exceptions for certain events.",
+   "source": "IRS Publication 590"
+  },
+  {
+   "id": "s7_packaged-023",
+   "q": "A 529 plan is designed to:",
+   "choices": [
+    "Save for qualified education expenses with tax-advantaged growth",
+    "Save for retirement",
+    "Pay medical bills only",
+    "Invest in real estate"
+   ],
+   "answer": 0,
+   "explanation": "529 plans are tax-advantaged education savings plans. Municipal fund securities rules apply to their sale.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_packaged-024",
+   "q": "A 529 plan is a:",
+   "choices": [
+    "Municipal fund security regulated by the MSRB",
+    "Corporate bond",
+    "An ETF",
+    "A bank deposit"
+   ],
+   "answer": 0,
+   "explanation": "529 plans are municipal fund securities, so MSRB rules apply to the broker-dealer that sells them.",
+   "source": "MSRB guidance on municipal fund securities"
+  }
+ ]
+}

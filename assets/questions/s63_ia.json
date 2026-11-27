@@ -1,0 +1,291 @@
+{
+ "category": "s63_ia",
+ "questions": [
+  {
+   "id": "s63_ia-001",
+   "q": "Under the Uniform Securities Act, an investment adviser is a person who:",
+   "choices": [
+    "For compensation, engages in the business of advising others about securities",
+    "Only manages mutual funds",
+    "Only sells stock",
+    "Only works for a bank"
+   ],
+   "answer": 0,
+   "explanation": "An adviser advises others, directly or through publications, about the value of securities or the advisability of investing in them, for compensation and as a business.",
+   "source": "NASAA Series 63 outline, Regulation of investment advisers"
+  },
+  {
+   "id": "s63_ia-002",
+   "q": "Which of these is generally excluded from the definition of investment adviser?",
+   "choices": [
+    "A bank",
+    "An unlicensed promoter",
+    "A person who gives advice for a fee as a main business",
+    "A financial planner"
+   ],
+   "answer": 0,
+   "explanation": "Banks, savings institutions and trust companies are excluded from the definition of investment adviser. Lawyers, accountants and teachers are excluded when advice is incidental to their profession.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_ia-003",
+   "q": "A broker-dealer that gives investment advice is excluded from the definition of investment adviser if the advice is:",
+   "choices": [
+    "Solely incidental to brokerage and without special compensation",
+    "For a separate fee",
+    "Part of a wrap account",
+    "Managed discretion"
+   ],
+   "answer": 0,
+   "explanation": "Advice incidental to brokerage and without special compensation is excluded. Charging separately for advice makes the firm an adviser.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_ia-004",
+   "q": "Under the Uniform Securities Act, an investment adviser with no place of business in the state is exempt from registration there if it has no more than how many clients in the state in 12 months?",
+   "choices": [
+    "5",
+    "10",
+    "15",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "The de minimis exemption applies to an adviser with no place of business in the state and fewer than six clients, so five or fewer, in 12 months.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_ia-005",
+   "q": "An investment adviser with at least how much in assets under management is generally required to register with the SEC rather than the state?",
+   "choices": [
+    "$10 million",
+    "$25 million",
+    "$110 million",
+    "$500 million"
+   ],
+   "answer": 2,
+   "explanation": "Advisers with $110 million or more register with the SEC. Those with $100 to $110 million may choose. Smaller advisers register with the state.",
+   "source": "Investment Advisers Act of 1940"
+  },
+  {
+   "id": "s63_ia-006",
+   "q": "Which of these is a federal covered adviser?",
+   "choices": [
+    "An adviser registered with the SEC",
+    "An adviser registered only with a state",
+    "An unregistered adviser",
+    "A bank"
+   ],
+   "answer": 0,
+   "explanation": "Federal covered advisers register with the SEC, and states cannot require registration, though they may require notice filings and fees and enforce antifraud rules.",
+   "source": "National Securities Markets Improvement Act of 1996"
+  },
+  {
+   "id": "s63_ia-007",
+   "q": "A state may require a federal covered adviser to:",
+   "choices": [
+    "Make notice filings and pay fees",
+    "Register again",
+    "Pass the Series 65",
+    "Post a bond"
+   ],
+   "answer": 0,
+   "explanation": "States can require notice filings and fees. They keep antifraud authority over federal covered advisers.",
+   "source": "National Securities Markets Improvement Act of 1996"
+  },
+  {
+   "id": "s63_ia-008",
+   "q": "An individual who represents an investment adviser and gives advice is an:",
+   "choices": [
+    "Investment adviser representative",
+    "Agent of a broker-dealer",
+    "Issuer",
+    "Trustee"
+   ],
+   "answer": 0,
+   "explanation": "An IAR solicits clients or gives advice on behalf of an adviser, and generally must be registered in the state.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_ia-009",
+   "q": "Registration of an investment adviser expires on:",
+   "choices": [
+    "December 31 each year",
+    "June 30",
+    "The anniversary date",
+    "After three years"
+   ],
+   "answer": 0,
+   "explanation": "State registrations of advisers, agents and broker-dealers expire at the end of the calendar year and are renewed annually.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_ia-010",
+   "q": "An investment adviser must give clients which brochure document?",
+   "choices": [
+    "Form ADV Part 2",
+    "Form U4",
+    "Prospectus",
+    "Form 10-K"
+   ],
+   "answer": 0,
+   "explanation": "The Form ADV Part 2A brochure describes services, fees and conflicts. It is delivered before or at the time of the advisory contract and updated annually.",
+   "source": "Investment Advisers Act of 1940"
+  },
+  {
+   "id": "s63_ia-011",
+   "q": "An adviser must update its Form ADV brochure:",
+   "choices": [
+    "Annually within 90 days of fiscal year end",
+    "Never",
+    "Every five years",
+    "Only by SEC request"
+   ],
+   "answer": 0,
+   "explanation": "The annual updating amendment is due within 90 days after the fiscal year end.",
+   "source": "Investment Advisers Act of 1940"
+  },
+  {
+   "id": "s63_ia-012",
+   "q": "Which of the following is an unethical practice for an adviser?",
+   "choices": [
+    "Guaranteeing client profits",
+    "Charging fees according to the agreement",
+    "Disclosing conflicts",
+    "Providing a brochure"
+   ],
+   "answer": 0,
+   "explanation": "Guaranteeing profit or promising no loss is unethical.",
+   "source": "NASAA Model Rule, Dishonest or unethical practices"
+  },
+  {
+   "id": "s63_ia-013",
+   "q": "An adviser that takes custody of client funds in a state must generally:",
+   "choices": [
+    "Meet custody requirements, such as qualified custodian and notice to clients",
+    "Do nothing",
+    "Register with FINRA",
+    "Hold in its own name"
+   ],
+   "answer": 0,
+   "explanation": "Custody triggers extra requirements such as a qualified custodian, account statements and, in some states, a bond or net worth requirement.",
+   "source": "NASAA Model Rule on custody"
+  },
+  {
+   "id": "s63_ia-014",
+   "q": "An investment advisory contract must NOT include:",
+   "choices": [
+    "A hedge clause waiving the client's legal rights",
+    "Fee schedule",
+    "Termination terms",
+    "Services description"
+   ],
+   "answer": 0,
+   "explanation": "Waiving legal rights or compliance with the law is prohibited.",
+   "source": "NASAA Model Rule, Dishonest or unethical practices"
+  },
+  {
+   "id": "s63_ia-015",
+   "q": "An investment adviser may NOT assign a contract to another adviser without:",
+   "choices": [
+    "Client consent",
+    "SEC approval",
+    "FINRA approval",
+    "Notice to the state only"
+   ],
+   "answer": 0,
+   "explanation": "Assignment requires the client's consent. A change of control is treated as assignment.",
+   "source": "Investment Advisers Act of 1940"
+  },
+  {
+   "id": "s63_ia-016",
+   "q": "A performance-based fee may generally be charged only to:",
+   "choices": [
+    "Qualified clients",
+    "Any client",
+    "Retail clients",
+    "Charities only"
+   ],
+   "answer": 0,
+   "explanation": "Performance fees are restricted to qualified clients who meet net worth or assets-under-management thresholds.",
+   "source": "Investment Advisers Act of 1940, Rule 205-3"
+  },
+  {
+   "id": "s63_ia-017",
+   "q": "An adviser charges a client a fee based on a share of capital gains. This is a:",
+   "choices": [
+    "Performance fee",
+    "Wrap fee",
+    "Flat fee",
+    "Commission"
+   ],
+   "answer": 0,
+   "explanation": "A fee tied to capital gains or appreciation is a performance fee.",
+   "source": "Investment Advisers Act of 1940"
+  },
+  {
+   "id": "s63_ia-018",
+   "q": "Using a title that suggests a special credential the adviser lacks is:",
+   "choices": [
+    "A misleading practice",
+    "Allowed",
+    "Required",
+    "Normal"
+   ],
+   "answer": 0,
+   "explanation": "Misleading titles and designations are dishonest practices.",
+   "source": "NASAA Model Rule"
+  },
+  {
+   "id": "s63_ia-019",
+   "q": "An adviser who recommends securities should have:",
+   "choices": [
+    "A reasonable basis for the recommendation, suitable for the client",
+    "No basis required",
+    "Only a hunch",
+    "A guarantee"
+   ],
+   "answer": 0,
+   "explanation": "Advisers owe a fiduciary duty and must recommend what is suitable and in the client's best interest.",
+   "source": "NASAA Model Rule, Investment adviser duties"
+  },
+  {
+   "id": "s63_ia-020",
+   "q": "The fiduciary duty of an investment adviser includes:",
+   "choices": [
+    "Duty of loyalty and care",
+    "Maximum commission",
+    "Nothing",
+    "Only disclosure of fees"
+   ],
+   "answer": 0,
+   "explanation": "A fiduciary must put the client's interest first and disclose conflicts.",
+   "source": "Investment Advisers Act of 1940"
+  },
+  {
+   "id": "s63_ia-021",
+   "q": "An investment adviser who engages in a transaction as principal with a client must:",
+   "choices": [
+    "Disclose in writing and obtain consent before completion",
+    "Say nothing",
+    "Wait a year",
+    "Charge no fee"
+   ],
+   "answer": 0,
+   "explanation": "Principal and agency cross transactions require written disclosure and client consent before the transaction is completed.",
+   "source": "Investment Advisers Act of 1940"
+  },
+  {
+   "id": "s63_ia-022",
+   "q": "Soft dollars are:",
+   "choices": [
+    "Research and other benefits an adviser receives from a broker-dealer for directing client trades",
+    "Commissions paid in cash",
+    "Illegal always",
+    "Dividends"
+   ],
+   "answer": 0,
+   "explanation": "Soft dollars can be used for research that benefits clients, within the Section 28(e) safe harbor. They must be disclosed.",
+   "source": "Securities Exchange Act of 1934, Section 28(e)"
+  }
+ ]
+}

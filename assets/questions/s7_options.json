@@ -1,0 +1,304 @@
+{
+ "category": "s7_options",
+ "questions": [
+  {
+   "id": "s7_options-001",
+   "q": "An investor buys 1 XYZ Jan 50 call at 4. The breakeven price at expiration is:",
+   "choices": [
+    "46",
+    "50",
+    "54",
+    "58"
+   ],
+   "answer": 2,
+   "explanation": "A call buyer breaks even at strike plus premium: 50 plus 4 equals 54.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-002",
+   "q": "For a call buyer, the maximum gain is:",
+   "choices": [
+    "Limited to the premium",
+    "Unlimited",
+    "The strike price",
+    "Zero"
+   ],
+   "answer": 1,
+   "explanation": "A rise in the stock has no ceiling, so the call's potential gain is unlimited. Maximum loss is the premium.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-003",
+   "q": "An investor sells a naked call. The maximum loss is:",
+   "choices": [
+    "The premium received",
+    "Unlimited",
+    "The strike price",
+    "Zero"
+   ],
+   "answer": 1,
+   "explanation": "The stock can rise indefinitely, and the writer must deliver shares at the strike.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-004",
+   "q": "An investor writes 1 ABC Mar 40 put at 3. The maximum gain is:",
+   "choices": [
+    "$300",
+    "$4,000",
+    "$3,700",
+    "Unlimited"
+   ],
+   "answer": 0,
+   "explanation": "A put writer's maximum gain is the premium received. The maximum loss is strike minus premium, times 100, if the stock goes to zero.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-005",
+   "q": "An investor writes 1 ABC Mar 40 put at 3. The breakeven price is:",
+   "choices": [
+    "43",
+    "37",
+    "40",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "A put writer breaks even at strike minus premium: 40 minus 3 equals 37.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-006",
+   "q": "A long put with a 60 strike purchased at 5 has a maximum gain of:",
+   "choices": [
+    "$500",
+    "$5,500",
+    "$6,000",
+    "Unlimited"
+   ],
+   "answer": 1,
+   "explanation": "The stock can fall to zero, so the put is worth 60 points. The profit is 60 minus 5 equals 55 points, or $5,500.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-007",
+   "q": "A covered call writer owns the stock and:",
+   "choices": [
+    "Sells a call against it",
+    "Buys a put against it",
+    "Sells a put",
+    "Buys a call"
+   ],
+   "answer": 0,
+   "explanation": "A covered call generates income and limits the upside above the strike. Downside protection is limited to the premium.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-008",
+   "q": "An investor owns stock bought at 48, and sells a 50 call at 3. The maximum gain is:",
+   "choices": [
+    "5 points",
+    "3 points",
+    "2 points",
+    "Unlimited"
+   ],
+   "answer": 0,
+   "explanation": "Maximum gain equals strike minus cost plus premium: 50 minus 48 plus 3 equals 5 points, or $500.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-009",
+   "q": "A protective put is used to:",
+   "choices": [
+    "Hedge a long stock position against a fall",
+    "Generate income",
+    "Speculate on a rise",
+    "Hedge a short call"
+   ],
+   "answer": 0,
+   "explanation": "Buying a put on stock the investor owns sets a floor on the loss.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-010",
+   "q": "A long straddle is a position in which the investor:",
+   "choices": [
+    "Buys a call and a put with the same strike and expiration",
+    "Sells a call and a put",
+    "Buys two calls",
+    "Sells a call, buys a put"
+   ],
+   "answer": 0,
+   "explanation": "A long straddle profits from a large move in either direction. The loss is limited to total premiums.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-011",
+   "q": "A bull call spread consists of:",
+   "choices": [
+    "Buying a call with a lower strike and selling a call with a higher strike",
+    "Selling a call at a lower strike and buying one at higher",
+    "Buying a put and call",
+    "Selling two calls"
+   ],
+   "answer": 0,
+   "explanation": "A bull call spread is a debit spread. Maximum gain is the strike difference minus the net debit. Maximum loss is the net debit.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-012",
+   "q": "A bear put spread is entered by:",
+   "choices": [
+    "Buying a put with a higher strike and selling a put with a lower strike",
+    "Selling a put with a higher strike and buying lower",
+    "Buying a call",
+    "Selling a call"
+   ],
+   "answer": 0,
+   "explanation": "A bear put spread is a debit spread that profits when the underlying falls.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-013",
+   "q": "An investor buys a 50 call at 6 and sells a 60 call at 2. The maximum loss is:",
+   "choices": [
+    "$400",
+    "$600",
+    "$1,000",
+    "$200"
+   ],
+   "answer": 0,
+   "explanation": "Net debit is 4 points, or $400. That is the maximum loss for this bull call spread.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-014",
+   "q": "For the spread in which an investor buys a 50 call at 6 and sells a 60 call at 2, the maximum gain is:",
+   "choices": [
+    "$400",
+    "$600",
+    "$1,000",
+    "$200"
+   ],
+   "answer": 1,
+   "explanation": "Strike difference is 10 points minus the net debit of 4 gives 6 points, or $600.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-015",
+   "q": "The time value of an option:",
+   "choices": [
+    "Rises as expiration approaches",
+    "Declines to zero at expiration",
+    "Is the same as intrinsic value",
+    "Is negative"
+   ],
+   "answer": 1,
+   "explanation": "Time value, or extrinsic value, decays as expiration nears and is zero at expiration.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-016",
+   "q": "A put with a strike of 70 when the stock is at 64 has an intrinsic value of:",
+   "choices": [
+    "$6",
+    "$600",
+    "$0",
+    "$64"
+   ],
+   "answer": 1,
+   "explanation": "The put is in the money by 6 points, which is $600 per contract.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-017",
+   "q": "An option that expires worthless is most likely:",
+   "choices": [
+    "In the money",
+    "Out of the money",
+    "At the money with intrinsic value",
+    "Exercised"
+   ],
+   "answer": 1,
+   "explanation": "An out-of-the-money option has no intrinsic value and expires worthless.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-018",
+   "q": "The Options Clearing Corporation (OCC) acts as:",
+   "choices": [
+    "The issuer and guarantor of listed option contracts",
+    "A broker",
+    "A regulator",
+    "A bank"
+   ],
+   "answer": 0,
+   "explanation": "The OCC issues and guarantees listed options, and acts as the buyer to every seller and seller to every buyer.",
+   "source": "FINRA Rule 2360"
+  },
+  {
+   "id": "s7_options-019",
+   "q": "Before accepting a customer's first options order, a firm must deliver the:",
+   "choices": [
+    "Options Disclosure Document",
+    "Prospectus of the stock",
+    "Form ADV",
+    "Annual report"
+   ],
+   "answer": 0,
+   "explanation": "The Options Disclosure Document must be delivered at or before the approval of the account.",
+   "source": "FINRA Rule 2360"
+  },
+  {
+   "id": "s7_options-020",
+   "q": "The customer's signed options agreement must be returned within how many days after account approval?",
+   "choices": [
+    "5",
+    "15",
+    "30",
+    "60"
+   ],
+   "answer": 1,
+   "explanation": "The firm must obtain a written agreement from the customer within 15 days after the account is approved for options trading.",
+   "source": "FINRA Rule 2360"
+  },
+  {
+   "id": "s7_options-021",
+   "q": "Listed equity options expire on the:",
+   "choices": [
+    "Last day of the month",
+    "Third Friday of the expiration month",
+    "First Monday",
+    "Quarterly dates only"
+   ],
+   "answer": 1,
+   "explanation": "Standard monthly listed equity options expire on the third Friday of the expiration month, and trading in them ends that day.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-022",
+   "q": "A long-term equity anticipation security, or LEAP, has an expiration of:",
+   "choices": [
+    "Up to 1 month",
+    "Up to about 3 years",
+    "5 years",
+    "Over 10 years"
+   ],
+   "answer": 1,
+   "explanation": "LEAPs are long-dated listed options with expirations up to about three years.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_options-023",
+   "q": "Options on a stock that splits 2-for-1 are adjusted:",
+   "choices": [
+    "The strike is halved and the number of contracts doubles",
+    "No change",
+    "The strike doubles",
+    "The contract is cancelled"
+   ],
+   "answer": 0,
+   "explanation": "For a 2-for-1 split the strike is halved and the number of contracts doubles, with total value unchanged.",
+   "source": "FINRA Series 7 outline, Function 3"
+  }
+ ]
+}

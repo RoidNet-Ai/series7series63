@@ -1,0 +1,109 @@
+{
+ "categories": [
+  {
+   "id": "sie_markets",
+   "title": "Capital Markets",
+   "subtitle": "Markets, offerings, economics and the 1933 and 1934 Acts",
+   "icon": "account_balance",
+   "track": "sie"
+  },
+  {
+   "id": "sie_products",
+   "title": "Products and Their Risks",
+   "subtitle": "Stocks, bonds, funds, annuities and options basics",
+   "icon": "pie_chart",
+   "track": "sie"
+  },
+  {
+   "id": "sie_trading",
+   "title": "Trading and Customer Accounts",
+   "subtitle": "Orders, settlement, margin, accounts and prohibited activity",
+   "icon": "swap_vert",
+   "track": "sie"
+  },
+  {
+   "id": "sie_regs",
+   "title": "Regulatory Framework",
+   "subtitle": "SROs, registration, communications and conduct",
+   "icon": "gavel",
+   "track": "sie"
+  },
+  {
+   "id": "s7_equity",
+   "title": "Equity Securities",
+   "subtitle": "Common, preferred, analysis and Rule 144",
+   "icon": "trending_up",
+   "track": "s7"
+  },
+  {
+   "id": "s7_debt",
+   "title": "Debt Securities",
+   "subtitle": "Corporate, Treasury, agency and municipal bonds",
+   "icon": "request_quote",
+   "track": "s7"
+  },
+  {
+   "id": "s7_options",
+   "title": "Options",
+   "subtitle": "Calls, puts, spreads and options rules",
+   "icon": "swap_vert",
+   "track": "s7"
+  },
+  {
+   "id": "s7_packaged",
+   "title": "Packaged Products and Retirement",
+   "subtitle": "Funds, annuities, partnerships, IRAs and 529 plans",
+   "icon": "pie_chart",
+   "track": "s7"
+  },
+  {
+   "id": "s7_accounts",
+   "title": "Customer Accounts and Suitability",
+   "subtitle": "Account types, profiles and recommendations",
+   "icon": "person",
+   "track": "s7"
+  },
+  {
+   "id": "s7_trading",
+   "title": "Trading, Margin and Settlement",
+   "subtitle": "Margin math, short sales, markups and settlement",
+   "icon": "receipt_long",
+   "track": "s7"
+  },
+  {
+   "id": "s7_rules",
+   "title": "Rules and Prohibited Practices",
+   "subtitle": "Communications, manipulation, insider trading and records",
+   "icon": "gavel",
+   "track": "s7"
+  },
+  {
+   "id": "s63_ia",
+   "title": "Investment Advisers",
+   "subtitle": "Definitions, registration, duties and unethical practices",
+   "icon": "person",
+   "track": "s63"
+  },
+  {
+   "id": "s63_bd",
+   "title": "Broker-Dealers and Agents",
+   "subtitle": "Definitions, registration and prohibited conduct",
+   "icon": "account_balance",
+   "track": "s63"
+  },
+  {
+   "id": "s63_secs",
+   "title": "Securities and Exemptions",
+   "subtitle": "Registration methods, exempt securities and transactions",
+   "icon": "policy",
+   "track": "s63"
+  },
+  {
+   "id": "s63_remedies",
+   "title": "Administrator, Remedies and Penalties",
+   "subtitle": "Powers, orders, civil and criminal liability",
+   "icon": "balance",
+   "track": "s63"
+  }
+ ]
+}

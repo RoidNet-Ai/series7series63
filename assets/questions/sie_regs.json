@@ -1,0 +1,278 @@
+{
+ "category": "sie_regs",
+ "questions": [
+  {
+   "id": "sie_regs-001",
+   "q": "Which organization is a self-regulatory organization (SRO) for broker-dealers?",
+   "choices": [
+    "SEC",
+    "FINRA",
+    "The Federal Reserve",
+    "NASAA"
+   ],
+   "answer": 1,
+   "explanation": "FINRA is the SRO that writes and enforces rules for broker-dealers and registered representatives, under SEC oversight.",
+   "source": "FINRA SIE outline, Section 4"
+  },
+  {
+   "id": "sie_regs-002",
+   "q": "Which body regulates the issuance of municipal securities rules for dealers?",
+   "choices": [
+    "MSRB",
+    "SIPC",
+    "OCC",
+    "FDIC"
+   ],
+   "answer": 0,
+   "explanation": "The Municipal Securities Rulemaking Board writes rules for broker-dealers and banks that deal in municipal securities. FINRA enforces them for broker-dealers.",
+   "source": "FINRA SIE outline, Section 4"
+  },
+  {
+   "id": "sie_regs-003",
+   "q": "The SEC was created by:",
+   "choices": [
+    "The Securities Act of 1933",
+    "The Securities Exchange Act of 1934",
+    "The Investment Company Act of 1940",
+    "The Trust Indenture Act of 1939"
+   ],
+   "answer": 1,
+   "explanation": "The 1934 Act created the SEC.",
+   "source": "Securities Exchange Act of 1934"
+  },
+  {
+   "id": "sie_regs-004",
+   "q": "Which law requires investment advisers to register with the SEC or states?",
+   "choices": [
+    "Investment Advisers Act of 1940",
+    "Securities Act of 1933",
+    "Trust Indenture Act",
+    "Securities Investor Protection Act"
+   ],
+   "answer": 0,
+   "explanation": "The Advisers Act regulates investment advisers. Smaller advisers register with states.",
+   "source": "Investment Advisers Act of 1940"
+  },
+  {
+   "id": "sie_regs-005",
+   "q": "The Trust Indenture Act of 1939 requires that corporate bond issues over a stated size have:",
+   "choices": [
+    "An indenture and a trustee",
+    "A guarantee",
+    "Insurance",
+    "A syndicate of ten"
+   ],
+   "answer": 0,
+   "explanation": "The Act requires an indenture and an independent trustee for registered corporate debt offerings.",
+   "source": "Trust Indenture Act of 1939"
+  },
+  {
+   "id": "sie_regs-006",
+   "q": "A person who sells securities and is associated with a broker-dealer must be:",
+   "choices": [
+    "Registered through a FINRA member firm after passing required exams",
+    "Licensed by the IRS",
+    "Certified by the SEC",
+    "An accredited investor"
+   ],
+   "answer": 0,
+   "explanation": "Registered persons pass qualification exams and register through a sponsoring member firm.",
+   "source": "FINRA Rule 1210"
+  },
+  {
+   "id": "sie_regs-007",
+   "q": "The SIE exam is:",
+   "choices": [
+    "Enough on its own to register as a representative",
+    "A corequisite for representative-level exams such as the Series 7",
+    "Required only for the Series 63",
+    "Not a FINRA exam"
+   ],
+   "answer": 1,
+   "explanation": "The SIE is a corequisite for the representative-level exams such as the Series 7. It does not by itself qualify a person to register.",
+   "source": "FINRA SIE exam page"
+  },
+  {
+   "id": "sie_regs-008",
+   "q": "Form U4 is used to:",
+   "choices": [
+    "Register an individual with FINRA and states through a firm",
+    "Terminate a registration",
+    "Register a firm",
+    "Report a trade"
+   ],
+   "answer": 0,
+   "explanation": "Form U4 is the Uniform Application for Securities Industry Registration. Form U5 is the termination notice.",
+   "source": "FINRA Rule 1010"
+  },
+  {
+   "id": "sie_regs-009",
+   "q": "A firm must file Form U5 within how many days after a registered person's termination?",
+   "choices": [
+    "5",
+    "10",
+    "30",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "Form U5 must be filed within 30 days of termination.",
+   "source": "FINRA By-Laws, Article V, Section 3"
+  },
+  {
+   "id": "sie_regs-010",
+   "q": "A registered representative must report which of the following to the firm?",
+   "choices": [
+    "Outside business activity, in writing, before engaging in it",
+    "Only trades over $1 million",
+    "Nothing outside of work",
+    "Only vacations"
+   ],
+   "answer": 0,
+   "explanation": "Outside business activities require prior written notice to the firm.",
+   "source": "FINRA Rule 3270"
+  },
+  {
+   "id": "sie_regs-011",
+   "q": "Which of these is generally a private securities transaction needing written notice to the firm?",
+   "choices": [
+    "Selling a security outside the firm's business",
+    "Buying a stock at the firm",
+    "Reading a prospectus",
+    "Opening an account"
+   ],
+   "answer": 0,
+   "explanation": "Participating in a securities sale away from the firm requires prior written notice and, in some cases, firm approval.",
+   "source": "FINRA Rule 3280"
+  },
+  {
+   "id": "sie_regs-012",
+   "q": "The annual limit on gifts that a registered person may give to any one person related to the firm's business is:",
+   "choices": [
+    "$100",
+    "$300",
+    "$1,000",
+    "No limit"
+   ],
+   "answer": 1,
+   "explanation": "Gifts above $300 per person per year are prohibited.",
+   "source": "FINRA Rule 3220"
+  },
+  {
+   "id": "sie_regs-013",
+   "q": "Which communication goes to more than 25 retail investors within a 30-day period?",
+   "choices": [
+    "Correspondence",
+    "Retail communication",
+    "Institutional communication",
+    "Internal memo"
+   ],
+   "answer": 1,
+   "explanation": "Retail communications are distributed to more than 25 retail investors in 30 days. Correspondence is to 25 or fewer.",
+   "source": "FINRA Rule 2210"
+  },
+  {
+   "id": "sie_regs-014",
+   "q": "Which of these is required in retail communications?",
+   "choices": [
+    "A balanced presentation that is fair and not misleading",
+    "Guarantees",
+    "Predictions of performance",
+    "Omission of risks"
+   ],
+   "answer": 0,
+   "explanation": "Communications must be fair, balanced and not promissory or misleading. Projections of performance are generally prohibited.",
+   "source": "FINRA Rule 2210"
+  },
+  {
+   "id": "sie_regs-015",
+   "q": "Which communication must be approved by a registered principal before use?",
+   "choices": [
+    "Retail communication",
+    "Correspondence, always",
+    "Institutional communication, always",
+    "Private notes"
+   ],
+   "answer": 0,
+   "explanation": "A principal must approve retail communications before use, with limited exceptions.",
+   "source": "FINRA Rule 2210"
+  },
+  {
+   "id": "sie_regs-016",
+   "q": "A representative recommends investments to a retail customer. Regulation Best Interest requires the recommendation to be:",
+   "choices": [
+    "In the customer's best interest at the time, without putting the firm's interest first",
+    "The one with the highest commission",
+    "Approved by the SEC",
+    "Made in writing only"
+   ],
+   "answer": 0,
+   "explanation": "Reg BI imposes a best-interest standard with disclosure, care, conflict of interest and compliance obligations.",
+   "source": "SEC Regulation Best Interest"
+  },
+  {
+   "id": "sie_regs-017",
+   "q": "Which activity violates FINRA's standards of commercial honor?",
+   "choices": [
+    "Providing fair prices",
+    "Making false statements to customers",
+    "Disclosing fees",
+    "Documenting orders"
+   ],
+   "answer": 1,
+   "explanation": "Rule 2010 requires high standards of commercial honor and just and equitable principles of trade.",
+   "source": "FINRA Rule 2010"
+  },
+  {
+   "id": "sie_regs-018",
+   "q": "A representative borrows money from a customer. This is:",
+   "choices": [
+    "Generally prohibited unless the firm policy allows and conditions are met",
+    "Always allowed",
+    "Required by FINRA",
+    "Allowed if the customer is a relative only"
+   ],
+   "answer": 0,
+   "explanation": "FINRA restricts borrowing from and lending to customers. Allowed cases follow firm policy and defined conditions, such as family or institutional lenders.",
+   "source": "FINRA Rule 3240"
+  },
+  {
+   "id": "sie_regs-019",
+   "q": "Which FINRA process resolves disputes between customers and firms, often required by account agreements?",
+   "choices": [
+    "Arbitration",
+    "Subpoena",
+    "Injunction",
+    "Merger review"
+   ],
+   "answer": 0,
+   "explanation": "FINRA runs a dispute resolution forum with arbitration. Customers can use it under the Code of Arbitration Procedure.",
+   "source": "FINRA Rule 12000 series"
+  },
+  {
+   "id": "sie_regs-020",
+   "q": "Which law makes it unlawful to use manipulative or deceptive devices in connection with a securities transaction?",
+   "choices": [
+    "Section 10(b) of the 1934 Act",
+    "Section 11 of the 1933 Act",
+    "The Maloney Act only",
+    "The Glass-Steagall provisions only"
+   ],
+   "answer": 0,
+   "explanation": "Section 10(b) and Rule 10b-5 are the general antifraud provisions.",
+   "source": "Securities Exchange Act of 1934, Section 10(b)"
+  },
+  {
+   "id": "sie_regs-021",
+   "q": "Spreading false rumors to move a stock's price is:",
+   "choices": [
+    "Market manipulation",
+    "A legitimate research method",
+    "Arbitrage",
+    "Hedging"
+   ],
+   "answer": 0,
+   "explanation": "False rumors used to affect prices violate antifraud and anti-manipulation provisions.",
+   "source": "Securities Exchange Act of 1934"
+  }
+ ]
+}

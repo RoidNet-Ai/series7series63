@@ -1,0 +1,304 @@
+{
+ "category": "s7_debt",
+ "questions": [
+  {
+   "id": "s7_debt-001",
+   "q": "Corporate bonds secured by a pledge of specific assets are called:",
+   "choices": [
+    "Debentures",
+    "Mortgage bonds",
+    "Subordinated debentures",
+    "Zero-coupon bonds"
+   ],
+   "answer": 1,
+   "explanation": "Mortgage bonds are secured by real property. Debentures are backed only by the issuer's credit.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-002",
+   "q": "In a bankruptcy, which holders are paid first?",
+   "choices": [
+    "Common stockholders",
+    "Senior secured bondholders",
+    "Preferred stockholders",
+    "Subordinated bondholders"
+   ],
+   "answer": 1,
+   "explanation": "Secured creditors have priority. Then unsecured creditors, subordinated debt, preferred and common.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-003",
+   "q": "A bond rated BBB or Baa is:",
+   "choices": [
+    "Investment grade, the lowest tier",
+    "Junk",
+    "Unrated",
+    "Government backed"
+   ],
+   "answer": 0,
+   "explanation": "Investment grade ratings run from AAA/Aaa to BBB-/Baa3. Below that is speculative or high yield.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-004",
+   "q": "A bond has a 6% coupon and is quoted at 96. The current yield is about:",
+   "choices": [
+    "6.00%",
+    "6.25%",
+    "5.76%",
+    "4.00%"
+   ],
+   "answer": 1,
+   "explanation": "Annual interest is $60. Price is $960. $60 divided by $960 is 6.25%.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-005",
+   "q": "A convertible bond with a conversion price of $50 and $1,000 par converts into how many shares?",
+   "choices": [
+    "10",
+    "20",
+    "50",
+    "100"
+   ],
+   "answer": 1,
+   "explanation": "Conversion ratio equals par divided by conversion price, so 1,000/50 equals 20 shares.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-006",
+   "q": "A bond with a longer duration is:",
+   "choices": [
+    "Less sensitive to interest rate changes",
+    "More sensitive to interest rate changes",
+    "Unaffected by rates",
+    "Always higher rated"
+   ],
+   "answer": 1,
+   "explanation": "Duration estimates price sensitivity to rate moves. Longer maturity and lower coupon mean higher duration.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-007",
+   "q": "Accrued interest on a corporate bond is calculated using:",
+   "choices": [
+    "Actual days in the year",
+    "A 30-day month and 360-day year",
+    "A 31-day month",
+    "A 365-day year always"
+   ],
+   "answer": 1,
+   "explanation": "Corporate and municipal bonds use 30/360. Treasury securities use actual days.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-008",
+   "q": "A customer buys a corporate bond with a regular-way settlement. The buyer pays the price plus:",
+   "choices": [
+    "Nothing",
+    "Accrued interest",
+    "The next coupon",
+    "A commission to the issuer"
+   ],
+   "answer": 1,
+   "explanation": "The buyer compensates the seller for interest earned since the last coupon date.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-009",
+   "q": "A bond that is quoted \"and interest\" trades:",
+   "choices": [
+    "With accrued interest added",
+    "Flat, without accrued interest",
+    "Only at par",
+    "Only on exchanges"
+   ],
+   "answer": 0,
+   "explanation": "Most bonds trade and interest. Bonds in default or income bonds trade flat.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-010",
+   "q": "Treasury notes mature in:",
+   "choices": [
+    "1 year or less",
+    "2 to 10 years",
+    "10 to 20 years only",
+    "30 years only"
+   ],
+   "answer": 1,
+   "explanation": "Notes have maturities of 2 to 10 years. Treasury bonds are longer, up to 30 years.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-011",
+   "q": "Treasury securities are subject to which taxes on interest?",
+   "choices": [
+    "Federal only, exempt from state and local",
+    "State only",
+    "None",
+    "All taxes"
+   ],
+   "answer": 0,
+   "explanation": "Treasury interest is taxed at the federal level but exempt from state and local income tax.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-012",
+   "q": "Which agency security is a government-sponsored enterprise issue?",
+   "choices": [
+    "Ginnie Mae",
+    "Fannie Mae",
+    "US Treasury bond",
+    "A municipal bond"
+   ],
+   "answer": 1,
+   "explanation": "Fannie Mae and Freddie Mac are GSEs. Ginnie Mae is backed by the full faith and credit of the US government.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-013",
+   "q": "A collateralized mortgage obligation (CMO) faces which unique risk?",
+   "choices": [
+    "Prepayment risk",
+    "No interest risk",
+    "Equity risk only",
+    "Default only"
+   ],
+   "answer": 0,
+   "explanation": "When rates fall homeowners refinance and principal returns early. This is prepayment risk. Extension risk arises when rates rise.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-014",
+   "q": "A revenue bond is paid from:",
+   "choices": [
+    "Property taxes",
+    "The earnings of a specific project",
+    "Federal funds",
+    "Issuer's cash only"
+   ],
+   "answer": 1,
+   "explanation": "Revenue bonds rely on the income from the facility they finance, such as a toll road or airport.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-015",
+   "q": "For a general obligation bond, the analyst should examine:",
+   "choices": [
+    "The issuer's tax base and debt burden",
+    "Toll revenue",
+    "Rate covenants",
+    "Service area use"
+   ],
+   "answer": 0,
+   "explanation": "GO analysis looks at tax base, population, debt per capita and ability to levy taxes. Revenue bonds use coverage ratios and covenants.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-016",
+   "q": "The legal opinion on a municipal bond that says interest is tax exempt is issued by:",
+   "choices": [
+    "The bond counsel",
+    "The underwriter",
+    "The trustee",
+    "The MSRB"
+   ],
+   "answer": 0,
+   "explanation": "Bond counsel gives the legal opinion on validity and tax status.",
+   "source": "MSRB"
+  },
+  {
+   "id": "s7_debt-017",
+   "q": "The document that describes a municipal bond issue to investors, similar to a prospectus, is the:",
+   "choices": [
+    "Official statement",
+    "Indenture",
+    "Bond resolution",
+    "Tombstone"
+   ],
+   "answer": 0,
+   "explanation": "The official statement discloses material facts about the issuer and the issue. Municipal issues are exempt from SEC registration.",
+   "source": "MSRB Rule G-32"
+  },
+  {
+   "id": "s7_debt-018",
+   "q": "A municipal bond issue is exempt from:",
+   "choices": [
+    "SEC registration under the 1933 Act",
+    "Antifraud rules",
+    "MSRB rules",
+    "Disclosure"
+   ],
+   "answer": 0,
+   "explanation": "Municipal issues are exempt securities from registration, but the antifraud provisions apply.",
+   "source": "Securities Act of 1933"
+  },
+  {
+   "id": "s7_debt-019",
+   "q": "A tax-exempt municipal bond for an investor in a 35% bracket yields 4%. The taxable equivalent yield is about:",
+   "choices": [
+    "5.4%",
+    "6.15%",
+    "4%",
+    "2.6%"
+   ],
+   "answer": 1,
+   "explanation": "4% divided by (1 minus 0.35) equals 6.15%.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-020",
+   "q": "MSRB Rule G-37 restricts:",
+   "choices": [
+    "Political contributions by dealers and associated persons to issuer officials, to limit pay-to-play",
+    "Underwriting spread",
+    "Ratings",
+    "Municipal price quotes"
+   ],
+   "answer": 0,
+   "explanation": "A dealer may be barred from municipal underwriting business for two years after a covered contribution. Small de minimis contributions by eligible voters are allowed.",
+   "source": "MSRB Rule G-37"
+  },
+  {
+   "id": "s7_debt-021",
+   "q": "A bond's yield to maturity measures:",
+   "choices": [
+    "Only the coupon",
+    "The annualized return if held to maturity, with coupons reinvested at the same rate",
+    "The price paid",
+    "The call return only"
+   ],
+   "answer": 1,
+   "explanation": "YTM is the discount rate that equates the bond's price to its cash flows.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-022",
+   "q": "When a bond is called by the issuer, the investor usually receives:",
+   "choices": [
+    "Par value, possibly plus a call premium",
+    "The market price only",
+    "Stock",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "Call terms specify the call price, often par plus a premium. Calls are common when rates fall.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-023",
+   "q": "High-yield bond investors primarily accept more:",
+   "choices": [
+    "Credit risk in return for higher yield",
+    "Interest rate risk only",
+    "Inflation protection",
+    "Currency risk only"
+   ],
+   "answer": 0,
+   "explanation": "Lower-rated bonds pay higher yields to compensate for default risk.",
+   "source": "FINRA Series 7 outline, Function 3"
+  }
+ ]
+}

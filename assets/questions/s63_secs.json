@@ -1,0 +1,239 @@
+{
+ "category": "s63_secs",
+ "questions": [
+  {
+   "id": "s63_secs-001",
+   "q": "Which securities are exempt from state registration under the Uniform Securities Act?",
+   "choices": [
+    "US government and state and municipal government securities",
+    "Any stock",
+    "Any corporate bond",
+    "All limited partnerships"
+   ],
+   "answer": 0,
+   "explanation": "Securities issued or guaranteed by the US, a state, or a municipality are exempt from registration. The antifraud provisions still apply.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-002",
+   "q": "Which of these securities is exempt from registration?",
+   "choices": [
+    "Listed securities that are federal covered",
+    "A new private venture",
+    "A new corporate startup",
+    "A hedge fund interest"
+   ],
+   "answer": 0,
+   "explanation": "Federal covered securities, such as exchange-listed securities and investment company shares, are exempt from state registration. States can require notice filings.",
+   "source": "National Securities Markets Improvement Act of 1996"
+  },
+  {
+   "id": "s63_secs-003",
+   "q": "A commercial paper issue is exempt if it matures within:",
+   "choices": [
+    "270 days (9 months)",
+    "30 days",
+    "1 year",
+    "5 years"
+   ],
+   "answer": 0,
+   "explanation": "Commercial paper with a maturity of nine months or less is exempt.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-004",
+   "q": "Securities issued by a nonprofit religious, educational or charitable organization are:",
+   "choices": [
+    "Exempt from registration",
+    "Registered",
+    "Always taxable",
+    "Federal covered only"
+   ],
+   "answer": 0,
+   "explanation": "Nonprofit issuers are exempt from registration.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-005",
+   "q": "Securities issued by a bank or savings institution are:",
+   "choices": [
+    "Exempt from registration",
+    "Registered",
+    "Prohibited",
+    "Unregistered but illegal"
+   ],
+   "answer": 0,
+   "explanation": "Securities issued by banks and savings institutions are exempt.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-006",
+   "q": "Which registration method is designed for established issuers that meet earnings and other criteria?",
+   "choices": [
+    "Notification (also called filing)",
+    "Coordination",
+    "Qualification",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "Registration by notification is available to established issuers that meet earnings and other criteria.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-007",
+   "q": "Registration by qualification means:",
+   "choices": [
+    "The administrator reviews the issuer, and the issuer must qualify with full information",
+    "The SEC reviews",
+    "No review",
+    "A rule applies"
+   ],
+   "answer": 0,
+   "explanation": "Qualification has the most extensive state review and is used when other methods are not available.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-008",
+   "q": "Registration by coordination becomes effective:",
+   "choices": [
+    "When the federal registration statement becomes effective, if the state filing is made at the same time",
+    "When the state sets its date",
+    "On filing",
+    "After 90 days"
+   ],
+   "answer": 0,
+   "explanation": "The state registration becomes effective at the same moment as the federal registration under certain conditions.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-009",
+   "q": "An isolated nonissuer transaction is:",
+   "choices": [
+    "Exempt from registration",
+    "Always registered",
+    "Banned",
+    "Subject to qualification"
+   ],
+   "answer": 0,
+   "explanation": "Occasional nonissuer transactions are exempt.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-010",
+   "q": "Which transaction is exempt from registration?",
+   "choices": [
+    "A transaction with a bank, insurance company or institutional investor",
+    "A retail sale",
+    "An IPO to retail",
+    "A sale to anyone"
+   ],
+   "answer": 0,
+   "explanation": "Transactions with financial institutions and institutional buyers are exempt.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-011",
+   "q": "Which is a private placement exemption in the Uniform Securities Act?",
+   "choices": [
+    "An offer to no more than 10 persons in the state during 12 months",
+    "An offer to 100 persons",
+    "An offer to the public",
+    "An offer to 1,000"
+   ],
+   "answer": 0,
+   "explanation": "The limited offering exemption allows no more than 10 non-institutional buyers in the state in 12 months, with no commission for solicitation.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-012",
+   "q": "An unsolicited order executed by a broker-dealer is:",
+   "choices": [
+    "Exempt, if the transaction is unsolicited and the broker-dealer is not acting on its own solicitation",
+    "Not allowed",
+    "Always registered",
+    "Subject to filing"
+   ],
+   "answer": 0,
+   "explanation": "Transactions executed by a broker-dealer on an unsolicited order are exempt, but the firm must mark it.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-013",
+   "q": "A transaction by a pledgee of securities who is not trying to evade the Act is:",
+   "choices": [
+    "Exempt",
+    "Not exempt",
+    "Registered",
+    "Federal covered"
+   ],
+   "answer": 0,
+   "explanation": "Sales by pledgees, fiduciaries and executors are exempt transactions.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-014",
+   "q": "A sale by an executor, administrator or guardian is:",
+   "choices": [
+    "Exempt",
+    "Registered",
+    "Banned",
+    "An issuer sale"
+   ],
+   "answer": 0,
+   "explanation": "Transactions by fiduciaries are exempt.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-015",
+   "q": "The administrator may deny, suspend or revoke a securities registration if:",
+   "choices": [
+    "The offering is fraudulent or the issuer has been convicted of a felony",
+    "The security has a low price",
+    "The issuer is small",
+    "The state is slow"
+   ],
+   "answer": 0,
+   "explanation": "The administrator can act for fraud, unfair terms or violations.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-016",
+   "q": "A stop order is used by the administrator to:",
+   "choices": [
+    "Halt the effectiveness of a registration or offering",
+    "Cancel an exam",
+    "Close a firm",
+    "Seize assets"
+   ],
+   "answer": 0,
+   "explanation": "A stop order suspends or prevents effectiveness of registration after notice and an opportunity for hearing.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_secs-017",
+   "q": "Which of these is a federal covered security?",
+   "choices": [
+    "Securities listed on the NYSE",
+    "A private startup",
+    "A local bank deposit",
+    "A limited offering to 10 persons"
+   ],
+   "answer": 0,
+   "explanation": "Exchange-listed securities and investment company shares are federal covered and not subject to state registration.",
+   "source": "National Securities Markets Improvement Act of 1996"
+  },
+  {
+   "id": "s63_secs-018",
+   "q": "Rule 506 of Regulation D securities are:",
+   "choices": [
+    "Federal covered securities, with notice filing and fee required by the state",
+    "Subject to qualification",
+    "Banned",
+    "Exempt from antifraud"
+   ],
+   "answer": 0,
+   "explanation": "Rule 506 offerings are federal covered, so states can require notice filings and fees only.",
+   "source": "National Securities Markets Improvement Act of 1996"
+  }
+ ]
+}

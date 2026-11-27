@@ -1,0 +1,187 @@
+{
+ "category": "s63_remedies",
+ "questions": [
+  {
+   "id": "s63_remedies-001",
+   "q": "Who administers the Uniform Securities Act in each state?",
+   "choices": [
+    "The administrator",
+    "The SEC",
+    "FINRA",
+    "The Treasury"
+   ],
+   "answer": 0,
+   "explanation": "The administrator is the state official who oversees securities regulation.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-002",
+   "q": "The administrator may do all of the following EXCEPT:",
+   "choices": [
+    "Issue subpoenas",
+    "Conduct investigations",
+    "Impose a jail sentence",
+    "Issue cease and desist orders"
+   ],
+   "answer": 2,
+   "explanation": "Administrators investigate, subpoena, and order actions. Only courts impose criminal penalties.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-003",
+   "q": "Before denying, suspending or revoking a registration, the administrator must generally give:",
+   "choices": [
+    "Notice and an opportunity for a hearing",
+    "Nothing",
+    "A warrant",
+    "Fifty days"
+   ],
+   "answer": 0,
+   "explanation": "Notice and a hearing are required except in specified situations, such as summary action.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-004",
+   "q": "Grounds to deny or revoke a registration include:",
+   "choices": [
+    "A felony conviction in the last 10 years or violating the Act",
+    "A parking fine",
+    "Moving",
+    "Small size"
+   ],
+   "answer": 0,
+   "explanation": "Conviction of certain crimes within 10 years, fraud or willful violation can be a ground.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-005",
+   "q": "The maximum criminal penalty for a willful violation of the Uniform Securities Act is:",
+   "choices": [
+    "$5,000 fine or three years in prison, or both",
+    "$500 or six months",
+    "$1 million or 10 years",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "The 1956 Act sets fines up to $5,000, imprisonment up to three years, or both.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-006",
+   "q": "Who can bring criminal prosecution under the Act?",
+   "choices": [
+    "The state, by referral from the administrator",
+    "The SEC only",
+    "Customers",
+    "FINRA"
+   ],
+   "answer": 0,
+   "explanation": "The administrator refers criminal violations to the prosecutor.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-007",
+   "q": "A person who violates the Act in selling a security may owe the buyer:",
+   "choices": [
+    "The consideration paid plus interest, less income received, with attorney fees",
+    "Nothing",
+    "A fine only",
+    "A gift"
+   ],
+   "answer": 0,
+   "explanation": "A buyer may sue for rescission: the price paid plus interest minus income, upon tender of the security.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-008",
+   "q": "Which of these is a remedy a court may grant the administrator?",
+   "choices": [
+    "Injunction",
+    "Execution",
+    "Pardon",
+    "Arrest"
+   ],
+   "answer": 0,
+   "explanation": "The administrator may seek an injunction, receiver or restitution in court.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-009",
+   "q": "A cease and desist order may be issued by the administrator:",
+   "choices": [
+    "Without a court, after notice and hearing, or immediately in some cases",
+    "Only by court",
+    "Only by SEC",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "Administrators may issue orders, but they can be appealed.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-010",
+   "q": "An administrator's final orders may be reviewed by:",
+   "choices": [
+    "A court",
+    "The SEC",
+    "FINRA",
+    "A newspaper"
+   ],
+   "answer": 0,
+   "explanation": "Final orders may be challenged in court.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-011",
+   "q": "A person in good faith who acts in conformity with an administrator's rule is:",
+   "choices": [
+    "Not liable for damages for that act",
+    "Always liable",
+    "Fined",
+    "Jailed"
+   ],
+   "answer": 0,
+   "explanation": "Good-faith reliance on a rule or order is a defense.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-012",
+   "q": "The administrator may require an out-of-state issuer to file:",
+   "choices": [
+    "A consent to service of process",
+    "A bank deposit",
+    "A birth certificate",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "A consent to service of process lets the state serve notices on out-of-state registrants.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-013",
+   "q": "The Act has jurisdiction over an offer made:",
+   "choices": [
+    "In the state, including when made from the state or directed into the state",
+    "Only in the state with the office",
+    "Only to residents",
+    "In other states only"
+   ],
+   "answer": 0,
+   "explanation": "An offer is in the state if it originates in or is directed into the state.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  },
+  {
+   "id": "s63_remedies-014",
+   "q": "Which of the following is an unlawful practice under the antifraud provisions?",
+   "choices": [
+    "Making an untrue statement of a material fact",
+    "Providing a prospectus",
+    "Opening an account",
+    "Selling a registered security"
+   ],
+   "answer": 0,
+   "explanation": "Misrepresentation and omission of material facts violate Section 101.",
+   "source": "Uniform Securities Act (1956), NASAA Series 63 outline"
+  }
+ ]
+}

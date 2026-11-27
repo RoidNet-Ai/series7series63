@@ -1,0 +1,23 @@
+Series & SIE Prep gives you practice questions for three FINRA and NASAA exams: the Securities Industry Essentials (SIE), the Series 7 General Securities Representative exam, and the Series 63 Uniform Securities Agent State Law exam.
+
+Every question is original, written for this app, and comes with an explanation and a source reference so you can check the rule yourself. The questions are not copied from any exam provider and are not the questions on the real exam.
+
+What you get
+
+- Questions grouped by topic for each exam: capital markets, products and risks, trading and accounts, and regulation for the SIE; equities, debt, options, packaged products, accounts, margin and settlement, and rules for the Series 7; advisers, broker-dealers and agents, securities and exemptions, and administrator powers and remedies for the Series 63.
+- Timed mock exams for each exam, set to the real question count, time limit and passing score as published by FINRA: SIE 75 questions in 1 hour 45 minutes with a 70 percent pass mark, Series 7 with a 72 percent pass mark, and Series 63 with 60 questions in 75 minutes and a 72 percent pass mark.
+- Practice modes: random sets, questions you often miss, bookmarks and a diagnostic test.
+- A missed-questions list that clears a question after two correct answers in a row.
+- Stats by topic so you can see where you are weak, and a daily goal with a streak.
+- Search across all questions and explanations.
+- Everything works offline. No account is needed.
+
+Free and Pro
+
+Core practice is free, with one full mock exam per day. Pro removes the daily mock limit, unlocks weak-area drills built from your mistakes, and removes ads.
+
+Good to know
+
+The question bank is still growing, and the bank for each exam is smaller than the real exam pool. A full mock uses as many questions as the bank allows, up to the real exam length. Your practice accuracy shows how you are doing in this app. It does not predict your result on the real exam.
+
+Series & SIE Prep is an independent app. It is not affiliated with or endorsed by FINRA, NASAA, the SEC or any exam provider. The app does not give investment, legal or tax advice. Rules and exam formats change, so confirm details with the current FINRA and NASAA content outlines before you rely on them.

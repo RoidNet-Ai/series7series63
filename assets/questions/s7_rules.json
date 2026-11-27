@@ -1,0 +1,265 @@
+{
+ "category": "s7_rules",
+ "questions": [
+  {
+   "id": "s7_rules-001",
+   "q": "Which of the following is generally NOT allowed in sales communications with retail customers?",
+   "choices": [
+    "Predicting or projecting performance",
+    "Disclosing risks",
+    "Fair comparisons",
+    "Factual information"
+   ],
+   "answer": 0,
+   "explanation": "Projections of performance are generally prohibited, with limited exceptions.",
+   "source": "FINRA Rule 2210"
+  },
+  {
+   "id": "s7_rules-002",
+   "q": "An unsolicited order from a customer for a stock the representative advised against is called:",
+   "choices": [
+    "Unsolicited trade, which should be marked \"unsolicited\"",
+    "A solicited trade",
+    "Discretionary trade",
+    "Illegal trade"
+   ],
+   "answer": 0,
+   "explanation": "The order ticket should be marked unsolicited since no recommendation was made.",
+   "source": "FINRA Rule 4511"
+  },
+  {
+   "id": "s7_rules-003",
+   "q": "Which of the following is a violation?",
+   "choices": [
+    "Recommending a security without a reasonable basis",
+    "Providing research",
+    "Sending statements",
+    "Disclosing fees"
+   ],
+   "answer": 0,
+   "explanation": "A recommendation must have a reasonable basis, and the broker must understand the product.",
+   "source": "FINRA Rule 2111, Reg BI"
+  },
+  {
+   "id": "s7_rules-004",
+   "q": "A representative sells a security to a customer by saying the price will certainly double. This is:",
+   "choices": [
+    "A prohibited guarantee",
+    "A fair sales pitch",
+    "Allowed for stocks",
+    "Allowed for bonds"
+   ],
+   "answer": 0,
+   "explanation": "Guarantees against loss or promises of gains are prohibited.",
+   "source": "FINRA Rule 2150"
+  },
+  {
+   "id": "s7_rules-005",
+   "q": "Sharing in a customer's account profits or losses is generally:",
+   "choices": [
+    "Prohibited without written authorization and firm approval, and limits on the share",
+    "Allowed without notice",
+    "Required",
+    "Normal"
+   ],
+   "answer": 0,
+   "explanation": "A representative may share in profits only with prior written approval and in proportion to their contribution.",
+   "source": "FINRA Rule 2150"
+  },
+  {
+   "id": "s7_rules-006",
+   "q": "The practice of moving a customer's funds from one investment to another purely for commissions is:",
+   "choices": [
+    "Switching or churning",
+    "Hedging",
+    "A rebalance",
+    "Arbitrage"
+   ],
+   "answer": 0,
+   "explanation": "Switching involves moving between investments to earn commissions without benefit to the customer.",
+   "source": "FINRA Rule 2111"
+  },
+  {
+   "id": "s7_rules-007",
+   "q": "Which action is MOST likely to be market manipulation?",
+   "choices": [
+    "Painting the tape: trades to create the appearance of activity",
+    "A limit order",
+    "A short sale",
+    "A buy order"
+   ],
+   "answer": 0,
+   "explanation": "Painting the tape and wash sales create false impressions of trading activity.",
+   "source": "Securities Exchange Act of 1934, Section 9(a)"
+  },
+  {
+   "id": "s7_rules-008",
+   "q": "Selling a security and buying it back at the same price to create false volume is called:",
+   "choices": [
+    "A wash sale in the manipulation sense",
+    "An arbitrage",
+    "A hedge",
+    "A split"
+   ],
+   "answer": 0,
+   "explanation": "Wash trades involve no change in beneficial ownership and create artificial volume.",
+   "source": "Securities Exchange Act of 1934, Section 9(a)"
+  },
+  {
+   "id": "s7_rules-009",
+   "q": "Quoting or placing orders without intent to trade to move prices is:",
+   "choices": [
+    "Spoofing",
+    "Hedging",
+    "Market making",
+    "Arbitrage"
+   ],
+   "answer": 0,
+   "explanation": "Spoofing is placing orders with intent to cancel before execution, and is manipulative.",
+   "source": "FINRA Rule 2020"
+  },
+  {
+   "id": "s7_rules-010",
+   "q": "Nonpublic information about an upcoming merger, passed to a friend who trades, is:",
+   "choices": [
+    "Illegal tipping",
+    "Allowed if free",
+    "Legal if small",
+    "Legal for friends"
+   ],
+   "answer": 0,
+   "explanation": "Tipping material nonpublic information, and trading on it, violates insider trading rules.",
+   "source": "Securities Exchange Act of 1934, Rule 10b-5"
+  },
+  {
+   "id": "s7_rules-011",
+   "q": "Regulation FD requires that:",
+   "choices": [
+    "An issuer not selectively disclose material nonpublic information to certain people",
+    "Fund shares be sold",
+    "Margin be 50%",
+    "Bonds be rated"
+   ],
+   "answer": 0,
+   "explanation": "Reg FD requires simultaneous public disclosure when material information is intentionally given to certain persons.",
+   "source": "SEC Regulation FD"
+  },
+  {
+   "id": "s7_rules-012",
+   "q": "Which of these is a violation of the antifraud provisions?",
+   "choices": [
+    "Omitting a material fact that makes a statement misleading",
+    "Disclosing a fee",
+    "Giving a prospectus",
+    "Filing a form"
+   ],
+   "answer": 0,
+   "explanation": "Misleading statements or omissions of material facts violate Rule 10b-5.",
+   "source": "Securities Exchange Act of 1934, Rule 10b-5"
+  },
+  {
+   "id": "s7_rules-013",
+   "q": "A representative's customer complains in writing about a sale. The firm must:",
+   "choices": [
+    "Keep records of the complaint and handle it under supervisory procedures",
+    "Ignore it",
+    "Delete it",
+    "Only tell the customer"
+   ],
+   "answer": 0,
+   "explanation": "Firms must retain customer complaint records and report certain complaints.",
+   "source": "FINRA Rule 4513, 4530"
+  },
+  {
+   "id": "s7_rules-014",
+   "q": "Statutory disqualification can result from:",
+   "choices": [
+    "A felony conviction or bar from the securities industry",
+    "A parking ticket",
+    "A tax refund",
+    "A job change"
+   ],
+   "answer": 0,
+   "explanation": "Certain convictions and regulatory orders disqualify a person from association unless an exception is approved.",
+   "source": "Securities Exchange Act of 1934, Section 3(a)(39)"
+  },
+  {
+   "id": "s7_rules-015",
+   "q": "A sanction FINRA may impose on a member includes:",
+   "choices": [
+    "Censure, fine, suspension, expulsion",
+    "Jail",
+    "Arrest",
+    "Citizenship removal"
+   ],
+   "answer": 0,
+   "explanation": "FINRA can censure, fine, suspend, bar or expel. Criminal penalties come from courts.",
+   "source": "FINRA Rule 8310"
+  },
+  {
+   "id": "s7_rules-016",
+   "q": "A representative leaves the firm. The firm must update the registration by filing:",
+   "choices": [
+    "Form U5 within 30 days",
+    "Form U4 within 5 days",
+    "Form ADV",
+    "Form 10-K"
+   ],
+   "answer": 0,
+   "explanation": "The firm files Form U5 within 30 days of termination.",
+   "source": "FINRA By-Laws, Article V, Section 3"
+  },
+  {
+   "id": "s7_rules-017",
+   "q": "Who may approve retail communications?",
+   "choices": [
+    "A registered principal",
+    "Any representative",
+    "The customer",
+    "SEC staff"
+   ],
+   "answer": 0,
+   "explanation": "FINRA requires a registered principal to approve retail communications before use.",
+   "source": "FINRA Rule 2210"
+  },
+  {
+   "id": "s7_rules-018",
+   "q": "Records of customer account information must be preserved for:",
+   "choices": [
+    "At least six years after the account is closed",
+    "One year",
+    "Never",
+    "Ten days"
+   ],
+   "answer": 0,
+   "explanation": "Account records must be kept at least six years after the account is closed.",
+   "source": "SEC Rule 17a-4"
+  },
+  {
+   "id": "s7_rules-019",
+   "q": "Order tickets must be kept for at least:",
+   "choices": [
+    "Three years",
+    "10 years",
+    "One month",
+    "Not required"
+   ],
+   "answer": 0,
+   "explanation": "Order tickets are retained for three years under SEC Rule 17a-4.",
+   "source": "SEC Rule 17a-4"
+  },
+  {
+   "id": "s7_rules-020",
+   "q": "Which of these requires a firm to maintain an anti-money laundering program?",
+   "choices": [
+    "FINRA Rule 3310",
+    "Rule 144",
+    "Reg T",
+    "Rule 10b5-1"
+   ],
+   "answer": 0,
+   "explanation": "Firms must have written AML procedures, a compliance officer and ongoing training.",
+   "source": "FINRA Rule 3310"
+  }
+ ]
+}

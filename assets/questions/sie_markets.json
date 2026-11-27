@@ -1,0 +1,317 @@
+{
+ "category": "sie_markets",
+ "questions": [
+  {
+   "id": "sie_markets-001",
+   "q": "Which market is where an issuer sells new securities to investors and receives the proceeds?",
+   "choices": [
+    "Secondary market",
+    "Primary market",
+    "Third market",
+    "Fourth market"
+   ],
+   "answer": 1,
+   "explanation": "New issues are sold in the primary market, and the issuer receives the proceeds. Later trades between investors happen in the secondary market and the issuer gets nothing from them.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-002",
+   "q": "When an investor sells shares to another investor on an exchange, who receives the sale proceeds?",
+   "choices": [
+    "The issuer",
+    "The underwriter",
+    "The selling investor",
+    "The exchange"
+   ],
+   "answer": 2,
+   "explanation": "Secondary market trades move money between investors. The issuer is not a party to the trade.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-003",
+   "q": "Which of these is an example of a fiscal policy action?",
+   "choices": [
+    "The Federal Reserve changes the federal funds target range",
+    "Congress passes a tax cut",
+    "The Federal Reserve buys Treasury securities",
+    "The Treasury auctions notes at a lower yield"
+   ],
+   "answer": 1,
+   "explanation": "Fiscal policy is government taxing and spending, set by Congress and the President. Monetary policy is set by the Federal Reserve.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-004",
+   "q": "Which body sets monetary policy in the United States?",
+   "choices": [
+    "Congress",
+    "The SEC",
+    "The Federal Open Market Committee",
+    "The Treasury Department"
+   ],
+   "answer": 2,
+   "explanation": "The FOMC, part of the Federal Reserve System, sets the target for the federal funds rate and directs open market operations.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-005",
+   "q": "If the Federal Reserve raises its target for the federal funds rate, interest rates in general tend to:",
+   "choices": [
+    "Fall, and bond prices rise",
+    "Rise, and existing bond prices tend to fall",
+    "Stay the same",
+    "Rise, and existing bond prices tend to rise"
+   ],
+   "answer": 1,
+   "explanation": "Higher rates make existing lower-coupon bonds less attractive, so their prices fall. Bond prices and yields move in opposite directions.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-006",
+   "q": "A sustained rise in the general level of prices is called:",
+   "choices": [
+    "Deflation",
+    "Stagflation",
+    "Inflation",
+    "Disinflation"
+   ],
+   "answer": 2,
+   "explanation": "Inflation is a general rise in prices over time. It reduces the purchasing power of fixed payments such as bond interest.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-007",
+   "q": "Gross domestic product measures:",
+   "choices": [
+    "The total value of goods and services produced in a country over a period",
+    "The federal budget deficit",
+    "The money supply",
+    "The trade balance only"
+   ],
+   "answer": 0,
+   "explanation": "GDP is the broadest measure of a country's economic output. Falling GDP for a sustained period signals contraction.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-008",
+   "q": "Which economic indicator is classed as a lagging indicator?",
+   "choices": [
+    "Building permits",
+    "Stock market index levels",
+    "Unemployment rate",
+    "New orders for durable goods"
+   ],
+   "answer": 2,
+   "explanation": "The unemployment rate typically changes after the economy has already turned, so it is a lagging indicator. Building permits and stock indexes tend to lead.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-009",
+   "q": "A company sells shares to the public for the first time. This is called:",
+   "choices": [
+    "A secondary offering",
+    "An initial public offering",
+    "A rights offering",
+    "A private placement"
+   ],
+   "answer": 1,
+   "explanation": "The first sale of a company's stock to the public is an IPO. It is a primary market transaction.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-010",
+   "q": "In a firm commitment underwriting, the underwriter:",
+   "choices": [
+    "Only tries to sell as much as it can",
+    "Buys the whole issue from the issuer and takes the risk of reselling it",
+    "Sells only if all shares are sold",
+    "Acts only as an agent and takes no risk"
+   ],
+   "answer": 1,
+   "explanation": "In a firm commitment the underwriter buys the securities and bears the risk of unsold shares. In a best efforts underwriting the underwriter acts as an agent.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-011",
+   "q": "Which underwriting type means the underwriter acts only as an agent and does not guarantee the sale of the issue?",
+   "choices": [
+    "Firm commitment",
+    "Standby",
+    "Best efforts",
+    "Bought deal"
+   ],
+   "answer": 2,
+   "explanation": "Best efforts underwriters try to sell the issue but take no risk of ownership. Unsold securities go back to the issuer.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-012",
+   "q": "An all-or-none underwriting is cancelled if:",
+   "choices": [
+    "The market falls",
+    "Any of the issue remains unsold at the end of the offering period",
+    "The syndicate is dissolved",
+    "The price rises"
+   ],
+   "answer": 1,
+   "explanation": "All-or-none means the entire issue must be sold or the offering is cancelled and funds are returned.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-013",
+   "q": "Under the Securities Act of 1933, a new public offering of securities generally must be:",
+   "choices": [
+    "Approved for investment merit by the SEC",
+    "Registered with the SEC unless an exemption applies",
+    "Registered only with the state",
+    "Sold only to accredited investors"
+   ],
+   "answer": 1,
+   "explanation": "The 1933 Act requires registration of public offerings and disclosure of material facts. The SEC does not judge investment merit.",
+   "source": "Securities Act of 1933"
+  },
+  {
+   "id": "sie_markets-014",
+   "q": "Does SEC registration of a security mean the SEC approves it or guarantees its value?",
+   "choices": [
+    "Yes, it approves the value",
+    "Yes, it guarantees the issuer",
+    "No, registration only means disclosure requirements were met",
+    "Yes, but only for stocks"
+   ],
+   "answer": 2,
+   "explanation": "The SEC reviews disclosure. It does not approve or endorse an offering and does not guarantee accuracy. Saying otherwise is a violation.",
+   "source": "Securities Act of 1933"
+  },
+  {
+   "id": "sie_markets-015",
+   "q": "Which document must a purchaser in a registered offering generally receive?",
+   "choices": [
+    "Form 10-K",
+    "The final prospectus",
+    "The underwriting agreement",
+    "Form 8-K"
+   ],
+   "answer": 1,
+   "explanation": "The prospectus gives the material facts about the issuer and the offering. Delivery requirements apply to the offering and aftermarket periods.",
+   "source": "Securities Act of 1933"
+  },
+  {
+   "id": "sie_markets-016",
+   "q": "A preliminary prospectus that omits the price is often called a:",
+   "choices": [
+    "Final prospectus",
+    "Red herring",
+    "Tombstone ad",
+    "Shelf registration"
+   ],
+   "answer": 1,
+   "explanation": "A preliminary prospectus carries a red legend saying it is not final and shows no offering price. Orders cannot be accepted from it.",
+   "source": "Securities Act of 1933"
+  },
+  {
+   "id": "sie_markets-017",
+   "q": "Which of the following may be sold or offered during the cooling-off period before the registration is effective?",
+   "choices": [
+    "Final sales of shares",
+    "Only indications of interest, not binding orders",
+    "Confirmed orders",
+    "Delivery of securities"
+   ],
+   "answer": 1,
+   "explanation": "During the cooling-off period, underwriters may take indications of interest but cannot accept orders or confirm sales.",
+   "source": "Securities Act of 1933"
+  },
+  {
+   "id": "sie_markets-018",
+   "q": "A tombstone advertisement typically shows:",
+   "choices": [
+    "Only the price",
+    "The issuer, security type, price and underwriters, and is not an offer",
+    "Full financial statements",
+    "A guarantee of return"
+   ],
+   "answer": 1,
+   "explanation": "A tombstone ad announces an offering with basic facts and states that it is not an offer. It names the syndicate members.",
+   "source": "Securities Act of 1933"
+  },
+  {
+   "id": "sie_markets-019",
+   "q": "The securities offered for sale only to existing shareholders in proportion to their holdings are called:",
+   "choices": [
+    "Rights",
+    "Warrants",
+    "Convertibles",
+    "Callable shares"
+   ],
+   "answer": 0,
+   "explanation": "A rights offering lets existing holders buy new shares, often below market price, to keep their ownership percentage.",
+   "source": "FINRA SIE outline, Section 1"
+  },
+  {
+   "id": "sie_markets-020",
+   "q": "A trader with a Reg D private placement exemption can generally sell to:",
+   "choices": [
+    "Anyone, with general advertising",
+    "Primarily accredited investors, and general solicitation is not allowed under Rule 506(b)",
+    "Only banks",
+    "Only the issuer's employees"
+   ],
+   "answer": 1,
+   "explanation": "Rule 506(b) offerings cannot use general solicitation and are mainly sold to accredited investors, with a limited number of non-accredited buyers.",
+   "source": "SEC Regulation D, Rule 506"
+  },
+  {
+   "id": "sie_markets-021",
+   "q": "The Securities Exchange Act of 1934 mainly regulates:",
+   "choices": [
+    "New issues only",
+    "Secondary market trading, exchanges and broker-dealers",
+    "Investment companies only",
+    "Bank deposits"
+   ],
+   "answer": 1,
+   "explanation": "The 1934 Act created the SEC and governs the secondary market, exchanges, broker-dealers and periodic reporting by public companies.",
+   "source": "Securities Exchange Act of 1934"
+  },
+  {
+   "id": "sie_markets-022",
+   "q": "Which form is the annual report that a public company files with the SEC?",
+   "choices": [
+    "Form 10-Q",
+    "Form 8-K",
+    "Form 10-K",
+    "Form 13D"
+   ],
+   "answer": 2,
+   "explanation": "Form 10-K is the annual report. Form 10-Q is quarterly and Form 8-K reports material events.",
+   "source": "Securities Exchange Act of 1934"
+  },
+  {
+   "id": "sie_markets-023",
+   "q": "A company has a material event, such as a merger agreement. Which form reports it to the SEC promptly?",
+   "choices": [
+    "Form 10-K",
+    "Form 8-K",
+    "Form S-1",
+    "Form ADV"
+   ],
+   "answer": 1,
+   "explanation": "Form 8-K reports current material events.",
+   "source": "Securities Exchange Act of 1934"
+  },
+  {
+   "id": "sie_markets-024",
+   "q": "An investor who acquires more than 5% of a class of a public company's voting equity must generally file:",
+   "choices": [
+    "Schedule 13D or 13G",
+    "Form 10-Q",
+    "Form U4",
+    "Form S-3"
+   ],
+   "answer": 0,
+   "explanation": "Crossing the 5% threshold triggers a beneficial ownership report, Schedule 13D or the shorter 13G where eligible.",
+   "source": "Securities Exchange Act of 1934, Section 13(d)"
+  }
+ ]
+}

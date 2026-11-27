@@ -1,0 +1,434 @@
+{
+ "category": "sie_products",
+ "questions": [
+  {
+   "id": "sie_products-001",
+   "q": "A corporation's common stockholder generally has all of these rights EXCEPT:",
+   "choices": [
+    "Vote on directors",
+    "Receive dividends if declared",
+    "A guaranteed dividend",
+    "Residual claim on assets after creditors"
+   ],
+   "answer": 2,
+   "explanation": "Dividends on common stock are never guaranteed. They are paid only when the board declares them.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-002",
+   "q": "Which security has priority over common stock for dividends and in liquidation?",
+   "choices": [
+    "Warrants",
+    "Preferred stock",
+    "Rights",
+    "Options"
+   ],
+   "answer": 1,
+   "explanation": "Preferred stockholders are paid dividends before common holders and rank ahead in liquidation, but after bondholders.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-003",
+   "q": "In a corporate liquidation, who is paid first?",
+   "choices": [
+    "Common stockholders",
+    "Preferred stockholders",
+    "Secured creditors",
+    "Warrant holders"
+   ],
+   "answer": 2,
+   "explanation": "Creditors, including secured bondholders, are paid before preferred and common stockholders.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-004",
+   "q": "Cumulative preferred stock means:",
+   "choices": [
+    "Missed dividends accumulate and must be paid before common dividends",
+    "The stock can be converted",
+    "The dividend rises each year",
+    "The stock is callable at any time"
+   ],
+   "answer": 0,
+   "explanation": "Unpaid dividends on cumulative preferred build up as arrears and must be paid before the company pays common dividends.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-005",
+   "q": "A stock that pays a quarterly dividend of $0.50 and trades at $40 has an annual dividend yield of:",
+   "choices": [
+    "1.25%",
+    "2.5%",
+    "5%",
+    "0.5%"
+   ],
+   "answer": 2,
+   "explanation": "Annual dividend is $2.00. $2.00 divided by $40 is 5%.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-006",
+   "q": "To receive a dividend, an investor must own the stock before which date?",
+   "choices": [
+    "Payable date",
+    "Declaration date",
+    "Ex-dividend date",
+    "Settlement date"
+   ],
+   "answer": 2,
+   "explanation": "A buyer must purchase before the ex-dividend date to get the dividend. Since the move to T+1 settlement, the ex-date generally equals the record date.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-007",
+   "q": "Which date is set by the board when it announces a dividend?",
+   "choices": [
+    "Declaration date",
+    "Payable date only",
+    "Ex-date only",
+    "Settlement date"
+   ],
+   "answer": 0,
+   "explanation": "The board declares the dividend on the declaration date and sets the record and payable dates.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-008",
+   "q": "A 2-for-1 stock split of a $60 stock normally leaves the share price near:",
+   "choices": [
+    "$120",
+    "$30",
+    "$60",
+    "$20"
+   ],
+   "answer": 1,
+   "explanation": "Shares double and price halves, so total value is unchanged. The price becomes about $30.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-009",
+   "q": "An American depositary receipt (ADR) represents:",
+   "choices": [
+    "A US bond",
+    "Shares of a foreign company held by a US depositary bank",
+    "A mutual fund",
+    "A currency contract"
+   ],
+   "answer": 1,
+   "explanation": "ADRs let investors trade foreign stock in US dollars on US markets. They still carry currency and country risk.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-010",
+   "q": "A bond is purchased at par $1,000 with a 5% coupon. The annual interest payment is:",
+   "choices": [
+    "$5",
+    "$50",
+    "$500",
+    "$25 only if paid yearly"
+   ],
+   "answer": 1,
+   "explanation": "5% of $1,000 is $50 per year, usually paid semiannually in $25 payments.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-011",
+   "q": "When market interest rates rise, the price of an existing fixed-rate bond:",
+   "choices": [
+    "Rises",
+    "Falls",
+    "Stays at par",
+    "Becomes callable"
+   ],
+   "answer": 1,
+   "explanation": "Bond prices and yields are inversely related. This is interest rate risk.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-012",
+   "q": "A bond trading above par is selling at a:",
+   "choices": [
+    "Discount",
+    "Premium",
+    "Par",
+    "Yield spread only"
+   ],
+   "answer": 1,
+   "explanation": "A bond is at a premium when its price is above par, which happens when its coupon is above market yields.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-013",
+   "q": "For a bond bought at a discount, which order is correct?",
+   "choices": [
+    "Coupon rate > current yield > YTM",
+    "YTM > current yield > coupon rate",
+    "Current yield > YTM > coupon rate",
+    "All three are equal"
+   ],
+   "answer": 1,
+   "explanation": "At a discount the yield to maturity is highest, then current yield, then the coupon rate.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-014",
+   "q": "A zero-coupon bond:",
+   "choices": [
+    "Pays semiannual interest",
+    "Is sold at a discount and pays face value at maturity",
+    "Always has a call feature",
+    "Is a stock"
+   ],
+   "answer": 1,
+   "explanation": "The investor earns the difference between the discounted price and face value. Taxable holders may owe tax each year on imputed interest.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-015",
+   "q": "Which risk is the main concern for investors in a bond issued by a weak company?",
+   "choices": [
+    "Credit (default) risk",
+    "Reinvestment risk only",
+    "Currency risk",
+    "Liquidity risk is never a concern"
+   ],
+   "answer": 0,
+   "explanation": "Credit risk is the risk that the issuer cannot make interest or principal payments. Ratings measure this risk.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-016",
+   "q": "A callable bond is MOST likely to be called when:",
+   "choices": [
+    "Interest rates rise",
+    "Interest rates fall",
+    "The issuer's stock rises",
+    "The bond is rated lower"
+   ],
+   "answer": 1,
+   "explanation": "When rates fall the issuer can refinance at lower cost. Holders then face reinvestment risk.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-017",
+   "q": "Which Treasury security matures in one year or less and is sold at a discount?",
+   "choices": [
+    "Treasury note",
+    "Treasury bill",
+    "Treasury bond",
+    "TIPS"
+   ],
+   "answer": 1,
+   "explanation": "T-bills have maturities of one year or less and pay no coupon.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-018",
+   "q": "Treasury Inflation-Protected Securities adjust which amount for inflation?",
+   "choices": [
+    "The coupon rate",
+    "The principal",
+    "The maturity date",
+    "The call price"
+   ],
+   "answer": 1,
+   "explanation": "The principal of a TIPS rises with inflation, and interest is paid on the adjusted principal.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-019",
+   "q": "Interest on a municipal bond is generally:",
+   "choices": [
+    "Exempt from federal income tax",
+    "Taxed only by the state",
+    "Fully taxable at all levels",
+    "Exempt from all taxes always"
+   ],
+   "answer": 0,
+   "explanation": "Most municipal interest is exempt from federal income tax. Some private activity bonds can be subject to the alternative minimum tax.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-020",
+   "q": "A general obligation municipal bond is backed by:",
+   "choices": [
+    "Revenue from a specific project",
+    "The issuer's taxing power",
+    "A federal guarantee",
+    "A letter of credit only"
+   ],
+   "answer": 1,
+   "explanation": "GO bonds rely on the full faith and credit and taxing power of the issuer. Revenue bonds rely on project revenues.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-021",
+   "q": "A taxpayer in the 30% federal bracket compares a 3.5% tax-exempt bond with a taxable bond. The taxable-equivalent yield is:",
+   "choices": [
+    "4.5%",
+    "5.0%",
+    "3.5%",
+    "6.0%"
+   ],
+   "answer": 1,
+   "explanation": "Taxable equivalent yield equals 3.5% divided by (1 minus 0.30), which is 5.0%.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-022",
+   "q": "A mutual fund that continuously issues and redeems its shares at net asset value is:",
+   "choices": [
+    "A closed-end fund",
+    "An open-end fund",
+    "A unit investment trust",
+    "A real estate investment trust"
+   ],
+   "answer": 1,
+   "explanation": "Open-end funds sell and redeem shares directly with the fund at NAV (plus any sales charge on purchase).",
+   "source": "Investment Company Act of 1940"
+  },
+  {
+   "id": "sie_products-023",
+   "q": "Closed-end fund shares are:",
+   "choices": [
+    "Redeemed at NAV by the fund",
+    "Traded in the secondary market at a price that can differ from NAV",
+    "Always sold with a load only",
+    "Issued continuously"
+   ],
+   "answer": 1,
+   "explanation": "After the initial offering, closed-end shares trade like stock and may trade at a premium or discount to NAV.",
+   "source": "Investment Company Act of 1940"
+  },
+  {
+   "id": "sie_products-024",
+   "q": "An exchange-traded fund (ETF) shares:",
+   "choices": [
+    "Trade only at end-of-day NAV",
+    "Trade intraday on an exchange",
+    "Are always actively managed",
+    "Cannot hold bonds"
+   ],
+   "answer": 1,
+   "explanation": "ETFs trade throughout the day on exchanges at market prices. Most track an index, though some are active.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-025",
+   "q": "Which fee covers distribution and marketing costs of a mutual fund and is paid from fund assets?",
+   "choices": [
+    "Front-end load",
+    "12b-1 fee",
+    "Redemption fee only",
+    "Custody fee"
+   ],
+   "answer": 1,
+   "explanation": "12b-1 fees come out of fund assets each year. They are part of the expense ratio.",
+   "source": "Investment Company Act of 1940, Rule 12b-1"
+  },
+  {
+   "id": "sie_products-026",
+   "q": "A fund's sales charge reduction for investing a larger amount is called a:",
+   "choices": [
+    "Letter of intent",
+    "Breakpoint",
+    "Redemption",
+    "Switch"
+   ],
+   "answer": 1,
+   "explanation": "Breakpoints lower the sales charge as the investment amount rises. A letter of intent lets investors reach a breakpoint by promising to invest more within 13 months.",
+   "source": "FINRA Rule 2342"
+  },
+  {
+   "id": "sie_products-027",
+   "q": "A variable annuity's accumulation unit value changes with the performance of:",
+   "choices": [
+    "The insurance company's bond portfolio",
+    "The separate account subaccounts",
+    "The issuer's stock",
+    "The index of CPI"
+   ],
+   "answer": 1,
+   "explanation": "Variable annuities invest in separate account subaccounts, so the investor bears investment risk. They are securities.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-028",
+   "q": "A withdrawal from an annuity before age 59½ generally may trigger:",
+   "choices": [
+    "Nothing",
+    "A federal 10% additional tax on earnings",
+    "A guarantee",
+    "Free surrender"
+   ],
+   "answer": 1,
+   "explanation": "Earnings withdrawn early are taxed as income and may face a 10% additional tax, plus any surrender charge.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-029",
+   "q": "An option contract on a stock normally covers how many shares?",
+   "choices": [
+    "10",
+    "50",
+    "100",
+    "1,000"
+   ],
+   "answer": 2,
+   "explanation": "A standard equity option covers 100 shares.",
+   "source": "Options Clearing Corporation disclosure"
+  },
+  {
+   "id": "sie_products-030",
+   "q": "An investor who buys a call option has the right to:",
+   "choices": [
+    "Sell the stock at the strike",
+    "Buy the stock at the strike",
+    "Receive dividends",
+    "Buy only at market"
+   ],
+   "answer": 1,
+   "explanation": "A call gives the holder the right to buy the underlying at the strike price. A put gives the right to sell.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-031",
+   "q": "The maximum loss for a buyer of a put option is:",
+   "choices": [
+    "Unlimited",
+    "The premium paid",
+    "The strike price",
+    "Zero"
+   ],
+   "answer": 1,
+   "explanation": "The buyer can lose only the premium paid.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-032",
+   "q": "A call has a strike of 50 and the stock trades at 58. The intrinsic value is:",
+   "choices": [
+    "$0",
+    "$8",
+    "$50",
+    "$58"
+   ],
+   "answer": 1,
+   "explanation": "Intrinsic value of an in-the-money call equals stock price minus strike, here 8 points, or $800 per contract.",
+   "source": "FINRA SIE outline, Section 2"
+  },
+  {
+   "id": "sie_products-033",
+   "q": "A REIT must generally pass through most of its income to shareholders and is:",
+   "choices": [
+    "An insurance product",
+    "A company that invests in real estate or mortgages",
+    "A bond",
+    "A UIT"
+   ],
+   "answer": 1,
+   "explanation": "REITs own or finance income-producing real estate and distribute most taxable income to shareholders.",
+   "source": "FINRA SIE outline, Section 2"
+  }
+ ]
+}

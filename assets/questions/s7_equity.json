@@ -1,0 +1,304 @@
+{
+ "category": "s7_equity",
+ "questions": [
+  {
+   "id": "s7_equity-001",
+   "q": "A holder of common stock with preemptive rights can:",
+   "choices": [
+    "Buy new shares before they are offered to the public, to keep their percentage ownership",
+    "Force a dividend",
+    "Convert to bonds",
+    "Vote twice"
+   ],
+   "answer": 0,
+   "explanation": "Preemptive rights let existing holders buy new issues pro rata. Not all corporations grant them.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-002",
+   "q": "Treasury stock is:",
+   "choices": [
+    "Stock issued by the Treasury Department",
+    "Stock a company has issued and later repurchased",
+    "Unissued stock",
+    "Preferred stock"
+   ],
+   "answer": 1,
+   "explanation": "Treasury stock was issued and then bought back. It receives no dividends and has no vote.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-003",
+   "q": "A corporation has 10 million authorized shares, 8 million issued and 1 million in treasury. How many shares are outstanding?",
+   "choices": [
+    "10 million",
+    "9 million",
+    "7 million",
+    "8 million"
+   ],
+   "answer": 2,
+   "explanation": "Outstanding equals issued minus treasury, so 7 million. Dividends and votes apply only to outstanding shares.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-004",
+   "q": "Which of these is true of convertible preferred stock?",
+   "choices": [
+    "Its price tends to move with the common stock",
+    "It cannot be converted",
+    "It pays no dividend",
+    "It is a bond"
+   ],
+   "answer": 0,
+   "explanation": "The value of a convertible tracks the underlying common as conversion becomes attractive. It also behaves like fixed income when the common is weak.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-005",
+   "q": "A preferred stock with a $5 annual dividend on a $100 par has a stated rate of:",
+   "choices": [
+    "5%",
+    "10%",
+    "0.5%",
+    "50%"
+   ],
+   "answer": 0,
+   "explanation": "$5 divided by $100 par is 5%. The dividend is fixed.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-006",
+   "q": "Participating preferred stock allows holders to:",
+   "choices": [
+    "Vote",
+    "Share in extra dividends with common under certain conditions",
+    "Receive more than par at liquidation always",
+    "Convert to a bond"
+   ],
+   "answer": 1,
+   "explanation": "Participating preferred shares in additional earnings beyond the stated dividend. It is uncommon.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-007",
+   "q": "A warrant gives the holder the right to:",
+   "choices": [
+    "Buy stock at a stated price for a long period",
+    "Sell stock at market",
+    "Vote more shares",
+    "Receive interest"
+   ],
+   "answer": 0,
+   "explanation": "Warrants are long-dated rights to buy stock at a set price, often attached to bonds or preferred to make them more attractive.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-008",
+   "q": "A company announces a 5% stock dividend. For shareholders, this:",
+   "choices": [
+    "Increases the total market value of their holdings",
+    "Increases the share count and lowers the per-share price, with no change in total value",
+    "Is taxed as income immediately",
+    "Decreases shares"
+   ],
+   "answer": 1,
+   "explanation": "A stock dividend divides the same value among more shares. It does not change the shareholder's proportionate ownership.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-009",
+   "q": "Which ratio compares market price per share to earnings per share?",
+   "choices": [
+    "Price-earnings ratio",
+    "Current ratio",
+    "Debt-to-equity ratio",
+    "Dividend payout ratio"
+   ],
+   "answer": 0,
+   "explanation": "P/E equals price per share divided by earnings per share.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-010",
+   "q": "A company earned $10 million net income, has 5 million shares and its stock is $40. The P/E ratio is:",
+   "choices": [
+    "20",
+    "4",
+    "8",
+    "12.5"
+   ],
+   "answer": 0,
+   "explanation": "EPS is $2. $40 divided by $2 is 20.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-011",
+   "q": "Working capital equals:",
+   "choices": [
+    "Current assets minus current liabilities",
+    "Total assets minus total liabilities",
+    "Revenue minus costs",
+    "Current assets divided by current liabilities"
+   ],
+   "answer": 0,
+   "explanation": "Working capital measures liquidity. The current ratio divides current assets by current liabilities.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-012",
+   "q": "A balance sheet's equation is:",
+   "choices": [
+    "Assets equal liabilities plus shareholders' equity",
+    "Assets equal liabilities minus equity",
+    "Revenue equals profit",
+    "Cash equals income"
+   ],
+   "answer": 0,
+   "explanation": "The balance sheet equation always balances.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-013",
+   "q": "Which tool analyzes price and volume patterns to forecast trends?",
+   "choices": [
+    "Fundamental analysis",
+    "Technical analysis",
+    "Credit analysis",
+    "Tax analysis"
+   ],
+   "answer": 1,
+   "explanation": "Technical analysts use charts of past prices and volume. Fundamental analysts study financial statements and the economy.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-014",
+   "q": "Resistance in technical analysis refers to:",
+   "choices": [
+    "A price level at which rising prices tend to stall",
+    "A price floor",
+    "A dividend level",
+    "The bid-ask spread"
+   ],
+   "answer": 0,
+   "explanation": "Resistance is a price level above which a stock has trouble rising. Support is a level where falls tend to stop.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-015",
+   "q": "A stock's beta of 1.5 means it is expected to:",
+   "choices": [
+    "Move less than the market",
+    "Move 50% more than the market, on average",
+    "Pay a higher dividend",
+    "Have no risk"
+   ],
+   "answer": 1,
+   "explanation": "Beta above 1 means higher volatility than the market. A beta below 1 means lower.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-016",
+   "q": "Diversification mainly reduces:",
+   "choices": [
+    "Systematic risk",
+    "Unsystematic risk (issuer or sector specific)",
+    "Inflation",
+    "All risk"
+   ],
+   "answer": 1,
+   "explanation": "Spreading holdings across issuers removes company-specific risk. Market risk remains.",
+   "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_equity-017",
+   "q": "Rule 144 sets conditions for selling:",
+   "choices": [
+    "Registered securities by public",
+    "Restricted and control securities",
+    "Only mutual funds",
+    "Municipal bonds"
+   ],
+   "answer": 1,
+   "explanation": "Rule 144 provides a safe harbor to sell restricted and control securities, with holding period, volume, current information, and filing conditions.",
+   "source": "SEC Rule 144"
+  },
+  {
+   "id": "s7_equity-018",
+   "q": "Under Rule 144 the holding period for restricted stock of a reporting company is:",
+   "choices": [
+    "3 months",
+    "6 months",
+    "1 year always",
+    "2 years"
+   ],
+   "answer": 1,
+   "explanation": "Restricted securities of a reporting issuer have a six-month holding period. For non-reporting issuers it is one year.",
+   "source": "SEC Rule 144"
+  },
+  {
+   "id": "s7_equity-019",
+   "q": "Which of these is a control person under Rule 144?",
+   "choices": [
+    "A director or 10% holder, for the volume and notice rules",
+    "Any retail client",
+    "An accountant",
+    "Any broker"
+   ],
+   "answer": 0,
+   "explanation": "Officers, directors and large holders are affiliates and must follow volume and filing rules when selling.",
+   "source": "SEC Rule 144"
+  },
+  {
+   "id": "s7_equity-020",
+   "q": "Rule 144 volume limit for an affiliate's sales in any three months is the greater of:",
+   "choices": [
+    "1% of shares outstanding or average weekly trading volume over four weeks",
+    "5% of shares outstanding",
+    "10,000 shares",
+    "Total float"
+   ],
+   "answer": 0,
+   "explanation": "An affiliate may sell in any three-month period the greater of 1% of outstanding shares or the average weekly volume of the prior four weeks.",
+   "source": "SEC Rule 144"
+  },
+  {
+   "id": "s7_equity-021",
+   "q": "Which of these is an accredited investor under Regulation D?",
+   "choices": [
+    "An individual with net worth over $1 million excluding the primary residence",
+    "Any employee",
+    "A person with $100,000 in savings",
+    "Any retiree"
+   ],
+   "answer": 0,
+   "explanation": "The net worth test is over $1 million excluding the primary residence. The income test is $200,000 individual or $300,000 joint for two years.",
+   "source": "SEC Regulation D, Rule 501"
+  },
+  {
+   "id": "s7_equity-022",
+   "q": "Rule 144A allows resale of restricted securities to:",
+   "choices": [
+    "Qualified institutional buyers",
+    "Any retail customer",
+    "Only accredited individuals",
+    "Only issuers"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144A provides a safe harbor for resales to qualified institutional buyers, generally those owning at least $100 million in securities.",
+   "source": "SEC Rule 144A"
+  },
+  {
+   "id": "s7_equity-023",
+   "q": "A greenshoe (over-allotment) option generally allows the underwriter to sell up to how much more than the base offering?",
+   "choices": [
+    "5%",
+    "15%",
+    "25%",
+    "50%"
+   ],
+   "answer": 1,
+   "explanation": "The over-allotment option is commonly 15% of the base deal. It helps stabilize the aftermarket price.",
+   "source": "FINRA Series 7 outline, Function 3"
+  }
+ ]
+}

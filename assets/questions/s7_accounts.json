@@ -1,0 +1,213 @@
+{
+ "category": "s7_accounts",
+ "questions": [
+  {
+   "id": "s7_accounts-001",
+   "q": "Which information must be collected for a new retail customer account?",
+   "choices": [
+    "Name, address, age (adult or not), employment, and investment objectives where required",
+    "Only the social security number",
+    "Only the address",
+    "Nothing until the first trade"
+   ],
+   "answer": 0,
+   "explanation": "Firms must collect core account information and know their customer, including investment profile for recommendations.",
+   "source": "FINRA Rule 4512, 2090, 2111"
+  },
+  {
+   "id": "s7_accounts-002",
+   "q": "Who must approve a new account?",
+   "choices": [
+    "A principal of the firm",
+    "The customer only",
+    "The SEC",
+    "FINRA"
+   ],
+   "answer": 0,
+   "explanation": "A principal must approve new accounts, often by signing or electronically approving the new account form.",
+   "source": "FINRA Rule 4512"
+  },
+  {
+   "id": "s7_accounts-003",
+   "q": "A customer's investment profile includes:",
+   "choices": [
+    "Age, income, net worth, objectives, risk tolerance, time horizon",
+    "Only net worth",
+    "Only age",
+    "The representative's goals"
+   ],
+   "answer": 0,
+   "explanation": "The profile helps the representative make recommendations in the customer's best interest.",
+   "source": "FINRA Rule 2111, Reg BI"
+  },
+  {
+   "id": "s7_accounts-004",
+   "q": "The primary investment objective of capital preservation indicates a customer should be:",
+   "choices": [
+    "In high-yield bonds",
+    "In safe, liquid securities like Treasuries",
+    "In penny stocks",
+    "In derivatives"
+   ],
+   "answer": 1,
+   "explanation": "Capital preservation means avoiding loss of principal.",
+   "source": "FINRA Series 7 outline, Function 2"
+  },
+  {
+   "id": "s7_accounts-005",
+   "q": "A retired customer needs income and has low risk tolerance. Which recommendation is MOST suitable?",
+   "choices": [
+    "A diversified mix including investment-grade bonds",
+    "Speculative options",
+    "A high-yield junk portfolio",
+    "Concentrated tech stock"
+   ],
+   "answer": 0,
+   "explanation": "Income and low risk call for stable investments, not speculation.",
+   "source": "FINRA Rule 2111, Reg BI"
+  },
+  {
+   "id": "s7_accounts-006",
+   "q": "A customer is 25, has high risk tolerance and a long horizon. Which is the MOST appropriate growth recommendation?",
+   "choices": [
+    "Growth stock fund",
+    "Treasury bills only",
+    "Money market fund",
+    "Fixed annuity"
+   ],
+   "answer": 0,
+   "explanation": "A long horizon and high risk tolerance fit growth-oriented equity investments.",
+   "source": "FINRA Series 7 outline, Function 2"
+  },
+  {
+   "id": "s7_accounts-007",
+   "q": "Which of the following is a prohibited recommendation?",
+   "choices": [
+    "An unsuitable high-risk investment for a conservative investor",
+    "A bond fund for an income investor",
+    "A diversified fund",
+    "A CD"
+   ],
+   "answer": 0,
+   "explanation": "Recommendations must be in the customer's best interest and consistent with their profile.",
+   "source": "FINRA Rule 2111, Reg BI"
+  },
+  {
+   "id": "s7_accounts-008",
+   "q": "Regulation Best Interest applies to recommendations made to:",
+   "choices": [
+    "Retail customers",
+    "Institutional clients only",
+    "The firm's employees only",
+    "Issuers only"
+   ],
+   "answer": 0,
+   "explanation": "Reg BI covers recommendations of securities transactions or strategies to retail customers by broker-dealers.",
+   "source": "SEC Regulation Best Interest"
+  },
+  {
+   "id": "s7_accounts-009",
+   "q": "Form CRS must be delivered to:",
+   "choices": [
+    "Retail investors",
+    "Institutional customers",
+    "FINRA",
+    "Issuers"
+   ],
+   "answer": 0,
+   "explanation": "Form CRS (customer relationship summary) summarizes services, fees and conflicts for retail investors.",
+   "source": "SEC Rule 17a-14"
+  },
+  {
+   "id": "s7_accounts-010",
+   "q": "A trust account requires:",
+   "choices": [
+    "Trust documents and the trustee's authority",
+    "A UTMA form",
+    "Nothing",
+    "An IRA agreement"
+   ],
+   "answer": 0,
+   "explanation": "Firms obtain the trust agreement to confirm the trustee's powers.",
+   "source": "FINRA Series 7 outline, Function 2"
+  },
+  {
+   "id": "s7_accounts-011",
+   "q": "For a corporate account the firm should obtain:",
+   "choices": [
+    "The corporate resolution and charter or bylaws authorizing trading",
+    "Only the CEO's signature",
+    "A trust agreement",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "Documents show who may trade for the corporation and what the corporation may buy.",
+   "source": "FINRA Series 7 outline, Function 2"
+  },
+  {
+   "id": "s7_accounts-012",
+   "q": "A partnership account requires:",
+   "choices": [
+    "The partnership agreement identifying who may trade",
+    "A trust form",
+    "Nothing",
+    "The IRS letter"
+   ],
+   "answer": 0,
+   "explanation": "The agreement shows who can trade and which securities are allowed.",
+   "source": "FINRA Series 7 outline, Function 2"
+  },
+  {
+   "id": "s7_accounts-013",
+   "q": "A customer's death requires the firm to:",
+   "choices": [
+    "Freeze the account until the estate's authority is documented",
+    "Continue trading",
+    "Close at once",
+    "Transfer to the representative"
+   ],
+   "answer": 0,
+   "explanation": "The firm cancels open orders and freezes the account until it receives death certificate and estate documents.",
+   "source": "FINRA Series 7 outline, Function 2"
+  },
+  {
+   "id": "s7_accounts-014",
+   "q": "Which customer would NOT be eligible for a margin account?",
+   "choices": [
+    "An IRA, because it cannot be margined",
+    "A joint account",
+    "An individual account",
+    "A corporate account"
+   ],
+   "answer": 0,
+   "explanation": "IRAs are generally cash accounts and cannot be margined.",
+   "source": "FINRA Series 7 outline, Function 2"
+  },
+  {
+   "id": "s7_accounts-015",
+   "q": "A customer opens a margin account. Before the first margin trade the firm must provide:",
+   "choices": [
+    "The margin disclosure statement",
+    "The prospectus",
+    "The tax form",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "The firm must provide the margin disclosure statement to non-institutional customers at or before opening the account.",
+   "source": "FINRA Rule 2264"
+  },
+  {
+   "id": "s7_accounts-016",
+   "q": "A power of attorney for a customer's account that is full gives the agent:",
+   "choices": [
+    "Trading and withdrawal authority",
+    "Only trading authority",
+    "Nothing",
+    "Only statements"
+   ],
+   "answer": 0,
+   "explanation": "A full power of attorney lets the agent trade and withdraw assets. A limited power of attorney allows trading only.",
+   "source": "FINRA Series 7 outline, Function 2"
+  }
+ ]
+}

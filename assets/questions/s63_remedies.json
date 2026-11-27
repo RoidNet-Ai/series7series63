@@ -715,6 +715,344 @@
    "answer": 0,
    "explanation": "Section 414(h) deems that conduct equivalent to appointing the administrator to receive service of process.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 414(h)"
+  },
+  {
+   "id": "s63_remedies-056",
+   "q": "Under Section 204(b)(1), the administrator may NOT enter an order against a broker-dealer for lack of qualification of any person other than:",
+   "choices": [
+    "The broker-dealer itself if an individual, or an agent of the broker-dealer",
+    "A client",
+    "An officer's relative",
+    "Any employee"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(b)(1) limits qualification-based orders to the broker-dealer (if an individual) or its agent.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(1)"
+  },
+  {
+   "id": "s63_remedies-057",
+   "q": "Under Section 204(b)(3), the administrator may not enter an order solely on the basis of lack of experience if the applicant or registrant is:",
+   "choices": [
+    "Qualified by training or knowledge or both",
+    "Over 40",
+    "A firm",
+    "Registered elsewhere"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(b)(3) bars an order on lack of experience alone where the person is qualified by training, knowledge, or both.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(3)"
+  },
+  {
+   "id": "s63_remedies-058",
+   "q": "Under Section 204(b)(4), the administrator shall consider that an agent working under the supervision of a registered broker-dealer:",
+   "choices": [
+    "Need not have the same qualifications as a broker-dealer",
+    "Must have identical qualifications",
+    "Needs ten years of experience",
+    "Needs a master's degree"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(b)(4) says supervised agents and adviser representatives need not have the same qualifications as the firm.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(4)"
+  },
+  {
+   "id": "s63_remedies-059",
+   "q": "Under Section 204(b)(5), an investment adviser is:",
+   "choices": [
+    "Not necessarily qualified solely on the basis of experience as a broker-dealer or agent",
+    "Always qualified if a broker-dealer",
+    "Qualified after 1 year",
+    "Exempt"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(b)(5) says the administrator shall consider that such experience alone does not make an adviser qualified.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(5)"
+  },
+  {
+   "id": "s63_remedies-060",
+   "q": "Under Section 204(b)(6), the administrator may by rule provide for an examination that is:",
+   "choices": [
+    "Written or oral or both, including one developed or approved by an organization of securities administrators",
+    "Written only",
+    "Oral only",
+    "Not allowed"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(b)(6) allows a written or oral examination, or both, including one developed or approved by an organization of securities administrators.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(6)"
+  },
+  {
+   "id": "s63_remedies-061",
+   "q": "Under Section 204(c), the administrator may summarily postpone or suspend a registration pending a final determination. If a hearing is requested in writing, it will be set down within:",
+   "choices": [
+    "Fifteen days after receipt of the request",
+    "Five days",
+    "Sixty days",
+    "One year"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(c) says the matter will be set down for hearing within fifteen days after receipt of a written request.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(c)"
+  },
+  {
+   "id": "s63_remedies-062",
+   "q": "Under Section 204(c), if no hearing is requested and none is ordered after a summary suspension, the order:",
+   "choices": [
+    "Remains in effect until modified or vacated by the administrator",
+    "Expires in 30 days",
+    "Becomes void",
+    "Is appealed automatically"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(c) says it remains in effect until modified or vacated.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(c)"
+  },
+  {
+   "id": "s63_remedies-063",
+   "q": "Under Section 204(c), when summarily suspending an agent's registration, the administrator must promptly notify the agent and:",
+   "choices": [
+    "The employer or prospective employer",
+    "The agent's clients",
+    "The press",
+    "The SEC"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(c) requires notice to the employer or prospective employer if the registrant is an agent or adviser representative.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(c)"
+  },
+  {
+   "id": "s63_remedies-064",
+   "q": "Under Section 204(d), the administrator may by order cancel a registration if the registrant:",
+   "choices": [
+    "Is no longer in existence, has ceased doing business, is adjudicated mentally incompetent, or cannot be located after reasonable search",
+    "Is late on fees",
+    "Changes address",
+    "Loses a customer"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(d) lists those grounds for cancellation.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(d)"
+  },
+  {
+   "id": "s63_remedies-065",
+   "q": "Under Section 204(e), a withdrawal from registration becomes effective, absent a pending proceeding, after:",
+   "choices": [
+    "Thirty days from receipt of the application, or a shorter period the administrator determines",
+    "One year",
+    "Sixty days",
+    "Immediately"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(e) sets thirty days or a shorter period.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(e)"
+  },
+  {
+   "id": "s63_remedies-066",
+   "q": "After a withdrawal from registration becomes effective automatically, the administrator may still start a revocation or suspension proceeding under 204(a)(2)(B) within:",
+   "choices": [
+    "One year after withdrawal became effective",
+    "Thirty days",
+    "Five years",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(e) allows a proceeding within one year after withdrawal, with an order as of the last date registration was effective.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(e)"
+  },
+  {
+   "id": "s63_remedies-067",
+   "q": "Under Section 204(e), if a proceeding is instituted within thirty days after a withdrawal application is filed, the withdrawal becomes effective:",
+   "choices": [
+    "At such time and on such conditions as the administrator determines by order",
+    "After 30 days",
+    "Immediately",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(e) leaves effectiveness to the administrator's order when a proceeding is pending or instituted.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(e)"
+  },
+  {
+   "id": "s63_remedies-068",
+   "q": "Under Section 204(f), no order under Section 204 (other than the first sentence of 204(c), the summary order) may be entered without:",
+   "choices": [
+    "Prior notice, an opportunity for a hearing, and written findings of fact and conclusions of law",
+    "Only a hearing",
+    "Only notice",
+    "A vote"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(f) requires those three things.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(f)"
+  },
+  {
+   "id": "s63_remedies-069",
+   "q": "Under Section 204(a), the administrator may not start a suspension or revocation proceeding based solely on a final order made known by the applicant before the effective date of registration unless it is begun within:",
+   "choices": [
+    "Ninety days after registration",
+    "Thirty days",
+    "One year",
+    "Five years"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(a) sets a ninety-day limit, and it does not apply to renewal registrations.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)"
+  },
+  {
+   "id": "s63_remedies-070",
+   "q": "Under Section 204(a)(2)(H), the administrator may deny a registration for insolvency only if there is:",
+   "choices": [
+    "A finding that the broker-dealer or adviser is insolvent, in the sense that liabilities exceed assets or obligations cannot be met as they mature",
+    "A customer complaint",
+    "A late fee",
+    "A vote"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(a)(2)(H) requires a finding of insolvency of the broker-dealer or adviser.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(H)"
+  },
+  {
+   "id": "s63_remedies-071",
+   "q": "Under Section 204(a)(2)(J), the administrator may act against a broker-dealer that has failed reasonably to:",
+   "choices": [
+    "Supervise its agents or employees to assure compliance with the Act",
+    "Pay dividends",
+    "Advertise",
+    "Hire"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(a)(2)(J) lists failure to supervise agents or employees (or, for an adviser, representatives or employees).",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(J)"
+  },
+  {
+   "id": "s63_remedies-072",
+   "q": "Under Section 412(a), the administrator may by rule:",
+   "choices": [
+    "Make, amend and rescind rules, forms and orders necessary to carry out the Act, and classify securities, persons and matters",
+    "Amend the statute",
+    "Act only by order",
+    "Set prices"
+   ],
+   "answer": 0,
+   "explanation": "Section 412(a) grants rulemaking power, including classification and definitions consistent with the Act.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(a)"
+  },
+  {
+   "id": "s63_remedies-073",
+   "q": "Under Section 412(a), the administrator may by rule exempt from the registration requirements of Sections 201 and 301 when the exemptions are:",
+   "choices": [
+    "Consistent with the public interest and the purposes fairly intended by the policy and provisions of the Act",
+    "Requested by an issuer",
+    "Small",
+    "Approved by the SEC"
+   ],
+   "answer": 0,
+   "explanation": "Section 412(a) requires consistency with the public interest and the Act's purposes.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(a)"
+  },
+  {
+   "id": "s63_remedies-074",
+   "q": "Under Section 412(b), a rule, form or order may be made only if the administrator finds that it is:",
+   "choices": [
+    "Necessary or appropriate in the public interest or for the protection of investors and consistent with the Act",
+    "Popular",
+    "Requested by a registrant",
+    "Approved by FINRA"
+   ],
+   "answer": 0,
+   "explanation": "Section 412(b) states this finding requirement.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(b)"
+  },
+  {
+   "id": "s63_remedies-075",
+   "q": "Under Section 412(e), no liability under the Act applies to an act done or omitted in good faith in conformity with a rule, form or order:",
+   "choices": [
+    "Even if it is later amended, rescinded or found invalid",
+    "Only while valid",
+    "Only for agents",
+    "Only if written"
+   ],
+   "answer": 0,
+   "explanation": "Section 412(e) protects good-faith conformity even if the rule is later amended, rescinded or held invalid.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(e)"
+  },
+  {
+   "id": "s63_remedies-076",
+   "q": "Under Section 412(f), every hearing in an administrative proceeding is public unless:",
+   "choices": [
+    "The administrator grants a request joined in by all the respondents that it be private",
+    "A witness asks",
+    "The press agrees",
+    "The SEC asks"
+   ],
+   "answer": 0,
+   "explanation": "Section 412(f) allows a private hearing at the administrator's discretion on a request joined in by all respondents.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(f)"
+  },
+  {
+   "id": "s63_remedies-077",
+   "q": "Under Section 412(c), financial statements required under the Act must be prepared in accordance with:",
+   "choices": [
+    "Generally accepted accounting practices",
+    "Tax rules",
+    "Board rules",
+    "Federal prospectus rules only"
+   ],
+   "answer": 0,
+   "explanation": "Section 412(c) requires generally accepted accounting practices.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(c)"
+  },
+  {
+   "id": "s63_remedies-078",
+   "q": "Under Section 413(a), a document is considered filed when it is:",
+   "choices": [
+    "Received by the administrator",
+    "Mailed",
+    "Signed",
+    "Paid"
+   ],
+   "answer": 0,
+   "explanation": "Section 413(a) says a document is filed when received by the administrator.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 413(a)"
+  },
+  {
+   "id": "s63_remedies-079",
+   "q": "Under Section 413(b), the administrator's register of applications, orders and interpretative opinions:",
+   "choices": [
+    "Is available for public inspection",
+    "Is secret",
+    "Is available only to registrants",
+    "Is destroyed yearly"
+   ],
+   "answer": 0,
+   "explanation": "Section 413(b) requires that the register be available for public inspection.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 413(b)"
+  },
+  {
+   "id": "s63_remedies-080",
+   "q": "Under Section 413(d), a copy of a public record certified by the administrator is, in a proceeding or prosecution under the Act:",
+   "choices": [
+    "Prima facie evidence of the contents of the entry or document",
+    "Conclusive proof",
+    "Inadmissible",
+    "A mere opinion"
+   ],
+   "answer": 0,
+   "explanation": "Section 413(d) makes certified copies prima facie evidence.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 413(d)"
+  },
+  {
+   "id": "s63_remedies-081",
+   "q": "Under Section 413(e), the administrator may in discretion issue:",
+   "choices": [
+    "Interpretative opinions or no-action determinations, and may charge a fee for them",
+    "Only fines",
+    "Only rules",
+    "Only subpoenas"
+   ],
+   "answer": 0,
+   "explanation": "Section 413(e) permits both, and a fee may be charged.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 413(e)"
   }
  ]
 }

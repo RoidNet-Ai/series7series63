@@ -486,13 +486,13 @@
    "id": "s7_rules-038",
    "q": "Under SEC Rule 144(h), a Form 144 notice is required if sales in any three-month period exceed 5,000 shares or:",
    "choices": [
-    "An aggregate sale price above \\$50,000",
-    "\\$10,000",
-    "\\$500,000",
+    "An aggregate sale price above $50,000",
+    "$10,000",
+    "$500,000",
     "1,000 shares"
    ],
    "answer": 0,
-   "explanation": "Rule 144(h) sets thresholds of 5,000 shares or units or an aggregate sale price in excess of \\$50,000 in any three-month period.",
+   "explanation": "Rule 144(h) sets thresholds of 5,000 shares or units or an aggregate sale price in excess of $50,000 in any three-month period.",
    "source": "17 CFR 230.144(h)"
   },
   {
@@ -551,39 +551,39 @@
    "id": "s7_rules-043",
    "q": "Under Rule 501(a), a natural person is an accredited investor on the basis of net worth if individual or joint net worth with a spouse or spousal equivalent exceeds:",
    "choices": [
-    "\\$1,000,000",
-    "\\$500,000",
-    "\\$2,000,000",
-    "\\$250,000"
+    "$1,000,000",
+    "$500,000",
+    "$2,000,000",
+    "$250,000"
    ],
    "answer": 0,
-   "explanation": "Rule 501(a)(5) sets more than \\$1,000,000. Net worth excludes the primary residence under the rule's definitions.",
+   "explanation": "Rule 501(a)(5) sets more than $1,000,000. Net worth excludes the primary residence under the rule's definitions.",
    "source": "17 CFR 230.501(a)(5)"
   },
   {
    "id": "s7_rules-044",
-   "q": "Under Rule 501(a), a natural person is an accredited investor on the basis of income if income exceeded \\$200,000 in each of the two most recent years, or joint income exceeded:",
+   "q": "Under Rule 501(a), a natural person is an accredited investor on the basis of income if income exceeded $200,000 in each of the two most recent years, or joint income exceeded:",
    "choices": [
-    "\\$300,000 in each of those years, with a reasonable expectation of the same in the current year",
-    "\\$250,000",
-    "\\$500,000",
-    "\\$150,000"
+    "$300,000 in each of those years, with a reasonable expectation of the same in the current year",
+    "$250,000",
+    "$500,000",
+    "$150,000"
    ],
    "answer": 0,
-   "explanation": "Rule 501(a)(6) sets \\$200,000 individual or \\$300,000 joint income in each of the two most recent years with a reasonable expectation of the same in the current year.",
+   "explanation": "Rule 501(a)(6) sets $200,000 individual or $300,000 joint income in each of the two most recent years with a reasonable expectation of the same in the current year.",
    "source": "17 CFR 230.501(a)(6)"
   },
   {
    "id": "s7_rules-045",
    "q": "Under Rule 501(a), a corporation not formed to acquire the securities offered is an accredited investor if its total assets exceed:",
    "choices": [
-    "\\$5,000,000",
-    "\\$1,000,000",
-    "\\$10,000,000",
-    "\\$500,000"
+    "$5,000,000",
+    "$1,000,000",
+    "$10,000,000",
+    "$500,000"
    ],
    "answer": 0,
-   "explanation": "Rule 501(a)(3) sets total assets in excess of \\$5,000,000.",
+   "explanation": "Rule 501(a)(3) sets total assets in excess of $5,000,000.",
    "source": "17 CFR 230.501(a)(3)"
   },
   {
@@ -616,13 +616,13 @@
    "id": "s7_rules-048",
    "q": "Under Rule 504 of Regulation D, the aggregate offering price in any 12-month period may not exceed:",
    "choices": [
-    "\\$10,000,000",
-    "\\$1,000,000",
-    "\\$5,000,000",
-    "\\$50,000,000"
+    "$10,000,000",
+    "$1,000,000",
+    "$5,000,000",
+    "$50,000,000"
    ],
    "answer": 0,
-   "explanation": "Rule 504(b)(2) caps the offering at \\$10,000,000, less securities sold in the prior 12 months.",
+   "explanation": "Rule 504(b)(2) caps the offering at $10,000,000, less securities sold in the prior 12 months.",
    "source": "17 CFR 230.504(b)(2)"
   },
   {
@@ -723,7 +723,7 @@
     "The aggregate indebtedness of all customers in respect of securities carried for their accounts",
     "Net capital",
     "The broker-dealer's capital",
-    "\\$1,000,000"
+    "$1,000,000"
    ],
    "answer": 0,
    "explanation": "Rule 15c2-1(a)(3) prohibits liens for more than the aggregate indebtedness of customers (with limited exceptions).",

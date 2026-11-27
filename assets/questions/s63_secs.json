@@ -154,8 +154,8 @@
     "Subject to filing"
    ],
    "answer": 0,
-   "explanation": "Transactions executed by a broker-dealer on an unsolicited order are exempt, but the firm must mark it.",
-   "source": "Uniform Securities Act of 1956 as amended by NASAA"
+   "explanation": "The Act exempts a nonissuer transaction effected by a registered broker-dealer pursuant to an unsolicited order or offer to buy, though the administrator may by rule require the customer to acknowledge on a specified form that the sale was unsolicited.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)"
   },
   {
    "id": "s63_secs-013",
@@ -187,14 +187,14 @@
    "id": "s63_secs-015",
    "q": "The administrator may deny, suspend or revoke a securities registration if:",
    "choices": [
-    "The offering is fraudulent or the issuer has been convicted of a felony",
+    "The offering has worked or tended to work a fraud on purchasers",
     "The security has a low price",
     "The issuer is small",
     "The state is slow"
    ],
    "answer": 0,
-   "explanation": "The administrator can act for fraud, unfair terms or violations.",
-   "source": "Uniform Securities Act of 1956 as amended by NASAA"
+   "explanation": "Section 306(a)(2)(E) lists an offering that has worked or tended to work a fraud upon purchasers as a stop order ground.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)"
   },
   {
    "id": "s63_secs-016",

@@ -44,14 +44,14 @@
    "id": "s63_remedies-004",
    "q": "Grounds to deny or revoke a registration include:",
    "choices": [
-    "A felony conviction in the last 10 years or violating the Act",
+    "Conviction of a felony, or of a securities-related misdemeanor within the past ten years",
     "A parking fine",
     "Moving",
     "Small size"
    ],
    "answer": 0,
-   "explanation": "Conviction of certain crimes within 10 years, fraud or willful violation can be a ground.",
-   "source": "Uniform Securities Act of 1956 as amended by NASAA"
+   "explanation": "Section 204(a)(2)(C) lists a conviction within the past ten years of a misdemeanor involving a security or the securities business, or any felony.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(C)"
   },
   {
    "id": "s63_remedies-005",

@@ -237,7 +237,7 @@
   },
   {
    "id": "s7_accounts-019",
-   "q": "Under the alternative standard in Rule 15c3-1(a)(1)(ii), a broker-dealer's net capital may not be less than the greater of \\$250,000 or what share of aggregate debit items?",
+   "q": "Under the alternative standard in Rule 15c3-1(a)(1)(ii), a broker-dealer's net capital may not be less than the greater of $250,000 or what share of aggregate debit items?",
    "choices": [
     "2 percent",
     "5 percent",
@@ -245,59 +245,59 @@
     "15 percent"
    ],
    "answer": 0,
-   "explanation": "Rule 15c3-1(a)(1)(ii) sets the greater of \\$250,000 or 2 percent of aggregate debit items.",
+   "explanation": "Rule 15c3-1(a)(1)(ii) sets the greater of $250,000 or 2 percent of aggregate debit items.",
    "source": "17 CFR 240.15c3-1(a)(1)(ii)"
   },
   {
    "id": "s7_accounts-020",
    "q": "A broker-dealer that carries customer accounts and holds customer funds or securities must maintain net capital of at least:",
    "choices": [
-    "\\$250,000",
-    "\\$100,000",
-    "\\$50,000",
-    "\\$5,000"
+    "$250,000",
+    "$100,000",
+    "$50,000",
+    "$5,000"
    ],
    "answer": 0,
-   "explanation": "Rule 15c3-1(a)(2)(i) sets \\$250,000 for a firm that carries customer accounts and receives or holds funds or securities for them.",
+   "explanation": "Rule 15c3-1(a)(2)(i) sets $250,000 for a firm that carries customer accounts and receives or holds funds or securities for them.",
    "source": "17 CFR 240.15c3-1(a)(2)(i)"
   },
   {
    "id": "s7_accounts-021",
    "q": "Under Rule 15c3-1(a)(2)(iii), a dealer must maintain net capital of at least:",
    "choices": [
-    "\\$100,000",
-    "\\$250,000",
-    "\\$50,000",
-    "\\$5,000"
+    "$100,000",
+    "$250,000",
+    "$50,000",
+    "$5,000"
    ],
    "answer": 0,
-   "explanation": "Rule 15c3-1(a)(2)(iii) sets \\$100,000.",
+   "explanation": "Rule 15c3-1(a)(2)(iii) sets $100,000.",
    "source": "17 CFR 240.15c3-1(a)(2)(iii)"
   },
   {
    "id": "s7_accounts-022",
    "q": "A broker-dealer that introduces customer accounts to another broker-dealer on a fully disclosed basis, and receives but does not hold customer securities, must maintain net capital of at least:",
    "choices": [
-    "\\$50,000",
-    "\\$250,000",
-    "\\$100,000",
-    "\\$5,000"
+    "$50,000",
+    "$250,000",
+    "$100,000",
+    "$5,000"
    ],
    "answer": 0,
-   "explanation": "Rule 15c3-1(a)(2)(iv) sets \\$50,000 for that kind of introducing firm.",
+   "explanation": "Rule 15c3-1(a)(2)(iv) sets $50,000 for that kind of introducing firm.",
    "source": "17 CFR 240.15c3-1(a)(2)(iv)"
   },
   {
    "id": "s7_accounts-023",
    "q": "A broker-dealer that does not hold customer funds or securities and does not carry customer accounts, and has no other listed activity, must maintain net capital of at least:",
    "choices": [
-    "\\$5,000",
-    "\\$50,000",
-    "\\$100,000",
-    "\\$250,000"
+    "$5,000",
+    "$50,000",
+    "$100,000",
+    "$250,000"
    ],
    "answer": 0,
-   "explanation": "Rule 15c3-1(a)(2)(vi) sets \\$5,000.",
+   "explanation": "Rule 15c3-1(a)(2)(vi) sets $5,000.",
    "source": "17 CFR 240.15c3-1(a)(2)(vi)"
   },
   {

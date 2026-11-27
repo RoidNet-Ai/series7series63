@@ -50,12 +50,12 @@
     "25"
    ],
    "answer": 0,
-   "explanation": "The de minimis exemption applies to an adviser with no place of business in the state and fewer than six clients, so five or fewer, in 12 months.",
-   "source": "Uniform Securities Act of 1956 as amended by NASAA, Section 201(c)"
+   "explanation": "Section 201(c)(2) exempts an adviser with no place of business in the state that has had no more than five clients in the state during the preceding twelve months, other than specified institutional clients.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(c)"
   },
   {
    "id": "s63_ia-005",
-   "q": "An investment adviser with at least how much in assets under management is generally required to register with the SEC rather than the state?",
+   "q": "Under SEC Rule 203A-1, an adviser with assets under management of at least what amount is generally eligible and required to register with the SEC rather than the state (above the buffer)?",
    "choices": [
     "$10 million",
     "$25 million",
@@ -63,8 +63,8 @@
     "$500 million"
    ],
    "answer": 2,
-   "explanation": "Advisers with $110 million or more register with the SEC. Those with $100 to $110 million may choose. Smaller advisers register with the state.",
-   "source": "Investment Advisers Act of 1940"
+   "explanation": "Rule 203A-1(a)(1) lets an adviser with at least $100,000,000 but less than $110,000,000 choose SEC registration. At $110 million or more, an adviser that is not exempt registers with the SEC.",
+   "source": "17 CFR 275.203A-1(a)"
   },
   {
    "id": "s63_ia-006",

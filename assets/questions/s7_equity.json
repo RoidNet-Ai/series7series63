@@ -497,32 +497,6 @@
   },
   {
    "id": "s7_equity-039",
-   "q": "A stock trades at $45 and earned $3.00 per share over the past year. What is its price-to-earnings ratio?",
-   "choices": [
-    "15",
-    "0.067",
-    "135",
-    "42"
-   ],
-   "answer": 0,
-   "explanation": "P/E = price / earnings per share = 45 / 3 = 15.",
-   "source": "FINRA Series 7 outline, Function 3, 3.1 (fundamental analysis)"
-  },
-  {
-   "id": "s7_equity-040",
-   "q": "A stock trades at $90 and earned $6.00 per share over the past year. What is its price-to-earnings ratio?",
-   "choices": [
-    "15",
-    "0.067",
-    "540",
-    "84"
-   ],
-   "answer": 0,
-   "explanation": "P/E = price / earnings per share = 90 / 6 = 15.",
-   "source": "FINRA Series 7 outline, Function 3, 3.1 (fundamental analysis)"
-  },
-  {
-   "id": "s7_equity-041",
    "q": "A stock trades at $28 and earned $2.00 per share over the past year. What is its price-to-earnings ratio?",
    "choices": [
     "14",
@@ -535,20 +509,7 @@
    "source": "FINRA Series 7 outline, Function 3, 3.1 (fundamental analysis)"
   },
   {
-   "id": "s7_equity-042",
-   "q": "A stock trades at $75 and earned $5.00 per share over the past year. What is its price-to-earnings ratio?",
-   "choices": [
-    "15",
-    "0.067",
-    "375",
-    "70"
-   ],
-   "answer": 0,
-   "explanation": "P/E = price / earnings per share = 75 / 5 = 15.",
-   "source": "FINRA Series 7 outline, Function 3, 3.1 (fundamental analysis)"
-  },
-  {
-   "id": "s7_equity-043",
+   "id": "s7_equity-040",
    "q": "A stock paying a $2.00 annual dividend trades at $50. What is its dividend yield?",
    "choices": [
     "4.00%",
@@ -561,7 +522,7 @@
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
   {
-   "id": "s7_equity-044",
+   "id": "s7_equity-041",
    "q": "A stock paying a $3.20 annual dividend trades at $80. What is its dividend yield?",
    "choices": [
     "4.00%",
@@ -574,7 +535,7 @@
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
   {
-   "id": "s7_equity-045",
+   "id": "s7_equity-042",
    "q": "A stock paying a $1.60 annual dividend trades at $40. What is its dividend yield?",
    "choices": [
     "4.00%",
@@ -587,7 +548,7 @@
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
   {
-   "id": "s7_equity-046",
+   "id": "s7_equity-043",
    "q": "A stock paying a $1.50 annual dividend trades at $25. What is its dividend yield?",
    "choices": [
     "6.00%",
@@ -600,7 +561,7 @@
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
   {
-   "id": "s7_equity-047",
+   "id": "s7_equity-044",
    "q": "A stock paying a $3.60 annual dividend trades at $120. What is its dividend yield?",
    "choices": [
     "3.00%",
@@ -613,7 +574,7 @@
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
   {
-   "id": "s7_equity-048",
+   "id": "s7_equity-045",
    "q": "A company has revenue of $1,000K, cost of goods sold $600K, operating expenses $150K, interest expense $50K and a 30% tax rate. What is its net income?",
    "choices": [
     "$140.0K",
@@ -626,7 +587,7 @@
    "source": "FINRA Series 7 outline, Function 3, 3.1 (income statement: EBIT, EBT, net profit)"
   },
   {
-   "id": "s7_equity-049",
+   "id": "s7_equity-046",
    "q": "A company has revenue of $800K, cost of goods sold $500K, operating expenses $100K, interest expense $40K and a 25% tax rate. What is its net income?",
    "choices": [
     "$120.0K",
@@ -639,7 +600,7 @@
    "source": "FINRA Series 7 outline, Function 3, 3.1 (income statement: EBIT, EBT, net profit)"
   },
   {
-   "id": "s7_equity-050",
+   "id": "s7_equity-047",
    "q": "A company has revenue of $2,000K, cost of goods sold $1,200K, operating expenses $300K, interest expense $100K and a 40% tax rate. What is its net income?",
    "choices": [
     "$240.0K",

@@ -538,13 +538,13 @@
    "id": "sie_regs-042",
    "q": "Under FINRA Rule 4512(c), an institutional account includes a bank, insurance company, registered investment company, a registered investment adviser, or any person with total assets of at least:",
    "choices": [
-    "\\$50 million",
-    "\\$1 million",
-    "\\$10 million",
-    "\\$100 million"
+    "$50 million",
+    "$1 million",
+    "$10 million",
+    "$100 million"
    ],
    "answer": 0,
-   "explanation": "Rule 4512(c)(3) sets total assets of at least \\$50 million.",
+   "explanation": "Rule 4512(c)(3) sets total assets of at least $50 million.",
    "source": "FINRA Rule 4512(c)"
   },
   {

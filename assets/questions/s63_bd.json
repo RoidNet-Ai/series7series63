@@ -702,6 +702,162 @@
    "answer": 0,
    "explanation": "Section 401(k)(5) says an offer of a warrant, right or convertible security includes an offer of the other security.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(5)"
+  },
+  {
+   "id": "s63_bd-055",
+   "q": "Under Section 202(a), if no denial order is in effect and no proceeding is pending under Section 204, an application for registration becomes effective at noon of the:",
+   "choices": [
+    "Thirtieth day after the application is filed",
+    "Tenth day",
+    "Sixtieth day",
+    "Next business day"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(a) sets effectiveness at noon of the thirtieth day after filing, unless the administrator specifies an earlier date or defers the date by order.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
+  },
+  {
+   "id": "s63_bd-056",
+   "q": "Under Section 202(a), an application for registration must be accompanied by:",
+   "choices": [
+    "A consent to service of process under Section 414(g)",
+    "A bond",
+    "A tax return",
+    "A newspaper ad"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(a) requires the application to be filed together with a consent to service of process under Section 414(g).",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
+  },
+  {
+   "id": "s63_bd-057",
+   "q": "Under Section 202(a), the registration of a broker-dealer automatically constitutes registration of:",
+   "choices": [
+    "An agent who is a partner, officer or director, or a person with a similar status or function",
+    "All employees",
+    "Every branch customer",
+    "Any affiliate"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(a) says registration of a broker-dealer automatically registers an agent who is a partner, officer or director or similar.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
+  },
+  {
+   "id": "s63_bd-058",
+   "q": "Under Section 202(a), registration of an investment adviser automatically constitutes registration of:",
+   "choices": [
+    "An investment adviser representative who is a partner, officer or director, or has a similar status or function",
+    "Every client",
+    "Every custodian",
+    "Any attorney"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(a) provides this for adviser representatives who are partners, officers, directors or similar persons.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
+  },
+  {
+   "id": "s63_bd-059",
+   "q": "Under Section 202(a), the administrator may require an applicant for initial registration to:",
+   "choices": [
+    "Publish an announcement of the application in specified newspapers published in the state",
+    "Post a billboard",
+    "Hold a meeting",
+    "Hire counsel"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(a) allows the administrator by rule or order to require a newspaper announcement of the application.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
+  },
+  {
+   "id": "s63_bd-060",
+   "q": "Among the matters an application under Section 202(a) may cover is any injunction, administrative order or conviction of a misdemeanor involving a security, and any conviction of:",
+   "choices": [
+    "A felony",
+    "A traffic violation",
+    "A civil suit",
+    "A parking ticket"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(a)(4) covers injunctions, administrative orders, securities misdemeanor convictions and any felony conviction.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)(4)"
+  },
+  {
+   "id": "s63_bd-061",
+   "q": "Under Section 202(b), a federal covered adviser must file with the administrator, before acting as an adviser in the state:",
+   "choices": [
+    "Documents filed with the SEC, as the administrator requires by rule or order",
+    "Nothing",
+    "A new Form ADV on paper only",
+    "A bond"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(b) requires a notice filing of such SEC documents, except for federal covered advisers whose only clients are those in Section 201(c)(2).",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(b)"
+  },
+  {
+   "id": "s63_bd-062",
+   "q": "Under Section 202(d), a registered broker-dealer or adviser may file an application for registration of a successor for the unexpired portion of the year:",
+   "choices": [
+    "With no filing fee",
+    "With a double fee",
+    "With a fee of half",
+    "Only after a year"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(d) says there is no filing fee.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(d)"
+  },
+  {
+   "id": "s63_bd-063",
+   "q": "Under Section 202(e), the administrator may require a minimum capital for registered broker-dealers, subject to the limits of:",
+   "choices": [
+    "Section 15 of the Securities Exchange Act of 1934",
+    "The Securities Act of 1933",
+    "The Trust Indenture Act",
+    "The Banking Act"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(e) subjects broker-dealer minimum capital rules to Section 15 of the 1934 Act. Adviser financial requirements are subject to Section 222 of the Investment Advisers Act of 1940.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(e)"
+  },
+  {
+   "id": "s63_bd-064",
+   "q": "Under Section 202(f), the administrator may require registered broker-dealers, agents and advisers with custody of or discretionary authority over client funds or securities to:",
+   "choices": [
+    "Post bonds in amounts the administrator prescribes, with a deposit of cash or securities accepted in lieu",
+    "Close their accounts",
+    "Hire an auditor monthly",
+    "Report daily"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(f) allows bonds, and any appropriate deposit of cash or securities is accepted in lieu of the bond.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(f)"
+  },
+  {
+   "id": "s63_bd-065",
+   "q": "Under Section 202(f), a bond may NOT be required of a registrant whose:",
+   "choices": [
+    "Net capital, or for an adviser the minimum financial requirements, exceeds the amounts required by the administrator",
+    "Clients are few",
+    "Staff are new",
+    "Fee is low"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(f) says no bond may be required where net capital or financial requirements exceed the amounts the administrator requires.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(f)"
+  },
+  {
+   "id": "s63_bd-066",
+   "q": "Under Section 202(f), every bond must provide for suit by any person who has a cause of action under Section 410 and that suits must be brought within:",
+   "choices": [
+    "The time limits of Section 410(f)",
+    "30 days",
+    "10 years",
+    "One month"
+   ],
+   "answer": 0,
+   "explanation": "Section 202(f) ties the time limit for suit on a bond to Section 410(f).",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(f)"
   }
  ]
 }

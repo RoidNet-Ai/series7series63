@@ -40,7 +40,7 @@ class TrackHeader extends StatelessWidget {
             context.tr('trackExamInfo', {
               'n': '${track.questions}',
               'min': '${track.minutes}',
-              'pct': '${track.passPct}',
+              'pct': track.passText,
             }),
             style: theme.textTheme.bodySmall,
           ),

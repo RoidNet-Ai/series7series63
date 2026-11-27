@@ -249,7 +249,7 @@ class _AccuracyVsPass extends StatelessWidget {
         Text(
           context.tr('homeAccuracy', {
             'acc': '${(progress.accuracy * 100).round()}',
-            'pass': '${track.passPct}',
+            'pass': track.passText,
           }),
           style: Theme.of(context).textTheme.titleSmall,
         ),

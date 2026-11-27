@@ -8,6 +8,7 @@ class ExamTrack {
     required this.questions,
     required this.minutes,
     required this.passScore,
+    this.passOfficial = true,
   });
 
   final String id;
@@ -21,7 +22,14 @@ class ExamTrack {
   /// Passing score as a fraction (0.70 = 70%).
   final double passScore;
 
+  /// False when the pass mark comes from third-party sources only.
+  final bool passOfficial;
+
   int get passPct => (passScore * 100).round();
+
+  /// Pass mark text for display, e.g. "70%" or "72% (commonly reported)".
+  String get passText =>
+      passOfficial ? '$passPct%' : '$passPct% (commonly reported)';
 }
 
 /// Central app configuration. All app-wide values flow through here;
@@ -75,7 +83,8 @@ class AppConfig {
         short: 'Series 63',
         questions: 60,
         minutes: 75,
-        passScore: 0.72),
+        passScore: 0.72,
+        passOfficial: false),
   ];
 
   static ExamTrack track(String id) =>

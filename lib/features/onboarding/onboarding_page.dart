@@ -135,7 +135,7 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
                         '${context.tr('onboardingTrack${t.id == 'sie' ? 'Sie' : t.id == 's7' ? 'S7' : 'S63'}')}\n${context.tr('trackExamInfo', {
                           'n': '${t.questions}',
                           'min': '${t.minutes}',
-                          'pct': '${t.passPct}',
+                          'pct': t.passText,
                         })}'),
                   ),
                 ),

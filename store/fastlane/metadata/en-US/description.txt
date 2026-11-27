@@ -5,7 +5,7 @@ Every question is original, written for this app, and comes with an explanation 
 What you get
 
 - Questions grouped by topic for each exam: capital markets, products and risks, trading and accounts, and regulation for the SIE; equities, debt, options, packaged products, accounts, margin and settlement, and rules for the Series 7; advisers, broker-dealers and agents, securities and exemptions, and administrator powers and remedies for the Series 63.
-- Timed mock exams for each exam, set to the real question count, time limit and passing score as published by FINRA: SIE 75 questions in 1 hour 45 minutes with a 70 percent pass mark, Series 7 with a 72 percent pass mark, and Series 63 with 60 questions in 75 minutes and a 72 percent pass mark.
+- Timed mock exams for each exam, set to the question count and time limit published by FINRA: SIE 75 questions in 1 hour 45 minutes (70 percent pass mark), Series 7 125 scored questions in 3 hours 45 minutes (72 percent pass mark), and Series 63 60 scored questions in 75 minutes. The Series 63 pass mark used in the app is the commonly reported 72 percent, not an official figure.
 - Practice modes: random sets, questions you often miss, bookmarks and a diagnostic test.
 - A missed-questions list that clears a question after two correct answers in a row.
 - Stats by topic so you can see where you are weak, and a daily goal with a streak.

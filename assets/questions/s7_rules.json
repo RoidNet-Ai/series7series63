@@ -260,6 +260,513 @@
    "answer": 0,
    "explanation": "Firms must have written AML procedures, a compliance officer and ongoing training.",
    "source": "FINRA Rule 3310"
+  },
+  {
+   "id": "s7_rules-021",
+   "q": "Under Regulation Best Interest, a broker-dealer making a recommendation of a securities transaction to a retail customer must act in the customer's best interest and not:",
+   "choices": [
+    "Place its own financial or other interest ahead of the customer's interest",
+    "Recommend any security",
+    "Charge fees",
+    "Use a written disclosure"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(1) requires acting in the retail customer's best interest at the time of the recommendation, without placing the firm's or the representative's interest ahead of the customer's.",
+   "source": "SEC Regulation Best Interest, 17 CFR 240.15l-1(a)(1)"
+  },
+  {
+   "id": "s7_rules-022",
+   "q": "Regulation Best Interest applies to recommendations made to a:",
+   "choices": [
+    "Retail customer",
+    "Institutional customer only",
+    "Issuer",
+    "Regulator"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(1) covers recommendations to a retail customer.",
+   "source": "17 CFR 240.15l-1(a)(1)"
+  },
+  {
+   "id": "s7_rules-023",
+   "q": "Under Regulation Best Interest, a retail customer is a natural person, or the person's legal representative, who receives a recommendation and uses it primarily for:",
+   "choices": [
+    "Personal, family or household purposes",
+    "Business purposes",
+    "Trading as a dealer",
+    "Charity only"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(b)(1) defines a retail customer this way.",
+   "source": "17 CFR 240.15l-1(b)(1)"
+  },
+  {
+   "id": "s7_rules-024",
+   "q": "How many component obligations satisfy the best interest obligation under Regulation Best Interest?",
+   "choices": [
+    "Four: disclosure, care, conflict of interest and compliance",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(2) lists disclosure, care, conflict of interest and compliance obligations.",
+   "source": "17 CFR 240.15l-1(a)(2)"
+  },
+  {
+   "id": "s7_rules-025",
+   "q": "Under the disclosure obligation of Regulation Best Interest, the firm must give the retail customer full and fair disclosure of material facts about the relationship and conflicts, in writing, and at what time?",
+   "choices": [
+    "Prior to or at the time of the recommendation",
+    "Within 30 days after",
+    "At year end",
+    "Only on request"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(2)(i) requires written disclosure prior to or at the time of the recommendation.",
+   "source": "17 CFR 240.15l-1(a)(2)(i)"
+  },
+  {
+   "id": "s7_rules-026",
+   "q": "Which of these is material fact the disclosure obligation requires the firm to disclose about the relationship with a retail customer?",
+   "choices": [
+    "The material fees and costs that apply to the customer's transactions, holdings and accounts",
+    "The representative's home address",
+    "The firm's profit margin",
+    "The prior year's results"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(2)(i)(A)(2) names material fees and costs.",
+   "source": "17 CFR 240.15l-1(a)(2)(i)(A)"
+  },
+  {
+   "id": "s7_rules-027",
+   "q": "Under the care obligation, a representative must exercise reasonable diligence, care and skill to understand the potential risks, rewards and costs of a recommendation and have a reasonable basis to believe it could be in the best interest of:",
+   "choices": [
+    "At least some retail customers",
+    "Every customer",
+    "The firm",
+    "The issuer"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(2)(ii)(A) uses this standard.",
+   "source": "17 CFR 240.15l-1(a)(2)(ii)(A)"
+  },
+  {
+   "id": "s7_rules-028",
+   "q": "Under the care obligation, a series of recommended transactions must not be excessive when taken together in light of the customer's:",
+   "choices": [
+    "Investment profile",
+    "Age only",
+    "Tax bracket only",
+    "Employer"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(2)(ii)(C) requires a reasonable basis that a series of transactions is not excessive and is in the customer's best interest together, in light of the investment profile.",
+   "source": "17 CFR 240.15l-1(a)(2)(ii)(C)"
+  },
+  {
+   "id": "s7_rules-029",
+   "q": "A retail customer investment profile under Regulation Best Interest includes:",
+   "choices": [
+    "Age, other investments, financial situation and needs, tax status, objectives, experience, time horizon, liquidity needs and risk tolerance",
+    "Only age",
+    "Only income",
+    "Only the account balance"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(b)(2) lists these factors and others the customer discloses.",
+   "source": "17 CFR 240.15l-1(b)(2)"
+  },
+  {
+   "id": "s7_rules-030",
+   "q": "Under the conflict of interest obligation, a firm must identify and eliminate:",
+   "choices": [
+    "Sales contests, sales quotas, bonuses and non-cash compensation based on sales of specific securities or types of securities within a limited period of time",
+    "All commissions",
+    "All bonuses",
+    "All training"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(2)(iii)(D) requires eliminating these specific incentive practices.",
+   "source": "17 CFR 240.15l-1(a)(2)(iii)(D)"
+  },
+  {
+   "id": "s7_rules-031",
+   "q": "A conflict of interest under Regulation Best Interest is an interest that might incline a broker-dealer or representative, consciously or unconsciously, to make a recommendation that is:",
+   "choices": [
+    "Not disinterested",
+    "Profitable",
+    "Large",
+    "Short term"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(b)(3) uses this definition.",
+   "source": "17 CFR 240.15l-1(b)(3)"
+  },
+  {
+   "id": "s7_rules-032",
+   "q": "Under the compliance obligation of Regulation Best Interest, the firm must establish, maintain and enforce:",
+   "choices": [
+    "Written policies and procedures reasonably designed to achieve compliance with the rule",
+    "Verbal guidance",
+    "Annual training only",
+    "A single supervisor"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15l-1(a)(2)(iv) requires written policies and procedures.",
+   "source": "17 CFR 240.15l-1(a)(2)(iv)"
+  },
+  {
+   "id": "s7_rules-033",
+   "q": "Under SEC Rule 144, restricted securities of a reporting issuer (current in its reports for at least 90 days) must be held for at least how long before resale by an affiliate or non-affiliate?",
+   "choices": [
+    "Six months",
+    "One year",
+    "Two years",
+    "90 days"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144(d)(1)(i) sets a minimum six-month holding period for reporting issuers.",
+   "source": "17 CFR 230.144(d)(1)(i)"
+  },
+  {
+   "id": "s7_rules-034",
+   "q": "Under SEC Rule 144, restricted securities of an issuer that is NOT a reporting issuer (current for at least 90 days) must be held for at least:",
+   "choices": [
+    "One year",
+    "Six months",
+    "Two years",
+    "90 days"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144(d)(1)(ii) sets a one-year holding period.",
+   "source": "17 CFR 230.144(d)(1)(ii)"
+  },
+  {
+   "id": "s7_rules-035",
+   "q": "Under SEC Rule 144, when the buyer of restricted stock pays with a promissory note, the holding period begins:",
+   "choices": [
+    "Only when the full purchase price is paid",
+    "On the date of the note",
+    "When the note is signed",
+    "When the stock is delivered"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144(d)(1)(iii) starts the holding period only when the full purchase price or other consideration is paid; a promissory note is not deemed full payment under (d)(2).",
+   "source": "17 CFR 230.144(d)(1)(iii) and (d)(2)"
+  },
+  {
+   "id": "s7_rules-036",
+   "q": "Under SEC Rule 144, securities received by gift from an affiliate are deemed acquired by the donee:",
+   "choices": [
+    "When they were acquired by the donor",
+    "On the gift date",
+    "One year later",
+    "When sold"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144(d)(3)(v) tacks the donor's holding period.",
+   "source": "17 CFR 230.144(d)(3)(v)"
+  },
+  {
+   "id": "s7_rules-037",
+   "q": "Under SEC Rule 144, the amount an affiliate may sell in any three-month period is limited to the greatest of:",
+   "choices": [
+    "1% of the class outstanding, or average weekly volume over the preceding four calendar weeks (for exchange-listed securities)",
+    "5% of the class",
+    "10% of the class",
+    "50,000 shares"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144(e)(1) lists 1% of shares outstanding and average weekly volume during the four calendar weeks before the notice, among the measures; the greatest applies.",
+   "source": "17 CFR 230.144(e)(1)"
+  },
+  {
+   "id": "s7_rules-038",
+   "q": "Under SEC Rule 144(h), a Form 144 notice is required if sales in any three-month period exceed 5,000 shares or:",
+   "choices": [
+    "An aggregate sale price above \\$50,000",
+    "\\$10,000",
+    "\\$500,000",
+    "1,000 shares"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144(h) sets thresholds of 5,000 shares or units or an aggregate sale price in excess of \\$50,000 in any three-month period.",
+   "source": "17 CFR 230.144(h)"
+  },
+  {
+   "id": "s7_rules-039",
+   "q": "Under SEC Rule 144, a non-affiliate who has not been an affiliate in the past three months and who holds restricted securities of a reporting issuer for one year:",
+   "choices": [
+    "Is not subject to the current public information condition",
+    "Must still file Form 144",
+    "Must still observe volume limits",
+    "Is an affiliate"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144(b)(1)(i) says the (c)(1) public information requirement does not apply to such a non-affiliate after one year.",
+   "source": "17 CFR 230.144(b)(1)(i)"
+  },
+  {
+   "id": "s7_rules-040",
+   "q": "SEC Rule 506 of Regulation D limits sales under 506(b) to no more than how many non-accredited purchasers in any 90-calendar-day period?",
+   "choices": [
+    "35",
+    "10",
+    "100",
+    "Unlimited"
+   ],
+   "answer": 0,
+   "explanation": "Rule 506(b)(2)(i) allows no more than 35 purchasers in any 90-calendar-day period (accredited investors are not counted under Rule 501(e)).",
+   "source": "17 CFR 230.506(b)(2)(i)"
+  },
+  {
+   "id": "s7_rules-041",
+   "q": "Under Rule 506(c), all purchasers must be:",
+   "choices": [
+    "Accredited investors, and the issuer must take reasonable steps to verify that status",
+    "Any adult",
+    "Sophisticated persons",
+    "Non-accredited"
+   ],
+   "answer": 0,
+   "explanation": "Rule 506(c)(2) requires that all purchasers are accredited investors and requires reasonable steps to verify.",
+   "source": "17 CFR 230.506(c)(2)"
+  },
+  {
+   "id": "s7_rules-042",
+   "q": "General solicitation and general advertising are permitted under:",
+   "choices": [
+    "Rule 506(c)",
+    "Rule 506(b)",
+    "Rule 144",
+    "Regulation S-P"
+   ],
+   "answer": 0,
+   "explanation": "Rule 502(c) forbids general solicitation except as provided in 504(b)(1) or 506(c).",
+   "source": "17 CFR 230.502(c)"
+  },
+  {
+   "id": "s7_rules-043",
+   "q": "Under Rule 501(a), a natural person is an accredited investor on the basis of net worth if individual or joint net worth with a spouse or spousal equivalent exceeds:",
+   "choices": [
+    "\\$1,000,000",
+    "\\$500,000",
+    "\\$2,000,000",
+    "\\$250,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 501(a)(5) sets more than \\$1,000,000. Net worth excludes the primary residence under the rule's definitions.",
+   "source": "17 CFR 230.501(a)(5)"
+  },
+  {
+   "id": "s7_rules-044",
+   "q": "Under Rule 501(a), a natural person is an accredited investor on the basis of income if income exceeded \\$200,000 in each of the two most recent years, or joint income exceeded:",
+   "choices": [
+    "\\$300,000 in each of those years, with a reasonable expectation of the same in the current year",
+    "\\$250,000",
+    "\\$500,000",
+    "\\$150,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 501(a)(6) sets \\$200,000 individual or \\$300,000 joint income in each of the two most recent years with a reasonable expectation of the same in the current year.",
+   "source": "17 CFR 230.501(a)(6)"
+  },
+  {
+   "id": "s7_rules-045",
+   "q": "Under Rule 501(a), a corporation not formed to acquire the securities offered is an accredited investor if its total assets exceed:",
+   "choices": [
+    "\\$5,000,000",
+    "\\$1,000,000",
+    "\\$10,000,000",
+    "\\$500,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 501(a)(3) sets total assets in excess of \\$5,000,000.",
+   "source": "17 CFR 230.501(a)(3)"
+  },
+  {
+   "id": "s7_rules-046",
+   "q": "Under Rule 501(a), a registered broker-dealer is:",
+   "choices": [
+    "An accredited investor",
+    "Never an accredited investor",
+    "Accredited only if it is large",
+    "Accredited only for bonds"
+   ],
+   "answer": 0,
+   "explanation": "Rule 501(a)(1) includes any broker or dealer registered under Section 15 of the 1934 Act.",
+   "source": "17 CFR 230.501(a)(1)"
+  },
+  {
+   "id": "s7_rules-047",
+   "q": "Under Rule 501(a)(8), an entity in which all the equity owners are accredited investors is:",
+   "choices": [
+    "An accredited investor",
+    "A non-accredited investor",
+    "Exempt from Reg D",
+    "An issuer"
+   ],
+   "answer": 0,
+   "explanation": "Rule 501(a)(8) provides this.",
+   "source": "17 CFR 230.501(a)(8)"
+  },
+  {
+   "id": "s7_rules-048",
+   "q": "Under Rule 504 of Regulation D, the aggregate offering price in any 12-month period may not exceed:",
+   "choices": [
+    "\\$10,000,000",
+    "\\$1,000,000",
+    "\\$5,000,000",
+    "\\$50,000,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 504(b)(2) caps the offering at \\$10,000,000, less securities sold in the prior 12 months.",
+   "source": "17 CFR 230.504(b)(2)"
+  },
+  {
+   "id": "s7_rules-049",
+   "q": "An issuer relying on Rule 504 or 506 must file a notice on Form D with the SEC no later than how many calendar days after the first sale?",
+   "choices": [
+    "15",
+    "30",
+    "60",
+    "90"
+   ],
+   "answer": 0,
+   "explanation": "Rule 503(a) requires filing no later than 15 calendar days after the first sale, moved to the next business day if it falls on a weekend or holiday.",
+   "source": "17 CFR 230.503(a)"
+  },
+  {
+   "id": "s7_rules-050",
+   "q": "Under Rule 506(d), a \"bad actor\" disqualification can prevent use of Rule 506 if the issuer, or any director or executive officer, or a beneficial owner of what share of voting equity (calculated on voting power) has certain disqualifying events?",
+   "choices": [
+    "20% or more",
+    "5%",
+    "10%",
+    "50%"
+   ],
+   "answer": 0,
+   "explanation": "Rule 506(d)(1) lists beneficial owners of 20% or more of the issuer's outstanding voting equity securities.",
+   "source": "17 CFR 230.506(d)(1)"
+  },
+  {
+   "id": "s7_rules-051",
+   "q": "Under SEC Rule 17a-4(b), broker-dealers must preserve communications relating to their business for not less than:",
+   "choices": [
+    "Three years, the first two in an easily accessible place",
+    "One year",
+    "Six months",
+    "Ten years"
+   ],
+   "answer": 0,
+   "explanation": "Rule 17a-4(b)(4) requires originals of communications received and copies sent to be kept for three years, with the first two years easily accessible.",
+   "source": "17 CFR 240.17a-4(b)"
+  },
+  {
+   "id": "s7_rules-052",
+   "q": "Under SEC Rule 17a-4(a), ledgers and similar principal records (such as blotters) must be preserved for not less than:",
+   "choices": [
+    "Six years, the first two in an easily accessible place",
+    "Three years",
+    "Two years",
+    "Ten years"
+   ],
+   "answer": 0,
+   "explanation": "Rule 17a-4(a) sets six years, with the first two easily accessible, for records required by 17a-3(a)(1)-(3), (5) and (21), among others.",
+   "source": "17 CFR 240.17a-4(a)"
+  },
+  {
+   "id": "s7_rules-053",
+   "q": "Under SEC Rule 17a-4(c), account cards or records on the terms of opening and maintaining an account must be preserved for not less than:",
+   "choices": [
+    "Six years after the closing of the customer's account",
+    "One year",
+    "Three years from opening",
+    "Forever"
+   ],
+   "answer": 0,
+   "explanation": "Rule 17a-4(c) requires six years after the closing of the account.",
+   "source": "17 CFR 240.17a-4(c)"
+  },
+  {
+   "id": "s7_rules-054",
+   "q": "Rule 10b-5 makes it unlawful, in connection with the purchase or sale of any security, to:",
+   "choices": [
+    "Make an untrue statement of a material fact or omit a material fact needed to make statements not misleading",
+    "Sell on margin",
+    "Short a security",
+    "Charge commissions"
+   ],
+   "answer": 0,
+   "explanation": "Rule 10b-5(b) covers untrue statements and omissions of material facts.",
+   "source": "17 CFR 240.10b-5(b)"
+  },
+  {
+   "id": "s7_rules-055",
+   "q": "Under SEC Rule 15c2-1, a firm may not hypothecate customer securities in a way that permits commingling with other customers' securities unless it:",
+   "choices": [
+    "First obtains the written consent of each customer",
+    "Informs the customer orally",
+    "Gets a court order",
+    "Notifies FINRA"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c2-1(a)(1) makes it a fraudulent or manipulative practice without each customer's written consent.",
+   "source": "17 CFR 240.15c2-1(a)(1)"
+  },
+  {
+   "id": "s7_rules-056",
+   "q": "Under SEC Rule 15c2-1, customers' securities may not be hypothecated for a sum that exceeds:",
+   "choices": [
+    "The aggregate indebtedness of all customers in respect of securities carried for their accounts",
+    "Net capital",
+    "The broker-dealer's capital",
+    "\\$1,000,000"
+   ],
+   "answer": 0,
+   "explanation": "Rule 15c2-1(a)(3) prohibits liens for more than the aggregate indebtedness of customers (with limited exceptions).",
+   "source": "17 CFR 240.15c2-1(a)(3)"
+  },
+  {
+   "id": "s7_rules-057",
+   "q": "Regulation T (12 CFR 220) is issued by:",
+   "choices": [
+    "The Board of Governors of the Federal Reserve System",
+    "The SEC",
+    "FINRA",
+    "The OCC"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.1(a) says it is issued by the Board pursuant to the Securities Exchange Act of 1934 to regulate credit extended by brokers and dealers.",
+   "source": "12 CFR 220.1(a)"
+  },
+  {
+   "id": "s7_rules-058",
+   "q": "Under Regulation T, a customer's financial relations with a creditor are recorded in a margin account and:",
+   "choices": [
+    "Four special purpose accounts",
+    "Two special purpose accounts",
+    "No other account",
+    "Ten other accounts"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.1(b)(1) provides a margin account and four special purpose accounts.",
+   "source": "12 CFR 220.1(b)(1)"
+  },
+  {
+   "id": "s7_rules-059",
+   "q": "Any transaction under Regulation T that is not specifically permitted in a special purpose account must be recorded in:",
+   "choices": [
+    "A margin account",
+    "A cash account",
+    "A trust account",
+    "The firm account"
+   ],
+   "answer": 0,
+   "explanation": "Section 220.1(b)(1) says so.",
+   "source": "12 CFR 220.1(b)(1)"
   }
  ]
 }

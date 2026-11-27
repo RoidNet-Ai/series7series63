@@ -247,6 +247,253 @@
    "answer": 0,
    "explanation": "The administrator may examine records with or without prior notice.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
+  },
+  {
+   "id": "s63_bd-020",
+   "q": "Under Section 101, it is unlawful for any person, in connection with the offer, sale or purchase of a security, to do which of the following?",
+   "choices": [
+    "Omit a material fact needed to keep a statement from being misleading",
+    "Deliver a written confirmation",
+    "Offer a security to an institutional buyer",
+    "Charge a commission"
+   ],
+   "answer": 0,
+   "explanation": "Section 101(2) prohibits an untrue statement of a material fact and also the omission of a material fact necessary to make the statements made not misleading.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 101"
+  },
+  {
+   "id": "s63_bd-021",
+   "q": "Section 101 of the Act covers conduct in connection with the offer, sale or:",
+   "choices": [
+    "Purchase of a security",
+    "Issuance of a tax return",
+    "Appraisal of real estate",
+    "Registration of a vehicle"
+   ],
+   "answer": 0,
+   "explanation": "Section 101 covers the offer, sale or purchase of any security. The purchase side is included, so it is not limited to sellers.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 101"
+  },
+  {
+   "id": "s63_bd-022",
+   "q": "Which of the following is an antifraud prohibition listed in Section 101?",
+   "choices": [
+    "Using any device, scheme or artifice to defraud",
+    "Failing to renew a registration by December 31",
+    "Giving a client a Form ADV brochure late",
+    "Opening a margin account"
+   ],
+   "answer": 0,
+   "explanation": "Section 101(1) prohibits employing any device, scheme or artifice to defraud. Registration renewal and brochure delivery are covered in other sections.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 101"
+  },
+  {
+   "id": "s63_bd-023",
+   "q": "Under Section 201(a), it is unlawful to transact business in a state as a broker-dealer or agent unless the person is:",
+   "choices": [
+    "Registered under the Act",
+    "Licensed by the IRS",
+    "A member of a local bar association",
+    "Listed in a prospectus"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(a) requires registration under the Act to transact business in the state as a broker-dealer or agent (unless an exemption applies).",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(a)"
+  },
+  {
+   "id": "s63_bd-024",
+   "q": "Under Section 201(b), it is unlawful for a broker-dealer or issuer to employ an agent unless the agent is:",
+   "choices": [
+    "Registered",
+    "Over 30 years old",
+    "A resident of the state for one year",
+    "Licensed as an investment adviser"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(b) makes it unlawful for a broker-dealer or issuer to employ an agent who is not registered.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(b)"
+  },
+  {
+   "id": "s63_bd-025",
+   "q": "An agent's registration is NOT effective during any period when the agent is:",
+   "choices": [
+    "Not associated with a particular registered broker-dealer or issuer",
+    "On vacation",
+    "Working in a branch office",
+    "Receiving commissions"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(b) says the registration of an agent is not effective while the agent is not associated with a particular registered broker-dealer or issuer.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(b)"
+  },
+  {
+   "id": "s63_bd-026",
+   "q": "When an agent begins or ends a connection with a broker-dealer, who must promptly notify the administrator?",
+   "choices": [
+    "Both the agent and the broker-dealer",
+    "Only the customer",
+    "Only the issuer's transfer agent",
+    "Only FINRA"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(b) requires both the agent and the broker-dealer or issuer to promptly notify the administrator when the agent begins or terminates a connection.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(b)"
+  },
+  {
+   "id": "s63_bd-027",
+   "q": "Under Section 201(e), every registration or notice filing expires on:",
+   "choices": [
+    "December 31 unless renewed",
+    "The anniversary of filing",
+    "June 30",
+    "The agent's birthday"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(e) states that every registration or notice filing under that section expires December 31 unless renewed.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(e)"
+  },
+  {
+   "id": "s63_bd-028",
+   "q": "Under Section 203(a), a registered broker-dealer must make and keep which of the following?",
+   "choices": [
+    "Accounts, correspondence, memoranda, papers and books as the administrator prescribes",
+    "Only trade confirmations",
+    "Only customer complaints",
+    "Nothing, if it is a FINRA member"
+   ],
+   "answer": 0,
+   "explanation": "Section 203(a) requires registered broker-dealers and investment advisers to keep the accounts, correspondence, memoranda, papers, books and other records the administrator prescribes by rule or order, subject to the federal exceptions it names.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 203(a)"
+  },
+  {
+   "id": "s63_bd-029",
+   "q": "Under Section 203(d), if information in a filed document becomes inaccurate or incomplete in a material respect, the registrant must:",
+   "choices": [
+    "File a correcting amendment promptly",
+    "Wait until the next renewal",
+    "Notify only its customers",
+    "Do nothing if the error was unintentional"
+   ],
+   "answer": 0,
+   "explanation": "Section 203(d) requires a correcting amendment promptly when the filed information is or becomes materially inaccurate or incomplete.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 203(d)"
+  },
+  {
+   "id": "s63_bd-030",
+   "q": "Under Section 203(e), the administrator may examine a registrant's records:",
+   "choices": [
+    "At any time or from time to time, as deemed necessary or appropriate in the public interest",
+    "Only once a year",
+    "Only with a court order",
+    "Only after a customer complaint"
+   ],
+   "answer": 0,
+   "explanation": "Section 203(e) subjects the required records to reasonable periodic, special or other examinations at any time or from time to time.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 203(e)"
+  },
+  {
+   "id": "s63_bd-031",
+   "q": "Under Section 204(a), the administrator may deny, suspend or revoke a registration only if the order is in the public interest and the applicant or registrant:",
+   "choices": [
+    "Has done one of the listed things, such as willfully violating the Act",
+    "Has a competitor complaint",
+    "Is located out of state",
+    "Charges high commissions"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(a) requires a public interest finding plus one of the listed grounds, such as a willful violation of the Act or a material false statement in an application.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)"
+  },
+  {
+   "id": "s63_bd-032",
+   "q": "Which of these is a ground for denial, suspension or revocation under Section 204(a)(2)?",
+   "choices": [
+    "A conviction in the past ten years of any felony",
+    "A misdemeanor unrelated to securities committed 15 years ago",
+    "Opening a branch office",
+    "Hiring an assistant"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(a)(2)(C) lists a conviction within the past ten years of any misdemeanor involving a security or any aspect of the securities business, or any felony.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(C)"
+  },
+  {
+   "id": "s63_bd-033",
+   "q": "A registrant convicted of a misdemeanor that involved a security 4 years ago:",
+   "choices": [
+    "Can be subject to an order under Section 204(a)",
+    "Is immune after one year",
+    "Can only be fined",
+    "Must be reinstated"
+   ],
+   "answer": 0,
+   "explanation": "A misdemeanor involving a security within the past ten years is a listed ground for an order if the order is in the public interest.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(C)"
+  },
+  {
+   "id": "s63_bd-034",
+   "q": "A broker-dealer may be sanctioned under Section 204(a)(2)(J) if it:",
+   "choices": [
+    "Failed reasonably to supervise its agents or employees to assure compliance with the Act",
+    "Has too many branch offices",
+    "Refuses to sponsor interns",
+    "Pays dividends"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(a)(2)(J) lists failure reasonably to supervise agents or employees as a ground.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(J)"
+  },
+  {
+   "id": "s63_bd-035",
+   "q": "An investment adviser may be sanctioned under Section 204(a)(2)(J) if it fails reasonably to supervise:",
+   "choices": [
+    "Its investment adviser representatives or employees",
+    "Its custodians",
+    "Its clients",
+    "Its competitors"
+   ],
+   "answer": 0,
+   "explanation": "For an investment adviser, the supervision ground covers its adviser representatives or employees.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(J)"
+  },
+  {
+   "id": "s63_bd-036",
+   "q": "Under Section 204(a)(2)(H), an order against a broker-dealer or investment adviser for insolvency requires:",
+   "choices": [
+    "A finding of insolvency of that broker-dealer or investment adviser",
+    "Only a customer complaint",
+    "A criminal conviction",
+    "A vote of the state legislature"
+   ],
+   "answer": 0,
+   "explanation": "The insolvency ground says the administrator may not enter an order against a broker-dealer or investment adviser without a finding of insolvency of that firm.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(H)"
+  },
+  {
+   "id": "s63_bd-037",
+   "q": "Under Section 204(a)(2)(K), a failure to pay the proper filing fee allows the administrator to enter:",
+   "choices": [
+    "Only a denial order, which must be vacated when the deficiency is corrected",
+    "A permanent bar",
+    "A criminal referral",
+    "A revocation"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(a)(2)(K) limits the remedy for an unpaid fee to a denial order, vacated once the deficiency is corrected.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(K)"
+  },
+  {
+   "id": "s63_bd-038",
+   "q": "Besides denying, suspending or revoking, the administrator under Section 204(a) may also:",
+   "choices": [
+    "Bar or censure a registrant, or restrict or limit a function of the business",
+    "Only issue a verbal warning",
+    "Remove a firm's SIPC coverage",
+    "Set the firm's commission rates"
+   ],
+   "answer": 0,
+   "explanation": "Section 204(a) lists bar, censure, and restriction or limitation of a function or activity as available orders.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)"
   }
  ]
 }

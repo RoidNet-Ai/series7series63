@@ -286,6 +286,149 @@
    "answer": 0,
    "explanation": "Soft dollars can be used for research that benefits clients, within the Section 28(e) safe harbor. They must be disclosed.",
    "source": "Securities Exchange Act of 1934, Section 28(e)"
+  },
+  {
+   "id": "s63_ia-023",
+   "q": "Section 102 applies to a person who receives consideration for advising another person about:",
+   "choices": [
+    "The value of securities or their purchase or sale",
+    "Real estate loans",
+    "Tax returns",
+    "Insurance premiums"
+   ],
+   "answer": 0,
+   "explanation": "Section 102(a) applies to anyone paid, directly or indirectly, to advise on the value of securities or their purchase or sale.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(a)"
+  },
+  {
+   "id": "s63_ia-024",
+   "q": "Acting as principal in a sale of a security to an advisory client without prior written disclosure of the capacity and client consent is:",
+   "choices": [
+    "Unlawful under Section 102(a)(3)",
+    "Allowed if the price is fair",
+    "Allowed for small trades",
+    "Required for all trades"
+   ],
+   "answer": 0,
+   "explanation": "Section 102(a)(3) requires written disclosure of the capacity before completion of the transaction and the client's consent.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(a)(3)"
+  },
+  {
+   "id": "s63_ia-025",
+   "q": "Under Section 102(a)(3), disclosure of the capacity in which an adviser acts must be made:",
+   "choices": [
+    "In writing before completion of the transaction",
+    "Orally after settlement",
+    "Only if the client asks",
+    "On the next statement"
+   ],
+   "answer": 0,
+   "explanation": "The text requires written disclosure before the completion of the transaction, together with the client's consent.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(a)(3)"
+  },
+  {
+   "id": "s63_ia-026",
+   "q": "Under Section 102(c), an advisory contract must provide in writing that the adviser will not be compensated based on:",
+   "choices": [
+    "A share of capital gains or capital appreciation of the client's funds",
+    "A flat annual fee",
+    "An hourly rate",
+    "A fee on the total value of a fund averaged over a definite period"
+   ],
+   "answer": 0,
+   "explanation": "Section 102(c)(1) bars compensation based on a share of capital gains or capital appreciation, with the averaging exception in 102(d).",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(c)(1)"
+  },
+  {
+   "id": "s63_ia-027",
+   "q": "Under Section 102(c)(2), an advisory contract must provide that no assignment may be made by the adviser without:",
+   "choices": [
+    "The consent of the other party to the contract",
+    "Notice to FINRA",
+    "A court order",
+    "The administrator's vote"
+   ],
+   "answer": 0,
+   "explanation": "Section 102(c)(2) requires that no assignment be made by the adviser without the other party's consent.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(c)(2)"
+  },
+  {
+   "id": "s63_ia-028",
+   "q": "An investment adviser organized as a partnership must provide in its advisory contract that it will notify the client of:",
+   "choices": [
+    "Any change in the membership of the partnership within a reasonable time",
+    "Changes in the market index",
+    "Its own tax filings",
+    "Every trade"
+   ],
+   "answer": 0,
+   "explanation": "Section 102(c)(3) requires a partnership adviser to notify the other party of any change in membership within a reasonable time.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(c)(3)"
+  },
+  {
+   "id": "s63_ia-029",
+   "q": "A fee based on the total value of a fund averaged over a definite period, or taken as of definite dates, under Section 102(d) is:",
+   "choices": [
+    "Not prohibited by the capital gains rule in 102(c)(1)",
+    "Always prohibited",
+    "Allowed only for retail clients",
+    "Allowed only for banks"
+   ],
+   "answer": 0,
+   "explanation": "Section 102(d) says 102(c)(1) does not prohibit compensation based on the total value of a fund averaged over a definite period or as of definite dates.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(d)"
+  },
+  {
+   "id": "s63_ia-030",
+   "q": "Under Section 201(c), an adviser with no place of business in the state is exempt from registration if its only clients there are institutions such as banks and insurance companies, or if during the preceding twelve months it has had no more than:",
+   "choices": [
+    "Five clients other than those institutions",
+    "Ten clients",
+    "Twenty clients",
+    "One hundred clients"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(c)(2)(B) allows no more than five clients other than the listed institutional clients during the preceding twelve-month period.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(c)"
+  },
+  {
+   "id": "s63_ia-031",
+   "q": "For the institutional client exemption in Section 201(c), an employee benefit plan must have assets of not less than:",
+   "choices": [
+    "$1,000,000",
+    "$100,000",
+    "$5,000,000",
+    "$25,000,000"
+   ],
+   "answer": 0,
+   "explanation": "The statute names employee benefit plans with assets of not less than one million dollars.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(c)"
+  },
+  {
+   "id": "s63_ia-032",
+   "q": "Section 201(d) makes it unlawful for a registered investment adviser to employ an investment adviser representative who is not:",
+   "choices": [
+    "Registered under the Act",
+    "Over 25 years old",
+    "A resident of the state",
+    "A CFA charterholder"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(d) requires an investment adviser representative to be registered. The registration is not effective while the person is not employed by a registered adviser.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(d)"
+  },
+  {
+   "id": "s63_ia-033",
+   "q": "A federal covered adviser that employs an investment adviser representative with a place of business in the state generally must see that the representative is:",
+   "choices": [
+    "Registered under the Act or exempt from registration",
+    "Reported to FINRA only",
+    "Licensed as a broker-dealer",
+    "Fingerprinted by the IRS"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(d)(ii) makes it unlawful for a federal covered adviser to employ, supervise or associate with an investment adviser representative with a place of business in the state unless the representative is registered or exempt.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(d)"
   }
  ]
 }

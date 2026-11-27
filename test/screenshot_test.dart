@@ -149,6 +149,25 @@ void main() {
       matchesGoldenFile('screenshots/03_explanation.png'),
     );
 
+    // Series 7 calculation question, answered correctly.
+    final opts = await repo.questionsFor('s7_options');
+    final calc = opts.where((x) => x.question.contains('straddle')).take(3).toList();
+    final calcQuiz = QuizConfig(
+      title: 'Options',
+      questions: calc,
+      mode: QuizMode.practice,
+      categoryId: 's7_options',
+    );
+    await _pumpScreen(tester, QuizPage(key: UniqueKey(), config: calcQuiz), prefs);
+    await tester.tap(find.text(calc.first.choices[calc.first.answerIndex]));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(FilledButton));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('screenshots/06_series7_options.png'),
+    );
+
     await _snap(tester, const ExamPage(), prefs, '04_exam');
     await _snap(tester, const StatsPage(), prefs, '05_stats');
   });

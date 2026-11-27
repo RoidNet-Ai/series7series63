@@ -247,6 +247,97 @@
    "answer": 0,
    "explanation": "A written plan adopted before the person has material nonpublic information can serve as an affirmative defense.",
    "source": "SEC Rule 10b5-1"
+  },
+  {
+   "id": "s7_trading-020",
+   "q": "A customer buys 1,000 shares of a marginable stock at $40 in a new margin account under Regulation T. What is the minimum initial deposit?",
+   "choices": [
+    "$20,000",
+    "$40,000",
+    "$10,000",
+    "$12,000"
+   ],
+   "answer": 0,
+   "explanation": "Market value = 1,000 x $40 = $40,000. Regulation T initial requirement is 50%, so $20,000.",
+   "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
+  },
+  {
+   "id": "s7_trading-021",
+   "q": "A customer buys 2,000 shares of a marginable stock at $25 in a new margin account under Regulation T. What is the minimum initial deposit?",
+   "choices": [
+    "$25,000",
+    "$50,000",
+    "$12,500",
+    "$15,000"
+   ],
+   "answer": 0,
+   "explanation": "Market value = 2,000 x $25 = $50,000. Regulation T initial requirement is 50%, so $25,000.",
+   "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
+  },
+  {
+   "id": "s7_trading-022",
+   "q": "A customer buys 500 shares of a marginable stock at $60 in a new margin account under Regulation T. What is the minimum initial deposit?",
+   "choices": [
+    "$15,000",
+    "$30,000",
+    "$7,500",
+    "$9,000"
+   ],
+   "answer": 0,
+   "explanation": "Market value = 500 x $60 = $30,000. Regulation T initial requirement is 50%, so $15,000.",
+   "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
+  },
+  {
+   "id": "s7_trading-023",
+   "q": "A customer buys 400 shares of a marginable stock at $80 in a new margin account under Regulation T. What is the minimum initial deposit?",
+   "choices": [
+    "$16,000",
+    "$32,000",
+    "$8,000",
+    "$9,600"
+   ],
+   "answer": 0,
+   "explanation": "Market value = 400 x $80 = $32,000. Regulation T initial requirement is 50%, so $16,000.",
+   "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
+  },
+  {
+   "id": "s7_trading-024",
+   "q": "A long margin account holds securities worth $60,000 with a debit balance of $20,000. What is the equity?",
+   "choices": [
+    "$40,000",
+    "$80,000",
+    "$20,000",
+    "$60,000"
+   ],
+   "answer": 0,
+   "explanation": "In a long margin account, equity = market value - debit balance = 60,000 - 20,000 = $40,000.",
+   "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
+  },
+  {
+   "id": "s7_trading-025",
+   "q": "A long margin account holds securities worth $40,000 with a debit balance of $12,000. What is the equity?",
+   "choices": [
+    "$28,000",
+    "$52,000",
+    "$12,000",
+    "$40,000"
+   ],
+   "answer": 0,
+   "explanation": "In a long margin account, equity = market value - debit balance = 40,000 - 12,000 = $28,000.",
+   "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
+  },
+  {
+   "id": "s7_trading-026",
+   "q": "A long margin account holds securities worth $80,000 with a debit balance of $30,000. What is the equity?",
+   "choices": [
+    "$50,000",
+    "$110,000",
+    "$30,000",
+    "$80,000"
+   ],
+   "answer": 0,
+   "explanation": "In a long margin account, equity = market value - debit balance = 80,000 - 30,000 = $50,000.",
+   "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
   }
  ]
 }

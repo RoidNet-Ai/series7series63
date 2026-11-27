@@ -299,6 +299,370 @@
    "answer": 0,
    "explanation": "Lower-rated bonds pay higher yields to compensate for default risk.",
    "source": "FINRA Series 7 outline, Function 3"
+  },
+  {
+   "id": "s7_debt-024",
+   "q": "A 5% bond with a $1,000 par value is trading at $800. What is its current yield?",
+   "choices": [
+    "6.25%",
+    "5.00%",
+    "6.88%",
+    "4.00%"
+   ],
+   "answer": 0,
+   "explanation": "Current yield = annual interest / market price. Annual interest is $50.00, so $50.00 / $800 = 6.25%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
+  },
+  {
+   "id": "s7_debt-025",
+   "q": "A 6% bond with a $1,000 par value is trading at $1,200. What is its current yield?",
+   "choices": [
+    "5.00%",
+    "6.00%",
+    "5.50%",
+    "7.20%"
+   ],
+   "answer": 0,
+   "explanation": "Current yield = annual interest / market price. Annual interest is $60.00, so $60.00 / $1,200 = 5.00%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
+  },
+  {
+   "id": "s7_debt-026",
+   "q": "A 4.5% bond with a $1,000 par value is trading at $900. What is its current yield?",
+   "choices": [
+    "5.00%",
+    "4.50%",
+    "5.50%",
+    "4.05%"
+   ],
+   "answer": 0,
+   "explanation": "Current yield = annual interest / market price. Annual interest is $45.00, so $45.00 / $900 = 5.00%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
+  },
+  {
+   "id": "s7_debt-027",
+   "q": "A 7% bond with a $1,000 par value is trading at $1,050. What is its current yield?",
+   "choices": [
+    "6.67%",
+    "7.00%",
+    "7.33%",
+    "7.35%"
+   ],
+   "answer": 0,
+   "explanation": "Current yield = annual interest / market price. Annual interest is $70.00, so $70.00 / $1,050 = 6.67%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
+  },
+  {
+   "id": "s7_debt-028",
+   "q": "A 3.5% bond with a $1,000 par value is trading at $700. What is its current yield?",
+   "choices": [
+    "5.00%",
+    "3.50%",
+    "5.50%",
+    "2.45%"
+   ],
+   "answer": 0,
+   "explanation": "Current yield = annual interest / market price. Annual interest is $35.00, so $35.00 / $700 = 5.00%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
+  },
+  {
+   "id": "s7_debt-029",
+   "q": "A 8% bond with a $1,000 par value is trading at $1,250. What is its current yield?",
+   "choices": [
+    "6.40%",
+    "8.00%",
+    "7.04%",
+    "10.00%"
+   ],
+   "answer": 0,
+   "explanation": "Current yield = annual interest / market price. Annual interest is $80.00, so $80.00 / $1,250 = 6.40%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
+  },
+  {
+   "id": "s7_debt-030",
+   "q": "A corporate bond with a 6% coupon and $1,000 par has 60 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
+   "choices": [
+    "$10.00",
+    "$9.86",
+    "$30.00",
+    "$20.00"
+   ],
+   "answer": 0,
+   "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 6% x 60/360 = $10.00.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
+  },
+  {
+   "id": "s7_debt-031",
+   "q": "A corporate bond with a 5% coupon and $1,000 par has 90 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
+   "choices": [
+    "$12.50",
+    "$12.33",
+    "$25.00",
+    "$150.00"
+   ],
+   "answer": 0,
+   "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 5% x 90/360 = $12.50.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
+  },
+  {
+   "id": "s7_debt-032",
+   "q": "A corporate bond with a 8% coupon and $5,000 par has 45 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
+   "choices": [
+    "$50.00",
+    "$49.32",
+    "$200.00",
+    "$100.00"
+   ],
+   "answer": 0,
+   "explanation": "Corporate bonds use a 30-day month and 360-day year. $5,000 x 8% x 45/360 = $50.00.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
+  },
+  {
+   "id": "s7_debt-033",
+   "q": "A corporate bond with a 4% coupon and $1,000 par has 120 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
+   "choices": [
+    "$13.33",
+    "$13.15",
+    "$20.00",
+    "$26.67"
+   ],
+   "answer": 0,
+   "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 4% x 120/360 = $13.33.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
+  },
+  {
+   "id": "s7_debt-034",
+   "q": "A corporate bond with a 7% coupon and $1,000 par has 30 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
+   "choices": [
+    "$5.83",
+    "$5.75",
+    "$35.00",
+    "$11.67"
+   ],
+   "answer": 0,
+   "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 7% x 30/360 = $5.83.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
+  },
+  {
+   "id": "s7_debt-035",
+   "q": "A corporate bond with a 9% coupon and $1,000 par has 75 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
+   "choices": [
+    "$18.75",
+    "$18.49",
+    "$45.00",
+    "$37.50"
+   ],
+   "answer": 0,
+   "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 9% x 75/360 = $18.75.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
+  },
+  {
+   "id": "s7_debt-036",
+   "q": "A convertible bond is convertible at $50 per share ($1,000 par). The stock trades at $62. What is the parity price of the bond?",
+   "choices": [
+    "$1,240.00",
+    "$3,100.00",
+    "$620.00",
+    "$1,000.00"
+   ],
+   "answer": 0,
+   "explanation": "Conversion ratio = $1,000 / $50 = 20 shares. Parity = 20 x $62 = $1,240.00.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
+  },
+  {
+   "id": "s7_debt-037",
+   "q": "A convertible bond is convertible at $40 per share ($1,000 par). The stock trades at $45. What is the parity price of the bond?",
+   "choices": [
+    "$1,125.00",
+    "$1,800.00",
+    "$450.00",
+    "$1,000.00"
+   ],
+   "answer": 0,
+   "explanation": "Conversion ratio = $1,000 / $40 = 25 shares. Parity = 25 x $45 = $1,125.00.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
+  },
+  {
+   "id": "s7_debt-038",
+   "q": "A convertible bond is convertible at $20 per share ($1,000 par). The stock trades at $31. What is the parity price of the bond?",
+   "choices": [
+    "$1,550.00",
+    "$620.00",
+    "$310.00",
+    "$1,000.00"
+   ],
+   "answer": 0,
+   "explanation": "Conversion ratio = $1,000 / $20 = 50 shares. Parity = 50 x $31 = $1,550.00.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
+  },
+  {
+   "id": "s7_debt-039",
+   "q": "A convertible bond is convertible at $25 per share ($1,000 par). The stock trades at $30. What is the parity price of the bond?",
+   "choices": [
+    "$1,200.00",
+    "$750.00",
+    "$300.00",
+    "$1,000.00"
+   ],
+   "answer": 0,
+   "explanation": "Conversion ratio = $1,000 / $25 = 40 shares. Parity = 40 x $30 = $1,200.00.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
+  },
+  {
+   "id": "s7_debt-040",
+   "q": "A convertible bond is convertible at $80 per share ($1,000 par). The stock trades at $72. What is the parity price of the bond?",
+   "choices": [
+    "$900.00",
+    "$5,760.00",
+    "$720.00",
+    "$1,000.00"
+   ],
+   "answer": 0,
+   "explanation": "Conversion ratio = $1,000 / $80 = 12.5 shares. Parity = 12.5 x $72 = $900.00.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
+  },
+  {
+   "id": "s7_debt-041",
+   "q": "A customer in the 24% federal bracket is considering a municipal bond yielding 3.5%. What is the taxable equivalent yield?",
+   "choices": [
+    "4.61%",
+    "2.66%",
+    "4.34%",
+    "14.58%"
+   ],
+   "answer": 0,
+   "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 3.5% / 0.76 = 4.61%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
+  },
+  {
+   "id": "s7_debt-042",
+   "q": "A customer in the 32% federal bracket is considering a municipal bond yielding 4%. What is the taxable equivalent yield?",
+   "choices": [
+    "5.88%",
+    "2.72%",
+    "5.28%",
+    "12.50%"
+   ],
+   "answer": 0,
+   "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 4% / 0.68 = 5.88%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
+  },
+  {
+   "id": "s7_debt-043",
+   "q": "A customer in the 22% federal bracket is considering a municipal bond yielding 3%. What is the taxable equivalent yield?",
+   "choices": [
+    "3.85%",
+    "2.34%",
+    "3.66%",
+    "13.64%"
+   ],
+   "answer": 0,
+   "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 3% / 0.78 = 3.85%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
+  },
+  {
+   "id": "s7_debt-044",
+   "q": "A customer in the 35% federal bracket is considering a municipal bond yielding 5%. What is the taxable equivalent yield?",
+   "choices": [
+    "7.69%",
+    "3.25%",
+    "6.75%",
+    "14.29%"
+   ],
+   "answer": 0,
+   "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 5% / 0.65 = 7.69%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
+  },
+  {
+   "id": "s7_debt-045",
+   "q": "A customer in the 24% federal bracket is considering a municipal bond yielding 2.8%. What is the taxable equivalent yield?",
+   "choices": [
+    "3.68%",
+    "2.13%",
+    "3.47%",
+    "11.67%"
+   ],
+   "answer": 0,
+   "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 2.8% / 0.76 = 3.68%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
+  },
+  {
+   "id": "s7_debt-046",
+   "q": "A customer in the 37% federal bracket is considering a municipal bond yielding 4.2%. What is the taxable equivalent yield?",
+   "choices": [
+    "6.67%",
+    "2.65%",
+    "5.75%",
+    "11.35%"
+   ],
+   "answer": 0,
+   "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 4.2% / 0.63 = 6.67%.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
+  },
+  {
+   "id": "s7_debt-047",
+   "q": "A Treasury bond is quoted at 98-16 (32nds) per $100. What is the dollar price per $1,000 par?",
+   "choices": [
+    "$985.00",
+    "$996.00",
+    "$981.60",
+    "$980.50"
+   ],
+   "answer": 0,
+   "explanation": "Each 32nd is 1/32 of a point. 98 + 16/32 = 98.50000 points, so $985.0000 per $1,000, $985.00 rounded.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
+  },
+  {
+   "id": "s7_debt-048",
+   "q": "A Treasury bond is quoted at 101-8 (32nds) per $100. What is the dollar price per $1,000 par?",
+   "choices": [
+    "$1,012.50",
+    "$1,018.00",
+    "$1,010.80",
+    "$1,010.25"
+   ],
+   "answer": 0,
+   "explanation": "Each 32nd is 1/32 of a point. 101 + 8/32 = 101.25000 points, so $1,012.5000 per $1,000, $1,012.50 rounded.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
+  },
+  {
+   "id": "s7_debt-049",
+   "q": "A Treasury bond is quoted at 97-24 (32nds) per $100. What is the dollar price per $1,000 par?",
+   "choices": [
+    "$977.50",
+    "$994.00",
+    "$972.40",
+    "$970.75"
+   ],
+   "answer": 0,
+   "explanation": "Each 32nd is 1/32 of a point. 97 + 24/32 = 97.75000 points, so $977.5000 per $1,000, $977.50 rounded.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
+  },
+  {
+   "id": "s7_debt-050",
+   "q": "A Treasury bond is quoted at 102-4 (32nds) per $100. What is the dollar price per $1,000 par?",
+   "choices": [
+    "$1,021.25",
+    "$1,024.00",
+    "$1,020.40",
+    "$1,020.12"
+   ],
+   "answer": 0,
+   "explanation": "Each 32nd is 1/32 of a point. 102 + 4/32 = 102.12500 points, so $1,021.2500 per $1,000, $1,021.25 rounded.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
+  },
+  {
+   "id": "s7_debt-051",
+   "q": "A Treasury bond is quoted at 99-12 (32nds) per $100. What is the dollar price per $1,000 par?",
+   "choices": [
+    "$993.75",
+    "$1,002.00",
+    "$991.20",
+    "$990.38"
+   ],
+   "answer": 0,
+   "explanation": "Each 32nd is 1/32 of a point. 99 + 12/32 = 99.37500 points, so $993.7500 per $1,000, $993.75 rounded.",
+   "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
   }
  ]
 }

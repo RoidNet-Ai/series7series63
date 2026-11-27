@@ -4,8 +4,9 @@ import os, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1080, 1920
-SH = "/tmp/shots4"
-OUT = "/tmp/store/out"
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+SH = os.path.join(ROOT, "test/screenshots")
+OUT = os.path.join(ROOT, "store/screenshots/framed")
 os.makedirs(OUT, exist_ok=True)
 NAVY = (8, 36, 94); BLUE = (21, 101, 192); BRIGHT = (41, 139, 255)
 AMBER = (255, 191, 59); WHITE = (255, 255, 255); INK = (14, 30, 60)
@@ -13,7 +14,7 @@ GREEN = (27, 115, 64)
 
 FONTS = {
     "en": ("/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf", "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"),
-    "ar": ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"),
+    "ar": ("/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf", "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf"),
 }
 
 def F(lang, size, heavy=True):
@@ -114,60 +115,50 @@ def save(base, name):
 
 T = {
  "en": {
-  "h": [("Pass your", "CDL exam"), ("Every answer", "explained"), ("Practice like", "exam day"), ("Track your", "readiness"), ("Real sources.", "Real prep.")],
-  "c1": [("190+", "original questions"), ("Class A · B", "and all endorsements")],
-  "c2": [("49 CFR §383.91", "official source shown")],
-  "c3": [("80% to pass", "like the real test")],
-  "c4": [("74%", "accuracy"), ("42/50", "exam passed")],
-  "t5": [("190+", "original practice questions"), ("49 CFR · FMCSA", "a source for every answer"), ("Works offline", "no account needed"), ("Class A · B", "plus all endorsements")],
+  "h": [("Three exams.", "One place."), ("Every answer", "explained"), ("Practice at", "exam pace"), ("See where", "you are weak"), ("Worked out,", "step by step"), ("Real sources.", "Real prep.")],
+  "c1": [("415", "original questions")],
+  "t6": [("415", "original practice questions"), ("A source", "cited for every answer"), ("Works offline", "no account needed"), ("SIE · 7 · 63", "all three exams")],
   "note": "Original practice questions. Not official exam questions.",
-  "fg1": "Pass your CDL exam", "fg2": "190+ original questions",
+  "fg1": "SIE, Series 7, Series 63", "fg2": "415 original practice questions",
  },
  "ar": {
-  "h": [("اجتز اختبار", "CDL بثقة"), ("كل إجابة", "مع شرحها"), ("تدرّب كأنه", "يوم الامتحان"), ("تابع", "جاهزيتك"), ("مصادر حقيقية.", "تحضير حقيقي.")],
-  "c1": [("190+", "سؤال تدريب أصلي"), ("A · B", "الفئتان وكل الاختصاصات")],
-  "c2": [("49 CFR §383.91", "المصدر الرسمي لكل إجابة")],
-  "c3": [("80%", "نسبة النجاح مثل الامتحان")],
-  "c4": [("74%", "نسبة الدقة"), ("42/50", "اجتزت الامتحان")],
-  "t5": [("190+", "سؤال تدريب أصلي"), ("49 CFR · FMCSA", "مصدر لكل إجابة"), ("بدون إنترنت", "ولا حاجة لحساب"), ("A · B", "الفئتان وكل الاختصاصات")],
-  "note": "أسئلة تدريب أصلية وليست أسئلة الامتحان الرسمية.",
-  "fg1": "اجتز اختبار CDL", "fg2": "190+ سؤال تدريب أصلي",
+  "h": [("ثلاثة اختبارات.", "مكان واحد."), ("كل إجابة", "مع شرحها"), ("تدرّب على", "إيقاع الاختبار"), ("اعرف أين", "نقاط ضعفك"), ("الحل", "خطوة بخطوة"), ("مصادر حقيقية.", "تحضير حقيقي.")],
+  "c1": [("415", "سؤال تدريب أصلي")],
+  "t6": [("415", "سؤال تدريب أصلي"), ("مصدر", "مذكور لكل إجابة"), ("بدون إنترنت", "ولا حاجة لحساب"), ("SIE · 7 · 63", "الاختبارات الثلاثة")],
+  "note": "أسئلة تدريب أصلية وليست أسئلة الاختبار الرسمية.",
+  "fg1": "SIE وSeries 7 وSeries 63", "fg2": "415 سؤال تدريب أصلي",
  },
 }
 
 def frames(lang):
+    global SH
+    SH = os.path.join(ROOT, "test/screenshots" + ("/ar" if lang == "ar" else ""))
     t = T[lang]; sfx = lang
-    # 1 hook: home
     b = bg(); headline(b, t["h"][0], lang)
     phone(b, "01_home.png", py=470)
     card(b, 0, 1250, *t["c1"][0], lang, accent=BLUE, bigsize=78)
     save(b, f"{sfx}_1_hook.png")
-    # 2 explanation
     b = bg(); headline(b, t["h"][1], lang)
     phone(b, "02_quiz_answered.png", py=450, src_top=285)
     save(b, f"{sfx}_2_explained.png")
-    # 3 exam
     b = bg(); headline(b, t["h"][2], lang)
     phone(b, "04_exam.png", py=470, src_top=0)
-    card(b, 0, 1330, *t["c3"][0], lang, accent=BLUE, bigsize=70)
     save(b, f"{sfx}_3_exam.png")
-    # 4 progress
     b = bg(); headline(b, t["h"][3], lang)
     phone(b, "05_stats.png", py=470, src_top=0)
-    card(b, 0, 1180, *t["c4"][0], lang, accent=BLUE, bigsize=78)
-    card(b, 0, 1580, *t["c4"][1], lang, accent=GREEN, bigsize=70)
     save(b, f"{sfx}_4_progress.png")
-    # 5 trust (no phone): 4 trust tiles
-    b = bg(); y = headline(b, t["h"][4], lang)
-    d = ImageDraw.Draw(b)
+    b = bg(); headline(b, t["h"][4], lang)
+    phone(b, "06_series7_options.png", py=450, src_top=285)
+    save(b, f"{sfx}_5_series7.png")
+    b = bg(); headline(b, t["h"][5], lang)
     colors = [BLUE, GREEN, BLUE, GREEN]
     yy = 480
-    for (big, small), col in zip(t["t5"], colors):
+    for (big, small), col in zip(t["t6"], colors):
         box = card(b, 90, yy, big, small, lang, accent=col, w=900, bigsize=92, smallsize=46)
         yy = box[3] + 56
     d = ImageDraw.Draw(b)
     draw_center(d, 1780, t["note"], F(lang, 34, heavy=False), (225, 238, 255), lang)
-    save(b, f"{sfx}_5_trust.png")
+    save(b, f"{sfx}_6_trust.png")
 
 def feature(lang):
     t = T[lang]
@@ -202,4 +193,5 @@ def feature(lang):
 
 if __name__ == "__main__":
     for l in ("en", "ar"):
+        SH = os.path.join(ROOT, "test/screenshots" + ("/ar" if l == "ar" else ""))
         frames(l); feature(l)

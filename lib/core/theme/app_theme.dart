@@ -41,9 +41,24 @@ class AppTheme {
       seedColor: AppColors.seed,
       brightness: brightness,
     );
+    // Larger, clearer type than the Material defaults: study text is read
+    // for long stretches. Sizes are in sp and scale with the system setting.
+    final base = ThemeData(brightness: brightness).textTheme;
+    final textTheme = base.copyWith(
+      titleLarge: base.titleLarge?.copyWith(fontSize: 24, height: 1.35),
+      titleMedium: base.titleMedium
+          ?.copyWith(fontSize: 18, fontWeight: FontWeight.w600),
+      titleSmall: base.titleSmall
+          ?.copyWith(fontSize: 16, fontWeight: FontWeight.w600),
+      bodyLarge: base.bodyLarge?.copyWith(fontSize: 18, height: 1.4),
+      bodyMedium: base.bodyMedium?.copyWith(fontSize: 17, height: 1.4),
+      bodySmall: base.bodySmall?.copyWith(fontSize: 14, height: 1.35),
+      labelMedium: base.labelMedium?.copyWith(fontSize: 14),
+    );
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
+      textTheme: textTheme,
       cardTheme: CardThemeData(
         elevation: 0,
         margin: EdgeInsets.zero,

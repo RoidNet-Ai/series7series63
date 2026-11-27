@@ -1,3 +1,6 @@
+import 'dart:io' show Platform;
+
+import 'package:app_tracking_transparency/app_tracking_transparency.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
@@ -36,6 +39,16 @@ Future<void> main() async {
       () async {
         await ConsentForm.loadAndShowConsentFormIfRequired((_) {});
         if (await ConsentInformation.instance.canRequestAds()) {
+          // iOS: ask for tracking permission once the app is active, before
+          // the ads SDK starts. Apple requires a short delay.
+          if (Platform.isIOS) {
+            await Future<void>.delayed(const Duration(milliseconds: 1200));
+            try {
+              await AppTrackingTransparency.requestTrackingAuthorization();
+            } catch (_) {
+              // Not available on this iOS version: ads still start.
+            }
+          }
           await MobileAds.instance.initialize();
           AdConfig.adsReady.value = true;
         }

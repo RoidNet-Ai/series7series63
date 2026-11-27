@@ -27,9 +27,6 @@ class ExamTrack {
 
   int get passPct => (passScore * 100).round();
 
-  /// Pass mark text for display, e.g. "70%" or "72% (commonly reported)".
-  String get passText =>
-      passOfficial ? '$passPct%' : '$passPct% (commonly reported)';
 }
 
 /// Central app configuration. All app-wide values flow through here;

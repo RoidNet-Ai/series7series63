@@ -204,7 +204,7 @@ class _CategoryTile extends ConsumerWidget {
         subtitle: Text(empty
             ? context.tr('comingSoon')
             : context.tr('questionsCount', {'n': '${questions.length}'}) +
-                (answered > 0 ? '  ·  $answered done' : '')),
+                (answered > 0 ? '  ·  ${context.tr('nDone', {'n': '$answered'})}' : '')),
         trailing: empty
             ? null
             : _AccuracyBadge(questions: questions, progress: progress),
@@ -249,7 +249,7 @@ class _AccuracyVsPass extends StatelessWidget {
         Text(
           context.tr('homeAccuracy', {
             'acc': '${(progress.accuracy * 100).round()}',
-            'pass': track.passText,
+            'pass': context.passLabel(track.passPct, track.passOfficial),
           }),
           style: Theme.of(context).textTheme.titleSmall,
         ),

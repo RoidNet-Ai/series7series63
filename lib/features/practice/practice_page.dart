@@ -81,7 +81,7 @@ class _PracticeTile extends ConsumerWidget {
       child: ExpansionTile(
         title: Text(category.title),
         subtitle: Text(
-            '${questions.length}  ·  $answered/${questions.length} done  ·  ${missed.length} missed'),
+            '${questions.length}  ·  ${context.tr('nDone', {'n': '$answered/${questions.length}'})}  ·  ${context.tr('nMissed', {'n': '${missed.length}'})}'),
         childrenPadding:
             const EdgeInsets.only(left: 16, right: 16, bottom: 12),
         children: [

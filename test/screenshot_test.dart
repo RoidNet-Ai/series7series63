@@ -20,6 +20,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+const _lang = String.fromEnvironment('SHOT_LANG', defaultValue: 'en');
+final _dir = _lang == 'en' ? 'screenshots' : 'screenshots/$_lang';
+
 Future<void> _loadFonts() async {
   final files = {
     'Roboto': 'test/fonts/Roboto-Regular.ttf',
@@ -32,6 +35,13 @@ Future<void> _loadFonts() async {
     if (!f.existsSync()) continue;
     final loader = FontLoader(e.key)
       ..addFont(Future.value(f.readAsBytesSync().buffer.asByteData()));
+    await loader.load();
+  }
+  // Arabic glyph fallback, registered under the same family.
+  final ar = File('test/fonts/NotoSansArabic.ttf');
+  if (ar.existsSync()) {
+    final loader = FontLoader('NotoArabic')
+      ..addFont(Future.value(ar.readAsBytesSync().buffer.asByteData()));
     await loader.load();
   }
 }
@@ -51,7 +61,14 @@ Future<void> _pumpScreen(
       overrides: [prefsProvider.overrideWithValue(prefs)],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.build(Brightness.light),
+        locale: Locale(_lang),
+        supportedLocales: const [Locale('en'), Locale('ar')],
+        localizationsDelegates: GlobalMaterialLocalizations.delegates,
+        theme: () {
+          final t = AppTheme.build(Brightness.light);
+          return t.copyWith(
+              textTheme: t.textTheme.apply(fontFamilyFallback: ['NotoArabic']));
+        }(),
         home: child,
       ),
     ),
@@ -68,7 +85,7 @@ Future<void> _snap(
   await _pumpScreen(tester, child, prefs);
   await expectLater(
     find.byType(MaterialApp),
-    matchesGoldenFile('screenshots/$name.png'),
+    matchesGoldenFile('$_dir/$name.png'),
   );
 }
 
@@ -108,6 +125,7 @@ void main() {
         'daily': {today: 14},
         'themeCode': 'system',
         'dailyGoal': 20,
+        'localeCode': _lang,
         'onboarded': true,
         'track': 'sie',
         'disclaimerAccepted': true,
@@ -138,7 +156,7 @@ void main() {
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/02_quiz_answered.png'),
+      matchesGoldenFile('$_dir/02_quiz_answered.png'),
     );
 
     // Scroll the body so the explanation card and source chip lead the frame.
@@ -146,7 +164,7 @@ void main() {
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/03_explanation.png'),
+      matchesGoldenFile('$_dir/03_explanation.png'),
     );
 
     // Series 7 calculation question, answered correctly.
@@ -165,7 +183,7 @@ void main() {
     await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/06_series7_options.png'),
+      matchesGoldenFile('$_dir/06_series7_options.png'),
     );
 
     await _snap(tester, const ExamPage(), prefs, '04_exam');

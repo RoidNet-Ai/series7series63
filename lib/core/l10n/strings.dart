@@ -18,6 +18,9 @@ class Strings {
   static const Map<String, Map<String, String>> _table = {
     'en': {
       'appName': 'Series & SIE Prep',
+      'nDone': '{n} done',
+      'nMissed': '{n} missed',
+      'passCommon': '{pct}% (commonly reported)',
       'settingsLanguage': 'Language',
       'langSystem': 'Device language',
       'translatedNote': 'The app is translated. Questions, answer choices and explanations stay in English, like the real exam.',
@@ -235,6 +238,9 @@ class Strings {
       'suffixMissed': 'missed',
     },
     'ar': {
+      'nDone': 'أُنجز {n}',
+      'nMissed': 'خاطئ {n}',
+      'passCommon': '{pct}% (رقم متداول)',
       'settingsLanguage': 'اللغة',
       'langSystem': 'لغة الجهاز',
       'translatedNote': 'واجهة التطبيق مترجمة. تبقى الأسئلة والخيارات والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
@@ -418,6 +424,10 @@ class Strings {
 }
 
 extension Tr on BuildContext {
+  /// Pass mark text, marked when the figure is not from an official source.
+  String passLabel(int pct, bool official) =>
+      official ? '$pct%' : tr('passCommon', {'pct': '$pct'});
+
 
   String tr(String key, [Map<String, String> args = const {}]) =>
       Strings.of(this).t(key, args);

@@ -72,7 +72,7 @@ class _SearchPageState extends ConsumerState<SearchPage> {
                     for (final q in _results)
                       Card(
                         child: ListTile(
-                          title: Text(q.question,
+                          title: Text(q.question, textDirection: TextDirection.ltr,
                               maxLines: 2, overflow: TextOverflow.ellipsis),
                           subtitle: Text(q.source,
                               style: Theme.of(context).textTheme.labelSmall),

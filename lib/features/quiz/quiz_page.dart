@@ -376,7 +376,7 @@ class _ExplanationCard extends StatelessWidget {
             Text(context.tr('explanation'),
                 style: Theme.of(context).textTheme.labelLarge),
             const SizedBox(height: 4),
-            Text(question.explanation),
+            Text(question.explanation, textDirection: TextDirection.ltr),
             const SizedBox(height: 10),
             Chip(
               avatar: const Icon(Icons.menu_book_outlined, size: 16),

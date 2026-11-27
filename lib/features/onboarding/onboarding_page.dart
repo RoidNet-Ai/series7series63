@@ -107,6 +107,27 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
               Expanded(child: Text(context.tr(k))),
             ]),
           ),
+        const SizedBox(height: 20),
+        Text(context.tr('settingsLanguage'), style: theme.textTheme.titleMedium),
+        const SizedBox(height: 8),
+        Wrap(
+          spacing: 8,
+          children: [
+            for (final (code, label) in [
+              ('system', context.tr('langSystem')),
+              ('en', 'English'),
+              ('ar', 'العربية'),
+            ])
+              ChoiceChip(
+                label: Text(label),
+                selected: ref.watch(progressProvider).localeCode == code,
+                onSelected: (_) =>
+                    ref.read(progressProvider.notifier).setLocale(code),
+              ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        Text(context.tr('translatedNote'), style: theme.textTheme.bodySmall),
       ],
     );
   }

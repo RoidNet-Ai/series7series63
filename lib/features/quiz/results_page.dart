@@ -79,7 +79,7 @@ class ResultsPage extends ConsumerWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(outcome.config.questions[i].question,
+                      Text(outcome.config.questions[i].question, textDirection: TextDirection.ltr,
                           style: Theme.of(context).textTheme.titleSmall),
                       const SizedBox(height: 8),
                       Text(

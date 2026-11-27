@@ -95,7 +95,10 @@ class SeriesPrepApp extends ConsumerWidget {
       theme: AppTheme.build(Brightness.light),
       darkTheme: AppTheme.build(Brightness.dark),
       themeMode: mode,
-      supportedLocales: const [Locale('en')],
+      locale: progress.localeCode == 'system'
+          ? null
+          : Locale(progress.localeCode),
+      supportedLocales: const [Locale('en'), Locale('ar')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       builder: (context, child) => _FirstRunGate(child: child!),
     );

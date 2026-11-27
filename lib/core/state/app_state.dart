@@ -55,6 +55,7 @@ class ProgressData {
     this.exams = const [],
     this.daily = const {},
     this.themeCode = 'system',
+    this.localeCode = 'system',
     this.dailyGoal = AppConfig.defaultDailyGoal,
     this.onboarded = false,
     this.track = 'sie',
@@ -82,6 +83,7 @@ class ProgressData {
   final Map<String, int> daily;
 
   final String themeCode;
+  final String localeCode;
   final int dailyGoal;
   final bool onboarded;
   /// Primary exam track id (sie, s7, s63); its topics are listed first.
@@ -163,6 +165,7 @@ class ProgressData {
     List<ExamResult>? exams,
     Map<String, int>? daily,
     String? themeCode,
+    String? localeCode,
     int? dailyGoal,
     bool? onboarded,
     String? track,
@@ -181,6 +184,7 @@ class ProgressData {
       exams: exams ?? this.exams,
       daily: daily ?? this.daily,
       themeCode: themeCode ?? this.themeCode,
+      localeCode: localeCode ?? this.localeCode,
       dailyGoal: dailyGoal ?? this.dailyGoal,
       onboarded: onboarded ?? this.onboarded,
       track: track ?? this.track,
@@ -219,6 +223,7 @@ class ProgressNotifier extends Notifier<ProgressData> {
             .toList(),
         daily: mapOf('daily'),
         themeCode: j['themeCode'] as String? ?? 'system',
+        localeCode: j['localeCode'] as String? ?? 'system',
         dailyGoal: j['dailyGoal'] as int? ?? AppConfig.defaultDailyGoal,
         onboarded: j['onboarded'] as bool? ?? false,
         track: j['track'] as String? ?? 'sie',
@@ -247,6 +252,7 @@ class ProgressNotifier extends Notifier<ProgressData> {
         'exams': s.exams.map((e) => e.toJson()).toList(),
         'daily': s.daily,
         'themeCode': s.themeCode,
+        'localeCode': s.localeCode,
         'dailyGoal': s.dailyGoal,
         'onboarded': s.onboarded,
         'track': s.track,
@@ -302,6 +308,11 @@ class ProgressNotifier extends Notifier<ProgressData> {
 
   Future<void> recordExam(ExamResult result) async {
     state = state.copyWith(exams: [...state.exams, result]);
+    await _save();
+  }
+
+  Future<void> setLocale(String code) async {
+    state = state.copyWith(localeCode: code);
     await _save();
   }
 

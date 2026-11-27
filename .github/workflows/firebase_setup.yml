@@ -14,6 +14,7 @@ jobs:
       ANDROID_PACKAGE: com.roidnet.series7series63
       IOS_BUNDLE: com.roidnet.series7series63
     steps:
+      - uses: actions/checkout@v4
       - name: Authenticate and register Android app
         env:
           SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
@@ -100,6 +101,14 @@ jobs:
           jq -r '.configFileContents' icfg.json | base64 -d > out/GoogleService-Info.plist
           grep -c BUNDLE_ID out/GoogleService-Info.plist || true
           rm -f "$KEY" google-services.json cfg.json icfg.json
+      - name: Check the CI fetch script
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          mkdir -p android/app
+          bash .github/scripts/fetch_google_services.sh
+          test -s android/app/google-services.json && echo "fetch script OK"
+          rm -f android/app/google-services.json
       - name: Upload client config (not secret keys)
         uses: actions/upload-artifact@v4
         with:

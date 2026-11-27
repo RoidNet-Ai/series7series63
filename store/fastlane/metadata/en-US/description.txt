@@ -12,10 +12,6 @@ What you get
 - Search across all questions and explanations.
 - Everything works offline. No account is needed.
 
-Free and Pro
-
-Core practice is free, with one full mock exam per day. Pro removes the daily mock limit, unlocks weak-area drills built from your mistakes, and removes ads. Pro is offered as a monthly or yearly subscription, or as a one-time lifetime purchase. Subscriptions renew automatically at the price shown in the store until you cancel. You can manage or cancel them in your store account settings. Prices are set by the store for your country.
-
 Good to know
 
 The app currently has 415 questions: 106 for the SIE, 236 for Series 7 and 73 for Series 63. That is smaller than the real exam pools, and the bank keeps growing. A full mock uses as many questions as the bank allows, up to the real exam length. Your practice accuracy shows how you are doing in this app. It does not predict your result on the real exam.

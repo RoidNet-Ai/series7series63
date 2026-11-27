@@ -1,23 +1,59 @@
-Series & SIE Prep gives you practice questions for three FINRA and NASAA exams: the Securities Industry Essentials (SIE), the Series 7 General Securities Representative exam, and the Series 63 Uniform Securities Agent State Law exam.
+📘 Series 7, 63 & SIE Exam Prep - Series 7 Exam Practice Test App
 
-Every question is original, written for this app, and comes with an explanation and a source reference so you can check the rule yourself. The questions are not copied from any exam provider and are not the questions on the real exam.
+Preparing for the Series 7 exam, the SIE exam or the Series 63 exam? Series & SIE Prep gives you original practice questions, timed mock exams and topic drills for all three FINRA and NASAA licensing exams in one app. Study a little each day, on any schedule.
 
-What you get
+✅ Series 7 exam practice questions with explanations and source references
+✅ SIE exam practice test with topic drills by content outline area
+✅ Series 63 exam questions on state securities law, advisers and agents
+✅ Timed mock exams that follow the published length of each exam
+✅ Works offline, no account needed
 
-- Questions grouped by topic for each exam: capital markets, products and risks, trading and accounts, and regulation for the SIE; equities, debt, options, packaged products, accounts, margin and settlement, and rules for the Series 7; advisers, broker-dealers and agents, securities and exemptions, and administrator powers and remedies for the Series 63.
-- Timed mock exams for each exam, set to the question count and time limit published by FINRA: SIE 75 questions in 1 hour 45 minutes (70 percent pass mark), Series 7 125 scored questions in 3 hours 45 minutes (72 percent pass mark), and Series 63 60 scored questions in 75 minutes. The Series 63 pass mark used in the app is the commonly reported 72 percent, not an official figure.
-- Practice modes: random sets, questions you often miss, bookmarks and a diagnostic test.
-- A missed-questions list that clears a question after two correct answers in a row.
-- Stats by topic so you can see where you are weak, and a daily goal with a streak.
-- Search across all questions and explanations.
-- Everything works offline. No account is needed.
+🎯 Series 7 Exam Practice Test and Topic Drills
 
-Free and Pro
+Series 7 exam prep works best in short, focused sessions. Pick a Series 7 exam topic such as equities, debt, options, accounts or margin and answer a set of questions. Every answer shows a clear explanation and the rule it comes from, so your Series 7 exam study time builds understanding.
 
-Core practice is free, with one full mock exam per day. Pro removes the daily mock limit, unlocks weak-area drills built from your mistakes, and removes ads. Pro is offered as a monthly or yearly subscription, or as a one-time lifetime purchase. Subscriptions renew automatically at the price shown in the store until you cancel. You can manage or cancel them in your store account settings. Prices are set by the store for your country.
+The Series 7 exam also tests numbers. Calculation questions on yields, margin and options breakeven have answers computed by code.
 
-Good to know
+✅ 236 Series 7 exam practice questions
+✅ Timed Series 7 exam mock with the published 125 scored questions and 3 hours 45 minutes
+✅ Series 7 exam missed-questions list: a question leaves it after two correct answers in a row
 
-The app currently has 415 questions: 106 for the SIE, 236 for Series 7 and 73 for Series 63. That is smaller than the real exam pools, and the bank keeps growing. A full mock uses as many questions as the bank allows, up to the real exam length. Your practice accuracy shows how you are doing in this app. It does not predict your result on the real exam.
+📊 SIE Exam Practice Questions by Topic
 
-Series & SIE Prep is an independent app. It is not affiliated with or endorsed by FINRA, NASAA, the SEC or any exam provider. The app does not give investment, legal or tax advice. Rules and exam formats change, so confirm details with the current FINRA and NASAA content outlines before you rely on them.
+The Securities Industry Essentials exam, called the SIE exam, covers capital markets, products and risks, trading, customer accounts and regulation. Use the SIE exam practice test to find weak topics first, then drill them.
+
+✅ 106 SIE exam practice questions
+✅ Timed SIE exam mock: 75 questions in 1 hour 45 minutes, 70 percent pass mark
+✅ Topic stats show where your SIE exam prep needs work
+
+⚖️ Series 63 Exam Practice Questions
+
+The Series 63 exam checks your knowledge of state securities law. Practice Series 63 exam questions on investment advisers, broker-dealers, agents, securities, exemptions and administrator powers. Questions cite the Uniform Securities Act, so you can read the rule yourself.
+
+✅ 73 Series 63 exam practice questions
+✅ Timed Series 63 exam mock: 60 scored questions in 75 minutes
+✅ The 72 percent Series 63 exam pass mark shown in the app is commonly reported, not an official figure
+
+🧠 Study Tools for Every Exam
+
+Set a daily goal, keep your streak and watch your accuracy by topic. Search all questions and explanations, bookmark hard ones, and use the diagnostic test to see where to start.
+
+✅ Bookmarks, search and daily goal
+✅ Stats by topic for the SIE exam, Series 7 exam and Series 63 exam
+✅ Arabic and English interface (questions are in English)
+
+🔒 Original Series 7 Exam Content You Can Trust
+
+Every question was written for this app. None are copied from an exam provider, and none are the questions on the real exam. The app currently has 415 questions, which is smaller than real exam pools, and the bank keeps growing. Your accuracy in the app shows how practice is going. It does not predict your result on the real exam.
+
+💎 Free and Pro
+
+Core practice is free with one full mock exam per day and ads. Pro removes the daily mock limit and ads and adds weak-area drills built from your mistakes. Pro is a monthly or yearly subscription, or a one-time lifetime purchase. Subscriptions renew automatically at the price shown in the store until you cancel in your store account settings.
+
+🚀 Start Your Series 7 Exam, SIE Exam and Series 63 Exam Prep Today
+
+Download now and take your first Series 7 exam practice test, SIE exam practice test or Series 63 exam practice test now.
+
+Series & SIE Prep is an independent app. It is not affiliated with or endorsed by FINRA, NASAA, the SEC or any exam provider. It does not give investment, legal or tax advice. Confirm exam details with the current FINRA and NASAA content outlines.
+
+For support and inquiries: info@roidnet.com

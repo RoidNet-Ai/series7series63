@@ -1,1 +1,1 @@
-series 63,series 7,sie,finra,securities,practice test,exam prep,license,broker,study guide,nasaa
+securities,license,licensing,broker,questions,quiz,study,guide,mock,flashcards,agent,options,test

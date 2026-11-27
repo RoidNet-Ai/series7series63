@@ -136,7 +136,7 @@ def frames(lang):
     t = T[lang]; sfx = lang
     b = bg(); headline(b, t["h"][0], lang)
     phone(b, "01_home.png", py=470)
-    card(b, 0, 1250, *t["c1"][0], lang, accent=BLUE, bigsize=78)
+    card(b, (40 if lang == "ar" else 0), 1445, *t["c1"][0], lang, accent=BLUE, bigsize=64, smallsize=32)
     save(b, f"{sfx}_1_hook.png")
     b = bg(); headline(b, t["h"][1], lang)
     phone(b, "02_quiz_answered.png", py=450, src_top=285)

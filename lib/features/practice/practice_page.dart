@@ -83,7 +83,7 @@ class _PracticeTile extends ConsumerWidget {
         subtitle: Text(
             '${questions.length}  ·  ${context.tr('nDone', {'n': '$answered/${questions.length}'})}  ·  ${context.tr('nMissed', {'n': '${missed.length}'})}'),
         childrenPadding:
-            const EdgeInsets.only(left: 16, right: 16, bottom: 12),
+            const EdgeInsetsDirectional.only(start: 16, end: 16, bottom: 12),
         children: [
           Row(
             children: [

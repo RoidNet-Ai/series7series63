@@ -1,0 +1,20 @@
+# Google Play listing notes (Series & SIE Prep)
+
+Written with flutter-android-store-listing, as the user chose (keyword density, emoji headers, check-mark bullets). Claims stay factual: counts are real (415 questions: 106 SIE, 236 Series 7, 73 Series 63), no pass-rate or "best" claims.
+
+Keywords (volumes from keywords.roidnet.com, Google Ads data, US, monthly, fetched 2026-11-27):
+- Primary: "series 7 exam" 22,200 (CPC 9.22, LOW)
+- Secondary: "sie exam" 33,100; "series 63 exam" 1,900; "series 7 practice test" 5,400; "series 63 practice test" 1,300; "sie exam prep" 5,400; "finra exam" 1,900; "sie practice test" 1,000
+- Saudi Arabia (2682) volumes for the same terms: 0 to 70 per month. The Arabic listing has no demand evidence; US is the market.
+Counts in full description (en): "series 7 exam" 15, "sie exam" 12, "series 63 exam" 11, "practice test" 8.
+
+Categories (in order): Education, Finance, Books & Reference
+Tags (English): Test preparation, Study guide, Education, Investment, Finance, Personal finance
+
+Subscription metadata (read from lib/core/billing: product ids pro_monthly, pro_yearly, pro_lifetime; entitlement pro). Base plan ids are for the user to confirm in Play Console:
+- pro_monthly (11/40), Name "Pro - Monthly" (13/55), base plan "pro-monthly-plan" (16/63)
+- pro_yearly (10/40), Name "Pro - Yearly" (12/55), base plan "pro-yearly-plan" (15/63)
+- pro_lifetime (12/40) one-time product, Name "Pro - Lifetime" (14/55)
+Prices are set by the user in the console.
+
+iOS (flutter-ios-store-listing): name "Series 7, 63 & SIE Exam Prep" (28), subtitle "FINRA and NASAA practice tests" (30), keyword field 98 chars with no word repeated from name or subtitle, no pricing in the description (renewal terms go in the IAP metadata and in the app).

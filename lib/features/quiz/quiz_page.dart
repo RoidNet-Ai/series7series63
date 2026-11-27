@@ -173,7 +173,7 @@ class _QuizPageState extends ConsumerState<QuizPage> {
             ),
             if (_secondsLeft != null)
               Padding(
-                padding: const EdgeInsets.only(right: 16),
+                padding: const EdgeInsetsDirectional.only(end: 16),
                 child: Center(
                   child: Text(
                     _fmtTime(_secondsLeft!),

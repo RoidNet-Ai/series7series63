@@ -182,6 +182,396 @@
    "answer": 0,
    "explanation": "Misrepresentation and omission of material facts violate Section 101.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
+  },
+  {
+   "id": "s63_remedies-015",
+   "q": "Under Section 403, the administrator may by rule or order require the filing of:",
+   "choices": [
+    "Sales literature and advertising communications addressed to prospective investors, including advisory clients",
+    "Only prospectuses",
+    "Only tax returns",
+    "Only customer statements"
+   ],
+   "answer": 0,
+   "explanation": "Section 403 covers any prospectus, pamphlet, circular, form letter, advertisement or other sales literature or advertising communication for prospective investors, including clients or prospective clients of an investment adviser, unless the security or transaction is exempt under Section 402 or is a federal covered security.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 403"
+  },
+  {
+   "id": "s63_remedies-016",
+   "q": "Section 403 filing of sales literature does NOT apply to a security that is:",
+   "choices": [
+    "Exempt under Section 402 or a federal covered security",
+    "Sold by an agent",
+    "Sold to retail clients",
+    "Listed on no exchange"
+   ],
+   "answer": 0,
+   "explanation": "Section 403 excludes securities or transactions exempted by Section 402 and federal covered securities.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 403"
+  },
+  {
+   "id": "s63_remedies-017",
+   "q": "Under Section 404, it is unlawful to make a false or misleading statement in any document filed with the administrator if the statement is:",
+   "choices": [
+    "False or misleading in any material respect",
+    "Typed",
+    "Late",
+    "Oral"
+   ],
+   "answer": 0,
+   "explanation": "Section 404 prohibits statements in filed documents or in a proceeding under the Act that are false or misleading in any material respect.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 404"
+  },
+  {
+   "id": "s63_remedies-018",
+   "q": "Under Section 405(a), the fact that a person or security is registered means:",
+   "choices": [
+    "The administrator has not found that the filed documents are true, complete and not misleading, and has not approved the merits",
+    "The administrator has endorsed the security",
+    "The security is safe",
+    "The issuer is guaranteed"
+   ],
+   "answer": 0,
+   "explanation": "Section 405(a) says registration is not a finding that any document is true, complete and not misleading, and does not mean the administrator has passed on the merits or recommended anyone.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 405(a)"
+  },
+  {
+   "id": "s63_remedies-019",
+   "q": "An agent tells a customer that a security is a good investment because the state administrator has registered it. Under Section 405(b), this is:",
+   "choices": [
+    "Unlawful",
+    "Allowed if the registration is current",
+    "Allowed in writing",
+    "Required disclosure"
+   ],
+   "answer": 0,
+   "explanation": "Section 405(b) makes it unlawful to make any representation to a prospective purchaser, customer or client inconsistent with the 405(a) statement that registration is not an approval.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 405(b)"
+  },
+  {
+   "id": "s63_remedies-020",
+   "q": "Under Section 406(b), it is unlawful for the administrator or the staff to:",
+   "choices": [
+    "Use for personal benefit information filed with or obtained by the administrator that is not made public",
+    "Examine a registrant",
+    "Publish rules",
+    "Issue subpoenas"
+   ],
+   "answer": 0,
+   "explanation": "Section 406(b) makes it unlawful to use non-public information for personal benefit.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 406(b)"
+  },
+  {
+   "id": "s63_remedies-021",
+   "q": "Under Section 407(a), the administrator may make public or private investigations:",
+   "choices": [
+    "Within or outside of the state as deemed necessary",
+    "Only within the state",
+    "Only after a criminal charge",
+    "Only with a court order"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(a) allows public or private investigations within or outside the state to determine whether anyone has violated or is about to violate the Act.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(a)"
+  },
+  {
+   "id": "s63_remedies-022",
+   "q": "Under Section 407(a), the administrator may also:",
+   "choices": [
+    "Publish information concerning any violation of the Act or a rule or order",
+    "Never publish anything",
+    "Publish only with FINRA permission",
+    "Publish only after a verdict"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(a)(3) lets the administrator publish information about violations.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(a)"
+  },
+  {
+   "id": "s63_remedies-023",
+   "q": "For an investigation or proceeding, the administrator may under Section 407(b):",
+   "choices": [
+    "Administer oaths, subpoena witnesses, compel attendance and require production of books and records",
+    "Only ask politely",
+    "Only call a vote",
+    "Only fine"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(b) lists these powers.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(b)"
+  },
+  {
+   "id": "s63_remedies-024",
+   "q": "When a person refuses to obey an administrator's subpoena, under Section 407(c) the administrator may:",
+   "choices": [
+    "Apply to a court, which may order the person to appear and produce evidence, with contempt punishment for disobedience",
+    "Arrest the person",
+    "Fine the person directly",
+    "Close the firm"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(c) provides for a court order on the administrator's application, enforced by contempt.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(c)"
+  },
+  {
+   "id": "s63_remedies-025",
+   "q": "Under Section 407(d), a person is NOT excused from testifying because:",
+   "choices": [
+    "The testimony may tend to incriminate him, but he cannot then be prosecuted for the matter after claiming the privilege (except for perjury or contempt)",
+    "The testimony is long",
+    "The person is busy",
+    "The matter is private"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(d) removes the self-incrimination excuse but gives protection from prosecution or penalty for the transaction after the person claims the privilege and is compelled to testify, except for perjury or contempt.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(d)"
+  },
+  {
+   "id": "s63_remedies-026",
+   "q": "Under Section 407(e), the administrator may issue and enforce subpoenas at the request of another state's administrator if:",
+   "choices": [
+    "The activities would be a violation of the Act had they occurred in this state",
+    "The other state asks politely",
+    "The case involves a bank",
+    "The amount is large"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(e) requires that the alleged violation would be a violation of this Act if it had occurred in this state.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(e)"
+  },
+  {
+   "id": "s63_remedies-027",
+   "q": "Under Section 408(a), the administrator may issue a cease and desist order:",
+   "choices": [
+    "With or without a prior hearing",
+    "Only after a hearing",
+    "Only after a criminal conviction",
+    "Only with a court order"
+   ],
+   "answer": 0,
+   "explanation": "Section 408(a) allows a cease and desist order with or without a prior hearing.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 408(a)"
+  },
+  {
+   "id": "s63_remedies-028",
+   "q": "Under Section 408(b), the administrator may bring an action in court to:",
+   "choices": [
+    "Enjoin acts or practices and enforce compliance, with a possible receiver or conservator",
+    "Send a violator to prison",
+    "Set commissions",
+    "Merge firms"
+   ],
+   "answer": 0,
+   "explanation": "Section 408(b) provides for injunctions, restraining orders, writs of mandamus and appointment of a receiver or conservator.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 408(b)"
+  },
+  {
+   "id": "s63_remedies-029",
+   "q": "In an action under Section 408(b), the court may enter an order of:",
+   "choices": [
+    "Rescission, restitution or disgorgement",
+    "Imprisonment",
+    "Adoption",
+    "Mortgage"
+   ],
+   "answer": 0,
+   "explanation": "Section 408(b) allows rescission, restitution or disgorgement against any person who engaged in a violation.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 408(b)"
+  },
+  {
+   "id": "s63_remedies-030",
+   "q": "In an action under Section 408(b), the court:",
+   "choices": [
+    "Does not require the administrator to post a bond",
+    "Requires a bond of $5,000",
+    "Requires a bond equal to 10%",
+    "Requires a surety"
+   ],
+   "answer": 0,
+   "explanation": "Section 408 says the court may not require the administrator to post a bond.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 408"
+  },
+  {
+   "id": "s63_remedies-031",
+   "q": "Under Section 409(a), a willful violation of the Act is punishable on conviction by a fine of not more than $5,000, imprisonment of not more than three years, or:",
+   "choices": [
+    "Both",
+    "Neither",
+    "Probation only",
+    "A warning"
+   ],
+   "answer": 0,
+   "explanation": "Section 409(a) provides for a fine of not more than $5,000 or imprisonment of not more than three years, or both.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 409(a)"
+  },
+  {
+   "id": "s63_remedies-032",
+   "q": "Under Section 409(a), a person may NOT be imprisoned for violating a rule or order if the person proves that he:",
+   "choices": [
+    "Had no knowledge of the rule or order",
+    "Was unwell",
+    "Paid the fine",
+    "Was not paid"
+   ],
+   "answer": 0,
+   "explanation": "Section 409(a) bars imprisonment for a rule or order violation if the person proves no knowledge of it.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 409(a)"
+  },
+  {
+   "id": "s63_remedies-033",
+   "q": "Under Section 409(b), the administrator may refer evidence of violations to:",
+   "choices": [
+    "The attorney general or the proper district attorney",
+    "The IRS only",
+    "FINRA only",
+    "The Federal Reserve"
+   ],
+   "answer": 0,
+   "explanation": "Section 409(b) names the attorney general or the proper district attorney, who may also proceed without a reference.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 409(b)"
+  },
+  {
+   "id": "s63_remedies-034",
+   "q": "Under Section 409(c), the Act:",
+   "choices": [
+    "Does not limit the state's power to punish conduct that is a crime by statute or at common law",
+    "Replaces all other criminal laws",
+    "Bars other prosecutions",
+    "Applies only to registrants"
+   ],
+   "answer": 0,
+   "explanation": "Section 409(c) says nothing in the Act limits that power.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 409(c)"
+  },
+  {
+   "id": "s63_remedies-035",
+   "q": "Under Section 410(a), a seller who offers or sells a security in violation of Section 201(a), 301 or 405(b) is liable to the buyer, who may recover:",
+   "choices": [
+    "The consideration paid, with interest, costs and reasonable attorneys' fees, less income received, on tender of the security",
+    "Only the commission",
+    "Treble damages",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(a) gives the buyer a right to recover the consideration paid plus interest, costs and attorneys' fees, less income received, upon tender of the security, or damages if the buyer no longer owns it.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-036",
+   "q": "Under Section 410(a), a buyer who no longer owns the security may sue for:",
+   "choices": [
+    "Damages",
+    "Nothing",
+    "Rescission only",
+    "A refund of fees only"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(a) allows damages if the buyer no longer owns the security.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-037",
+   "q": "Under Section 410(a), a seller who made an untrue statement or omission can avoid liability by proving that he:",
+   "choices": [
+    "Did not know, and in the exercise of reasonable care could not have known, of the untruth or omission",
+    "Was new",
+    "Was an agent",
+    "Was unpaid"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(a)(2) shifts the burden to the seller to prove lack of knowledge, with reasonable care.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-038",
+   "q": "Under Section 410(b), an unregistered adviser or one who defrauds a person paid for advice is liable to that person to recover:",
+   "choices": [
+    "The consideration paid for the advice and any loss due to the advice, with interest, costs and attorneys' fees, less income received",
+    "Nothing",
+    "Only the fee",
+    "Triple the fee"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(b) provides a recovery of consideration and loss with interest, costs and attorney's fees, less income received.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(b)"
+  },
+  {
+   "id": "s63_remedies-039",
+   "q": "Under Section 410(c), a person who controls a liable person is liable jointly and severally unless he proves that he:",
+   "choices": [
+    "Did not know, and in the exercise of reasonable care could not have known, of the facts creating the liability",
+    "Was a director",
+    "Was an employee",
+    "Was absent"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(c) names controlling persons, partners, officers, directors, employees who materially aid, and broker-dealers or agents who materially aid, all subject to that defense.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(c)"
+  },
+  {
+   "id": "s63_remedies-040",
+   "q": "Under Section 410(f), no person may sue under that section more than three years after the contract of sale or the rendering of advice, or after the expiration of:",
+   "choices": [
+    "Two years after discovery of the facts constituting the violation, whichever first occurs",
+    "Five years",
+    "Ten years",
+    "One year"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(f) says three years after the contract of sale or advice, or the expiration of two years after discovery, whichever first occurs.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(f)"
+  },
+  {
+   "id": "s63_remedies-041",
+   "q": "Under Section 410(g), a buyer cannot sue if, before suit, the buyer received a written refund offer and failed to accept it within:",
+   "choices": [
+    "Thirty days of its receipt",
+    "Five days",
+    "One year",
+    "Ninety days"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(g) bars suit if the buyer who owned the security received a written offer to refund the consideration with interest less income and did not accept it within thirty days.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(g)"
+  },
+  {
+   "id": "s63_remedies-042",
+   "q": "Under Section 410(i), a condition or provision binding a buyer or advisory client to waive compliance with the Act is:",
+   "choices": [
+    "Void",
+    "Binding if signed",
+    "Binding if initialed",
+    "Required"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(i) makes any waiver of compliance void.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(i)"
+  },
+  {
+   "id": "s63_remedies-043",
+   "q": "Under Section 410(e), a cause of action under the civil liability section:",
+   "choices": [
+    "Survives the death of a plaintiff or defendant",
+    "Ends at death",
+    "Ends at retirement",
+    "Is assigned to the state"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(e) says every cause of action survives the death of any person who might have been a plaintiff or defendant.",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(e)"
+  },
+  {
+   "id": "s63_remedies-044",
+   "q": "Under Section 410(j), the rights and remedies in the Act are:",
+   "choices": [
+    "In addition to other rights or remedies at law or in equity",
+    "Exclusive",
+    "Barred",
+    "Only for institutions"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(j) says they are in addition to other rights and remedies, but the Act creates no cause of action not specified in that section or 202(e).",
+   "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(j)"
   }
  ]
 }

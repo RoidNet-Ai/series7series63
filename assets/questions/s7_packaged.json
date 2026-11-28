@@ -312,6 +312,201 @@
    "answer": 2,
    "explanation": "529 plans are municipal fund securities, so MSRB rules apply to the broker-dealer that sells them.",
    "source": "MSRB guidance on municipal fund securities"
+  },
+  {
+   "id": "s7_packaged-025",
+   "q": "A mutual fund has total assets of $120 million, liabilities of $20 million and 5 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$19.30",
+    "$20.00",
+    "$20.80",
+    "$21.90"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (120 - 20) / 5 = $20.00.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-026",
+   "q": "A mutual fund has total assets of $50 million, liabilities of $4 million and 20 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$1.60",
+    "$2.30",
+    "$3.10",
+    "$4.20"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (50 - 4) / 20 = $2.30.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-027",
+   "q": "A mutual fund has total assets of $200 million, liabilities of $20 million and 5 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$35.30",
+    "$36.00",
+    "$36.80",
+    "$37.90"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (200 - 20) / 5 = $36.00.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-028",
+   "q": "A mutual fund has total assets of $120 million, liabilities of $4 million and 5 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$22.50",
+    "$23.20",
+    "$24.00",
+    "$25.10"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (120 - 4) / 5 = $23.20.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-029",
+   "q": "A mutual fund has total assets of $300 million, liabilities of $2 million and 12 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$24.13",
+    "$24.83",
+    "$25.63",
+    "$26.73"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (300 - 2) / 12 = $24.83.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-030",
+   "q": "A mutual fund has total assets of $200 million, liabilities of $10 million and 12 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$15.13",
+    "$15.83",
+    "$16.63",
+    "$17.73"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (200 - 10) / 12 = $15.83.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-031",
+   "q": "A mutual fund has total assets of $200 million, liabilities of $6 million and 12 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$15.47",
+    "$16.17",
+    "$16.97",
+    "$18.07"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (200 - 6) / 12 = $16.17.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-032",
+   "q": "A mutual fund has total assets of $50 million, liabilities of $2 million and 8 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$5.30",
+    "$6.00",
+    "$6.80",
+    "$7.90"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (50 - 2) / 8 = $6.00.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-033",
+   "q": "A mutual fund has total assets of $200 million, liabilities of $2 million and 12 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$15.80",
+    "$16.50",
+    "$17.30",
+    "$18.40"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (200 - 2) / 12 = $16.50.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-034",
+   "q": "A mutual fund has total assets of $300 million, liabilities of $2 million and 10 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$29.10",
+    "$29.80",
+    "$30.60",
+    "$31.70"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (300 - 2) / 10 = $29.80.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-035",
+   "q": "A mutual fund has total assets of $80 million, liabilities of $6 million and 20 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$3.00",
+    "$3.70",
+    "$4.50",
+    "$5.60"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (80 - 6) / 20 = $3.70.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-036",
+   "q": "A mutual fund has total assets of $200 million, liabilities of $20 million and 20 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$8.30",
+    "$9.00",
+    "$9.80",
+    "$10.90"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (200 - 20) / 20 = $9.00.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-037",
+   "q": "A mutual fund has total assets of $80 million, liabilities of $10 million and 8 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$8.05",
+    "$8.75",
+    "$9.55",
+    "$10.65"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (80 - 10) / 8 = $8.75.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-038",
+   "q": "A mutual fund has total assets of $50 million, liabilities of $6 million and 10 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$3.70",
+    "$4.40",
+    "$5.20",
+    "$6.30"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (50 - 6) / 10 = $4.40.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_packaged-039",
+   "q": "A mutual fund has total assets of $200 million, liabilities of $4 million and 20 million shares outstanding. What is its net asset value per share?",
+   "choices": [
+    "$9.10",
+    "$9.80",
+    "$10.60",
+    "$11.70"
+   ],
+   "answer": 1,
+   "explanation": "NAV per share is (assets minus liabilities) divided by shares: (200 - 4) / 20 = $9.80.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
   }
  ]
 }

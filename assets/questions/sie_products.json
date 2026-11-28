@@ -250,19 +250,6 @@
   },
   {
    "id": "sie_products-020",
-   "q": "A general obligation municipal bond is backed by:",
-   "choices": [
-    "A letter of credit only",
-    "Revenue from a specific project",
-    "A federal guarantee",
-    "The issuer's taxing power"
-   ],
-   "answer": 3,
-   "explanation": "GO bonds rely on the full faith and credit and taxing power of the issuer. Revenue bonds rely on project revenues.",
-   "source": "FINRA SIE outline, Section 2"
-  },
-  {
-   "id": "sie_products-021",
    "q": "A taxpayer in the 30% federal bracket compares a 3.5% tax-exempt bond with a taxable bond. The taxable-equivalent yield is:",
    "choices": [
     "3.5%",
@@ -275,20 +262,20 @@
    "source": "FINRA SIE outline, Section 2"
   },
   {
-   "id": "sie_products-022",
+   "id": "sie_products-021",
    "q": "A mutual fund that continuously issues and redeems its shares at net asset value is:",
    "choices": [
     "A real estate investment trust",
     "An open-end fund",
-    "A closed-end fund",
-    "A unit investment trust"
+    "A unit investment trust",
+    "A closed-end fund"
    ],
    "answer": 1,
    "explanation": "Open-end funds sell and redeem shares directly with the fund at NAV (plus any sales charge on purchase).",
    "source": "Investment Company Act of 1940"
   },
   {
-   "id": "sie_products-023",
+   "id": "sie_products-022",
    "q": "Closed-end fund shares are:",
    "choices": [
     "Issued continuously",
@@ -301,33 +288,33 @@
    "source": "Investment Company Act of 1940"
   },
   {
-   "id": "sie_products-024",
+   "id": "sie_products-023",
    "q": "An exchange-traded fund (ETF) shares:",
    "choices": [
     "Cannot hold bonds",
-    "Are always actively managed",
     "Trade intraday on an exchange",
-    "Trade only at end-of-day NAV"
+    "Trade only at end-of-day NAV",
+    "Are always actively managed"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "ETFs trade throughout the day on exchanges at market prices. Most track an index, though some are active.",
    "source": "FINRA SIE outline, Section 2"
   },
   {
-   "id": "sie_products-025",
+   "id": "sie_products-024",
    "q": "Which fee covers distribution and marketing costs of a mutual fund and is paid from fund assets?",
    "choices": [
-    "Redemption fee only",
-    "Front-end load",
     "Custody fee",
-    "12b-1 fee"
+    "Redemption fee only",
+    "12b-1 fee",
+    "Front-end load"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "12b-1 fees come out of fund assets each year. They are part of the expense ratio.",
    "source": "Investment Company Act of 1940, Rule 12b-1"
   },
   {
-   "id": "sie_products-026",
+   "id": "sie_products-025",
    "q": "A fund's sales charge reduction for investing a larger amount is called a:",
    "choices": [
     "Redemption",
@@ -340,24 +327,24 @@
    "source": "FINRA Rule 2342"
   },
   {
-   "id": "sie_products-027",
+   "id": "sie_products-026",
    "q": "A variable annuity's accumulation unit value changes with the performance of:",
    "choices": [
-    "The index of CPI",
     "The issuer's stock",
-    "The separate account subaccounts",
-    "The insurance company's bond portfolio"
+    "The insurance company's bond portfolio",
+    "The index of CPI",
+    "The separate account subaccounts"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Variable annuities invest in separate account subaccounts, so the investor bears investment risk. They are securities.",
    "source": "FINRA SIE outline, Section 2"
   },
   {
-   "id": "sie_products-028",
+   "id": "sie_products-027",
    "q": "A withdrawal from an annuity before age 59½ generally may trigger:",
    "choices": [
-    "A guarantee",
     "Free surrender",
+    "A guarantee",
     "A federal 10% additional tax on earnings",
     "Nothing"
    ],
@@ -366,7 +353,7 @@
    "source": "FINRA SIE outline, Section 2"
   },
   {
-   "id": "sie_products-029",
+   "id": "sie_products-028",
    "q": "An option contract on a stock normally covers how many shares?",
    "choices": [
     "10",
@@ -379,33 +366,33 @@
    "source": "Options Clearing Corporation disclosure"
   },
   {
-   "id": "sie_products-030",
+   "id": "sie_products-029",
    "q": "An investor who buys a call option has the right to:",
    "choices": [
+    "Receive dividends",
     "Buy the stock at the strike",
     "Sell the stock at the strike",
-    "Receive dividends",
     "Buy only at market"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A call gives the holder the right to buy the underlying at the strike price. A put gives the right to sell.",
    "source": "FINRA SIE outline, Section 2"
   },
   {
-   "id": "sie_products-031",
+   "id": "sie_products-030",
    "q": "The maximum loss for a buyer of a put option is:",
    "choices": [
-    "The strike price",
+    "The premium paid",
     "Unlimited",
-    "Zero",
-    "The premium paid"
+    "The strike price",
+    "Zero"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The buyer can lose only the premium paid.",
    "source": "FINRA SIE outline, Section 2"
   },
   {
-   "id": "sie_products-032",
+   "id": "sie_products-031",
    "q": "A call has a strike of 50 and the stock trades at 58. The intrinsic value is:",
    "choices": [
     "$0",
@@ -418,20 +405,20 @@
    "source": "FINRA SIE outline, Section 2"
   },
   {
-   "id": "sie_products-033",
+   "id": "sie_products-032",
    "q": "A REIT must generally pass through most of its income to shareholders and is:",
    "choices": [
     "A UIT",
     "An insurance product",
-    "A company that invests in real estate or mortgages",
-    "A bond"
+    "A bond",
+    "A company that invests in real estate or mortgages"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "REITs own or finance income-producing real estate and distribute most taxable income to shareholders.",
    "source": "FINRA SIE outline, Section 2"
   },
   {
-   "id": "sie_products-034",
+   "id": "sie_products-033",
    "q": "A bond with a 5% coupon and $1,000 par pays how much interest per year?",
    "choices": [
     "$5",
@@ -444,11 +431,11 @@
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-035",
+   "id": "sie_products-034",
    "q": "A bond trading above par is said to trade at a:",
    "choices": [
-    "Par yield",
     "Discount",
+    "Par yield",
     "Premium",
     "Parity"
    ],
@@ -457,77 +444,77 @@
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-036",
+   "id": "sie_products-035",
    "q": "A bond trading below par is said to trade at a:",
    "choices": [
     "Surplus",
+    "Premium",
     "Discount",
-    "Parity",
-    "Premium"
+    "Parity"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "A price below par is a discount.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-037",
+   "id": "sie_products-036",
    "q": "When market interest rates rise, the price of an existing fixed-rate bond usually:",
    "choices": [
+    "Stays the same",
     "Falls",
     "Doubles",
-    "Stays the same",
     "Rises"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Bond prices and market yields move in opposite directions.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-038",
+   "id": "sie_products-037",
    "q": "A zero-coupon bond is issued:",
    "choices": [
+    "At a discount to par and pays par at maturity",
     "With no maturity date",
     "At par and pays coupons",
-    "At a premium and pays interest monthly",
-    "At a discount to par and pays par at maturity"
+    "At a premium and pays interest monthly"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Zero-coupon bonds pay no periodic interest and are issued at a discount.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-039",
+   "id": "sie_products-038",
    "q": "Which security represents ownership in a corporation?",
    "choices": [
     "A certificate of deposit",
+    "A Treasury bill",
     "A corporate bond",
-    "Common stock",
-    "A Treasury bill"
+    "Common stock"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Common stock is an equity ownership interest.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-040",
+   "id": "sie_products-039",
    "q": "Preferred stock holders generally have a claim on dividends that is:",
    "choices": [
-    "Ahead of common stockholders",
     "Never paid",
     "Behind common stockholders",
+    "Ahead of common stockholders",
     "Equal to bondholders"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Preferred dividends are paid before common dividends.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-041",
+   "id": "sie_products-040",
    "q": "In liquidation, which holders are paid first?",
    "choices": [
     "Secured creditors and bondholders",
-    "Common stockholders",
     "Employees' friends",
+    "Common stockholders",
     "Preferred stockholders"
    ],
    "answer": 0,
@@ -535,7 +522,7 @@
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-042",
+   "id": "sie_products-041",
    "q": "A stock split of 2 for 1 does what to the number of shares and price per share?",
    "choices": [
     "Doubles shares and halves the price",
@@ -548,137 +535,137 @@
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-043",
+   "id": "sie_products-042",
    "q": "A reverse stock split:",
    "choices": [
-    "Cancels the stock",
-    "Pays a dividend",
     "Reduces the number of shares and raises the price per share",
-    "Increases shares"
+    "Cancels the stock",
+    "Increases shares",
+    "Pays a dividend"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A reverse split consolidates shares.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-044",
+   "id": "sie_products-043",
    "q": "An American depositary receipt (ADR) represents:",
    "choices": [
+    "A municipal bond",
     "A mutual fund share",
     "Shares of a foreign company traded in the US",
-    "A municipal bond",
     "A US Treasury note"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "ADRs are US-traded certificates for foreign shares.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-045",
+   "id": "sie_products-044",
    "q": "A right gives an existing shareholder the privilege to:",
    "choices": [
-    "Receive a bond",
-    "Sell shares at par",
+    "Vote twice",
     "Buy new shares, often at a discount, before the public",
-    "Vote twice"
+    "Receive a bond",
+    "Sell shares at par"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Rights let shareholders maintain their proportional ownership.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-046",
+   "id": "sie_products-045",
    "q": "A warrant is typically issued with:",
    "choices": [
-    "A municipal note",
     "A money market fund",
+    "A bank deposit",
     "A bond or preferred stock as a sweetener, with a longer life than a right",
-    "A bank deposit"
+    "A municipal note"
    ],
    "answer": 2,
    "explanation": "Warrants are often attached to other securities and last years.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-047",
+   "id": "sie_products-046",
    "q": "A mutual fund is priced:",
    "choices": [
-    "Once per day at net asset value after the close",
+    "By the SEC",
     "At par",
-    "Continuously on an exchange",
-    "By the SEC"
+    "Once per day at net asset value after the close",
+    "Continuously on an exchange"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Open-end funds are forward priced at NAV.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-048",
+   "id": "sie_products-047",
    "q": "Net asset value per share equals:",
    "choices": [
-    "Total assets divided by liabilities",
     "Total assets minus liabilities, divided by shares outstanding",
-    "Price times shares",
-    "Dividends over price"
+    "Dividends over price",
+    "Total assets divided by liabilities",
+    "Price times shares"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "NAV is net assets divided by shares outstanding.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-049",
+   "id": "sie_products-048",
    "q": "An exchange-traded fund (ETF) differs from a mutual fund because it:",
    "choices": [
+    "Is priced once daily",
     "Trades throughout the day on an exchange",
     "Cannot hold stocks",
-    "Has no holdings",
-    "Is priced once daily"
+    "Has no holdings"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "ETFs trade like stocks during market hours.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-050",
+   "id": "sie_products-049",
    "q": "A closed-end fund:",
    "choices": [
-    "Redeems shares daily",
     "Issues a fixed number of shares that trade in the secondary market",
     "Has no portfolio",
-    "Is guaranteed by the FDIC"
+    "Is guaranteed by the FDIC",
+    "Redeems shares daily"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Closed-end fund shares trade on exchanges at market prices.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-051",
+   "id": "sie_products-050",
    "q": "A call option gives the holder the right to:",
    "choices": [
-    "Buy the underlying at the strike price",
     "Sell the underlying",
-    "Vote the shares",
-    "Receive dividends"
+    "Buy the underlying at the strike price",
+    "Receive dividends",
+    "Vote the shares"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A call is a right to buy.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-052",
+   "id": "sie_products-051",
    "q": "A put option gives the holder the right to:",
    "choices": [
     "Sell the underlying at the strike price",
+    "Buy the underlying",
     "Convert to bonds",
-    "Receive interest",
-    "Buy the underlying"
+    "Receive interest"
    ],
    "answer": 0,
    "explanation": "A put is a right to sell.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-053",
+   "id": "sie_products-052",
    "q": "One standard equity option contract usually covers how many shares?",
    "choices": [
     "10",
@@ -691,33 +678,33 @@
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-054",
+   "id": "sie_products-053",
    "q": "The buyer of an option pays the seller a:",
    "choices": [
     "Premium",
+    "Dividend",
     "Commission to the OCC only",
-    "Coupon",
-    "Dividend"
+    "Coupon"
    ],
    "answer": 0,
    "explanation": "The option premium is paid by the buyer to the seller.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-055",
+   "id": "sie_products-054",
    "q": "An option that has a positive intrinsic value is:",
    "choices": [
-    "Out of the money",
-    "At par",
     "In the money",
-    "Expired"
+    "Expired",
+    "At par",
+    "Out of the money"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "In-the-money options have intrinsic value.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-056",
+   "id": "sie_products-055",
    "q": "A Treasury bill is issued with a maturity of:",
    "choices": [
     "Two to ten years",
@@ -730,93 +717,93 @@
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-057",
+   "id": "sie_products-056",
    "q": "Treasury notes have maturities of:",
    "choices": [
+    "Under one year",
     "Over twenty years",
-    "One day",
     "Two to ten years",
-    "Under one year"
+    "One day"
    ],
    "answer": 2,
    "explanation": "Notes mature in 2 to 10 years.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-058",
+   "id": "sie_products-057",
    "q": "Treasury bonds have maturities of more than:",
    "choices": [
     "Two years",
     "Five years",
-    "One year",
-    "Ten years"
+    "Ten years",
+    "One year"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Bonds mature in over 10 years, up to 30.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-059",
+   "id": "sie_products-058",
    "q": "Municipal bond interest is generally exempt from:",
    "choices": [
-    "Federal income tax",
     "Sales tax",
     "Estate tax",
-    "All taxes"
+    "All taxes",
+    "Federal income tax"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Municipal interest is generally federally tax exempt.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-060",
+   "id": "sie_products-059",
    "q": "A certificate of deposit issued by a bank is generally:",
    "choices": [
-    "SIPC insured",
     "FDIC insured up to applicable limits",
-    "Not insured",
-    "Insured by the SEC"
+    "SIPC insured",
+    "Insured by the SEC",
+    "Not insured"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Bank deposits are FDIC insured within limits.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-061",
+   "id": "sie_products-060",
    "q": "A variable annuity's value during accumulation depends on:",
    "choices": [
-    "The performance of the subaccounts chosen",
     "The Dow Jones average only",
+    "The performance of the subaccounts chosen",
     "A fixed rate set by the SEC",
     "Treasury yields only"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Variable annuity values vary with the investment subaccounts.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-062",
+   "id": "sie_products-061",
    "q": "Commercial paper is:",
    "choices": [
-    "A government note",
     "Short-term unsecured corporate debt, up to 270 days",
+    "Equity",
     "Long-term bonds",
-    "Equity"
+    "A government note"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Commercial paper has maturities up to 270 days to avoid SEC registration.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {
-   "id": "sie_products-063",
+   "id": "sie_products-062",
    "q": "Banker's acceptances are commonly used to finance:",
    "choices": [
+    "Car sales",
     "International trade",
     "Home mortgages",
-    "Student loans",
-    "Car sales"
+    "Student loans"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Banker's acceptances finance trade transactions.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   }

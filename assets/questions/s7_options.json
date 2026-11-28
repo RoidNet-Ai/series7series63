@@ -962,6 +962,630 @@
    "answer": 1,
    "explanation": "A long put is a bearish position.",
    "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-075",
+   "q": "An investor buys 1 put option with a strike of 55 for a premium of $1.5. What is the break-even price at expiration?",
+   "choices": [
+    "$50.5",
+    "$53.5",
+    "$56.5",
+    "$58.5"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 55 - 1.5 = 53.5.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-076",
+   "q": "An investor buys 1 put option with a strike of 75 for a premium of $1. What is the break-even price at expiration?",
+   "choices": [
+    "$72",
+    "$74",
+    "$76",
+    "$79"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 75 - 1 = 74.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-077",
+   "q": "An investor buys 1 call option with a strike of 30 for a premium of $2. What is the break-even price at expiration?",
+   "choices": [
+    "$28",
+    "$32",
+    "$36",
+    "$37"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike plus premium: 30 + 2 = 32.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-078",
+   "q": "An investor buys 1 call option with a strike of 45 for a premium of $3. What is the break-even price at expiration?",
+   "choices": [
+    "$42",
+    "$48",
+    "$53",
+    "$54"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike plus premium: 45 + 3 = 48.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-079",
+   "q": "An investor buys 1 call option with a strike of 45 for a premium of $2. What is the break-even price at expiration?",
+   "choices": [
+    "$43",
+    "$47",
+    "$51",
+    "$52"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike plus premium: 45 + 2 = 47.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-080",
+   "q": "An investor buys 1 put option with a strike of 60 for a premium of $4. What is the break-even price at expiration?",
+   "choices": [
+    "$48",
+    "$56",
+    "$61",
+    "$64"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 60 - 4 = 56.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-081",
+   "q": "An investor buys 1 put option with a strike of 50 for a premium of $2. What is the break-even price at expiration?",
+   "choices": [
+    "$44",
+    "$48",
+    "$52",
+    "$53"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 50 - 2 = 48.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-082",
+   "q": "An investor buys 1 put option with a strike of 45 for a premium of $2.5. What is the break-even price at expiration?",
+   "choices": [
+    "$37.5",
+    "$42.5",
+    "$47.5",
+    "$52.5"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 45 - 2.5 = 42.5.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-083",
+   "q": "An investor buys 1 put option with a strike of 35 for a premium of $1. What is the break-even price at expiration?",
+   "choices": [
+    "$32",
+    "$34",
+    "$36",
+    "$39"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 35 - 1 = 34.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-084",
+   "q": "An investor buys 1 call option with a strike of 40 for a premium of $3.5. What is the break-even price at expiration?",
+   "choices": [
+    "$36.5",
+    "$43.5",
+    "$48.5",
+    "$50.5"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike plus premium: 40 + 3.5 = 43.5.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-085",
+   "q": "An investor buys 1 put option with a strike of 50 for a premium of $3. What is the break-even price at expiration?",
+   "choices": [
+    "$41",
+    "$47",
+    "$52",
+    "$53"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 50 - 3 = 47.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-086",
+   "q": "An investor buys 1 call option with a strike of 45 for a premium of $3.5. What is the break-even price at expiration?",
+   "choices": [
+    "$41.5",
+    "$48.5",
+    "$53.5",
+    "$55.5"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike plus premium: 45 + 3.5 = 48.5.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-087",
+   "q": "An investor buys 1 put option with a strike of 30 for a premium of $4. What is the break-even price at expiration?",
+   "choices": [
+    "$18",
+    "$26",
+    "$31",
+    "$34"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 30 - 4 = 26.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-088",
+   "q": "An investor buys 1 put option with a strike of 65 for a premium of $2.5. What is the break-even price at expiration?",
+   "choices": [
+    "$57.5",
+    "$62.5",
+    "$67.5",
+    "$72.5"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 65 - 2.5 = 62.5.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-089",
+   "q": "An investor buys 1 put option with a strike of 30 for a premium of $2. What is the break-even price at expiration?",
+   "choices": [
+    "$24",
+    "$28",
+    "$32",
+    "$33"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 30 - 2 = 28.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-090",
+   "q": "An investor buys 1 call option with a strike of 35 for a premium of $2.5. What is the break-even price at expiration?",
+   "choices": [
+    "$32.5",
+    "$37.5",
+    "$42.5",
+    "$47.5"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike plus premium: 35 + 2.5 = 37.5.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-091",
+   "q": "An investor buys 1 put option with a strike of 35 for a premium of $1.5. What is the break-even price at expiration?",
+   "choices": [
+    "$30.5",
+    "$33.5",
+    "$36.5",
+    "$38.5"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike minus premium: 35 - 1.5 = 33.5.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-092",
+   "q": "An investor buys 1 call option with a strike of 60 for a premium of $5. What is the break-even price at expiration?",
+   "choices": [
+    "$55",
+    "$65",
+    "$70",
+    "$75"
+   ],
+   "answer": 1,
+   "explanation": "Break-even is strike plus premium: 60 + 5 = 65.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-093",
+   "q": "An investor buys 5 call contracts at a premium of $1.5 each. What is the maximum possible loss?",
+   "choices": [
+    "$700",
+    "$750",
+    "$850",
+    "$1,500"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 5 x 100 x $1.5 = $750.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-094",
+   "q": "An investor buys 3 call contracts at a premium of $4 each. What is the maximum possible loss?",
+   "choices": [
+    "$1,150",
+    "$1,200",
+    "$1,300",
+    "$2,400"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 3 x 100 x $4 = $1,200.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-095",
+   "q": "An investor buys 5 call contracts at a premium of $4 each. What is the maximum possible loss?",
+   "choices": [
+    "$1,950",
+    "$2,000",
+    "$2,100",
+    "$4,000"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 5 x 100 x $4 = $2,000.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-096",
+   "q": "An investor buys 10 call contracts at a premium of $2.5 each. What is the maximum possible loss?",
+   "choices": [
+    "$2,450",
+    "$2,500",
+    "$2,600",
+    "$5,000"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 10 x 100 x $2.5 = $2,500.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-097",
+   "q": "An investor buys 5 call contracts at a premium of $2.5 each. What is the maximum possible loss?",
+   "choices": [
+    "$1,200",
+    "$1,250",
+    "$1,350",
+    "$2,500"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 5 x 100 x $2.5 = $1,250.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-098",
+   "q": "An investor buys 10 call contracts at a premium of $6 each. What is the maximum possible loss?",
+   "choices": [
+    "$5,950",
+    "$6,000",
+    "$6,100",
+    "$12,000"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 10 x 100 x $6 = $6,000.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-099",
+   "q": "An investor buys 5 call contracts at a premium of $6 each. What is the maximum possible loss?",
+   "choices": [
+    "$2,950",
+    "$3,000",
+    "$3,100",
+    "$6,000"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 5 x 100 x $6 = $3,000.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-100",
+   "q": "An investor buys 1 call contract at a premium of $1.5 each. What is the maximum possible loss?",
+   "choices": [
+    "$100",
+    "$150",
+    "$250",
+    "$300"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 1 x 100 x $1.5 = $150.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-101",
+   "q": "An investor buys 2 call contracts at a premium of $1.5 each. What is the maximum possible loss?",
+   "choices": [
+    "$250",
+    "$300",
+    "$400",
+    "$600"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 2 x 100 x $1.5 = $300.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-102",
+   "q": "An investor buys 2 call contracts at a premium of $2 each. What is the maximum possible loss?",
+   "choices": [
+    "$350",
+    "$400",
+    "$500",
+    "$800"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 2 x 100 x $2 = $400.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-103",
+   "q": "An investor buys 3 call contracts at a premium of $2.5 each. What is the maximum possible loss?",
+   "choices": [
+    "$700",
+    "$750",
+    "$850",
+    "$1,500"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 3 x 100 x $2.5 = $750.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-104",
+   "q": "An investor buys 5 call contracts at a premium of $3 each. What is the maximum possible loss?",
+   "choices": [
+    "$1,450",
+    "$1,500",
+    "$1,600",
+    "$3,000"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 5 x 100 x $3 = $1,500.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-105",
+   "q": "An investor buys 3 call contracts at a premium of $5 each. What is the maximum possible loss?",
+   "choices": [
+    "$1,450",
+    "$1,500",
+    "$1,600",
+    "$3,000"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 3 x 100 x $5 = $1,500.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-106",
+   "q": "An investor buys 3 call contracts at a premium of $2 each. What is the maximum possible loss?",
+   "choices": [
+    "$550",
+    "$600",
+    "$700",
+    "$1,200"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 3 x 100 x $2 = $600.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-107",
+   "q": "An investor buys 5 call contracts at a premium of $2 each. What is the maximum possible loss?",
+   "choices": [
+    "$950",
+    "$1,000",
+    "$1,100",
+    "$2,000"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 5 x 100 x $2 = $1,000.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-108",
+   "q": "An investor buys 1 call contract at a premium of $3 each. What is the maximum possible loss?",
+   "choices": [
+    "$250",
+    "$300",
+    "$400",
+    "$600"
+   ],
+   "answer": 1,
+   "explanation": "Maximum loss for a buyer is the premium paid: 1 x 100 x $3 = $300.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-109",
+   "q": "A call option has a strike of 45 and the stock trades at 53. What is its intrinsic value per share?",
+   "choices": [
+    "$8",
+    "$19",
+    "$22",
+    "$31"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-110",
+   "q": "A call option has a strike of 40 and the stock trades at 52. What is its intrinsic value per share?",
+   "choices": [
+    "$12",
+    "$27",
+    "$30",
+    "$43"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-111",
+   "q": "A call option has a strike of 55 and the stock trades at 58. What is its intrinsic value per share?",
+   "choices": [
+    "$3",
+    "$9",
+    "$12",
+    "$16"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-112",
+   "q": "A put option has a strike of 45 and the stock trades at 37. What is its intrinsic value per share?",
+   "choices": [
+    "$8",
+    "$19",
+    "$22",
+    "$31"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: strike minus stock.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-113",
+   "q": "A put option has a strike of 65 and the stock trades at 57. What is its intrinsic value per share?",
+   "choices": [
+    "$8",
+    "$19",
+    "$22",
+    "$31"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: strike minus stock.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-114",
+   "q": "A put option has a strike of 45 and the stock trades at 33. What is its intrinsic value per share?",
+   "choices": [
+    "$12",
+    "$27",
+    "$30",
+    "$43"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: strike minus stock.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-115",
+   "q": "A put option has a strike of 60 and the stock trades at 52. What is its intrinsic value per share?",
+   "choices": [
+    "$8",
+    "$19",
+    "$22",
+    "$31"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: strike minus stock.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-116",
+   "q": "A call option has a strike of 50 and the stock trades at 58. What is its intrinsic value per share?",
+   "choices": [
+    "$8",
+    "$19",
+    "$22",
+    "$31"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-117",
+   "q": "A put option has a strike of 55 and the stock trades at 50. What is its intrinsic value per share?",
+   "choices": [
+    "$5",
+    "$13",
+    "$16",
+    "$22"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: strike minus stock.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-118",
+   "q": "A call option has a strike of 65 and the stock trades at 73. What is its intrinsic value per share?",
+   "choices": [
+    "$8",
+    "$19",
+    "$22",
+    "$31"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-119",
+   "q": "A call option has a strike of 60 and the stock trades at 72. What is its intrinsic value per share?",
+   "choices": [
+    "$12",
+    "$27",
+    "$30",
+    "$43"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-120",
+   "q": "A call option has a strike of 60 and the stock trades at 65. What is its intrinsic value per share?",
+   "choices": [
+    "$5",
+    "$13",
+    "$16",
+    "$22"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-121",
+   "q": "A call option has a strike of 65 and the stock trades at 68. What is its intrinsic value per share?",
+   "choices": [
+    "$3",
+    "$9",
+    "$12",
+    "$16"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
+  },
+  {
+   "id": "s7_options-122",
+   "q": "A call option has a strike of 55 and the stock trades at 63. What is its intrinsic value per share?",
+   "choices": [
+    "$8",
+    "$19",
+    "$22",
+    "$31"
+   ],
+   "answer": 0,
+   "explanation": "In-the-money intrinsic value: stock minus strike.",
+   "source": "FINRA Series 7 content outline, Function 4; computed"
   }
  ]
 }

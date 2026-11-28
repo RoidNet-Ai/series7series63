@@ -13,14 +13,14 @@ The Series 7 is a long exam, so short and focused sessions work well. Pick a top
 
 The Series 7 also tests numbers. Calculation questions on yields, margin and options breakeven have their answers computed by code, so the math is checked.
 
-✅ 396 Series 7 practice questions
+✅ 580 Series 7 practice questions
 ✅ A missed-questions list, where a question leaves the list after two correct answers in a row
 
 📊 SIE Practice Test by Topic
 
 The Securities Industry Essentials exam covers capital markets, products and risks, trading, customer accounts and regulation. Start with a topic drill to find weak areas, then take the timed SIE mock: 75 questions in 1 hour 45 minutes, with the 70 percent pass mark FINRA publishes. Your stats by topic show what to review next.
 
-✅ 207 SIE practice questions
+✅ 206 SIE practice questions
 ✅ Stats by topic, a daily goal and a streak
 
 ⚖️ Series 63 Practice Questions
@@ -36,7 +36,7 @@ Set a daily goal, keep your streak and watch your accuracy by topic. Search ever
 
 🔒 Original Content
 
-Every question was written for this app. None are copied from an exam provider, and none are the questions on the real exam. The app has 1,023 questions today, which is smaller than the real exam pools, and the bank keeps growing. Your accuracy in the app shows how your practice is going. It does not predict your result on the real exam.
+Every question was written for this app. None are copied from an exam provider, and none are the questions on the real exam. The app has 1,205 questions today, which is smaller than the real exam pools, and the bank keeps growing. Your accuracy in the app shows how your practice is going. It does not predict your result on the real exam.
 
 💎 Free and Pro
 

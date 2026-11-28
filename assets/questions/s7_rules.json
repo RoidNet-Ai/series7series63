@@ -988,6 +988,84 @@
    "answer": 3,
    "explanation": "Rule 10b-10(a)(4) requires a statement that the debt security may be redeemed before maturity and that this could affect yield.",
    "source": "17 CFR 240.10b-10(a)(4)"
+  },
+  {
+   "id": "s7_rules-077",
+   "q": "Under Securities Act Rule 135, a notice of a proposed registered offering must include a statement that it:",
+   "choices": [
+    "Does not constitute an offer of any securities for sale",
+    "Guarantees the offering price",
+    "Names the lead underwriters",
+    "Promises a return"
+   ],
+   "answer": 0,
+   "explanation": "Rule 135(a)(1) requires a legend that the notice is not an offer of securities for sale.",
+   "source": "17 CFR 230.135(a)(1)"
+  },
+  {
+   "id": "s7_rules-078",
+   "q": "A Rule 135 notice of a proposed registered offering may describe the manner and purpose of the offering but may not:",
+   "choices": [
+    "State the issuer's name",
+    "Give the amount offered",
+    "State the anticipated timing",
+    "Name the underwriters"
+   ],
+   "answer": 3,
+   "explanation": "Rule 135(a)(2)(v) permits a brief statement of the manner and purpose of the offering without naming the underwriters.",
+   "source": "17 CFR 230.135(a)(2)(v)"
+  },
+  {
+   "id": "s7_rules-079",
+   "q": "Under Securities Act Rule 135, which information may a notice of a proposed offering include?",
+   "choices": [
+    "The offering's expected first-day price gain",
+    "The title, amount and basic terms of the securities",
+    "Testimonials from investors",
+    "A forecast of the issuer's earnings"
+   ],
+   "answer": 1,
+   "explanation": "Rule 135(a)(2)(ii) permits the title, amount and basic terms of the securities offered.",
+   "source": "17 CFR 230.135(a)(2)(ii)"
+  },
+  {
+   "id": "s7_rules-080",
+   "q": "Under Rule 415, securities on an automatic shelf registration statement may be offered and sold only if no more than how many years have elapsed since the initial effective date?",
+   "choices": [
+    "Five years",
+    "One year",
+    "Three years",
+    "Ten years"
+   ],
+   "answer": 2,
+   "explanation": "Rule 415(a)(5) sets a three-year limit, with the exceptions stated there.",
+   "source": "17 CFR 230.415(a)(5)"
+  },
+  {
+   "id": "s7_rules-081",
+   "q": "Under Securities Act Rule 164, an immaterial or unintentional failure to file a free writing prospectus on time does not violate Section 5(b)(1) if the issuer made a good faith effort and files it:",
+   "choices": [
+    "Never",
+    "As soon as practicable after discovering the failure",
+    "Within one year",
+    "Only on SEC request"
+   ],
+   "answer": 1,
+   "explanation": "Rule 164(b) requires a good faith and reasonable effort to comply and filing as soon as practicable after discovery.",
+   "source": "17 CFR 230.164(b)"
+  },
+  {
+   "id": "s7_rules-082",
+   "q": "Under Rule 433, a free writing prospectus used in reliance on the rule must contain a legend that:",
+   "choices": [
+    "Tells readers how to get the registration statement and prospectus",
+    "States the final price",
+    "Names every investor",
+    "Guarantees the issuer's earnings"
+   ],
+   "answer": 0,
+   "explanation": "Rule 433(c)(2)(i) requires a legend, and (c)(2)(ii) allows an email address and web location for getting the documents.",
+   "source": "17 CFR 230.433(c)(2)"
   }
  ]
 }

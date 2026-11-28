@@ -1,0 +1,506 @@
+[
+{
+"t": "Access person",
+"d": "A supervised person with access to nonpublic information about client trades or holdings."
+},
+{
+"t": "Accrued interest",
+"d": "Interest earned on a bond since the last coupon date that the buyer pays the seller at settlement."
+},
+{
+"t": "Administrator",
+"d": "The state securities regulator under the Uniform Securities Act."
+},
+{
+"t": "ADR",
+"d": "An American depositary receipt: a US-traded certificate representing shares of a foreign company."
+},
+{
+"t": "Agency security",
+"d": "A debt security issued by a government-sponsored enterprise or federal agency."
+},
+{
+"t": "Ask price",
+"d": "The lowest price a seller will accept; also called the offer."
+},
+{
+"t": "Banker's acceptance",
+"d": "A short-term draft guaranteed by a bank, commonly used to finance trade."
+},
+{
+"t": "Best efforts",
+"d": "An underwriting in which the underwriter sells what it can without guaranteeing the sale."
+},
+{
+"t": "Beta",
+"d": "A measure of a security's volatility relative to the market."
+},
+{
+"t": "Bid price",
+"d": "The highest price a buyer will pay."
+},
+{
+"t": "Book value",
+"d": "Net worth (assets minus liabilities) of a company; per share, divided by shares outstanding."
+},
+{
+"t": "Brochure",
+"d": "The Form ADV Part 2 document an adviser delivers to clients."
+},
+{
+"t": "Call option",
+"d": "A contract giving the holder the right to buy the underlying at the strike price."
+},
+{
+"t": "Callable bond",
+"d": "A bond the issuer may redeem before maturity at a set price."
+},
+{
+"t": "Cease and desist order",
+"d": "An order directing a person to stop an illegal act or practice."
+},
+{
+"t": "Churning",
+"d": "Excessive trading in an account to generate commissions."
+},
+{
+"t": "Closed-end fund",
+"d": "A fund with a fixed number of shares that trade in the secondary market."
+},
+{
+"t": "Code of ethics",
+"d": "A written code for advisers requiring personal trading reports and pre-approval of IPOs and limited offerings."
+},
+{
+"t": "Commercial paper",
+"d": "Short-term unsecured corporate debt with a maturity of up to 270 days."
+},
+{
+"t": "Common stock",
+"d": "Equity ownership in a corporation with voting rights and residual claims."
+},
+{
+"t": "Confirmation",
+"d": "The written notice of a trade that a broker-dealer must send under Rule 10b-10."
+},
+{
+"t": "Control person",
+"d": "An officer, director or large holder who can influence the issuer."
+},
+{
+"t": "Conversion ratio",
+"d": "Par value divided by the conversion price; the number of shares received per bond."
+},
+{
+"t": "Convertible bond",
+"d": "A bond the holder may exchange for shares of the issuer at a set ratio."
+},
+{
+"t": "Coupon rate",
+"d": "The annual interest rate stated on a bond, as a percent of par."
+},
+{
+"t": "Covered call",
+"d": "Selling a call against stock the investor already owns."
+},
+{
+"t": "Cumulative preferred",
+"d": "Preferred stock whose missed dividends must be paid before common dividends."
+},
+{
+"t": "Current ratio",
+"d": "Current assets divided by current liabilities."
+},
+{
+"t": "Current yield",
+"d": "Annual interest divided by the bond's market price."
+},
+{
+"t": "Custody rule",
+"d": "SEC Rule 206(4)-2: how advisers must safeguard client funds and securities."
+},
+{
+"t": "Debenture",
+"d": "A bond backed only by the issuer's general credit, with no specific collateral."
+},
+{
+"t": "Debit balance",
+"d": "The amount a margin customer owes the broker-dealer."
+},
+{
+"t": "Declaration date",
+"d": "The date the board announces a dividend."
+},
+{
+"t": "Discount bond",
+"d": "A bond priced below par."
+},
+{
+"t": "Disgorgement",
+"d": "Giving up profits gained from wrongdoing."
+},
+{
+"t": "Dividend yield",
+"d": "Annual dividend per share divided by the share price."
+},
+{
+"t": "Duration",
+"d": "A measure of a bond's price sensitivity to interest rate changes."
+},
+{
+"t": "Earnings per share",
+"d": "Net income divided by shares outstanding."
+},
+{
+"t": "ETF",
+"d": "An exchange-traded fund that trades on an exchange during the day."
+},
+{
+"t": "Ex-dividend date",
+"d": "The first day a stock trades without the right to the declared dividend."
+},
+{
+"t": "Federal covered adviser",
+"d": "An adviser registered with the SEC rather than a state."
+},
+{
+"t": "Fiduciary duty",
+"d": "A duty to act in the client's best interest with loyalty and care."
+},
+{
+"t": "Fill or kill",
+"d": "An order that must be filled in full immediately or cancelled."
+},
+{
+"t": "FINRA",
+"d": "The self-regulatory organization for broker-dealers."
+},
+{
+"t": "Firm commitment",
+"d": "An underwriting in which the underwriter buys the whole issue and bears the risk."
+},
+{
+"t": "Form ADV",
+"d": "The registration form for investment advisers; Part 2 is the brochure."
+},
+{
+"t": "Free writing prospectus",
+"d": "A written offer of securities that is not the statutory prospectus, subject to Rule 433."
+},
+{
+"t": "Front running",
+"d": "Trading ahead of a customer order to profit from its price impact."
+},
+{
+"t": "General obligation bond",
+"d": "A municipal bond backed by the issuer's taxing power."
+},
+{
+"t": "Good til cancelled",
+"d": "An order that stays in force until filled or cancelled, subject to firm limits."
+},
+{
+"t": "High yield bond",
+"d": "A bond rated below investment grade that pays more interest for higher credit risk."
+},
+{
+"t": "Immediate or cancel",
+"d": "An order that fills what it can immediately and cancels the rest."
+},
+{
+"t": "In the money",
+"d": "A call with a strike below the stock price, or a put with a strike above it."
+},
+{
+"t": "Insider trading",
+"d": "Trading on material nonpublic information."
+},
+{
+"t": "Intrinsic value",
+"d": "The amount by which an option is in the money."
+},
+{
+"t": "Investment adviser representative",
+"d": "A person who gives advice or supervises advisory activities for an adviser."
+},
+{
+"t": "Investment grade",
+"d": "Credit ratings of BBB- or Baa3 and above."
+},
+{
+"t": "IPO",
+"d": "An initial public offering: the first sale of a company's stock to the public."
+},
+{
+"t": "LEAPS",
+"d": "Long-term equity anticipation securities: options with expiration up to about three years."
+},
+{
+"t": "Limit order",
+"d": "An order to buy or sell at a specified price or better."
+},
+{
+"t": "Maintenance margin",
+"d": "The minimum equity a customer must keep in a margin account."
+},
+{
+"t": "Margin account",
+"d": "An account in which the customer may borrow part of the purchase price from the firm."
+},
+{
+"t": "Margin call",
+"d": "A demand for more cash or securities to cure a margin deficiency."
+},
+{
+"t": "Market maker",
+"d": "A dealer that quotes two-sided prices and stands ready to buy and sell."
+},
+{
+"t": "Market order",
+"d": "An order to buy or sell immediately at the best available price."
+},
+{
+"t": "MSRB",
+"d": "The board that writes rules for municipal securities dealers."
+},
+{
+"t": "Mutual fund",
+"d": "An open-end investment company that issues redeemable shares priced at net asset value."
+},
+{
+"t": "Naked option",
+"d": "A short option position not backed by the underlying or an offsetting position."
+},
+{
+"t": "Net asset value",
+"d": "Fund assets minus liabilities, divided by shares outstanding."
+},
+{
+"t": "Notice filing",
+"d": "A filing by a federal covered security or adviser rather than full registration."
+},
+{
+"t": "OCC",
+"d": "The Options Clearing Corporation, which issues and guarantees listed options."
+},
+{
+"t": "Out of the money",
+"d": "An option with no intrinsic value."
+},
+{
+"t": "Par value",
+"d": "The face amount of a bond, repaid at maturity, commonly $1,000."
+},
+{
+"t": "Penny stock",
+"d": "A low-priced equity security covered by SEC Rules 15g-1 through 15g-9."
+},
+{
+"t": "Preferred stock",
+"d": "Equity with a stated dividend that ranks ahead of common stock for dividends and in liquidation."
+},
+{
+"t": "Premium (option)",
+"d": "The price the buyer pays the seller for an option."
+},
+{
+"t": "Premium bond",
+"d": "A bond priced above par."
+},
+{
+"t": "Price-to-earnings ratio",
+"d": "Share price divided by earnings per share."
+},
+{
+"t": "Primary market",
+"d": "The market in which issuers sell new securities."
+},
+{
+"t": "Prospectus",
+"d": "The disclosure document that describes a registered offering."
+},
+{
+"t": "Protective put",
+"d": "Buying a put on stock the investor owns to limit downside."
+},
+{
+"t": "Put option",
+"d": "A contract giving the holder the right to sell the underlying at the strike price."
+},
+{
+"t": "Qualified custodian",
+"d": "A bank, broker-dealer or similar institution that holds client assets under the custody rule."
+},
+{
+"t": "Quick ratio",
+"d": "Current assets minus inventory, divided by current liabilities."
+},
+{
+"t": "Record date",
+"d": "The date on which an investor must be an owner of record to receive a dividend."
+},
+{
+"t": "Reg BI",
+"d": "Regulation Best Interest: broker-dealers must act in a retail customer's best interest when recommending."
+},
+{
+"t": "Registration by coordination",
+"d": "State registration of a security that is registered federally under the 1933 Act."
+},
+{
+"t": "Registration by notification",
+"d": "Simplified state registration for qualifying seasoned issuers."
+},
+{
+"t": "Registration by qualification",
+"d": "State registration that requires a full review of the offering."
+},
+{
+"t": "Regular way settlement",
+"d": "Standard settlement timing, one business day after the trade for most securities."
+},
+{
+"t": "Regulation S-P",
+"d": "The SEC rule on privacy of customer information."
+},
+{
+"t": "Regulation T",
+"d": "The Federal Reserve rule governing credit that brokers extend for securities purchases."
+},
+{
+"t": "Rescission",
+"d": "Cancelling a transaction and returning the parties to their original position."
+},
+{
+"t": "Restitution",
+"d": "Compensation to victims for loss."
+},
+{
+"t": "Restricted security",
+"d": "A security acquired in an unregistered sale, with resale limits."
+},
+{
+"t": "Revenue bond",
+"d": "A municipal bond repaid from the revenue of the project it finances."
+},
+{
+"t": "Reverse split",
+"d": "A reduction in the number of shares that raises the price per share."
+},
+{
+"t": "Right",
+"d": "A short-term privilege for shareholders to buy new shares, often at a discount."
+},
+{
+"t": "Rule 144",
+"d": "The safe harbor for resale of restricted and control securities."
+},
+{
+"t": "Secondary market",
+"d": "The market in which investors trade existing securities."
+},
+{
+"t": "Settlement",
+"d": "The completion of a trade by delivery of securities and payment, regular way T+1 for most securities."
+},
+{
+"t": "Shelf registration",
+"d": "Registration that lets an issuer sell securities over time (Rule 415)."
+},
+{
+"t": "Short sale",
+"d": "Selling a borrowed security in hopes of buying it back at a lower price."
+},
+{
+"t": "SIPC",
+"d": "The corporation that protects customers if a member broker-dealer fails."
+},
+{
+"t": "Special memorandum account",
+"d": "A memo account used to record Regulation T excess equity."
+},
+{
+"t": "Spread",
+"d": "The difference between the bid and the ask."
+},
+{
+"t": "Spread (options)",
+"d": "Buying one option and selling another of the same type on the same underlying."
+},
+{
+"t": "Stock dividend",
+"d": "A dividend paid in additional shares instead of cash."
+},
+{
+"t": "Stock split",
+"d": "A change in the number of shares and the price per share with no change in total value."
+},
+{
+"t": "Stop limit order",
+"d": "An order that becomes a limit order when the stop price is reached."
+},
+{
+"t": "Stop order",
+"d": "An order that becomes a market order when the stop price is reached."
+},
+{
+"t": "Stop order (state)",
+"d": "An order denying, suspending or revoking a registration statement under Section 306."
+},
+{
+"t": "Straddle",
+"d": "Buying (or selling) a call and a put with the same strike and expiration."
+},
+{
+"t": "Strike price",
+"d": "The price at which an option holder may buy or sell the underlying."
+},
+{
+"t": "Suitability",
+"d": "FINRA Rule 2111 requirement that recommendations fit the customer's profile."
+},
+{
+"t": "Time value",
+"d": "The part of an option's premium above its intrinsic value."
+},
+{
+"t": "TIPS",
+"d": "Treasury inflation-protected securities whose principal adjusts with inflation."
+},
+{
+"t": "Treasury bill",
+"d": "A US government security with a maturity of one year or less, sold at a discount."
+},
+{
+"t": "Treasury bond",
+"d": "A US government security with a maturity of more than 10 years."
+},
+{
+"t": "Treasury note",
+"d": "A US government security with a maturity of 2 to 10 years that pays semiannual interest."
+},
+{
+"t": "Treasury stock",
+"d": "Issued shares that the company has bought back."
+},
+{
+"t": "Variable annuity",
+"d": "A contract whose value depends on subaccount performance during accumulation."
+},
+{
+"t": "Warrant",
+"d": "A longer-term option to buy shares at a set price, often attached to other securities."
+},
+{
+"t": "Working capital",
+"d": "Current assets minus current liabilities."
+},
+{
+"t": "Yield to maturity",
+"d": "The annualized return from holding a bond to maturity, counting price change and coupons."
+},
+{
+"t": "Zero-coupon bond",
+"d": "A bond sold at a discount that pays no periodic interest and returns par at maturity."
+}
+]

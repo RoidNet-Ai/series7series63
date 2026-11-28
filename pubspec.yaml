@@ -39,6 +39,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/questions/
+    - assets/glossary/
 
 flutter_launcher_icons:
   android: true

@@ -48,6 +48,11 @@ class HomePage extends ConsumerWidget {
             onPressed: () => context.push('/search'),
           ),
           IconButton(
+            tooltip: context.tr('glossary'),
+            icon: const Icon(Icons.menu_book_outlined),
+            onPressed: () => context.push('/glossary'),
+          ),
+          IconButton(
             icon: const Icon(Icons.bar_chart),
             onPressed: () => context.push('/stats'),
           ),

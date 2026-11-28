@@ -139,6 +139,8 @@ class Strings {
       // Search
       'searchHint': 'Search questions, topics, rules...',
       'searchEmpty': 'No matches. Try another word.',
+      'glossary': 'Glossary',
+      'glossaryHint': 'Search exam terms...',
 
       // Stats
       'statsTitle': 'Your stats',
@@ -355,6 +357,8 @@ class Strings {
       'reviewCleared': 'يُزال من الخاطئة بعد إجابتين صحيحتين متتاليتين',
       'searchHint': 'ابحث في الأسئلة والمواضيع والقواعد...',
       'searchEmpty': 'لا نتائج. جرّب كلمة أخرى.',
+      'glossary': 'قاموس المصطلحات',
+      'glossaryHint': 'ابحث في مصطلحات الاختبار...',
       'statsTitle': 'إحصاءاتك',
       'statsAnswered': 'المُجاب عنها',
       'statsAccuracy': 'الدقة',

@@ -19,6 +19,7 @@ import 'features/quiz/quiz_page.dart';
 import 'features/quiz/results_page.dart';
 import 'features/quiz/session.dart';
 import 'features/review/review_page.dart';
+import 'features/glossary/glossary_page.dart';
 import 'features/search/search_page.dart';
 import 'features/settings/settings_page.dart';
 import 'features/stats/stats_page.dart';
@@ -68,6 +69,7 @@ final _router = GoRouter(
     ),
     GoRoute(path: '/disclaimer', builder: (_, _) => const DisclaimerPage()),
     GoRoute(path: '/search', builder: (_, _) => const SearchPage()),
+    GoRoute(path: '/glossary', builder: (_, _) => const GlossaryPage()),
     GoRoute(path: '/stats', builder: (_, _) => const StatsPage()),
   ],
 );

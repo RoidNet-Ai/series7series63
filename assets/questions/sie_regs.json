@@ -5,12 +5,12 @@
    "id": "sie_regs-001",
    "q": "Which organization is a self-regulatory organization (SRO) for broker-dealers?",
    "choices": [
+    "NASAA",
     "SEC",
     "FINRA",
-    "The Federal Reserve",
-    "NASAA"
+    "The Federal Reserve"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "FINRA is the SRO that writes and enforces rules for broker-dealers and registered representatives, under SEC oversight.",
    "source": "FINRA SIE outline, Section 4"
   },
@@ -18,12 +18,12 @@
    "id": "sie_regs-002",
    "q": "Which body regulates the issuance of municipal securities rules for dealers?",
    "choices": [
-    "MSRB",
     "SIPC",
-    "OCC",
-    "FDIC"
+    "FDIC",
+    "MSRB",
+    "OCC"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The Municipal Securities Rulemaking Board writes rules for broker-dealers and banks that deal in municipal securities. FINRA enforces them for broker-dealers.",
    "source": "FINRA SIE outline, Section 4"
   },
@@ -31,12 +31,12 @@
    "id": "sie_regs-003",
    "q": "The SEC was created by:",
    "choices": [
+    "The Investment Company Act of 1940",
     "The Securities Act of 1933",
     "The Securities Exchange Act of 1934",
-    "The Investment Company Act of 1940",
     "The Trust Indenture Act of 1939"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The 1934 Act created the SEC.",
    "source": "Securities Exchange Act of 1934"
   },
@@ -44,12 +44,12 @@
    "id": "sie_regs-004",
    "q": "Which law requires investment advisers to register with the SEC or states?",
    "choices": [
-    "Investment Advisers Act of 1940",
-    "Securities Act of 1933",
     "Trust Indenture Act",
-    "Securities Investor Protection Act"
+    "Securities Investor Protection Act",
+    "Securities Act of 1933",
+    "Investment Advisers Act of 1940"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The Advisers Act regulates investment advisers. Smaller advisers register with states.",
    "source": "Investment Advisers Act of 1940"
   },
@@ -57,12 +57,12 @@
    "id": "sie_regs-005",
    "q": "The Trust Indenture Act of 1939 requires that corporate bond issues over a stated size have:",
    "choices": [
-    "An indenture and a trustee",
-    "A guarantee",
     "Insurance",
-    "A syndicate of ten"
+    "An indenture and a trustee",
+    "A syndicate of ten",
+    "A guarantee"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Act requires an indenture and an independent trustee for registered corporate debt offerings.",
    "source": "Trust Indenture Act of 1939"
   },
@@ -70,12 +70,12 @@
    "id": "sie_regs-006",
    "q": "A person who sells securities and is associated with a broker-dealer must be:",
    "choices": [
-    "Registered through a FINRA member firm after passing required exams",
-    "Licensed by the IRS",
     "Certified by the SEC",
-    "An accredited investor"
+    "Licensed by the IRS",
+    "An accredited investor",
+    "Registered through a FINRA member firm after passing required exams"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Registered persons pass qualification exams and register through a sponsoring member firm.",
    "source": "FINRA Rule 1210"
   },
@@ -83,10 +83,10 @@
    "id": "sie_regs-007",
    "q": "The SIE exam is:",
    "choices": [
-    "Enough on its own to register as a representative",
+    "Not a FINRA exam",
     "A corequisite for representative-level exams such as the Series 7",
     "Required only for the Series 63",
-    "Not a FINRA exam"
+    "Enough on its own to register as a representative"
    ],
    "answer": 1,
    "explanation": "The SIE is a corequisite for the representative-level exams such as the Series 7. It does not by itself qualify a person to register.",
@@ -96,12 +96,12 @@
    "id": "sie_regs-008",
    "q": "Form U4 is used to:",
    "choices": [
-    "Register an individual with FINRA and states through a firm",
-    "Terminate a registration",
+    "Report a trade",
     "Register a firm",
-    "Report a trade"
+    "Register an individual with FINRA and states through a firm",
+    "Terminate a registration"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Form U4 is the Uniform Application for Securities Industry Registration. Form U5 is the termination notice.",
    "source": "FINRA Rule 1010"
   },
@@ -122,12 +122,12 @@
    "id": "sie_regs-010",
    "q": "A registered representative must report which of the following to the firm?",
    "choices": [
-    "Outside business activity, in writing, before engaging in it",
-    "Only trades over $1 million",
     "Nothing outside of work",
-    "Only vacations"
+    "Outside business activity, in writing, before engaging in it",
+    "Only vacations",
+    "Only trades over $1 million"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Outside business activities require prior written notice to the firm.",
    "source": "FINRA Rule 3270"
   },
@@ -136,8 +136,8 @@
    "q": "Which of these is generally a private securities transaction needing written notice to the firm?",
    "choices": [
     "Selling a security outside the firm's business",
-    "Buying a stock at the firm",
     "Reading a prospectus",
+    "Buying a stock at the firm",
     "Opening an account"
    ],
    "answer": 0,
@@ -148,12 +148,12 @@
    "id": "sie_regs-012",
    "q": "The annual limit on gifts that a registered person may give to any one person related to the firm's business is:",
    "choices": [
-    "$100",
     "$300",
+    "$100",
     "$1,000",
     "No limit"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Gifts above $300 per person per year are prohibited.",
    "source": "FINRA Rule 3220"
   },
@@ -161,10 +161,10 @@
    "id": "sie_regs-013",
    "q": "Which communication goes to more than 25 retail investors within a 30-day period?",
    "choices": [
-    "Correspondence",
-    "Retail communication",
     "Institutional communication",
-    "Internal memo"
+    "Retail communication",
+    "Internal memo",
+    "Correspondence"
    ],
    "answer": 1,
    "explanation": "Retail communications are distributed to more than 25 retail investors in 30 days. Correspondence is to 25 or fewer.",
@@ -174,12 +174,12 @@
    "id": "sie_regs-014",
    "q": "Which of these is required in retail communications?",
    "choices": [
-    "A balanced presentation that is fair and not misleading",
-    "Guarantees",
     "Predictions of performance",
-    "Omission of risks"
+    "A balanced presentation that is fair and not misleading",
+    "Omission of risks",
+    "Guarantees"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Communications must be fair, balanced and not promissory or misleading. Projections of performance are generally prohibited.",
    "source": "FINRA Rule 2210"
   },
@@ -201,9 +201,9 @@
    "q": "A representative recommends investments to a retail customer. Regulation Best Interest requires the recommendation to be:",
    "choices": [
     "In the customer's best interest at the time, without putting the firm's interest first",
-    "The one with the highest commission",
+    "Made in writing only",
     "Approved by the SEC",
-    "Made in writing only"
+    "The one with the highest commission"
    ],
    "answer": 0,
    "explanation": "Reg BI imposes a best-interest standard with disclosure, care, conflict of interest and compliance obligations.",
@@ -214,11 +214,11 @@
    "q": "Which activity violates FINRA's standards of commercial honor?",
    "choices": [
     "Providing fair prices",
+    "Documenting orders",
     "Making false statements to customers",
-    "Disclosing fees",
-    "Documenting orders"
+    "Disclosing fees"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Rule 2010 requires high standards of commercial honor and just and equitable principles of trade.",
    "source": "FINRA Rule 2010"
   },
@@ -226,12 +226,12 @@
    "id": "sie_regs-018",
    "q": "A representative borrows money from a customer. This is:",
    "choices": [
-    "Generally prohibited unless the firm policy allows and conditions are met",
     "Always allowed",
-    "Required by FINRA",
-    "Allowed if the customer is a relative only"
+    "Allowed if the customer is a relative only",
+    "Generally prohibited unless the firm policy allows and conditions are met",
+    "Required by FINRA"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "FINRA restricts borrowing from and lending to customers. Allowed cases follow firm policy and defined conditions, such as family or institutional lenders.",
    "source": "FINRA Rule 3240"
   },
@@ -239,12 +239,12 @@
    "id": "sie_regs-019",
    "q": "Which FINRA process resolves disputes between customers and firms, often required by account agreements?",
    "choices": [
-    "Arbitration",
-    "Subpoena",
+    "Merger review",
     "Injunction",
-    "Merger review"
+    "Subpoena",
+    "Arbitration"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "FINRA runs a dispute resolution forum with arbitration. Customers can use it under the Code of Arbitration Procedure.",
    "source": "FINRA Rule 12000 series"
   },
@@ -253,9 +253,9 @@
    "q": "Which law makes it unlawful to use manipulative or deceptive devices in connection with a securities transaction?",
    "choices": [
     "Section 10(b) of the 1934 Act",
-    "Section 11 of the 1933 Act",
     "The Maloney Act only",
-    "The Glass-Steagall provisions only"
+    "The Glass-Steagall provisions only",
+    "Section 11 of the 1933 Act"
    ],
    "answer": 0,
    "explanation": "Section 10(b) and Rule 10b-5 are the general antifraud provisions.",
@@ -265,12 +265,12 @@
    "id": "sie_regs-021",
    "q": "Spreading false rumors to move a stock's price is:",
    "choices": [
-    "Market manipulation",
-    "A legitimate research method",
+    "Hedging",
     "Arbitrage",
-    "Hedging"
+    "Market manipulation",
+    "A legitimate research method"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "False rumors used to affect prices violate antifraud and anti-manipulation provisions.",
    "source": "Securities Exchange Act of 1934"
   },
@@ -278,12 +278,12 @@
    "id": "sie_regs-022",
    "q": "FINRA Rule 2090 (Know Your Customer) requires a member to use reasonable diligence, when opening and maintaining every account, to know and retain the essential facts about:",
    "choices": [
-    "Every customer and the authority of each person acting for the customer",
-    "Only new customers",
     "Only institutional customers",
-    "Only margin customers"
+    "Only new customers",
+    "Only margin customers",
+    "Every customer and the authority of each person acting for the customer"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 2090 requires reasonable diligence to know and retain the essential facts concerning every customer and the authority of each person acting on the customer's behalf.",
    "source": "FINRA Rule 2090"
   },
@@ -291,12 +291,12 @@
    "id": "sie_regs-023",
    "q": "Under FINRA Rule 2090.01, facts \"essential\" to knowing the customer include those required to effectively service the account, act on special handling instructions, understand the authority of each person acting for the customer, and:",
    "choices": [
+    "Predict returns",
     "Comply with applicable laws, regulations and rules",
     "Increase commissions",
-    "Predict returns",
     "Market new products"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 2090.01 lists (a) servicing the account, (b) special handling instructions, (c) authority of each person acting for the customer, and (d) compliance with laws, regulations and rules.",
    "source": "FINRA Rule 2090.01"
   },
@@ -304,12 +304,12 @@
    "id": "sie_regs-024",
    "q": "FINRA Rule 2111 requires a reasonable basis to believe that a recommended transaction or strategy is suitable for the customer, based on reasonable diligence to ascertain the customer's:",
    "choices": [
-    "Investment profile",
     "Employer",
     "Neighbors",
-    "Phone number"
+    "Phone number",
+    "Investment profile"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 2111(a) bases suitability on the customer's investment profile.",
    "source": "FINRA Rule 2111(a)"
   },
@@ -318,9 +318,9 @@
    "q": "Under FINRA Rule 2111, the obligation that a recommendation be suitable for at least some investors is called:",
    "choices": [
     "Reasonable-basis suitability",
-    "Customer-specific suitability",
+    "Discretionary suitability",
     "Quantitative suitability",
-    "Discretionary suitability"
+    "Customer-specific suitability"
    ],
    "answer": 0,
    "explanation": "Supplementary Material .05(a) describes the reasonable-basis obligation this way.",
@@ -331,9 +331,9 @@
    "q": "Under FINRA Rule 2111, the obligation that a recommendation be suitable for a particular customer based on that customer's investment profile is called:",
    "choices": [
     "Customer-specific suitability",
+    "Institutional suitability",
     "Reasonable-basis suitability",
-    "Quantitative suitability",
-    "Institutional suitability"
+    "Quantitative suitability"
    ],
    "answer": 0,
    "explanation": "Supplementary Material .05(b) describes this obligation.",
@@ -343,12 +343,12 @@
    "id": "sie_regs-027",
    "q": "Under FINRA Rule 2111, the obligation that a series of recommended transactions not be excessive when taken together is called:",
    "choices": [
-    "Quantitative suitability",
+    "Capital suitability",
     "Customer-specific suitability",
-    "Reasonable-basis suitability",
-    "Capital suitability"
+    "Quantitative suitability",
+    "Reasonable-basis suitability"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Supplementary Material .05(c) covers a series of recommended transactions that are not excessive when taken together in light of the customer's investment profile.",
    "source": "FINRA Rule 2111.05(c)"
   },
@@ -358,8 +358,8 @@
    "choices": [
     "The use of in-and-out trading in the customer's account",
     "The customer's address",
-    "The firm's size",
-    "The stock's name"
+    "The stock's name",
+    "The firm's size"
    ],
    "answer": 0,
    "explanation": "Rule 2111.05(c) names turnover rate, cost-equity ratio and in-and-out trading.",
@@ -369,12 +369,12 @@
    "id": "sie_regs-029",
    "q": "Under FINRA Rule 2111.06, a member may not recommend a transaction unless there is a reasonable basis to believe the customer has:",
    "choices": [
-    "The financial ability to meet the commitment",
-    "A margin account",
+    "Prior losses",
     "An advisor",
-    "Prior losses"
+    "The financial ability to meet the commitment",
+    "A margin account"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 2111.06 addresses the customer's financial ability to meet the commitment.",
    "source": "FINRA Rule 2111.06"
   },
@@ -383,9 +383,9 @@
    "q": "Under FINRA Rule 2210, a written communication distributed or made available to more than 25 retail investors within any 30 calendar-day period is a:",
    "choices": [
     "Retail communication",
-    "Correspondence",
+    "Private placement memorandum",
     "Institutional communication",
-    "Private placement memorandum"
+    "Correspondence"
    ],
    "answer": 0,
    "explanation": "Rule 2210(a)(5) defines a retail communication as being distributed to more than 25 retail investors in any 30 calendar-day period.",
@@ -395,12 +395,12 @@
    "id": "sie_regs-031",
    "q": "Under FINRA Rule 2210, a written communication distributed to 25 or fewer retail investors within any 30 calendar-day period is:",
    "choices": [
-    "Correspondence",
     "A retail communication",
     "An institutional communication",
-    "An advertisement"
+    "An advertisement",
+    "Correspondence"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 2210(a)(2) defines correspondence this way.",
    "source": "FINRA Rule 2210(a)(2)"
   },
@@ -408,12 +408,12 @@
    "id": "sie_regs-032",
    "q": "Under FINRA Rule 2210(b)(1), before a retail communication is used (or filed with FINRA), it must be approved by:",
    "choices": [
-    "An appropriately qualified registered principal",
     "The customer",
+    "An appropriately qualified registered principal",
     "The SEC",
     "Any associated person"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 2210(b)(1)(A) requires approval by an appropriately qualified registered principal before the earlier of use or filing.",
    "source": "FINRA Rule 2210(b)(1)(A)"
   },
@@ -421,12 +421,12 @@
    "id": "sie_regs-033",
    "q": "Under FINRA Rule 2210(c), a new FINRA member must, for the first year of membership, file with FINRA's Advertising Regulation Department at least how many business days before first use any retail communication published or used in public media?",
    "choices": [
-    "10",
+    "1",
     "3",
-    "30",
-    "1"
+    "10",
+    "30"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 2210(c)(1)(A) requires filing at least 10 business days before first use.",
    "source": "FINRA Rule 2210(c)"
   },
@@ -436,8 +436,8 @@
    "choices": [
     "Predict or project performance, or imply that past performance will recur",
     "Mention risks",
-    "Be accurate",
-    "Use plain language"
+    "Use plain language",
+    "Be accurate"
    ],
    "answer": 0,
    "explanation": "Rule 2210(d)(1)(F) prohibits predicting or projecting performance or implying that past performance will recur.",
@@ -447,12 +447,12 @@
    "id": "sie_regs-035",
    "q": "Under FINRA Rule 2210(d)(1)(F), a communication may include:",
    "choices": [
-    "A hypothetical illustration of mathematical principles that does not predict or project investment performance",
     "A guarantee of returns",
+    "A promise of profit",
     "A projection of the stock price",
-    "A promise of profit"
+    "A hypothetical illustration of mathematical principles that does not predict or project investment performance"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 2210(d)(1)(F)(i) permits such an illustration.",
    "source": "FINRA Rule 2210(d)(1)(F)"
   },
@@ -460,12 +460,12 @@
    "id": "sie_regs-036",
    "q": "Under FINRA Rule 2210(d)(1), information may be placed in a legend or footnote only if:",
    "choices": [
-    "Doing so would not inhibit an investor's understanding of the communication",
     "It is small",
+    "Doing so would not inhibit an investor's understanding of the communication",
     "It is legal",
     "It is in red"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 2210(d)(1)(C) sets this condition.",
    "source": "FINRA Rule 2210(d)(1)(C)"
   },
@@ -474,8 +474,8 @@
    "q": "Under FINRA Rule 2210, which of these is a retail investor?",
    "choices": [
     "Any person other than an institutional investor",
-    "Only a customer with an account",
     "Only a natural person",
+    "Only a customer with an account",
     "Only a client of an adviser"
    ],
    "answer": 0,
@@ -486,12 +486,12 @@
    "id": "sie_regs-038",
    "q": "Under FINRA Rule 2210, member communications must be based on:",
    "choices": [
-    "Principles of fair dealing and good faith, and must be fair and balanced",
     "Sales targets",
+    "Issuer wishes",
     "Customer opinions",
-    "Issuer wishes"
+    "Principles of fair dealing and good faith, and must be fair and balanced"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 2210(d)(1)(A) sets this standard.",
    "source": "FINRA Rule 2210(d)(1)(A)"
   },
@@ -500,9 +500,9 @@
    "q": "FINRA Rule 4512 requires a member to maintain for each account the customer's name and residence, whether the customer is of legal age, and:",
    "choices": [
     "The name of the associated person responsible for the account, and the signature of the partner, officer or manager who accepted the account",
-    "The customer's income",
+    "The customer's tax return",
     "The customer's credit score",
-    "The customer's tax return"
+    "The customer's income"
    ],
    "answer": 0,
    "explanation": "Rule 4512(a)(1) lists name and residence, legal age, responsible associated person(s), and signature of the partner, officer or manager accepting the account, plus other items.",
@@ -512,12 +512,12 @@
    "id": "sie_regs-040",
    "q": "Under FINRA Rule 4512(a)(1)(F), a member must make a reasonable effort to obtain the name and contact information of a trusted contact person who is at least what age?",
    "choices": [
+    "16",
     "18",
     "21",
-    "16",
     "65"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 4512(a)(1)(F) requires a trusted contact person age 18 or older, except for institutional accounts.",
    "source": "FINRA Rule 4512(a)(1)(F)"
   },
@@ -525,12 +525,12 @@
    "id": "sie_regs-041",
    "q": "Under FINRA Rule 4512.06(b), the absence of a trusted contact person's name:",
    "choices": [
+    "Requires closing the account",
     "Does not prevent a member from opening or maintaining the account, if the member makes reasonable efforts to get it",
-    "Prevents opening the account",
     "Voids the account",
-    "Requires closing the account"
+    "Prevents opening the account"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 4512.06(b) says this.",
    "source": "FINRA Rule 4512.06(b)"
   },
@@ -538,12 +538,12 @@
    "id": "sie_regs-042",
    "q": "Under FINRA Rule 4512(c), an institutional account includes a bank, insurance company, registered investment company, a registered investment adviser, or any person with total assets of at least:",
    "choices": [
-    "$50 million",
     "$1 million",
     "$10 million",
+    "$50 million",
     "$100 million"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 4512(c)(3) sets total assets of at least $50 million.",
    "source": "FINRA Rule 4512(c)"
   },
@@ -551,12 +551,12 @@
    "id": "sie_regs-043",
    "q": "Under FINRA Rule 4512(a)(2), for non-institutional accounts a member must make reasonable efforts to obtain the customer's tax ID or Social Security number, occupation and employer, and:",
    "choices": [
+    "The customer's marital history",
     "Whether the customer is an associated person of another member",
     "The customer's hobbies",
-    "The customer's political party",
-    "The customer's marital history"
+    "The customer's political party"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 4512(a)(2)(C) lists this item.",
    "source": "FINRA Rule 4512(a)(2)"
   },
@@ -564,12 +564,12 @@
    "id": "sie_regs-044",
    "q": "Under FINRA Rule 4512.01, a member must preserve a record of updated customer account information for at least:",
    "choices": [
-    "Six years after the date of the update",
     "One year",
     "Three years",
-    "Ten years"
+    "Ten years",
+    "Six years after the date of the update"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Supplementary Material .01 sets six years after the date the information is updated.",
    "source": "FINRA Rule 4512.01"
   },
@@ -577,12 +577,12 @@
    "id": "sie_regs-045",
    "q": "Under FINRA Rule 3110(c), a member must inspect every office of supervisory jurisdiction (OSJ) at least:",
    "choices": [
-    "Annually, on a calendar-year basis",
     "Every three years",
     "Every five years",
+    "Annually, on a calendar-year basis",
     "Monthly"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 3110(c)(1)(A) requires an annual inspection of each OSJ and of any branch office that supervises one or more non-branch locations.",
    "source": "FINRA Rule 3110(c)(1)(A)"
   },
@@ -591,9 +591,9 @@
    "q": "Under FINRA Rule 3110(c)(1)(B), a branch office that does not supervise non-branch locations must be inspected at least every:",
    "choices": [
     "Three years",
-    "Year",
     "Five years",
-    "Two years"
+    "Two years",
+    "Year"
    ],
    "answer": 0,
    "explanation": "Rule 3110(c)(1)(B) sets at least every three years.",
@@ -603,12 +603,12 @@
    "id": "sie_regs-047",
    "q": "Under FINRA Rule 3110(c)(2), a written inspection report must be kept on file for a minimum of:",
    "choices": [
-    "Three years",
-    "One year",
     "Six years",
-    "Ten years"
+    "One year",
+    "Ten years",
+    "Three years"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 3110(c)(2) sets a minimum of three years, with a longer period when the regular periodic schedule exceeds three years.",
    "source": "FINRA Rule 3110(c)(2)"
   },
@@ -616,12 +616,12 @@
    "id": "sie_regs-048",
    "q": "Under FINRA Rule 3110, each registered representative and principal must take part in an interview or meeting about compliance matters at least:",
    "choices": [
-    "Annually",
     "Every five years",
-    "Monthly",
-    "Every three years"
+    "Annually",
+    "Every three years",
+    "Monthly"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 3110(a)(7) requires participation no less than annually.",
    "source": "FINRA Rule 3110(a)(7)"
   },
@@ -630,8 +630,8 @@
    "q": "Under FINRA Rule 3110(e), if an applicant for registration was previously registered with FINRA or another SRO, the member must review the most recent Form U5 within:",
    "choices": [
     "60 days of the filing date of the application",
-    "5 days",
     "90 days",
+    "5 days",
     "One year"
    ],
    "answer": 0,
@@ -642,12 +642,12 @@
    "id": "sie_regs-050",
    "q": "Under FINRA Rule 3110(e), written procedures must verify the accuracy and completeness of an applicant's initial or transfer Form U4 no later than:",
    "choices": [
+    "60 days",
     "30 calendar days after the form is filed with FINRA",
     "5 days",
-    "60 days",
     "One year"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 3110(e) sets 30 calendar days after the form is filed, with a search of reasonably available public records.",
    "source": "FINRA Rule 3110(e)"
   },
@@ -655,12 +655,12 @@
    "id": "sie_regs-051",
    "q": "Under FINRA Rule 3110(e), before applying to register an applicant, the member must investigate the applicant's:",
    "choices": [
-    "Good character, business reputation, qualifications and experience",
-    "Credit score",
     "Home value",
-    "Social media"
+    "Social media",
+    "Good character, business reputation, qualifications and experience",
+    "Credit score"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 3110(e) requires that investigation before the member applies to register the applicant.",
    "source": "FINRA Rule 3110(e)"
   },
@@ -668,12 +668,12 @@
    "id": "sie_regs-052",
    "q": "Under FINRA Rule 3110(c)(1), each member must review the businesses in which it engages at least:",
    "choices": [
+    "Quarterly",
     "Annually, on a calendar-year basis",
     "Every three years",
-    "Quarterly",
     "Monthly"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 3110(c)(1) requires an annual review reasonably designed to detect and prevent violations.",
    "source": "FINRA Rule 3110(c)(1)"
   }

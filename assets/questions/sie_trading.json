@@ -5,12 +5,12 @@
    "id": "sie_trading-001",
    "q": "An order to buy at a specified price or lower is a:",
    "choices": [
-    "Market order",
-    "Limit order",
     "Stop order",
-    "Day order only"
+    "Day order only",
+    "Market order",
+    "Limit order"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A buy limit order executes only at the limit price or better.",
    "source": "FINRA SIE outline, Section 3"
   },
@@ -18,9 +18,9 @@
    "id": "sie_trading-002",
    "q": "A sell stop order is placed at 45. When the stock trades at 45 the order becomes a:",
    "choices": [
-    "Limit order at 45",
-    "Market order",
     "Day order only",
+    "Market order",
+    "Limit order at 45",
     "Cancelled order"
    ],
    "answer": 1,
@@ -31,12 +31,12 @@
    "id": "sie_trading-003",
    "q": "Which order must be executed immediately in full or cancelled?",
    "choices": [
-    "Good-til-cancelled",
     "Fill-or-kill",
-    "Day order",
-    "Stop order"
+    "Stop order",
+    "Good-til-cancelled",
+    "Day order"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Fill-or-kill requires immediate full execution, otherwise the order is cancelled. Immediate-or-cancel allows partial fills.",
    "source": "FINRA SIE outline, Section 3"
   },
@@ -44,12 +44,12 @@
    "id": "sie_trading-004",
    "q": "The best price a dealer is willing to pay for a stock is the:",
    "choices": [
-    "Ask",
     "Bid",
+    "Spread",
     "Offer",
-    "Spread"
+    "Ask"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The bid is the highest price a buyer will pay. The ask or offer is the lowest price a seller will accept.",
    "source": "FINRA SIE outline, Section 3"
   },
@@ -70,10 +70,10 @@
    "id": "sie_trading-006",
    "q": "A customer who sells shares they do not own, borrowing them first, is:",
    "choices": [
-    "Selling long",
+    "Arbitraging",
     "Selling short",
     "Hedging",
-    "Arbitraging"
+    "Selling long"
    ],
    "answer": 1,
    "explanation": "A short seller borrows shares, sells them, and later buys them back hoping to profit if the price falls.",
@@ -83,12 +83,12 @@
    "id": "sie_trading-007",
    "q": "Before effecting a short sale, a broker-dealer must generally:",
    "choices": [
+    "Wait three days",
     "Receive a stock certificate",
     "Locate shares to borrow",
-    "Wait three days",
     "Get SEC approval"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Regulation SHO requires a locate so that the shares can be delivered at settlement.",
    "source": "SEC Regulation SHO"
   },
@@ -109,12 +109,12 @@
    "id": "sie_trading-009",
    "q": "Most securities trades in US markets, such as stocks and corporate bonds, settle:",
    "choices": [
+    "T+3",
     "Same day",
     "T+1, one business day after the trade",
-    "T+3",
     "T+5"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The US standard settlement cycle moved to T+1 in May 2024 for most securities.",
    "source": "SEC Rule 15c6-1"
   },
@@ -122,12 +122,12 @@
    "id": "sie_trading-010",
    "q": "Who is a customer's primary protection if the broker-dealer fails and customer assets are missing?",
    "choices": [
-    "FDIC",
-    "SIPC",
     "The SEC",
-    "FINRA"
+    "FINRA",
+    "SIPC",
+    "FDIC"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "SIPC protects customers of failed brokerage firms for missing cash and securities up to its limits. It does not protect against market losses.",
    "source": "Securities Investor Protection Act"
   },
@@ -135,9 +135,9 @@
    "id": "sie_trading-011",
    "q": "An investor has a $350,000 loss in the value of stock after a market fall. SIPC coverage applies:",
    "choices": [
-    "Yes, fully",
-    "No, SIPC does not cover market losses",
     "Yes, up to $500,000",
+    "No, SIPC does not cover market losses",
+    "Yes, fully",
     "Only for bonds"
    ],
    "answer": 1,
@@ -148,12 +148,12 @@
    "id": "sie_trading-012",
    "q": "A margin account requires that securities be pledged as:",
    "choices": [
-    "Collateral for a loan from the broker-dealer",
     "A donation",
-    "Insurance",
-    "A gift"
+    "A gift",
+    "Collateral for a loan from the broker-dealer",
+    "Insurance"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Margin means borrowing from the broker-dealer, secured by the securities and cash in the account.",
    "source": "FINRA SIE outline, Section 3"
   },
@@ -161,12 +161,12 @@
    "id": "sie_trading-013",
    "q": "The Federal Reserve Board regulation that sets initial margin for stock purchases is:",
    "choices": [
-    "Regulation T",
-    "Regulation S-P",
     "Regulation BI",
-    "Regulation A"
+    "Regulation A",
+    "Regulation T",
+    "Regulation S-P"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Regulation T sets the initial margin requirement at 50% for margin purchases of most stocks.",
    "source": "Federal Reserve Regulation T"
   },
@@ -187,12 +187,12 @@
    "id": "sie_trading-015",
    "q": "Which account type gives surviving owners the deceased owner's share automatically?",
    "choices": [
-    "Tenants in common",
-    "Joint tenants with rights of survivorship",
+    "Partnership",
     "Custodial",
-    "Partnership"
+    "Joint tenants with rights of survivorship",
+    "Tenants in common"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "In JTWROS the deceased's interest passes to the survivors. In tenants in common it passes to the estate.",
    "source": "FINRA SIE outline, Section 3"
   },
@@ -200,10 +200,10 @@
    "id": "sie_trading-016",
    "q": "Who owns securities in a UTMA custodial account?",
    "choices": [
-    "The custodian",
+    "The broker-dealer",
     "The minor",
-    "The parent",
-    "The broker-dealer"
+    "The custodian",
+    "The parent"
    ],
    "answer": 1,
    "explanation": "The minor owns the assets. The custodian manages them for the minor's benefit. Gifts are irrevocable.",
@@ -215,8 +215,8 @@
    "choices": [
     "Only time and price",
     "Time, price and the security and amount if the customer has a written authorization",
-    "Nothing, orders are always specific",
-    "Only the customer's address"
+    "Only the customer's address",
+    "Nothing, orders are always specific"
    ],
    "answer": 1,
    "explanation": "Discretion over the security, amount and buy or sell needs written authorization and principal approval. Time and price discretion alone is limited to the day it is given.",
@@ -227,9 +227,9 @@
    "q": "Which practice means excessive trading in a customer's account to generate commissions?",
    "choices": [
     "Churning",
-    "Front running",
     "Marking the close",
-    "Matching"
+    "Matching",
+    "Front running"
    ],
    "answer": 0,
    "explanation": "Churning is excessive trading, inconsistent with the customer's objectives, to earn commissions.",
@@ -239,12 +239,12 @@
    "id": "sie_trading-019",
    "q": "Trading ahead of a customer order based on knowledge of it is called:",
    "choices": [
-    "Front running",
-    "Hedging",
+    "Market making",
     "Arbitrage",
-    "Market making"
+    "Hedging",
+    "Front running"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Front running is trading for your own benefit before a customer order that you know will move the price. It is prohibited.",
    "source": "FINRA Rule 5270"
   },
@@ -253,11 +253,11 @@
    "q": "Trading on material nonpublic information is:",
    "choices": [
     "Legal if the amount is small",
-    "Insider trading, which violates the antifraud provisions",
     "Allowed for registered persons",
+    "Insider trading, which violates the antifraud provisions",
     "Allowed if disclosed later"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Trading on material nonpublic information in breach of a duty violates Section 10(b) and Rule 10b-5.",
    "source": "Securities Exchange Act of 1934, Rule 10b-5"
   },
@@ -266,11 +266,11 @@
    "q": "Selecting stocks to buy while telling a customer that a price will definitely rise is:",
    "choices": [
     "Allowed with a disclaimer",
-    "A guarantee or promise, prohibited",
+    "Allowed for institutions",
     "A normal recommendation",
-    "Allowed for institutions"
+    "A guarantee or promise, prohibited"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Guaranteeing returns or promising results is a prohibited practice and misleading.",
    "source": "FINRA Rule 2020, 2010"
   },
@@ -278,12 +278,12 @@
    "id": "sie_trading-022",
    "q": "A broker-dealer receives a customer order and must seek the most favorable terms reasonably available. This duty is:",
    "choices": [
-    "Best execution",
-    "Suitability only",
+    "Reg D",
     "Know your customer",
-    "Reg D"
+    "Best execution",
+    "Suitability only"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Best execution requires reasonable diligence to get the best market for the customer's order.",
    "source": "FINRA Rule 5310"
   },
@@ -291,12 +291,12 @@
    "id": "sie_trading-023",
    "q": "Which document confirms the details of a customer's trade and must be sent at or before completion of the transaction?",
    "choices": [
-    "Statement",
-    "Confirmation",
     "Prospectus",
-    "Proxy"
+    "Proxy",
+    "Statement",
+    "Confirmation"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Confirmations are sent at or before completion of the transaction.",
    "source": "SEC Rule 10b-10"
   },
@@ -304,12 +304,12 @@
    "id": "sie_trading-024",
    "q": "A customer account statement must be sent at least:",
    "choices": [
-    "Monthly if there is activity, otherwise quarterly",
     "Annually",
     "Every five years",
+    "Monthly if there is activity, otherwise quarterly",
     "Only on request"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Broker-dealers send statements at least quarterly, and monthly when there is activity in the account.",
    "source": "FINRA Rule 2231"
   },
@@ -317,12 +317,12 @@
    "id": "sie_trading-025",
    "q": "Regulation S-P requires broker-dealers to:",
    "choices": [
+    "Test traders",
     "Register advisers",
     "Protect customer nonpublic personal information and give privacy notices",
-    "Set margin",
-    "Test traders"
+    "Set margin"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Reg S-P covers privacy notices, opt-out rights and safeguarding customer information.",
    "source": "SEC Regulation S-P"
   },
@@ -332,8 +332,8 @@
    "choices": [
     "Verify the identity of customers",
     "Report every trade",
-    "Freeze accounts",
-    "Collect taxes"
+    "Collect taxes",
+    "Freeze accounts"
    ],
    "answer": 0,
    "explanation": "Firms must collect and verify identifying information for customers opening accounts.",
@@ -344,11 +344,11 @@
    "q": "Cash transactions over $10,000 in one day require the firm to file a:",
    "choices": [
     "SAR",
-    "CTR",
+    "U5",
     "U4",
-    "U5"
+    "CTR"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A currency transaction report is filed for cash transactions over $10,000. Splitting transactions to avoid it is called structuring and is illegal.",
    "source": "Bank Secrecy Act"
   },

@@ -6,9 +6,9 @@
    "q": "Which securities are exempt from state registration under the Uniform Securities Act?",
    "choices": [
     "US government and state and municipal government securities",
+    "All limited partnerships",
     "Any stock",
-    "Any corporate bond",
-    "All limited partnerships"
+    "Any corporate bond"
    ],
    "answer": 0,
    "explanation": "Securities issued or guaranteed by the US, a state, or a municipality are exempt from registration. The antifraud provisions still apply.",
@@ -18,12 +18,12 @@
    "id": "s63_secs-002",
    "q": "Which of these securities is exempt from registration?",
    "choices": [
-    "Listed securities that are federal covered",
     "A new private venture",
+    "A hedge fund interest",
     "A new corporate startup",
-    "A hedge fund interest"
+    "Listed securities that are federal covered"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Federal covered securities, such as exchange-listed securities and investment company shares, are exempt from state registration. States can require notice filings.",
    "source": "National Securities Markets Improvement Act of 1996"
   },
@@ -31,12 +31,12 @@
    "id": "s63_secs-003",
    "q": "A commercial paper issue is exempt if it matures within:",
    "choices": [
-    "270 days (9 months)",
-    "30 days",
     "1 year",
-    "5 years"
+    "5 years",
+    "30 days",
+    "270 days (9 months)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Commercial paper with a maturity of nine months or less is exempt.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -44,12 +44,12 @@
    "id": "s63_secs-004",
    "q": "Securities issued by a nonprofit religious, educational or charitable organization are:",
    "choices": [
-    "Exempt from registration",
     "Registered",
     "Always taxable",
+    "Exempt from registration",
     "Federal covered only"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Nonprofit issuers are exempt from registration.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -57,12 +57,12 @@
    "id": "s63_secs-005",
    "q": "Securities issued by a bank or savings institution are:",
    "choices": [
-    "Exempt from registration",
     "Registered",
     "Prohibited",
+    "Exempt from registration",
     "Unregistered but illegal"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Securities issued by banks and savings institutions are exempt.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -70,12 +70,12 @@
    "id": "s63_secs-006",
    "q": "Which registration method is designed for established issuers that meet earnings and other criteria?",
    "choices": [
-    "Notification (also called filing)",
-    "Coordination",
     "Qualification",
-    "None"
+    "None",
+    "Notification (also called filing)",
+    "Coordination"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Registration by notification is available to established issuers that meet earnings and other criteria.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -83,12 +83,12 @@
    "id": "s63_secs-007",
    "q": "Registration by qualification means:",
    "choices": [
-    "The administrator reviews the issuer, and the issuer must qualify with full information",
     "The SEC reviews",
+    "A rule applies",
     "No review",
-    "A rule applies"
+    "The administrator reviews the issuer, and the issuer must qualify with full information"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Qualification has the most extensive state review and is used when other methods are not available.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -96,12 +96,12 @@
    "id": "s63_secs-008",
    "q": "Registration by coordination becomes effective:",
    "choices": [
-    "When the federal registration statement becomes effective, if the state filing is made at the same time",
-    "When the state sets its date",
+    "After 90 days",
     "On filing",
-    "After 90 days"
+    "When the state sets its date",
+    "When the federal registration statement becomes effective, if the state filing is made at the same time"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The state registration becomes effective at the same moment as the federal registration under certain conditions.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -109,12 +109,12 @@
    "id": "s63_secs-009",
    "q": "An isolated nonissuer transaction is:",
    "choices": [
-    "Exempt from registration",
     "Always registered",
     "Banned",
-    "Subject to qualification"
+    "Subject to qualification",
+    "Exempt from registration"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Occasional nonissuer transactions are exempt.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -122,12 +122,12 @@
    "id": "s63_secs-010",
    "q": "Which transaction is exempt from registration?",
    "choices": [
-    "A transaction with a bank, insurance company or institutional investor",
+    "A sale to anyone",
     "A retail sale",
     "An IPO to retail",
-    "A sale to anyone"
+    "A transaction with a bank, insurance company or institutional investor"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Transactions with financial institutions and institutional buyers are exempt.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -135,12 +135,12 @@
    "id": "s63_secs-011",
    "q": "Which is a private placement exemption in the Uniform Securities Act?",
    "choices": [
-    "An offer to no more than 10 persons in the state during 12 months",
-    "An offer to 100 persons",
     "An offer to the public",
-    "An offer to 1,000"
+    "An offer to 100 persons",
+    "An offer to 1,000",
+    "An offer to no more than 10 persons in the state during 12 months"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The limited offering exemption allows no more than 10 non-institutional buyers in the state in 12 months, with no commission for solicitation.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -148,12 +148,12 @@
    "id": "s63_secs-012",
    "q": "An unsolicited order executed by a broker-dealer is:",
    "choices": [
+    "Subject to filing",
     "Exempt, if the transaction is unsolicited and the broker-dealer is not acting on its own solicitation",
-    "Not allowed",
     "Always registered",
-    "Subject to filing"
+    "Not allowed"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Act exempts a nonissuer transaction effected by a registered broker-dealer pursuant to an unsolicited order or offer to buy, though the administrator may by rule require the customer to acknowledge on a specified form that the sale was unsolicited.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)"
   },
@@ -161,12 +161,12 @@
    "id": "s63_secs-013",
    "q": "A transaction by a pledgee of securities who is not trying to evade the Act is:",
    "choices": [
+    "Federal covered",
     "Exempt",
     "Not exempt",
-    "Registered",
-    "Federal covered"
+    "Registered"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Sales by pledgees, fiduciaries and executors are exempt transactions.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -174,12 +174,12 @@
    "id": "s63_secs-014",
    "q": "A sale by an executor, administrator or guardian is:",
    "choices": [
-    "Exempt",
     "Registered",
+    "Exempt",
     "Banned",
     "An issuer sale"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Transactions by fiduciaries are exempt.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -187,12 +187,12 @@
    "id": "s63_secs-015",
    "q": "The administrator may deny, suspend or revoke a securities registration if:",
    "choices": [
-    "The offering has worked or tended to work a fraud on purchasers",
-    "The security has a low price",
     "The issuer is small",
-    "The state is slow"
+    "The state is slow",
+    "The offering has worked or tended to work a fraud on purchasers",
+    "The security has a low price"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 306(a)(2)(E) lists an offering that has worked or tended to work a fraud upon purchasers as a stop order ground.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)"
   },
@@ -201,9 +201,9 @@
    "q": "A stop order is used by the administrator to:",
    "choices": [
     "Halt the effectiveness of a registration or offering",
-    "Cancel an exam",
     "Close a firm",
-    "Seize assets"
+    "Seize assets",
+    "Cancel an exam"
    ],
    "answer": 0,
    "explanation": "A stop order suspends or prevents effectiveness of registration after notice and an opportunity for hearing.",
@@ -213,12 +213,12 @@
    "id": "s63_secs-017",
    "q": "Which of these is a federal covered security?",
    "choices": [
-    "Securities listed on the NYSE",
     "A private startup",
-    "A local bank deposit",
-    "A limited offering to 10 persons"
+    "A limited offering to 10 persons",
+    "Securities listed on the NYSE",
+    "A local bank deposit"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Exchange-listed securities and investment company shares are federal covered and not subject to state registration.",
    "source": "National Securities Markets Improvement Act of 1996"
   },
@@ -226,12 +226,12 @@
    "id": "s63_secs-018",
    "q": "Rule 506 of Regulation D securities are:",
    "choices": [
+    "Banned",
     "Federal covered securities, with notice filing and fee required by the state",
     "Subject to qualification",
-    "Banned",
     "Exempt from antifraud"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 506 offerings are federal covered, so states can require notice filings and fees only.",
    "source": "National Securities Markets Improvement Act of 1996"
   },
@@ -239,12 +239,12 @@
    "id": "s63_secs-019",
    "q": "Under Section 402(a)(1), a security issued or guaranteed by the United States or by any state or its political subdivision is:",
    "choices": [
+    "Exempt only if rated investment grade",
     "Exempt from the registration requirement",
     "Subject to registration by coordination",
-    "Subject to registration by qualification",
-    "Exempt only if rated investment grade"
+    "Subject to registration by qualification"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 402(a)(1) exempts securities issued or guaranteed by the United States, any state, any political subdivision of a state, or their agencies and instrumentalities.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(1)"
   },
@@ -252,12 +252,12 @@
    "id": "s63_secs-020",
    "q": "Under Section 402(a)(2), a security issued or guaranteed by Canada or a Canadian province is exempt if it:",
    "choices": [
-    "Is recognized as a valid obligation by the issuer or guarantor",
     "Is rated AAA",
+    "Is recognized as a valid obligation by the issuer or guarantor",
     "Is sold only to residents of Canada",
     "Matures within one year"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Canadian and foreign government exemption applies if the security is recognized as a valid obligation by the issuer or guarantor.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(2)"
   },
@@ -265,12 +265,12 @@
    "id": "s63_secs-021",
    "q": "Under Section 402(a)(3), a security issued by a bank organized under federal law, or a state-supervised bank, savings institution or trust company, is:",
    "choices": [
-    "Exempt from registration",
-    "Subject to qualification",
+    "Exempt only for one year",
     "Subject to coordination",
-    "Exempt only for one year"
+    "Exempt from registration",
+    "Subject to qualification"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 402(a)(3) exempts securities issued by and representing an interest in or debt of, or guaranteed by, those institutions.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(3)"
   },
@@ -278,12 +278,12 @@
    "id": "s63_secs-022",
    "q": "A security issued by an insurance company authorized in the state is exempt under Section 402(a)(5), but the exemption does NOT apply to:",
    "choices": [
-    "A variable annuity whose payments depend substantially on the results of a segregated fund invested in securities",
     "A fixed annuity paying fixed dollar amounts",
+    "A bank note",
     "A certificate of deposit",
-    "A bank note"
+    "A variable annuity whose payments depend substantially on the results of a segregated fund invested in securities"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The text excludes an annuity, investment contract or similar security where the promised payments are not fixed in dollars but substantially depend on the investment results of a segregated fund.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(5)"
   },
@@ -291,12 +291,12 @@
    "id": "s63_secs-023",
    "q": "Under Section 402(a)(7), a security issued by a public utility or railroad is exempt if the issuer is, among other options:",
    "choices": [
-    "Regulated in respect of its rates and charges by a governmental authority",
-    "Located in the state",
+    "A new company",
     "Listed on NASDAQ",
-    "A new company"
+    "Regulated in respect of its rates and charges by a governmental authority",
+    "Located in the state"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 402(a)(7) lists several categories, including issuers regulated as to rates and charges or as to the issuance of the security by a governmental authority.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(7)"
   },
@@ -304,12 +304,12 @@
    "id": "s63_secs-024",
    "q": "Under Section 402(a)(8), a security listed on the New York Stock Exchange is exempt, and so is:",
    "choices": [
-    "Another security of the same issuer of senior or substantially equal rank",
-    "Any security of any affiliate",
     "Any bond of any customer",
-    "Any private placement"
+    "Any private placement",
+    "Another security of the same issuer of senior or substantially equal rank",
+    "Any security of any affiliate"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 402(a)(8) also covers other securities of the same issuer of senior or substantially equal rank, subscription rights and warrants so listed, and warrants or rights to purchase them.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(8)"
   },
@@ -317,12 +317,12 @@
    "id": "s63_secs-025",
    "q": "Under Section 402(a)(9), a security issued by a nonprofit religious, educational, benevolent, charitable, fraternal, social, athletic or reformatory organization is:",
    "choices": [
-    "Exempt from registration",
-    "Subject to coordination",
+    "Exempt only if sold in the state",
     "Subject to qualification",
-    "Exempt only if sold in the state"
+    "Subject to coordination",
+    "Exempt from registration"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 402(a)(9) exempts securities issued by organizations operated not for private profit exclusively for those purposes, and chambers of commerce and trade or professional associations.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(9)"
   },
@@ -330,12 +330,12 @@
    "id": "s63_secs-026",
    "q": "Under Section 402(a)(10), a promissory note or bankers' acceptance is exempt if it evidences an obligation to pay cash within:",
    "choices": [
+    "5 years",
     "9 months after the date of issuance",
     "12 months",
-    "24 months",
-    "5 years"
+    "24 months"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The exemption requires payment within 9 months of issuance (exclusive of days of grace), denominations of at least $50,000, and a rating in one of the 3 highest categories.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(10)"
   },
@@ -343,12 +343,12 @@
    "id": "s63_secs-027",
    "q": "Under Section 402(a)(10), the exempt note or draft must be issued in denominations of at least:",
    "choices": [
-    "$50,000",
     "$1,000",
     "$5,000",
+    "$50,000",
     "$500,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 402(a)(10) requires denominations of at least $50,000 along with the 9-month maturity and a top-three rating.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(10)"
   },
@@ -357,9 +357,9 @@
    "q": "Under Section 402(a)(10), the exempt note or bankers' acceptance must receive a rating in one of the:",
    "choices": [
     "3 highest rating categories from a nationally recognized statistical rating organization",
-    "Single highest category only",
+    "Lowest 3 categories",
     "5 highest categories",
-    "Lowest 3 categories"
+    "Single highest category only"
    ],
    "answer": 0,
    "explanation": "The text requires a rating in one of the 3 highest rating categories from an NRSRO.",
@@ -369,12 +369,12 @@
    "id": "s63_secs-029",
    "q": "An investment contract issued in connection with an employees' stock purchase, savings, pension or profit-sharing plan is exempt under Section 402(a)(11) if the administrator is notified in writing:",
    "choices": [
-    "30 days before the inception of the plan",
-    "90 days after the plan starts",
     "5 days before",
-    "Only if the administrator asks"
+    "Only if the administrator asks",
+    "30 days before the inception of the plan",
+    "90 days after the plan starts"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 402(a)(11) requires written notice thirty days before the inception of the plan.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(a)(11)"
   },
@@ -383,9 +383,9 @@
    "q": "Under Section 402(b)(1), an isolated non-issuer transaction is exempt:",
    "choices": [
     "Whether or not it is effected through a broker-dealer",
+    "Only if the customer is an institution",
     "Only if effected through a broker-dealer",
-    "Only if effected by the issuer",
-    "Only if the customer is an institution"
+    "Only if effected by the issuer"
    ],
    "answer": 0,
    "explanation": "Section 402(b)(1) exempts any isolated non-issuer transaction, whether effected through a broker-dealer or not.",
@@ -395,12 +395,12 @@
    "id": "s63_secs-031",
    "q": "Under Section 402(b)(2), the non-issuer exemption for a registered agent of a registered broker-dealer requires the security's class to have been outstanding in the hands of the public for at least:",
    "choices": [
-    "90 days",
+    "1 year",
     "30 days",
-    "180 days",
-    "1 year"
+    "90 days",
+    "180 days"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 402(b)(2) requires a class that has been outstanding in the hands of the public for at least 90 days, along with other conditions such as a price reasonably related to the market.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(2)"
   },
@@ -410,8 +410,8 @@
    "choices": [
     "A price reasonably related to the current market price",
     "A discount of at least 10 percent",
-    "Par value",
-    "The issuer's cost"
+    "The issuer's cost",
+    "Par value"
    ],
    "answer": 0,
    "explanation": "Condition (B) requires a price reasonably related to the current market price of the security.",
@@ -422,9 +422,9 @@
    "q": "Under Section 402(b)(2), the issuer must NOT be:",
    "choices": [
     "A blank check, blind pool or shell company whose primary plan is to merge with or acquire an unidentified person",
+    "A corporation",
     "Engaged in business",
-    "Listed on NASDAQ",
-    "A corporation"
+    "Listed on NASDAQ"
    ],
    "answer": 0,
    "explanation": "Condition (A) requires an issuer actually engaged in business and not in the organizational stage, bankruptcy or receivership, nor a blank check, blind pool or shell company with a plan to combine with an unidentified person.",
@@ -434,12 +434,12 @@
    "id": "s63_secs-034",
    "q": "Under Section 402(b)(2.2), a non-issuer transaction is exempt if the issuer has been subject to the Exchange Act reporting requirements for not less than:",
    "choices": [
-    "180 days before the transaction",
-    "30 days",
     "1 year",
-    "5 years"
+    "5 years",
+    "30 days",
+    "180 days before the transaction"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 402(b)(2.2) refers to a class registered under Section 12 and subject to Section 13 or 15(d) reporting for not less than 180 days before the transaction.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(2.2)"
   },
@@ -447,12 +447,12 @@
    "id": "s63_secs-035",
    "q": "A non-issuer transaction effected by or through a registered broker-dealer pursuant to an unsolicited order or offer to buy is:",
    "choices": [
-    "Exempt under Section 402(b)(3)",
-    "Subject to registration",
     "Always prohibited",
-    "Exempt only for institutions"
+    "Exempt only for institutions",
+    "Exempt under Section 402(b)(3)",
+    "Subject to registration"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 402(b)(3) exempts it, but the administrator may by rule require the customer to acknowledge on a specified form that the sale was unsolicited.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(3)"
   },
@@ -460,12 +460,12 @@
    "id": "s63_secs-036",
    "q": "A transaction between an issuer and an underwriter, or among underwriters, is:",
    "choices": [
-    "Exempt under Section 402(b)(4)",
-    "Subject to qualification",
     "Subject to coordination",
-    "Prohibited"
+    "Prohibited",
+    "Subject to qualification",
+    "Exempt under Section 402(b)(4)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 402(b)(4) exempts any transaction between the issuer or other person on whose behalf the offering is made and an underwriter, or among underwriters.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(4)"
   },
@@ -474,9 +474,9 @@
    "q": "A transaction by an executor, sheriff, receiver, trustee in bankruptcy, guardian or conservator is:",
    "choices": [
     "Exempt under Section 402(b)(6)",
+    "Prohibited",
     "Subject to registration",
-    "Allowed only with consent of the issuer",
-    "Prohibited"
+    "Allowed only with consent of the issuer"
    ],
    "answer": 0,
    "explanation": "Section 402(b)(6) lists these fiduciaries and officials.",
@@ -486,12 +486,12 @@
    "id": "s63_secs-038",
    "q": "An offer or sale to a bank, insurance company, investment company, pension trust or broker-dealer is:",
    "choices": [
-    "Exempt under Section 402(b)(8), whether the purchaser acts for itself or in a fiduciary capacity",
     "Exempt only if the buyer is a bank",
+    "Exempt under Section 402(b)(8), whether the purchaser acts for itself or in a fiduciary capacity",
     "Subject to registration",
     "Allowed only with an acknowledgement form"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 402(b)(8) exempts offers or sales to these financial institutions and institutional buyers, and to broker-dealers.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(8)"
   },
@@ -499,12 +499,12 @@
    "id": "s63_secs-039",
    "q": "Under Section 402(b)(9), the private offering exemption applies to an offer directed to not more than how many persons (other than institutional buyers) in the state during any 12 consecutive months?",
    "choices": [
-    "10",
     "5",
+    "10",
     "25",
     "35"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 402(b)(9) allows not more than ten persons in the state in any period of twelve consecutive months, if the seller reasonably believes they buy for investment and no commission is paid for soliciting them.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(9)"
   },
@@ -512,12 +512,12 @@
    "id": "s63_secs-040",
    "q": "Under Section 402(b)(9), the private offering exemption requires that no commission or other remuneration is paid for:",
    "choices": [
-    "Soliciting any prospective buyer in the state, other than institutional buyers",
-    "Preparing documents",
     "Filing the notice",
-    "Shipping certificates"
+    "Shipping certificates",
+    "Preparing documents",
+    "Soliciting any prospective buyer in the state, other than institutional buyers"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Condition (B) says no commission or other remuneration is paid directly or indirectly for soliciting any prospective buyer in the state, other than institutional buyers.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(9)"
   },
@@ -527,8 +527,8 @@
    "choices": [
     "Withdraw or further condition the exemption or change the number of offerees",
     "Not change anything",
-    "Only approve it",
-    "Only extend it"
+    "Only extend it",
+    "Only approve it"
    ],
    "answer": 0,
    "explanation": "The text lets the administrator withdraw or further condition the exemption, or increase or decrease the number of offerees, as to any security or transaction.",
@@ -538,12 +538,12 @@
    "id": "s63_secs-042",
    "q": "Under Section 402(b)(10), a preorganization certificate or subscription is exempt only if the number of subscribers does not exceed:",
    "choices": [
-    "10",
     "5",
+    "10",
     "25",
     "100"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The exemption requires no commission for soliciting, no more than ten subscribers, and no payment made by any subscriber.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(10)"
   },
@@ -551,12 +551,12 @@
    "id": "s63_secs-043",
    "q": "Under Section 402(b)(10), a preorganization subscription is exempt only if:",
    "choices": [
+    "The issuer is listed",
     "No payment is made by any subscriber",
     "Each subscriber pays in full",
-    "The administrator approves",
-    "The issuer is listed"
+    "The administrator approves"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Condition (C) requires that no payment is made by any subscriber.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(10)"
   },
@@ -565,8 +565,8 @@
    "q": "An offer to existing security holders of an issuer is exempt under Section 402(b)(11) if no commission is paid for soliciting holders in the state, or if the issuer files a notice and the administrator does not disallow the exemption within:",
    "choices": [
     "5 full business days",
-    "30 days",
     "10 days",
+    "30 days",
     "90 days"
    ],
    "answer": 0,
@@ -577,12 +577,12 @@
    "id": "s63_secs-045",
    "q": "Under Section 402(b)(12), an offer (but not a sale) of a security is exempt if registration statements have been filed under both this Act and the Securities Act of 1933 and:",
    "choices": [
-    "No stop order or refusal order is in effect and no public proceeding looking toward one is pending",
-    "The security is a bond",
+    "The price is fixed",
     "The issuer is a bank",
-    "The price is fixed"
+    "The security is a bond",
+    "No stop order or refusal order is in effect and no public proceeding looking toward one is pending"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 402(b)(12) covers offers only, and only while no stop or refusal order is in effect and no public proceeding is pending under either act.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(12)"
   },
@@ -590,12 +590,12 @@
    "id": "s63_secs-046",
    "q": "Under Section 402(d), in any proceeding under the Act, the burden of proving an exemption or an exception from a definition is on:",
    "choices": [
-    "The person claiming it",
-    "The administrator",
+    "The issuer's auditor",
     "The customer",
-    "The issuer's auditor"
+    "The administrator",
+    "The person claiming it"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 402(d) puts the burden of proof on the person claiming the exemption or exception.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(d)"
   },
@@ -603,12 +603,12 @@
    "id": "s63_secs-047",
    "q": "Under Section 402(c), the administrator may deny or revoke an exemption under clause (8), (9) or (11) of subsection (a) or under subsection (b):",
    "choices": [
-    "With respect to a specific security or transaction, after notice and opportunity for hearing and written findings",
     "Only by a court order",
-    "For all securities at once",
-    "Retroactively"
+    "With respect to a specific security or transaction, after notice and opportunity for hearing and written findings",
+    "Retroactively",
+    "For all securities at once"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 402(c) allows an order for a specific security or transaction, with notice, opportunity for hearing and written findings, though the administrator may summarily deny or revoke pending final determination. No order operates retroactively.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(c)"
   },
@@ -616,12 +616,12 @@
    "id": "s63_secs-048",
    "q": "Under Section 402(c), a person who offers or sells after the entry of an order denying an exemption has not violated Sections 301 or 403 if the person proves that he:",
    "choices": [
+    "Paid the filing fee",
     "Did not know, and in the exercise of reasonable care could not have known, of the order",
-    "Acted on advice of an agent",
     "Sold to an institution",
-    "Paid the filing fee"
+    "Acted on advice of an agent"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 402(c) says no person is considered to have violated Section 301 or 403 by an offer or sale after the order if he sustains the burden of proving he did not know and could not have known of the order with reasonable care.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(c)"
   },
@@ -629,12 +629,12 @@
    "id": "s63_secs-049",
    "q": "Under Section 301, it is unlawful to offer or sell a security in the state unless the security is registered, the security or transaction is exempt under Section 402, or the security is:",
    "choices": [
-    "A federal covered security",
     "An unrated security",
     "Sold at a discount",
+    "A federal covered security",
     "Issued by a startup"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 301 allows an offer or sale if the security is registered, exempt under Section 402, or a federal covered security.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 301"
   },
@@ -642,12 +642,12 @@
    "id": "s63_secs-050",
    "q": "Section 301 forbids offers as well as sales of unregistered, non-exempt securities. A promoter's statement that the issuer is about to register:",
    "choices": [
-    "Does not allow an offer before the registration is effective, unless an exemption applies",
+    "Is required by law",
     "Allows offers but not sales",
     "Allows both",
-    "Is required by law"
+    "Does not allow an offer before the registration is effective, unless an exemption applies"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 301 reaches any offer or sale in the state of a security that is not registered, exempt or federal covered.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 301"
   },
@@ -655,12 +655,12 @@
    "id": "s63_secs-051",
    "q": "Under Section 302(a)(1), registration by filing requires that the issuer has actively engaged in business operations in the United States for at least:",
    "choices": [
-    "36 consecutive calendar months before the federal filing",
     "12 months",
     "24 months",
+    "36 consecutive calendar months before the federal filing",
     "60 months"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 302(a)(1)(B) requires at least 36 consecutive calendar months of active business operations in the United States immediately before the filing.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(B)"
   },
@@ -668,12 +668,12 @@
    "id": "s63_secs-052",
    "q": "For registration by filing, the issuer must have a registered class of equity securities held of record by:",
    "choices": [
-    "500 or more persons",
-    "100 or more persons",
     "50 or more persons",
+    "100 or more persons",
+    "500 or more persons",
     "5,000 or more persons"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 302(a)(1)(C) requires a class registered under Section 12(b) or 12(g) held of record by 500 or more persons.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(C)"
   },
@@ -681,12 +681,12 @@
    "id": "s63_secs-053",
    "q": "For registration by filing, the issuer must have total net worth of at least $4,000,000, or total net worth of $2,000,000 plus:",
    "choices": [
-    "Net pretax income from operations in at least 2 of the 3 preceding fiscal years",
     "Net income in the last year only",
-    "No debt",
-    "A listing on a regional exchange"
+    "A listing on a regional exchange",
+    "Net pretax income from operations in at least 2 of the 3 preceding fiscal years",
+    "No debt"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 302(a)(1)(D)(i) uses either a $4,000,000 net worth, or $2,000,000 with pretax operating income for at least 2 of the 3 preceding fiscal years.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(D)"
   },
@@ -694,12 +694,12 @@
    "id": "s63_secs-054",
    "q": "For registration by filing, there must be not less than how many units of the class held by the public, excluding officers, directors, underwriters and 10 percent owners?",
    "choices": [
-    "400,000",
+    "40,000",
     "100,000",
-    "1,000,000",
-    "40,000"
+    "400,000",
+    "1,000,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 302(a)(1)(D)(ii) requires at least 400,000 units of the class held by the public, with those exclusions.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(D)"
   },
@@ -707,12 +707,12 @@
    "id": "s63_secs-055",
    "q": "For registration by filing, the aggregate underwriters' commissions or discounts may not exceed what percentage of the aggregate public offering price?",
    "choices": [
-    "10%",
     "5%",
+    "10%",
     "20%",
     "25%"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 302(a)(1)(H) caps aggregate commissions or discounts at 10% of the aggregate price to the public.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(H)"
   },
@@ -720,12 +720,12 @@
    "id": "s63_secs-056",
    "q": "For registration by filing, for at least 30 days during the 3 months before the offering there must have been at least how many market makers in the class?",
    "choices": [
-    "4",
+    "1",
     "2",
-    "10",
-    "1"
+    "4",
+    "10"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 302(a)(1)(F) requires at least four market makers for at least 30 days during the 3 months before the offering.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(F)"
   },
@@ -734,9 +734,9 @@
    "q": "Registration by coordination is available for a security for which a registration statement:",
    "choices": [
     "Has been filed under the Securities Act of 1933 for the same offering",
+    "Is for a bank",
     "Has not been filed federally",
-    "Is exempt from the 1933 Act",
-    "Is for a bank"
+    "Is exempt from the 1933 Act"
    ],
    "answer": 0,
    "explanation": "Section 303(a) allows coordination for a security with a Securities Act of 1933 registration statement filed for the same offering.",
@@ -746,12 +746,12 @@
    "id": "s63_secs-058",
    "q": "A coordination filing must include how many copies of the latest federal prospectus?",
    "choices": [
-    "Three",
-    "One",
     "Five",
-    "Ten"
+    "Three",
+    "Ten",
+    "One"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 303(b)(1) requires three copies of the latest form of prospectus filed under the Securities Act of 1933.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 303(b)(1)"
   },
@@ -760,9 +760,9 @@
    "q": "A registration by coordination automatically becomes effective when the federal registration statement does, if no stop order is in effect and the state registration statement has been on file for at least:",
    "choices": [
     "Ten days",
-    "Thirty days",
     "Five days",
-    "Ninety days"
+    "Ninety days",
+    "Thirty days"
    ],
    "answer": 0,
    "explanation": "Section 303(c)(2) requires the statement to have been on file with the administrator for at least ten days. A statement of maximum and minimum offering prices must also have been on file for two full business days.",
@@ -772,12 +772,12 @@
    "id": "s63_secs-060",
    "q": "For automatic effectiveness of registration by coordination, a statement of the maximum and minimum proposed offering prices and maximum underwriting discounts must have been on file for:",
    "choices": [
-    "Two full business days, or a shorter period the administrator permits",
     "Thirty days",
-    "Ten days",
-    "One year"
+    "Two full business days, or a shorter period the administrator permits",
+    "One year",
+    "Ten days"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 303(c)(3) requires two full business days or a shorter period permitted by rule or otherwise.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 303(c)(3)"
   },
@@ -785,12 +785,12 @@
    "id": "s63_secs-061",
    "q": "Under Section 303(b)(4), a registrant by coordination must forward future federal prospectus amendments to the administrator no later than:",
    "choices": [
-    "The first business day after they are forwarded to or filed with the SEC, whichever first occurs",
-    "30 days after filing",
+    "The next renewal date",
     "The end of the month",
-    "The next renewal date"
+    "The first business day after they are forwarded to or filed with the SEC, whichever first occurs",
+    "30 days after filing"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The undertaking requires forwarding promptly and in any event not later than the first business day after the amendments are forwarded to or filed with the SEC, whichever occurs first.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 303(b)(4)"
   },
@@ -798,12 +798,12 @@
    "id": "s63_secs-062",
    "q": "Any security may be registered by qualification under Section 304(a). The registration statement includes information on every director and officer, such as:",
    "choices": [
-    "Name, address and principal occupation for the past five years",
     "Only the name",
     "Only the address",
+    "Name, address and principal occupation for the past five years",
     "Nothing"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 304(b)(2) requires name, address and principal occupation for the past five years, among other items.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 304(b)(2)"
   },
@@ -811,12 +811,12 @@
    "id": "s63_secs-063",
    "q": "Under Section 304(b), a qualification filing includes information on any person owning of record or beneficially 10 percent or more of any class of:",
    "choices": [
-    "Equity security of the issuer",
-    "Debt of the issuer",
+    "Warrants only",
     "Preferred only",
-    "Warrants only"
+    "Equity security of the issuer",
+    "Debt of the issuer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 304(b)(4) refers to persons owning ten percent or more of the outstanding shares of any class of equity security of the issuer.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 304(b)(4)"
   },
@@ -825,9 +825,9 @@
    "q": "Under Section 304(b)(5), information about promoters is required if the issuer was organized within the past:",
    "choices": [
     "Three years",
-    "One year",
+    "Twenty years",
     "Ten years",
-    "Twenty years"
+    "One year"
    ],
    "answer": 0,
    "explanation": "Section 304(b)(5) applies if the issuer was organized within the past three years.",
@@ -837,12 +837,12 @@
    "id": "s63_secs-065",
    "q": "Under Section 305(a), a registration statement may be filed by the issuer, another person on whose behalf the offering is made, or:",
    "choices": [
-    "A registered broker-dealer",
-    "Any investor",
+    "The press",
     "Any agent of the issuer's bank",
-    "The press"
+    "A registered broker-dealer",
+    "Any investor"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 305(a) allows filing by the issuer, any other person on whose behalf the offering is to be made, or a registered broker-dealer.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(a)"
   },
@@ -850,12 +850,12 @@
    "id": "s63_secs-066",
    "q": "Under Section 305(g), the administrator may require as a condition of registration that securities issued within the past three years to a promoter for a substantially different consideration be:",
    "choices": [
-    "Deposited in escrow",
     "Cancelled",
     "Sold at once",
-    "Registered twice"
+    "Registered twice",
+    "Deposited in escrow"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 305(g) allows the administrator to require escrow of such securities and impounding of proceeds until the issuer receives a specified amount.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(g)"
   },
@@ -863,12 +863,12 @@
    "id": "s63_secs-067",
    "q": "Under Section 305(g), the administrator may require that proceeds from the sale of the registered security in the state be:",
    "choices": [
-    "Impounded until the issuer receives a specified amount",
     "Paid to the administrator",
+    "Paid as commissions",
     "Refunded to buyers",
-    "Paid as commissions"
+    "Impounded until the issuer receives a specified amount"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 305(g)(2) allows impounding of proceeds until the issuer receives a specified amount from sales in the state or elsewhere.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(g)"
   },
@@ -876,12 +876,12 @@
    "id": "s63_secs-068",
    "q": "Under Section 305(h), signed copies of subscription or sale contracts may be required to be filed or preserved for any period up to:",
    "choices": [
-    "Three years",
-    "One year",
+    "Six months",
     "Ten years",
-    "Six months"
+    "Three years",
+    "One year"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 305(h) allows a requirement that signed or conformed copies be filed or preserved for any period up to three years.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(h)"
   },
@@ -889,12 +889,12 @@
    "id": "s63_secs-069",
    "q": "Under Section 305(i), a registration statement is effective for one year from its effective date, or longer while:",
    "choices": [
-    "The security is being offered or distributed in a non-exempted transaction by or for the issuer or an underwriter or broker-dealer with an unsold allotment",
     "The issuer is profitable",
+    "The stock is listed",
     "The administrator is on holiday",
-    "The stock is listed"
+    "The security is being offered or distributed in a non-exempted transaction by or for the issuer or an underwriter or broker-dealer with an unsold allotment"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 305(i) extends effectiveness while the security is still being offered or distributed in a non-exempted transaction, except during a stop order.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(i)"
   },
@@ -902,12 +902,12 @@
    "id": "s63_secs-070",
    "q": "Under Section 305(i), a registration statement may not be withdrawn for one year from its effective date if:",
    "choices": [
-    "Any securities of the same class are outstanding",
+    "The agent leaves",
     "The issuer asks",
     "The price rises",
-    "The agent leaves"
+    "Any securities of the same class are outstanding"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 305(i) bars withdrawal for one year from the effective date if any securities of the class are outstanding. Otherwise withdrawal is at the administrator's discretion.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(i)"
   },
@@ -916,8 +916,8 @@
    "q": "Under Section 305(j), while a registration statement is effective, the administrator may require reports to be filed no more often than:",
    "choices": [
     "Quarterly",
-    "Daily",
     "Weekly",
+    "Daily",
     "Monthly"
    ],
    "answer": 0,
@@ -928,12 +928,12 @@
    "id": "s63_secs-072",
    "q": "Under Section 306(a), the administrator may issue a stop order only if the order is in the public interest and:",
    "choices": [
-    "One of the listed grounds applies, such as an incomplete or false and misleading registration statement",
-    "A competitor complains",
     "The issuer is foreign",
-    "The offering is large"
+    "One of the listed grounds applies, such as an incomplete or false and misleading registration statement",
+    "The offering is large",
+    "A competitor complains"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 306(a) requires a public interest finding plus a listed ground such as material incompleteness or a false or misleading statement.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)"
   },
@@ -943,8 +943,8 @@
    "choices": [
     "The offering has worked or tended to work a fraud upon purchasers",
     "The issuer has many shareholders",
-    "The issuer is profitable",
-    "The issuer pays dividends"
+    "The issuer pays dividends",
+    "The issuer is profitable"
    ],
    "answer": 0,
    "explanation": "Section 306(a)(2)(E) lists an offering that has worked or tended to work a fraud upon purchasers.",
@@ -954,12 +954,12 @@
    "id": "s63_secs-074",
    "q": "Which of these is a ground for a stop order under Section 306(a)?",
    "choices": [
-    "Unreasonable amounts of underwriters' and sellers' discounts, commissions or promoters' profits",
     "Low commissions",
     "A fixed price",
+    "Unreasonable amounts of underwriters' and sellers' discounts, commissions or promoters' profits",
     "A large offering"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 306(a)(2)(F) lists unreasonable amounts of underwriter and seller compensation or promoters' profits.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)(2)(F)"
   },
@@ -967,12 +967,12 @@
    "id": "s63_secs-075",
    "q": "Under Section 306(a)(2)(I), failure to pay the proper filing fee allows the administrator to enter:",
    "choices": [
-    "Only a denial order, which must be vacated when the deficiency is corrected",
-    "A revocation",
     "A bar",
-    "A fine"
+    "A revocation",
+    "A fine",
+    "Only a denial order, which must be vacated when the deficiency is corrected"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The fee ground limits the remedy to a denial order, vacated once the deficiency is corrected.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)(2)(I)"
   },
@@ -980,12 +980,12 @@
    "id": "s63_secs-076",
    "q": "Under Section 306(a)(2)(C), the administrator may not start a proceeding against an effective registration on the basis of another agency's order or an injunction more than how long after that order or injunction?",
    "choices": [
-    "One year",
-    "Ten years",
     "Thirty days",
-    "Five years"
+    "Five years",
+    "Ten years",
+    "One year"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 306(a)(2)(C)(i) bars a proceeding against an effective registration statement more than one year from the date of the order or injunction relied on.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)(2)(C)"
   },
@@ -994,9 +994,9 @@
    "q": "Under Section 307(b), the administrator may require the issuer of a Rule 506 covered security to file SEC Form D and a consent to service of process no later than:",
    "choices": [
     "15 days after the first sale in the state",
-    "30 days before the first sale",
+    "One year",
     "6 months after the first sale",
-    "One year"
+    "30 days before the first sale"
    ],
    "answer": 0,
    "explanation": "Section 307(b) refers to a covered security under Section 18(b)(4)(D) and sets a deadline of 15 days after the first sale in the state.",
@@ -1006,12 +1006,12 @@
    "id": "s63_secs-078",
    "q": "Under Section 307(d), the administrator may issue a stop order suspending the offer and sale of a covered security, except one under Section 18(b)(1), if the order is in the public interest and:",
    "choices": [
-    "There is a failure to comply with a condition established under Section 307",
     "The issuer is large",
     "The price falls",
+    "There is a failure to comply with a condition established under Section 307",
     "The issuer is a bank"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 307(d) requires a public interest finding and a failure to comply with a condition established under that section.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 307(d)"
   },
@@ -1019,12 +1019,12 @@
    "id": "s63_secs-079",
    "q": "How many questions are on each Series 63 exam, and how many are scored?",
    "choices": [
-    "65 questions, 60 scored",
     "60 questions, all scored",
+    "65 questions, 60 scored",
     "75 questions, 65 scored",
     "100 questions, 90 scored"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The study guide says the exam has 65 multiple-choice questions, of which 60 count toward the score and five are pretest questions.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1032,12 +1032,12 @@
    "id": "s63_secs-080",
    "q": "Series 63 candidates are allowed how long to complete the exam?",
    "choices": [
-    "75 minutes",
-    "60 minutes",
     "3 hours",
+    "60 minutes",
+    "75 minutes",
     "105 minutes"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The study guide allows 75 minutes.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1045,12 +1045,12 @@
    "id": "s63_secs-081",
    "q": "To pass the Series 63, a candidate must correctly answer at least how many of the 60 scored questions?",
    "choices": [
-    "43",
     "36",
+    "43",
     "50",
     "55"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The study guide says at least 43 of the 60 scored questions.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1058,12 +1058,12 @@
    "id": "s63_secs-082",
    "q": "Can a Series 63 candidate tell which of the 65 questions are the five unscored pretest questions?",
    "choices": [
-    "No, candidates do not know which are scored",
     "Yes, they appear last",
+    "Yes, they are shorter",
     "Yes, they are marked",
-    "Yes, they are shorter"
+    "No, candidates do not know which are scored"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The study guide says applicants will not know which questions are scored and which are pretest.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1071,12 +1071,12 @@
    "id": "s63_secs-083",
    "q": "The Series 63 exam is administered by:",
    "choices": [
-    "FINRA, while NASAA develops and owns the content",
     "The SEC",
-    "The Federal Reserve",
-    "The state treasurer"
+    "FINRA, while NASAA develops and owns the content",
+    "The state treasurer",
+    "The Federal Reserve"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The study guide says NASAA developed the exam and FINRA administers it to test takers.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1084,12 +1084,12 @@
    "id": "s63_secs-084",
    "q": "After failing the Series 63 for the first time, a candidate must wait at least how long before retaking it?",
    "choices": [
-    "30 days",
     "7 days",
+    "30 days",
     "90 days",
     "180 days"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The study guide sets a minimum of 30 days after the first and the second failure.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1097,12 +1097,12 @@
    "id": "s63_secs-085",
    "q": "After failing the Series 63 a third time, a candidate must wait at least how long before the fourth attempt?",
    "choices": [
-    "180 days",
+    "1 year",
     "30 days",
     "60 days",
-    "1 year"
+    "180 days"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The study guide sets a minimum of 180 days after the third failure.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1112,8 +1112,8 @@
    "choices": [
     "120 days",
     "30 days",
-    "60 days",
-    "One year"
+    "One year",
+    "60 days"
    ],
    "answer": 0,
    "explanation": "The study guide says FINRA opens a 120-day window in which the candidate must schedule and take the exam.",
@@ -1123,12 +1123,12 @@
    "id": "s63_secs-087",
    "q": "The Series 63 exam is conducted as:",
    "choices": [
-    "A closed book test",
-    "An open book test",
+    "A take-home test",
     "An oral test",
-    "A take-home test"
+    "An open book test",
+    "A closed book test"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The study guide describes a closed book test.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1136,12 +1136,12 @@
    "id": "s63_secs-088",
    "q": "Which Series 63 subject matter has the largest weighting?",
    "choices": [
+    "Securities and issuers at 9%",
     "Ethical practices and obligations at 25%",
     "Regulation of broker-dealers at 12%",
-    "Remedies at 11%",
-    "Securities and issuers at 9%"
+    "Remedies at 11%"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The study guide table gives ethical practices and obligations 25% (15 questions).",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 2"
   },
@@ -1149,12 +1149,12 @@
    "id": "s63_secs-089",
    "q": "How many of the 60 scored Series 63 questions cover communication with customers and prospects (20%)?",
    "choices": [
-    "12",
     "5",
-    "15",
-    "8"
+    "8",
+    "12",
+    "15"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The study guide lists 12 questions for 20%.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 2"
   },
@@ -1162,12 +1162,12 @@
    "id": "s63_secs-090",
    "q": "NASAA model acts, model rules and statements of policy:",
    "choices": [
+    "Are federal law",
     "Have legal force only when adopted by a jurisdiction",
     "Are binding in every state",
-    "Are federal law",
     "Are SEC rules"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The study guide says they do not have legal force standing alone and gain it through adoption by particular jurisdictions.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.2"
   },
@@ -1177,8 +1177,8 @@
    "choices": [
     "Does not in itself confer the right to transact securities business in any state",
     "Licenses the candidate in every state",
-    "Replaces Form U4",
-    "Replaces the Series 7"
+    "Replaces the Series 7",
+    "Replaces Form U4"
    ],
    "answer": 0,
    "explanation": "The study guide says passage does not by itself confer that right, and the state's licensing requirements must still be met.",

@@ -5,12 +5,12 @@
    "id": "s7_debt-001",
    "q": "Corporate bonds secured by a pledge of specific assets are called:",
    "choices": [
-    "Debentures",
-    "Mortgage bonds",
+    "Zero-coupon bonds",
     "Subordinated debentures",
-    "Zero-coupon bonds"
+    "Debentures",
+    "Mortgage bonds"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Mortgage bonds are secured by real property. Debentures are backed only by the issuer's credit.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -18,12 +18,12 @@
    "id": "s7_debt-002",
    "q": "In a bankruptcy, which holders are paid first?",
    "choices": [
+    "Subordinated bondholders",
     "Common stockholders",
     "Senior secured bondholders",
-    "Preferred stockholders",
-    "Subordinated bondholders"
+    "Preferred stockholders"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Secured creditors have priority. Then unsecured creditors, subordinated debt, preferred and common.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -31,12 +31,12 @@
    "id": "s7_debt-003",
    "q": "A bond rated BBB or Baa is:",
    "choices": [
-    "Investment grade, the lowest tier",
+    "Government backed",
     "Junk",
     "Unrated",
-    "Government backed"
+    "Investment grade, the lowest tier"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Investment grade ratings run from AAA/Aaa to BBB-/Baa3. Below that is speculative or high yield.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -44,12 +44,12 @@
    "id": "s7_debt-004",
    "q": "A bond has a 6% coupon and is quoted at 96. The current yield is about:",
    "choices": [
-    "6.00%",
-    "6.25%",
+    "4.00%",
     "5.76%",
-    "4.00%"
+    "6.00%",
+    "6.25%"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Annual interest is $60. Price is $960. $60 divided by $960 is 6.25%.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -72,8 +72,8 @@
    "choices": [
     "Less sensitive to interest rate changes",
     "More sensitive to interest rate changes",
-    "Unaffected by rates",
-    "Always higher rated"
+    "Always higher rated",
+    "Unaffected by rates"
    ],
    "answer": 1,
    "explanation": "Duration estimates price sensitivity to rate moves. Longer maturity and lower coupon mean higher duration.",
@@ -83,10 +83,10 @@
    "id": "s7_debt-007",
    "q": "Accrued interest on a corporate bond is calculated using:",
    "choices": [
-    "Actual days in the year",
-    "A 30-day month and 360-day year",
     "A 31-day month",
-    "A 365-day year always"
+    "A 30-day month and 360-day year",
+    "A 365-day year always",
+    "Actual days in the year"
    ],
    "answer": 1,
    "explanation": "Corporate and municipal bonds use 30/360. Treasury securities use actual days.",
@@ -96,12 +96,12 @@
    "id": "s7_debt-008",
    "q": "A customer buys a corporate bond with a regular-way settlement. The buyer pays the price plus:",
    "choices": [
-    "Nothing",
     "Accrued interest",
+    "Nothing",
     "The next coupon",
     "A commission to the issuer"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The buyer compensates the seller for interest earned since the last coupon date.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -109,12 +109,12 @@
    "id": "s7_debt-009",
    "q": "A bond that is quoted \"and interest\" trades:",
    "choices": [
-    "With accrued interest added",
     "Flat, without accrued interest",
+    "With accrued interest added",
     "Only at par",
     "Only on exchanges"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Most bonds trade and interest. Bonds in default or income bonds trade flat.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -136,9 +136,9 @@
    "q": "Treasury securities are subject to which taxes on interest?",
    "choices": [
     "Federal only, exempt from state and local",
+    "All taxes",
     "State only",
-    "None",
-    "All taxes"
+    "None"
    ],
    "answer": 0,
    "explanation": "Treasury interest is taxed at the federal level but exempt from state and local income tax.",
@@ -148,12 +148,12 @@
    "id": "s7_debt-012",
    "q": "Which agency security is a government-sponsored enterprise issue?",
    "choices": [
-    "Ginnie Mae",
-    "Fannie Mae",
+    "A municipal bond",
     "US Treasury bond",
-    "A municipal bond"
+    "Fannie Mae",
+    "Ginnie Mae"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Fannie Mae and Freddie Mac are GSEs. Ginnie Mae is backed by the full faith and credit of the US government.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -161,12 +161,12 @@
    "id": "s7_debt-013",
    "q": "A collateralized mortgage obligation (CMO) faces which unique risk?",
    "choices": [
-    "Prepayment risk",
     "No interest risk",
+    "Default only",
     "Equity risk only",
-    "Default only"
+    "Prepayment risk"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "When rates fall homeowners refinance and principal returns early. This is prepayment risk. Extension risk arises when rates rise.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -174,12 +174,12 @@
    "id": "s7_debt-014",
    "q": "A revenue bond is paid from:",
    "choices": [
-    "Property taxes",
-    "The earnings of a specific project",
+    "Issuer's cash only",
     "Federal funds",
-    "Issuer's cash only"
+    "The earnings of a specific project",
+    "Property taxes"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Revenue bonds rely on the income from the facility they finance, such as a toll road or airport.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -187,12 +187,12 @@
    "id": "s7_debt-015",
    "q": "For a general obligation bond, the analyst should examine:",
    "choices": [
-    "The issuer's tax base and debt burden",
+    "Service area use",
     "Toll revenue",
-    "Rate covenants",
-    "Service area use"
+    "The issuer's tax base and debt burden",
+    "Rate covenants"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "GO analysis looks at tax base, population, debt per capita and ability to levy taxes. Revenue bonds use coverage ratios and covenants.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -201,9 +201,9 @@
    "q": "The legal opinion on a municipal bond that says interest is tax exempt is issued by:",
    "choices": [
     "The bond counsel",
-    "The underwriter",
     "The trustee",
-    "The MSRB"
+    "The MSRB",
+    "The underwriter"
    ],
    "answer": 0,
    "explanation": "Bond counsel gives the legal opinion on validity and tax status.",
@@ -213,12 +213,12 @@
    "id": "s7_debt-017",
    "q": "The document that describes a municipal bond issue to investors, similar to a prospectus, is the:",
    "choices": [
-    "Official statement",
+    "Tombstone",
     "Indenture",
     "Bond resolution",
-    "Tombstone"
+    "Official statement"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The official statement discloses material facts about the issuer and the issue. Municipal issues are exempt from SEC registration.",
    "source": "MSRB Rule G-32"
   },
@@ -226,12 +226,12 @@
    "id": "s7_debt-018",
    "q": "A municipal bond issue is exempt from:",
    "choices": [
-    "SEC registration under the 1933 Act",
     "Antifraud rules",
+    "SEC registration under the 1933 Act",
     "MSRB rules",
     "Disclosure"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Municipal issues are exempt securities from registration, but the antifraud provisions apply.",
    "source": "Securities Act of 1933"
   },
@@ -239,12 +239,12 @@
    "id": "s7_debt-019",
    "q": "A tax-exempt municipal bond for an investor in a 35% bracket yields 4%. The taxable equivalent yield is about:",
    "choices": [
-    "5.4%",
-    "6.15%",
+    "2.6%",
     "4%",
-    "2.6%"
+    "5.4%",
+    "6.15%"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "4% divided by (1 minus 0.35) equals 6.15%.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -252,12 +252,12 @@
    "id": "s7_debt-020",
    "q": "MSRB Rule G-37 restricts:",
    "choices": [
-    "Political contributions by dealers and associated persons to issuer officials, to limit pay-to-play",
+    "Municipal price quotes",
     "Underwriting spread",
     "Ratings",
-    "Municipal price quotes"
+    "Political contributions by dealers and associated persons to issuer officials, to limit pay-to-play"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A dealer may be barred from municipal underwriting business for two years after a covered contribution. Small de minimis contributions by eligible voters are allowed.",
    "source": "MSRB Rule G-37"
   },
@@ -266,11 +266,11 @@
    "q": "A bond's yield to maturity measures:",
    "choices": [
     "Only the coupon",
-    "The annualized return if held to maturity, with coupons reinvested at the same rate",
     "The price paid",
+    "The annualized return if held to maturity, with coupons reinvested at the same rate",
     "The call return only"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "YTM is the discount rate that equates the bond's price to its cash flows.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -278,12 +278,12 @@
    "id": "s7_debt-022",
    "q": "When a bond is called by the issuer, the investor usually receives:",
    "choices": [
+    "Stock",
     "Par value, possibly plus a call premium",
     "The market price only",
-    "Stock",
     "Nothing"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Call terms specify the call price, often par plus a premium. Calls are common when rates fall.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -291,12 +291,12 @@
    "id": "s7_debt-023",
    "q": "High-yield bond investors primarily accept more:",
    "choices": [
-    "Credit risk in return for higher yield",
-    "Interest rate risk only",
     "Inflation protection",
-    "Currency risk only"
+    "Credit risk in return for higher yield",
+    "Currency risk only",
+    "Interest rate risk only"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Lower-rated bonds pay higher yields to compensate for default risk.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -304,12 +304,12 @@
    "id": "s7_debt-024",
    "q": "A 5% bond with a $1,000 par value is trading at $800. What is its current yield?",
    "choices": [
-    "6.25%",
+    "4.00%",
     "5.00%",
-    "6.88%",
-    "4.00%"
+    "6.25%",
+    "6.88%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Current yield = annual interest / market price. Annual interest is $50.00, so $50.00 / $800 = 6.25%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
   },
@@ -318,8 +318,8 @@
    "q": "A 6% bond with a $1,000 par value is trading at $1,200. What is its current yield?",
    "choices": [
     "5.00%",
-    "6.00%",
     "5.50%",
+    "6.00%",
     "7.20%"
    ],
    "answer": 0,
@@ -330,12 +330,12 @@
    "id": "s7_debt-026",
    "q": "A 4.5% bond with a $1,000 par value is trading at $900. What is its current yield?",
    "choices": [
-    "5.00%",
+    "4.05%",
     "4.50%",
-    "5.50%",
-    "4.05%"
+    "5.00%",
+    "5.50%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Current yield = annual interest / market price. Annual interest is $45.00, so $45.00 / $900 = 5.00%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
   },
@@ -356,12 +356,12 @@
    "id": "s7_debt-028",
    "q": "A 3.5% bond with a $1,000 par value is trading at $700. What is its current yield?",
    "choices": [
-    "5.00%",
+    "2.45%",
     "3.50%",
-    "5.50%",
-    "2.45%"
+    "5.00%",
+    "5.50%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Current yield = annual interest / market price. Annual interest is $35.00, so $35.00 / $700 = 5.00%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (types of yields)"
   },
@@ -370,8 +370,8 @@
    "q": "A 8% bond with a $1,000 par value is trading at $1,250. What is its current yield?",
    "choices": [
     "6.40%",
-    "8.00%",
     "7.04%",
+    "8.00%",
     "10.00%"
    ],
    "answer": 0,
@@ -382,12 +382,12 @@
    "id": "s7_debt-030",
    "q": "A corporate bond with a 6% coupon and $1,000 par has 60 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
    "choices": [
-    "$10.00",
     "$9.86",
-    "$30.00",
-    "$20.00"
+    "$10.00",
+    "$20.00",
+    "$30.00"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 6% x 60/360 = $10.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
   },
@@ -395,12 +395,12 @@
    "id": "s7_debt-031",
    "q": "A corporate bond with a 5% coupon and $1,000 par has 90 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
    "choices": [
-    "$12.50",
     "$12.33",
+    "$12.50",
     "$25.00",
     "$150.00"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 5% x 90/360 = $12.50.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
   },
@@ -408,12 +408,12 @@
    "id": "s7_debt-032",
    "q": "A corporate bond with a 8% coupon and $5,000 par has 45 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
    "choices": [
-    "$50.00",
     "$49.32",
-    "$200.00",
-    "$100.00"
+    "$50.00",
+    "$100.00",
+    "$200.00"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Corporate bonds use a 30-day month and 360-day year. $5,000 x 8% x 45/360 = $50.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
   },
@@ -421,12 +421,12 @@
    "id": "s7_debt-033",
    "q": "A corporate bond with a 4% coupon and $1,000 par has 120 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
    "choices": [
-    "$13.33",
     "$13.15",
+    "$13.33",
     "$20.00",
     "$26.67"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 4% x 120/360 = $13.33.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
   },
@@ -434,12 +434,12 @@
    "id": "s7_debt-034",
    "q": "A corporate bond with a 7% coupon and $1,000 par has 30 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
    "choices": [
-    "$5.83",
     "$5.75",
-    "$35.00",
-    "$11.67"
+    "$5.83",
+    "$11.67",
+    "$35.00"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 7% x 30/360 = $5.83.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
   },
@@ -447,12 +447,12 @@
    "id": "s7_debt-035",
    "q": "A corporate bond with a 9% coupon and $1,000 par has 75 days of accrued interest on a 30/360 basis. What is the accrued interest per bond?",
    "choices": [
-    "$18.75",
     "$18.49",
-    "$45.00",
-    "$37.50"
+    "$18.75",
+    "$37.50",
+    "$45.00"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Corporate bonds use a 30-day month and 360-day year. $1,000 x 9% x 75/360 = $18.75.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (accrued interest, 30/360)"
   },
@@ -460,12 +460,12 @@
    "id": "s7_debt-036",
    "q": "A convertible bond is convertible at $50 per share ($1,000 par). The stock trades at $62. What is the parity price of the bond?",
    "choices": [
-    "$1,240.00",
-    "$3,100.00",
     "$620.00",
-    "$1,000.00"
+    "$1,000.00",
+    "$1,240.00",
+    "$3,100.00"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Conversion ratio = $1,000 / $50 = 20 shares. Parity = 20 x $62 = $1,240.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
   },
@@ -473,12 +473,12 @@
    "id": "s7_debt-037",
    "q": "A convertible bond is convertible at $40 per share ($1,000 par). The stock trades at $45. What is the parity price of the bond?",
    "choices": [
-    "$1,125.00",
-    "$1,800.00",
     "$450.00",
-    "$1,000.00"
+    "$1,000.00",
+    "$1,125.00",
+    "$1,800.00"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Conversion ratio = $1,000 / $40 = 25 shares. Parity = 25 x $45 = $1,125.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
   },
@@ -486,12 +486,12 @@
    "id": "s7_debt-038",
    "q": "A convertible bond is convertible at $20 per share ($1,000 par). The stock trades at $31. What is the parity price of the bond?",
    "choices": [
-    "$1,550.00",
-    "$620.00",
     "$310.00",
-    "$1,000.00"
+    "$620.00",
+    "$1,000.00",
+    "$1,550.00"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Conversion ratio = $1,000 / $20 = 50 shares. Parity = 50 x $31 = $1,550.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
   },
@@ -499,12 +499,12 @@
    "id": "s7_debt-039",
    "q": "A convertible bond is convertible at $25 per share ($1,000 par). The stock trades at $30. What is the parity price of the bond?",
    "choices": [
-    "$1,200.00",
-    "$750.00",
     "$300.00",
-    "$1,000.00"
+    "$750.00",
+    "$1,000.00",
+    "$1,200.00"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Conversion ratio = $1,000 / $25 = 40 shares. Parity = 40 x $30 = $1,200.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
   },
@@ -512,12 +512,12 @@
    "id": "s7_debt-040",
    "q": "A convertible bond is convertible at $80 per share ($1,000 par). The stock trades at $72. What is the parity price of the bond?",
    "choices": [
-    "$900.00",
-    "$5,760.00",
     "$720.00",
-    "$1,000.00"
+    "$900.00",
+    "$1,000.00",
+    "$5,760.00"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Conversion ratio = $1,000 / $80 = 12.5 shares. Parity = 12.5 x $72 = $900.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (convertible bonds: conversion ratio, parity price)"
   },
@@ -525,12 +525,12 @@
    "id": "s7_debt-041",
    "q": "A customer in the 24% federal bracket is considering a municipal bond yielding 3.5%. What is the taxable equivalent yield?",
    "choices": [
-    "4.61%",
     "2.66%",
     "4.34%",
+    "4.61%",
     "14.58%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 3.5% / 0.76 = 4.61%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
   },
@@ -538,12 +538,12 @@
    "id": "s7_debt-042",
    "q": "A customer in the 32% federal bracket is considering a municipal bond yielding 4%. What is the taxable equivalent yield?",
    "choices": [
-    "5.88%",
     "2.72%",
     "5.28%",
+    "5.88%",
     "12.50%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 4% / 0.68 = 5.88%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
   },
@@ -551,12 +551,12 @@
    "id": "s7_debt-043",
    "q": "A customer in the 22% federal bracket is considering a municipal bond yielding 3%. What is the taxable equivalent yield?",
    "choices": [
-    "3.85%",
     "2.34%",
     "3.66%",
+    "3.85%",
     "13.64%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 3% / 0.78 = 3.85%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
   },
@@ -564,12 +564,12 @@
    "id": "s7_debt-044",
    "q": "A customer in the 35% federal bracket is considering a municipal bond yielding 5%. What is the taxable equivalent yield?",
    "choices": [
-    "7.69%",
     "3.25%",
     "6.75%",
+    "7.69%",
     "14.29%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 5% / 0.65 = 7.69%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
   },
@@ -577,12 +577,12 @@
    "id": "s7_debt-045",
    "q": "A customer in the 24% federal bracket is considering a municipal bond yielding 2.8%. What is the taxable equivalent yield?",
    "choices": [
-    "3.68%",
     "2.13%",
     "3.47%",
+    "3.68%",
     "11.67%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 2.8% / 0.76 = 3.68%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
   },
@@ -590,12 +590,12 @@
    "id": "s7_debt-046",
    "q": "A customer in the 37% federal bracket is considering a municipal bond yielding 4.2%. What is the taxable equivalent yield?",
    "choices": [
-    "6.67%",
     "2.65%",
     "5.75%",
+    "6.67%",
     "11.35%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Taxable equivalent yield = tax-free yield / (1 - tax rate) = 4.2% / 0.63 = 6.67%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (computation of taxable equivalent yield)"
   },
@@ -603,12 +603,12 @@
    "id": "s7_debt-047",
    "q": "A Treasury bond is quoted at 98-16 (32nds) per $100. What is the dollar price per $1,000 par?",
    "choices": [
-    "$985.00",
-    "$996.00",
+    "$980.50",
     "$981.60",
-    "$980.50"
+    "$985.00",
+    "$996.00"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Each 32nd is 1/32 of a point. 98 + 16/32 = 98.50000 points, so $985.0000 per $1,000, $985.00 rounded.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
   },
@@ -616,12 +616,12 @@
    "id": "s7_debt-048",
    "q": "A Treasury bond is quoted at 101-8 (32nds) per $100. What is the dollar price per $1,000 par?",
    "choices": [
-    "$1,012.50",
-    "$1,018.00",
+    "$1,010.25",
     "$1,010.80",
-    "$1,010.25"
+    "$1,012.50",
+    "$1,018.00"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Each 32nd is 1/32 of a point. 101 + 8/32 = 101.25000 points, so $1,012.5000 per $1,000, $1,012.50 rounded.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
   },
@@ -629,12 +629,12 @@
    "id": "s7_debt-049",
    "q": "A Treasury bond is quoted at 97-24 (32nds) per $100. What is the dollar price per $1,000 par?",
    "choices": [
-    "$977.50",
-    "$994.00",
+    "$970.75",
     "$972.40",
-    "$970.75"
+    "$977.50",
+    "$994.00"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Each 32nd is 1/32 of a point. 97 + 24/32 = 97.75000 points, so $977.5000 per $1,000, $977.50 rounded.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
   },
@@ -642,12 +642,12 @@
    "id": "s7_debt-050",
    "q": "A Treasury bond is quoted at 102-4 (32nds) per $100. What is the dollar price per $1,000 par?",
    "choices": [
-    "$1,021.25",
-    "$1,024.00",
+    "$1,020.12",
     "$1,020.40",
-    "$1,020.12"
+    "$1,021.25",
+    "$1,024.00"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Each 32nd is 1/32 of a point. 102 + 4/32 = 102.12500 points, so $1,021.2500 per $1,000, $1,021.25 rounded.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
   },
@@ -655,12 +655,12 @@
    "id": "s7_debt-051",
    "q": "A Treasury bond is quoted at 99-12 (32nds) per $100. What is the dollar price per $1,000 par?",
    "choices": [
-    "$993.75",
-    "$1,002.00",
+    "$990.38",
     "$991.20",
-    "$990.38"
+    "$993.75",
+    "$1,002.00"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Each 32nd is 1/32 of a point. 99 + 12/32 = 99.37500 points, so $993.7500 per $1,000, $993.75 rounded.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
   }

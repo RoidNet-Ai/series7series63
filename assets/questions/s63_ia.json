@@ -5,12 +5,12 @@
    "id": "s63_ia-001",
    "q": "Under the Uniform Securities Act, an investment adviser is a person who:",
    "choices": [
-    "For compensation, engages in the business of advising others about securities",
+    "Only works for a bank",
     "Only manages mutual funds",
-    "Only sells stock",
-    "Only works for a bank"
+    "For compensation, engages in the business of advising others about securities",
+    "Only sells stock"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "An adviser advises others, directly or through publications, about the value of securities or the advisability of investing in them, for compensation and as a business.",
    "source": "NASAA Series 63 outline, Regulation of investment advisers"
   },
@@ -18,12 +18,12 @@
    "id": "s63_ia-002",
    "q": "Which of these is generally excluded from the definition of investment adviser?",
    "choices": [
+    "A financial planner",
     "A bank",
-    "An unlicensed promoter",
     "A person who gives advice for a fee as a main business",
-    "A financial planner"
+    "An unlicensed promoter"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Banks, savings institutions and trust companies are excluded from the definition of investment adviser. Lawyers, accountants and teachers are excluded when advice is incidental to their profession.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -70,12 +70,12 @@
    "id": "s63_ia-006",
    "q": "Which of these is a federal covered adviser?",
    "choices": [
-    "An adviser registered with the SEC",
+    "A bank",
     "An adviser registered only with a state",
-    "An unregistered adviser",
-    "A bank"
+    "An adviser registered with the SEC",
+    "An unregistered adviser"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Federal covered advisers register with the SEC, and states cannot require registration, though they may require notice filings and fees and enforce antifraud rules.",
    "source": "National Securities Markets Improvement Act of 1996"
   },
@@ -84,9 +84,9 @@
    "q": "A state may require a federal covered adviser to:",
    "choices": [
     "Make notice filings and pay fees",
-    "Register again",
+    "Post a bond",
     "Pass the Series 65",
-    "Post a bond"
+    "Register again"
    ],
    "answer": 0,
    "explanation": "States can require notice filings and fees. They keep antifraud authority over federal covered advisers.",
@@ -96,12 +96,12 @@
    "id": "s63_ia-008",
    "q": "An individual who represents an investment adviser and gives advice is an:",
    "choices": [
-    "Investment adviser representative",
+    "Trustee",
     "Agent of a broker-dealer",
-    "Issuer",
-    "Trustee"
+    "Investment adviser representative",
+    "Issuer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "An IAR solicits clients or gives advice on behalf of an adviser, and generally must be registered in the state.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -109,12 +109,12 @@
    "id": "s63_ia-009",
    "q": "Registration of an investment adviser expires on:",
    "choices": [
-    "December 31 each year",
-    "June 30",
     "The anniversary date",
-    "After three years"
+    "June 30",
+    "After three years",
+    "December 31 each year"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "State registrations of advisers, agents and broker-dealers expire at the end of the calendar year and are renewed annually.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Section 201(e)"
   },
@@ -123,9 +123,9 @@
    "q": "An investment adviser must give clients which brochure document?",
    "choices": [
     "Form ADV Part 2",
+    "Form 10-K",
     "Form U4",
-    "Prospectus",
-    "Form 10-K"
+    "Prospectus"
    ],
    "answer": 0,
    "explanation": "The Form ADV Part 2A brochure describes services, fees and conflicts. It is delivered before or at the time of the advisory contract and updated annually.",
@@ -135,12 +135,12 @@
    "id": "s63_ia-011",
    "q": "An adviser must update its Form ADV brochure:",
    "choices": [
+    "Every five years",
     "Annually within 90 days of fiscal year end",
     "Never",
-    "Every five years",
     "Only by SEC request"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The annual updating amendment is due within 90 days after the fiscal year end.",
    "source": "Investment Advisers Act of 1940"
   },
@@ -148,12 +148,12 @@
    "id": "s63_ia-012",
    "q": "Which of the following is an unethical practice for an adviser?",
    "choices": [
+    "Disclosing conflicts",
     "Guaranteeing client profits",
     "Charging fees according to the agreement",
-    "Disclosing conflicts",
     "Providing a brochure"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Guaranteeing profit or promising no loss is unethical.",
    "source": "NASAA Model Rule, Dishonest or unethical practices"
   },
@@ -161,12 +161,12 @@
    "id": "s63_ia-013",
    "q": "An adviser that takes custody of client funds in a state must generally:",
    "choices": [
-    "Meet custody requirements, such as qualified custodian and notice to clients",
     "Do nothing",
-    "Register with FINRA",
-    "Hold in its own name"
+    "Hold in its own name",
+    "Meet custody requirements, such as qualified custodian and notice to clients",
+    "Register with FINRA"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Custody triggers extra requirements such as a qualified custodian, account statements and, in some states, a bond or net worth requirement.",
    "source": "NASAA Model Rule on custody"
   },
@@ -175,9 +175,9 @@
    "q": "An investment advisory contract must NOT include:",
    "choices": [
     "A hedge clause waiving the client's legal rights",
+    "Services description",
     "Fee schedule",
-    "Termination terms",
-    "Services description"
+    "Termination terms"
    ],
    "answer": 0,
    "explanation": "Waiving legal rights or compliance with the law is prohibited.",
@@ -187,12 +187,12 @@
    "id": "s63_ia-015",
    "q": "An investment adviser may NOT assign a contract to another adviser without:",
    "choices": [
-    "Client consent",
+    "Notice to the state only",
     "SEC approval",
-    "FINRA approval",
-    "Notice to the state only"
+    "Client consent",
+    "FINRA approval"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Assignment requires the client's consent. A change of control is treated as assignment.",
    "source": "Investment Advisers Act of 1940"
   },
@@ -200,12 +200,12 @@
    "id": "s63_ia-016",
    "q": "A performance-based fee may generally be charged only to:",
    "choices": [
-    "Qualified clients",
+    "Charities only",
     "Any client",
-    "Retail clients",
-    "Charities only"
+    "Qualified clients",
+    "Retail clients"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Performance fees are restricted to qualified clients who meet net worth or assets-under-management thresholds.",
    "source": "Investment Advisers Act of 1940, Rule 205-3"
   },
@@ -213,12 +213,12 @@
    "id": "s63_ia-017",
    "q": "An adviser charges a client a fee based on a share of capital gains. This is a:",
    "choices": [
+    "Commission",
     "Performance fee",
-    "Wrap fee",
     "Flat fee",
-    "Commission"
+    "Wrap fee"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A fee tied to capital gains or appreciation is a performance fee.",
    "source": "Investment Advisers Act of 1940"
   },
@@ -239,12 +239,12 @@
    "id": "s63_ia-019",
    "q": "An adviser who recommends securities should have:",
    "choices": [
-    "A reasonable basis for the recommendation, suitable for the client",
     "No basis required",
+    "A guarantee",
     "Only a hunch",
-    "A guarantee"
+    "A reasonable basis for the recommendation, suitable for the client"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Advisers owe a fiduciary duty and must recommend what is suitable and in the client's best interest.",
    "source": "NASAA Model Rule, Investment adviser duties"
   },
@@ -252,12 +252,12 @@
    "id": "s63_ia-020",
    "q": "The fiduciary duty of an investment adviser includes:",
    "choices": [
+    "Nothing",
     "Duty of loyalty and care",
     "Maximum commission",
-    "Nothing",
     "Only disclosure of fees"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A fiduciary must put the client's interest first and disclose conflicts.",
    "source": "Investment Advisers Act of 1940"
   },
@@ -291,12 +291,12 @@
    "id": "s63_ia-023",
    "q": "Section 102 applies to a person who receives consideration for advising another person about:",
    "choices": [
-    "The value of securities or their purchase or sale",
     "Real estate loans",
     "Tax returns",
-    "Insurance premiums"
+    "Insurance premiums",
+    "The value of securities or their purchase or sale"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 102(a) applies to anyone paid, directly or indirectly, to advise on the value of securities or their purchase or sale.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(a)"
   },
@@ -317,12 +317,12 @@
    "id": "s63_ia-025",
    "q": "Under Section 102(a)(3), disclosure of the capacity in which an adviser acts must be made:",
    "choices": [
-    "In writing before completion of the transaction",
-    "Orally after settlement",
     "Only if the client asks",
+    "Orally after settlement",
+    "In writing before completion of the transaction",
     "On the next statement"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The text requires written disclosure before the completion of the transaction, together with the client's consent.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(a)(3)"
   },
@@ -330,12 +330,12 @@
    "id": "s63_ia-026",
    "q": "Under Section 102(c), an advisory contract must provide in writing that the adviser will not be compensated based on:",
    "choices": [
-    "A share of capital gains or capital appreciation of the client's funds",
-    "A flat annual fee",
+    "A fee on the total value of a fund averaged over a definite period",
     "An hourly rate",
-    "A fee on the total value of a fund averaged over a definite period"
+    "A flat annual fee",
+    "A share of capital gains or capital appreciation of the client's funds"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 102(c)(1) bars compensation based on a share of capital gains or capital appreciation, with the averaging exception in 102(d).",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(c)(1)"
   },
@@ -343,12 +343,12 @@
    "id": "s63_ia-027",
    "q": "Under Section 102(c)(2), an advisory contract must provide that no assignment may be made by the adviser without:",
    "choices": [
-    "The consent of the other party to the contract",
     "Notice to FINRA",
-    "A court order",
-    "The administrator's vote"
+    "The consent of the other party to the contract",
+    "The administrator's vote",
+    "A court order"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 102(c)(2) requires that no assignment be made by the adviser without the other party's consent.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(c)(2)"
   },
@@ -356,12 +356,12 @@
    "id": "s63_ia-028",
    "q": "An investment adviser organized as a partnership must provide in its advisory contract that it will notify the client of:",
    "choices": [
-    "Any change in the membership of the partnership within a reasonable time",
     "Changes in the market index",
     "Its own tax filings",
+    "Any change in the membership of the partnership within a reasonable time",
     "Every trade"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 102(c)(3) requires a partnership adviser to notify the other party of any change in membership within a reasonable time.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 102(c)(3)"
   },
@@ -370,9 +370,9 @@
    "q": "A fee based on the total value of a fund averaged over a definite period, or taken as of definite dates, under Section 102(d) is:",
    "choices": [
     "Not prohibited by the capital gains rule in 102(c)(1)",
+    "Allowed only for banks",
     "Always prohibited",
-    "Allowed only for retail clients",
-    "Allowed only for banks"
+    "Allowed only for retail clients"
    ],
    "answer": 0,
    "explanation": "Section 102(d) says 102(c)(1) does not prohibit compensation based on the total value of a fund averaged over a definite period or as of definite dates.",
@@ -382,12 +382,12 @@
    "id": "s63_ia-030",
    "q": "Under Section 201(c), an adviser with no place of business in the state is exempt from registration if its only clients there are institutions such as banks and insurance companies, or if during the preceding twelve months it has had no more than:",
    "choices": [
-    "Five clients other than those institutions",
-    "Ten clients",
     "Twenty clients",
-    "One hundred clients"
+    "One hundred clients",
+    "Five clients other than those institutions",
+    "Ten clients"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 201(c)(2)(B) allows no more than five clients other than the listed institutional clients during the preceding twelve-month period.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(c)"
   },
@@ -395,12 +395,12 @@
    "id": "s63_ia-031",
    "q": "For the institutional client exemption in Section 201(c), an employee benefit plan must have assets of not less than:",
    "choices": [
-    "$1,000,000",
     "$100,000",
+    "$1,000,000",
     "$5,000,000",
     "$25,000,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The statute names employee benefit plans with assets of not less than one million dollars.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(c)"
   },
@@ -408,12 +408,12 @@
    "id": "s63_ia-032",
    "q": "Section 201(d) makes it unlawful for a registered investment adviser to employ an investment adviser representative who is not:",
    "choices": [
+    "A CFA charterholder",
     "Registered under the Act",
-    "Over 25 years old",
     "A resident of the state",
-    "A CFA charterholder"
+    "Over 25 years old"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 201(d) requires an investment adviser representative to be registered. The registration is not effective while the person is not employed by a registered adviser.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(d)"
   },
@@ -421,12 +421,12 @@
    "id": "s63_ia-033",
    "q": "A federal covered adviser that employs an investment adviser representative with a place of business in the state generally must see that the representative is:",
    "choices": [
-    "Registered under the Act or exempt from registration",
     "Reported to FINRA only",
     "Licensed as a broker-dealer",
-    "Fingerprinted by the IRS"
+    "Fingerprinted by the IRS",
+    "Registered under the Act or exempt from registration"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 201(d)(ii) makes it unlawful for a federal covered adviser to employ, supervise or associate with an investment adviser representative with a place of business in the state unless the representative is registered or exempt.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(d)"
   },
@@ -434,12 +434,12 @@
    "id": "s63_ia-034",
    "q": "Under Section 401(f), an investment adviser is a person who, for compensation, engages in the business of advising others about:",
    "choices": [
+    "Only insurance products",
     "The value of securities or the advisability of investing in, purchasing or selling securities",
-    "Only real estate",
     "Only commodities futures",
-    "Only insurance products"
+    "Only real estate"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 401(f) covers advising others, directly or through publications or writings, as to the value of securities or the advisability of investing in, purchasing or selling them, for compensation.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)"
   },
@@ -447,12 +447,12 @@
    "id": "s63_ia-035",
    "q": "Under Section 401(f), the term investment adviser also includes:",
    "choices": [
-    "Financial planners who provide investment advice as an integral part of other financially related services for compensation",
     "Only registered banks",
+    "Financial planners who provide investment advice as an integral part of other financially related services for compensation",
     "Only issuers",
     "Only exchange specialists"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The definition expressly includes financial planners and others who provide the advice as an integral component of other financial services, or who hold themselves out as providing it.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)"
   },
@@ -460,12 +460,12 @@
    "id": "s63_ia-036",
    "q": "Which of the following is excluded from the definition of investment adviser in Section 401(f)?",
    "choices": [
-    "A lawyer whose investment advice is solely incidental to the practice of the profession",
-    "A financial planner",
     "A person paid to manage client accounts",
-    "A person who sells a paid advisory newsletter tailored to each client"
+    "A person who sells a paid advisory newsletter tailored to each client",
+    "A lawyer whose investment advice is solely incidental to the practice of the profession",
+    "A financial planner"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 401(f)(3) excludes a lawyer, accountant, engineer or teacher whose advice is solely incidental to the profession.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)(3)"
   },
@@ -473,12 +473,12 @@
    "id": "s63_ia-037",
    "q": "A broker-dealer is excluded from the investment adviser definition when its advice is:",
    "choices": [
-    "Solely incidental to its brokerage business and it receives no special compensation for the advice",
+    "Given in a newsletter for a fee",
     "Given for a separate fee",
     "Its main business",
-    "Given in a newsletter for a fee"
+    "Solely incidental to its brokerage business and it receives no special compensation for the advice"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 401(f)(4) excludes a broker-dealer or its agent whose advice is solely incidental to its business and who receives no special compensation.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)(4)"
   },
@@ -488,8 +488,8 @@
    "choices": [
     "Does not render advice on the basis of the specific investment situation of each client",
     "Gives personal advice to each subscriber",
-    "Is only sold to institutions",
-    "Charges more than $100"
+    "Charges more than $100",
+    "Is only sold to institutions"
    ],
    "answer": 0,
    "explanation": "Section 401(f)(5) excludes a bona fide publication that does not consist of advice based on the specific investment situation of each client.",
@@ -499,12 +499,12 @@
    "id": "s63_ia-039",
    "q": "Under Section 401(f), which of the following is NOT an investment adviser?",
    "choices": [
+    "A person paid to give investment advice about specific securities",
     "An investment adviser representative",
-    "A person paid for portfolio management",
     "A financial planner who gives paid investment advice",
-    "A person paid to give investment advice about specific securities"
+    "A person paid for portfolio management"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 401(f)(1) says investment adviser does not include an investment adviser representative. Representatives are covered by their own definition in 401(g).",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(f)(1)"
   },
@@ -512,12 +512,12 @@
    "id": "s63_ia-040",
    "q": "Under Section 401(g), an investment adviser representative is an individual associated with an investment adviser who does which of the following?",
    "choices": [
+    "Prints brochures only",
     "Makes recommendations or renders advice regarding securities",
     "Cleans the office",
-    "Prints brochures only",
     "Pays the rent"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 401(g) lists making recommendations or rendering advice, managing accounts, determining advice, soliciting or selling advisory services, and supervising those who do so.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(g)"
   },
@@ -525,12 +525,12 @@
    "id": "s63_ia-041",
    "q": "An individual who supervises employees who give investment advice for a registered adviser is, under Section 401(g):",
    "choices": [
-    "An investment adviser representative",
-    "An agent",
     "A broker-dealer",
-    "An issuer"
+    "An agent",
+    "An issuer",
+    "An investment adviser representative"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 401(g)(5) includes an individual who supervises employees who perform the listed advisory functions.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(g)"
   },
@@ -538,12 +538,12 @@
    "id": "s63_ia-042",
    "q": "An individual who solicits or sells investment advisory services for a registered adviser is, under Section 401(g):",
    "choices": [
-    "An investment adviser representative",
+    "A bank",
     "An issuer",
     "A non-issuer",
-    "A bank"
+    "An investment adviser representative"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 401(g)(4) lists soliciting, offering or negotiating for the sale of, or selling, investment advisory services.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(g)"
   }

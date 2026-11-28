@@ -5,12 +5,12 @@
    "id": "s7_equity-001",
    "q": "A holder of common stock with preemptive rights can:",
    "choices": [
-    "Buy new shares before they are offered to the public, to keep their percentage ownership",
     "Force a dividend",
     "Convert to bonds",
-    "Vote twice"
+    "Vote twice",
+    "Buy new shares before they are offered to the public, to keep their percentage ownership"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Preemptive rights let existing holders buy new issues pro rata. Not all corporations grant them.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -18,12 +18,12 @@
    "id": "s7_equity-002",
    "q": "Treasury stock is:",
    "choices": [
+    "Preferred stock",
     "Stock issued by the Treasury Department",
-    "Stock a company has issued and later repurchased",
     "Unissued stock",
-    "Preferred stock"
+    "Stock a company has issued and later repurchased"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Treasury stock was issued and then bought back. It receives no dividends and has no vote.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -31,12 +31,12 @@
    "id": "s7_equity-003",
    "q": "A corporation has 10 million authorized shares, 8 million issued and 1 million in treasury. How many shares are outstanding?",
    "choices": [
-    "10 million",
-    "9 million",
     "7 million",
-    "8 million"
+    "8 million",
+    "9 million",
+    "10 million"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Outstanding equals issued minus treasury, so 7 million. Dividends and votes apply only to outstanding shares.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -44,12 +44,12 @@
    "id": "s7_equity-004",
    "q": "Which of these is true of convertible preferred stock?",
    "choices": [
-    "Its price tends to move with the common stock",
     "It cannot be converted",
+    "It is a bond",
     "It pays no dividend",
-    "It is a bond"
+    "Its price tends to move with the common stock"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The value of a convertible tracks the underlying common as conversion becomes attractive. It also behaves like fixed income when the common is weak.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -57,12 +57,12 @@
    "id": "s7_equity-005",
    "q": "A preferred stock with a $5 annual dividend on a $100 par has a stated rate of:",
    "choices": [
+    "0.5%",
     "5%",
     "10%",
-    "0.5%",
     "50%"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "$5 divided by $100 par is 5%. The dividend is fixed.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -70,12 +70,12 @@
    "id": "s7_equity-006",
    "q": "Participating preferred stock allows holders to:",
    "choices": [
+    "Receive more than par at liquidation always",
     "Vote",
     "Share in extra dividends with common under certain conditions",
-    "Receive more than par at liquidation always",
     "Convert to a bond"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Participating preferred shares in additional earnings beyond the stated dividend. It is uncommon.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -83,12 +83,12 @@
    "id": "s7_equity-007",
    "q": "A warrant gives the holder the right to:",
    "choices": [
-    "Buy stock at a stated price for a long period",
     "Sell stock at market",
     "Vote more shares",
+    "Buy stock at a stated price for a long period",
     "Receive interest"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Warrants are long-dated rights to buy stock at a set price, often attached to bonds or preferred to make them more attractive.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -98,8 +98,8 @@
    "choices": [
     "Increases the total market value of their holdings",
     "Increases the share count and lowers the per-share price, with no change in total value",
-    "Is taxed as income immediately",
-    "Decreases shares"
+    "Decreases shares",
+    "Is taxed as income immediately"
    ],
    "answer": 1,
    "explanation": "A stock dividend divides the same value among more shares. It does not change the shareholder's proportionate ownership.",
@@ -109,12 +109,12 @@
    "id": "s7_equity-009",
    "q": "Which ratio compares market price per share to earnings per share?",
    "choices": [
-    "Price-earnings ratio",
-    "Current ratio",
     "Debt-to-equity ratio",
-    "Dividend payout ratio"
+    "Dividend payout ratio",
+    "Price-earnings ratio",
+    "Current ratio"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "P/E equals price per share divided by earnings per share.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -122,12 +122,12 @@
    "id": "s7_equity-010",
    "q": "A company earned $10 million net income, has 5 million shares and its stock is $40. The P/E ratio is:",
    "choices": [
-    "20",
     "4",
     "8",
-    "12.5"
+    "12.5",
+    "20"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "EPS is $2. $40 divided by $2 is 20.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -149,9 +149,9 @@
    "q": "A balance sheet's equation is:",
    "choices": [
     "Assets equal liabilities plus shareholders' equity",
-    "Assets equal liabilities minus equity",
     "Revenue equals profit",
-    "Cash equals income"
+    "Cash equals income",
+    "Assets equal liabilities minus equity"
    ],
    "answer": 0,
    "explanation": "The balance sheet equation always balances.",
@@ -161,12 +161,12 @@
    "id": "s7_equity-013",
    "q": "Which tool analyzes price and volume patterns to forecast trends?",
    "choices": [
+    "Tax analysis",
     "Fundamental analysis",
     "Technical analysis",
-    "Credit analysis",
-    "Tax analysis"
+    "Credit analysis"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Technical analysts use charts of past prices and volume. Fundamental analysts study financial statements and the economy.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -174,12 +174,12 @@
    "id": "s7_equity-014",
    "q": "Resistance in technical analysis refers to:",
    "choices": [
-    "A price level at which rising prices tend to stall",
     "A price floor",
-    "A dividend level",
-    "The bid-ask spread"
+    "The bid-ask spread",
+    "A price level at which rising prices tend to stall",
+    "A dividend level"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Resistance is a price level above which a stock has trouble rising. Support is a level where falls tend to stop.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -187,12 +187,12 @@
    "id": "s7_equity-015",
    "q": "A stock's beta of 1.5 means it is expected to:",
    "choices": [
-    "Move less than the market",
-    "Move 50% more than the market, on average",
     "Pay a higher dividend",
-    "Have no risk"
+    "Move less than the market",
+    "Have no risk",
+    "Move 50% more than the market, on average"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Beta above 1 means higher volatility than the market. A beta below 1 means lower.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -201,11 +201,11 @@
    "q": "Diversification mainly reduces:",
    "choices": [
     "Systematic risk",
+    "All risk",
     "Unsystematic risk (issuer or sector specific)",
-    "Inflation",
-    "All risk"
+    "Inflation"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Spreading holdings across issuers removes company-specific risk. Market risk remains.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -213,9 +213,9 @@
    "id": "s7_equity-017",
    "q": "Rule 144 sets conditions for selling:",
    "choices": [
-    "Registered securities by public",
-    "Restricted and control securities",
     "Only mutual funds",
+    "Restricted and control securities",
+    "Registered securities by public",
     "Municipal bonds"
    ],
    "answer": 1,
@@ -226,12 +226,12 @@
    "id": "s7_equity-018",
    "q": "Under Rule 144 the holding period for restricted stock of a reporting company is:",
    "choices": [
-    "3 months",
-    "6 months",
     "1 year always",
-    "2 years"
+    "2 years",
+    "3 months",
+    "6 months"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Restricted securities of a reporting issuer have a six-month holding period. For non-reporting issuers it is one year.",
    "source": "SEC Rule 144"
   },
@@ -239,12 +239,12 @@
    "id": "s7_equity-019",
    "q": "Which of these is a control person under Rule 144?",
    "choices": [
+    "Any broker",
     "A director or 10% holder, for the volume and notice rules",
-    "Any retail client",
     "An accountant",
-    "Any broker"
+    "Any retail client"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Officers, directors and large holders are affiliates and must follow volume and filing rules when selling.",
    "source": "SEC Rule 144"
   },
@@ -266,8 +266,8 @@
    "q": "Which of these is an accredited investor under Regulation D?",
    "choices": [
     "An individual with net worth over $1 million excluding the primary residence",
-    "Any employee",
     "A person with $100,000 in savings",
+    "Any employee",
     "Any retiree"
    ],
    "answer": 0,
@@ -278,12 +278,12 @@
    "id": "s7_equity-022",
    "q": "Rule 144A allows resale of restricted securities to:",
    "choices": [
+    "Only issuers",
     "Qualified institutional buyers",
-    "Any retail customer",
     "Only accredited individuals",
-    "Only issuers"
+    "Any retail customer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 144A provides a safe harbor for resales to qualified institutional buyers, generally those owning at least $100 million in securities.",
    "source": "SEC Rule 144A"
   },
@@ -304,12 +304,12 @@
    "id": "s7_equity-024",
    "q": "A company has current assets of $500K, current liabilities of $250K and inventory of $100K. What is its current ratio?",
    "choices": [
-    "2.00 to 1",
-    "1.60 to 1",
     "0.50 to 1",
-    "1.00 to 1"
+    "1.00 to 1",
+    "1.60 to 1",
+    "2.00 to 1"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Current ratio = current assets / current liabilities = 500 / 250 = 2.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (current ratio, working capital)"
   },
@@ -317,12 +317,12 @@
    "id": "s7_equity-025",
    "q": "A company has current assets of $500K, current liabilities of $250K and inventory of $100K. What is its acid-test (quick) ratio?",
    "choices": [
+    "0.40 to 1",
     "1.60 to 1",
     "2.00 to 1",
-    "0.40 to 1",
     "2.40 to 1"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Acid-test ratio = (current assets - inventory) / current liabilities = (500 - 100) / 250 = 1.60.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (quick assets, acid test ratio)"
   },
@@ -330,12 +330,12 @@
    "id": "s7_equity-026",
    "q": "A company has current assets of $360K, current liabilities of $120K and inventory of $60K. What is its current ratio?",
    "choices": [
-    "3.00 to 1",
-    "2.50 to 1",
     "0.33 to 1",
-    "2.00 to 1"
+    "2.00 to 1",
+    "2.50 to 1",
+    "3.00 to 1"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Current ratio = current assets / current liabilities = 360 / 120 = 3.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (current ratio, working capital)"
   },
@@ -343,12 +343,12 @@
    "id": "s7_equity-027",
    "q": "A company has current assets of $360K, current liabilities of $120K and inventory of $60K. What is its acid-test (quick) ratio?",
    "choices": [
+    "0.50 to 1",
     "2.50 to 1",
     "3.00 to 1",
-    "0.50 to 1",
     "3.50 to 1"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Acid-test ratio = (current assets - inventory) / current liabilities = (360 - 60) / 120 = 2.50.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (quick assets, acid test ratio)"
   },
@@ -356,12 +356,12 @@
    "id": "s7_equity-028",
    "q": "A company has current assets of $900K, current liabilities of $300K and inventory of $150K. What is its current ratio?",
    "choices": [
-    "3.00 to 1",
-    "2.50 to 1",
     "0.33 to 1",
-    "2.00 to 1"
+    "2.00 to 1",
+    "2.50 to 1",
+    "3.00 to 1"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Current ratio = current assets / current liabilities = 900 / 300 = 3.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (current ratio, working capital)"
   },
@@ -369,12 +369,12 @@
    "id": "s7_equity-029",
    "q": "A company has current assets of $900K, current liabilities of $300K and inventory of $150K. What is its acid-test (quick) ratio?",
    "choices": [
+    "0.50 to 1",
     "2.50 to 1",
     "3.00 to 1",
-    "0.50 to 1",
     "3.50 to 1"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Acid-test ratio = (current assets - inventory) / current liabilities = (900 - 150) / 300 = 2.50.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (quick assets, acid test ratio)"
   },
@@ -382,12 +382,12 @@
    "id": "s7_equity-030",
    "q": "A company has current assets of $420K, current liabilities of $280K and inventory of $140K. What is its current ratio?",
    "choices": [
-    "1.50 to 1",
-    "1.00 to 1",
+    "0.50 to 1",
     "0.67 to 1",
-    "0.50 to 1"
+    "1.00 to 1",
+    "1.50 to 1"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Current ratio = current assets / current liabilities = 420 / 280 = 1.50.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (current ratio, working capital)"
   },
@@ -395,12 +395,12 @@
    "id": "s7_equity-031",
    "q": "A company has current assets of $420K, current liabilities of $280K and inventory of $140K. What is its acid-test (quick) ratio?",
    "choices": [
+    "0.50 to 1",
     "1.00 to 1",
     "1.50 to 1",
-    "0.50 to 1",
     "2.00 to 1"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Acid-test ratio = (current assets - inventory) / current liabilities = (420 - 140) / 280 = 1.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (quick assets, acid test ratio)"
   },
@@ -408,12 +408,12 @@
    "id": "s7_equity-032",
    "q": "A company has current assets of $750K, current liabilities of $500K and inventory of $250K. What is its current ratio?",
    "choices": [
-    "1.50 to 1",
-    "1.00 to 1",
+    "0.50 to 1",
     "0.67 to 1",
-    "0.50 to 1"
+    "1.00 to 1",
+    "1.50 to 1"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Current ratio = current assets / current liabilities = 750 / 500 = 1.50.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (current ratio, working capital)"
   },
@@ -421,12 +421,12 @@
    "id": "s7_equity-033",
    "q": "A company has current assets of $750K, current liabilities of $500K and inventory of $250K. What is its acid-test (quick) ratio?",
    "choices": [
+    "0.50 to 1",
     "1.00 to 1",
     "1.50 to 1",
-    "0.50 to 1",
     "2.00 to 1"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Acid-test ratio = (current assets - inventory) / current liabilities = (750 - 250) / 500 = 1.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (quick assets, acid test ratio)"
   },
@@ -435,9 +435,9 @@
    "q": "A company has current assets of $500K and current liabilities of $250K. What is its working capital?",
    "choices": [
     "$250K",
-    "$750K",
+    "$375K",
     "$500K",
-    "$375K"
+    "$750K"
    ],
    "answer": 0,
    "explanation": "Working capital = current assets - current liabilities = 500 - 250 = $250K.",
@@ -447,12 +447,12 @@
    "id": "s7_equity-035",
    "q": "A company has current assets of $360K and current liabilities of $120K. What is its working capital?",
    "choices": [
+    "$120K",
     "$240K",
-    "$480K",
     "$360K",
-    "$120K"
+    "$480K"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Working capital = current assets - current liabilities = 360 - 120 = $240K.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (working capital)"
   },
@@ -460,12 +460,12 @@
    "id": "s7_equity-036",
    "q": "A company has current assets of $900K and current liabilities of $300K. What is its working capital?",
    "choices": [
+    "$300K",
     "$600K",
-    "$1,200K",
     "$900K",
-    "$300K"
+    "$1,200K"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Working capital = current assets - current liabilities = 900 - 300 = $600K.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (working capital)"
   },
@@ -474,9 +474,9 @@
    "q": "A company has current assets of $420K and current liabilities of $280K. What is its working capital?",
    "choices": [
     "$140K",
-    "$700K",
+    "$350K",
     "$420K",
-    "$350K"
+    "$700K"
    ],
    "answer": 0,
    "explanation": "Working capital = current assets - current liabilities = 420 - 280 = $140K.",
@@ -486,12 +486,12 @@
    "id": "s7_equity-038",
    "q": "A stock trades at $60 and earned $4.00 per share over the past year. What is its price-to-earnings ratio?",
    "choices": [
-    "15",
     "0.067",
-    "240",
-    "56"
+    "15",
+    "56",
+    "240"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "P/E = price / earnings per share = 60 / 4 = 15.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (fundamental analysis)"
   },
@@ -499,12 +499,12 @@
    "id": "s7_equity-039",
    "q": "A stock trades at $28 and earned $2.00 per share over the past year. What is its price-to-earnings ratio?",
    "choices": [
-    "14",
     "0.071",
-    "56",
-    "26"
+    "14",
+    "26",
+    "56"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "P/E = price / earnings per share = 28 / 2 = 14.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (fundamental analysis)"
   },
@@ -512,12 +512,12 @@
    "id": "s7_equity-040",
    "q": "A stock paying a $2.00 annual dividend trades at $50. What is its dividend yield?",
    "choices": [
-    "4.00%",
     "2.00%",
-    "25.00%",
-    "8.00%"
+    "4.00%",
+    "8.00%",
+    "25.00%"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dividend yield = annual dividend / price = 2 / 50 = 4.00%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
@@ -525,12 +525,12 @@
    "id": "s7_equity-041",
    "q": "A stock paying a $3.20 annual dividend trades at $80. What is its dividend yield?",
    "choices": [
-    "4.00%",
     "3.20%",
-    "25.00%",
-    "8.00%"
+    "4.00%",
+    "8.00%",
+    "25.00%"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dividend yield = annual dividend / price = 3.2 / 80 = 4.00%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
@@ -538,12 +538,12 @@
    "id": "s7_equity-042",
    "q": "A stock paying a $1.60 annual dividend trades at $40. What is its dividend yield?",
    "choices": [
-    "4.00%",
     "1.60%",
-    "25.00%",
-    "8.00%"
+    "4.00%",
+    "8.00%",
+    "25.00%"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dividend yield = annual dividend / price = 1.6 / 40 = 4.00%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
@@ -551,12 +551,12 @@
    "id": "s7_equity-043",
    "q": "A stock paying a $1.50 annual dividend trades at $25. What is its dividend yield?",
    "choices": [
-    "6.00%",
     "1.50%",
-    "16.67%",
-    "12.00%"
+    "6.00%",
+    "12.00%",
+    "16.67%"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dividend yield = annual dividend / price = 1.5 / 25 = 6.00%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
@@ -566,8 +566,8 @@
    "choices": [
     "3.00%",
     "3.60%",
-    "33.33%",
-    "6.00%"
+    "6.00%",
+    "33.33%"
    ],
    "answer": 0,
    "explanation": "Dividend yield = annual dividend / price = 3.6 / 120 = 3.00%.",
@@ -578,9 +578,9 @@
    "q": "A company has revenue of $1,000K, cost of goods sold $600K, operating expenses $150K, interest expense $50K and a 30% tax rate. What is its net income?",
    "choices": [
     "$140.0K",
-    "$250.0K",
+    "$175.0K",
     "$200.0K",
-    "$175.0K"
+    "$250.0K"
    ],
    "answer": 0,
    "explanation": "EBIT = 1000 - 600 - 150 = 250. EBT = 250 - 50 = 200. Net income = 200 x (1 - 0.30) = 140.0.",
@@ -591,9 +591,9 @@
    "q": "A company has revenue of $800K, cost of goods sold $500K, operating expenses $100K, interest expense $40K and a 25% tax rate. What is its net income?",
    "choices": [
     "$120.0K",
-    "$200.0K",
+    "$150.0K",
     "$160.0K",
-    "$150.0K"
+    "$200.0K"
    ],
    "answer": 0,
    "explanation": "EBIT = 800 - 500 - 100 = 200. EBT = 200 - 40 = 160. Net income = 160 x (1 - 0.25) = 120.0.",
@@ -604,9 +604,9 @@
    "q": "A company has revenue of $2,000K, cost of goods sold $1,200K, operating expenses $300K, interest expense $100K and a 40% tax rate. What is its net income?",
    "choices": [
     "$240.0K",
-    "$500.0K",
+    "$300.0K",
     "$400.0K",
-    "$300.0K"
+    "$500.0K"
    ],
    "answer": 0,
    "explanation": "EBIT = 2000 - 1200 - 300 = 500. EBT = 500 - 100 = 400. Net income = 400 x (1 - 0.40) = 240.0.",

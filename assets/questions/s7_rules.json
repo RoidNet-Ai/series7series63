@@ -7,8 +7,8 @@
    "choices": [
     "Predicting or projecting performance",
     "Disclosing risks",
-    "Fair comparisons",
-    "Factual information"
+    "Factual information",
+    "Fair comparisons"
    ],
    "answer": 0,
    "explanation": "Projections of performance are generally prohibited, with limited exceptions.",
@@ -18,25 +18,25 @@
    "id": "s7_rules-002",
    "q": "An unsolicited order from a customer for a stock the representative advised against is called:",
    "choices": [
-    "Unsolicited trade, which should be marked \"unsolicited\"",
+    "Illegal trade",
     "A solicited trade",
-    "Discretionary trade",
-    "Illegal trade"
+    "Unsolicited trade, which should be marked \"unsolicited\"",
+    "Discretionary trade"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The order ticket should be marked unsolicited since no recommendation was made.",
    "source": "FINRA Rule 4511"
   },
   {
    "id": "s7_rules-003",
-   "q": "Which of the following is a violation?",
+   "q": "Under FINRA Rule 2111 suitability obligations, which of the following would be a violation?",
    "choices": [
+    "Sending statements",
     "Recommending a security without a reasonable basis",
     "Providing research",
-    "Sending statements",
     "Disclosing fees"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A recommendation must have a reasonable basis, and the broker must understand the product.",
    "source": "FINRA Rule 2111, Reg BI"
   },
@@ -44,12 +44,12 @@
    "id": "s7_rules-004",
    "q": "A representative sells a security to a customer by saying the price will certainly double. This is:",
    "choices": [
+    "Allowed for bonds",
     "A prohibited guarantee",
-    "A fair sales pitch",
     "Allowed for stocks",
-    "Allowed for bonds"
+    "A fair sales pitch"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Guarantees against loss or promises of gains are prohibited.",
    "source": "FINRA Rule 2150"
   },
@@ -57,12 +57,12 @@
    "id": "s7_rules-005",
    "q": "Sharing in a customer's account profits or losses is generally:",
    "choices": [
-    "Prohibited without written authorization and firm approval, and limits on the share",
-    "Allowed without notice",
     "Required",
-    "Normal"
+    "Prohibited without written authorization and firm approval, and limits on the share",
+    "Normal",
+    "Allowed without notice"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A representative may share in profits only with prior written approval and in proportion to their contribution.",
    "source": "FINRA Rule 2150"
   },
@@ -70,12 +70,12 @@
    "id": "s7_rules-006",
    "q": "The practice of moving a customer's funds from one investment to another purely for commissions is:",
    "choices": [
-    "Switching or churning",
     "Hedging",
+    "Arbitrage",
     "A rebalance",
-    "Arbitrage"
+    "Switching or churning"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Switching involves moving between investments to earn commissions without benefit to the customer.",
    "source": "FINRA Rule 2111"
   },
@@ -83,12 +83,12 @@
    "id": "s7_rules-007",
    "q": "Which action is MOST likely to be market manipulation?",
    "choices": [
-    "Painting the tape: trades to create the appearance of activity",
-    "A limit order",
     "A short sale",
-    "A buy order"
+    "A buy order",
+    "Painting the tape: trades to create the appearance of activity",
+    "A limit order"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Painting the tape and wash sales create false impressions of trading activity.",
    "source": "Securities Exchange Act of 1934, Section 9(a)"
   },
@@ -96,12 +96,12 @@
    "id": "s7_rules-008",
    "q": "Selling a security and buying it back at the same price to create false volume is called:",
    "choices": [
-    "A wash sale in the manipulation sense",
     "An arbitrage",
     "A hedge",
-    "A split"
+    "A split",
+    "A wash sale in the manipulation sense"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Wash trades involve no change in beneficial ownership and create artificial volume.",
    "source": "Securities Exchange Act of 1934, Section 9(a)"
   },
@@ -109,12 +109,12 @@
    "id": "s7_rules-009",
    "q": "Quoting or placing orders without intent to trade to move prices is:",
    "choices": [
-    "Spoofing",
-    "Hedging",
     "Market making",
-    "Arbitrage"
+    "Spoofing",
+    "Arbitrage",
+    "Hedging"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Spoofing is placing orders with intent to cancel before execution, and is manipulative.",
    "source": "FINRA Rule 2020"
   },
@@ -122,12 +122,12 @@
    "id": "s7_rules-010",
    "q": "Nonpublic information about an upcoming merger, passed to a friend who trades, is:",
    "choices": [
-    "Illegal tipping",
-    "Allowed if free",
+    "Legal for friends",
     "Legal if small",
-    "Legal for friends"
+    "Illegal tipping",
+    "Allowed if free"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Tipping material nonpublic information, and trading on it, violates insider trading rules.",
    "source": "Securities Exchange Act of 1934, Rule 10b-5"
   },
@@ -135,12 +135,12 @@
    "id": "s7_rules-011",
    "q": "Regulation FD requires that:",
    "choices": [
-    "An issuer not selectively disclose material nonpublic information to certain people",
+    "Bonds be rated",
     "Fund shares be sold",
     "Margin be 50%",
-    "Bonds be rated"
+    "An issuer not selectively disclose material nonpublic information to certain people"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Reg FD requires simultaneous public disclosure when material information is intentionally given to certain persons.",
    "source": "SEC Regulation FD"
   },
@@ -148,12 +148,12 @@
    "id": "s7_rules-012",
    "q": "Which of these is a violation of the antifraud provisions?",
    "choices": [
-    "Omitting a material fact that makes a statement misleading",
-    "Disclosing a fee",
     "Giving a prospectus",
-    "Filing a form"
+    "Omitting a material fact that makes a statement misleading",
+    "Filing a form",
+    "Disclosing a fee"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Misleading statements or omissions of material facts violate Rule 10b-5.",
    "source": "Securities Exchange Act of 1934, Rule 10b-5"
   },
@@ -161,12 +161,12 @@
    "id": "s7_rules-013",
    "q": "A representative's customer complains in writing about a sale. The firm must:",
    "choices": [
-    "Keep records of the complaint and handle it under supervisory procedures",
-    "Ignore it",
     "Delete it",
-    "Only tell the customer"
+    "Keep records of the complaint and handle it under supervisory procedures",
+    "Only tell the customer",
+    "Ignore it"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Firms must retain customer complaint records and report certain complaints.",
    "source": "FINRA Rule 4513, 4530"
   },
@@ -174,12 +174,12 @@
    "id": "s7_rules-014",
    "q": "Statutory disqualification can result from:",
    "choices": [
-    "A felony conviction or bar from the securities industry",
-    "A parking ticket",
     "A tax refund",
-    "A job change"
+    "A job change",
+    "A parking ticket",
+    "A felony conviction or bar from the securities industry"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Certain convictions and regulatory orders disqualify a person from association unless an exception is approved.",
    "source": "Securities Exchange Act of 1934, Section 3(a)(39)"
   },
@@ -187,12 +187,12 @@
    "id": "s7_rules-015",
    "q": "A sanction FINRA may impose on a member includes:",
    "choices": [
-    "Censure, fine, suspension, expulsion",
-    "Jail",
+    "Citizenship removal",
     "Arrest",
-    "Citizenship removal"
+    "Censure, fine, suspension, expulsion",
+    "Jail"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "FINRA can censure, fine, suspend, bar or expel. Criminal penalties come from courts.",
    "source": "FINRA Rule 8310"
   },
@@ -200,12 +200,12 @@
    "id": "s7_rules-016",
    "q": "A representative leaves the firm. The firm must update the registration by filing:",
    "choices": [
-    "Form U5 within 30 days",
-    "Form U4 within 5 days",
     "Form ADV",
-    "Form 10-K"
+    "Form U5 within 30 days",
+    "Form 10-K",
+    "Form U4 within 5 days"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The firm files Form U5 within 30 days of termination.",
    "source": "FINRA By-Laws, Article V, Section 3"
   },
@@ -214,9 +214,9 @@
    "q": "Who may approve retail communications?",
    "choices": [
     "A registered principal",
+    "SEC staff",
     "Any representative",
-    "The customer",
-    "SEC staff"
+    "The customer"
    ],
    "answer": 0,
    "explanation": "FINRA requires a registered principal to approve retail communications before use.",
@@ -227,9 +227,9 @@
    "q": "Records of customer account information must be preserved for:",
    "choices": [
     "At least six years after the account is closed",
-    "One year",
+    "Ten days",
     "Never",
-    "Ten days"
+    "One year"
    ],
    "answer": 0,
    "explanation": "Account records must be kept at least six years after the account is closed.",
@@ -239,12 +239,12 @@
    "id": "s7_rules-019",
    "q": "Order tickets must be kept for at least:",
    "choices": [
-    "Three years",
-    "10 years",
     "One month",
-    "Not required"
+    "Not required",
+    "10 years",
+    "Three years"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Order tickets are retained for three years under SEC Rule 17a-4.",
    "source": "SEC Rule 17a-4"
   },
@@ -253,9 +253,9 @@
    "q": "Which of these requires a firm to maintain an anti-money laundering program?",
    "choices": [
     "FINRA Rule 3310",
+    "Rule 10b5-1",
     "Rule 144",
-    "Reg T",
-    "Rule 10b5-1"
+    "Reg T"
    ],
    "answer": 0,
    "explanation": "Firms must have written AML procedures, a compliance officer and ongoing training.",
@@ -265,12 +265,12 @@
    "id": "s7_rules-021",
    "q": "Under Regulation Best Interest, a broker-dealer making a recommendation of a securities transaction to a retail customer must act in the customer's best interest and not:",
    "choices": [
-    "Place its own financial or other interest ahead of the customer's interest",
     "Recommend any security",
+    "Place its own financial or other interest ahead of the customer's interest",
     "Charge fees",
     "Use a written disclosure"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 15l-1(a)(1) requires acting in the retail customer's best interest at the time of the recommendation, without placing the firm's or the representative's interest ahead of the customer's.",
    "source": "SEC Regulation Best Interest, 17 CFR 240.15l-1(a)(1)"
   },
@@ -278,12 +278,12 @@
    "id": "s7_rules-022",
    "q": "Regulation Best Interest applies to recommendations made to a:",
    "choices": [
+    "Regulator",
     "Retail customer",
     "Institutional customer only",
-    "Issuer",
-    "Regulator"
+    "Issuer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 15l-1(a)(1) covers recommendations to a retail customer.",
    "source": "17 CFR 240.15l-1(a)(1)"
   },
@@ -292,9 +292,9 @@
    "q": "Under Regulation Best Interest, a retail customer is a natural person, or the person's legal representative, who receives a recommendation and uses it primarily for:",
    "choices": [
     "Personal, family or household purposes",
-    "Business purposes",
     "Trading as a dealer",
-    "Charity only"
+    "Charity only",
+    "Business purposes"
    ],
    "answer": 0,
    "explanation": "Rule 15l-1(b)(1) defines a retail customer this way.",
@@ -304,12 +304,12 @@
    "id": "s7_rules-024",
    "q": "How many component obligations satisfy the best interest obligation under Regulation Best Interest?",
    "choices": [
-    "Four: disclosure, care, conflict of interest and compliance",
-    "Two",
     "Three",
+    "Two",
+    "Four: disclosure, care, conflict of interest and compliance",
     "Five"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15l-1(a)(2) lists disclosure, care, conflict of interest and compliance obligations.",
    "source": "17 CFR 240.15l-1(a)(2)"
   },
@@ -317,12 +317,12 @@
    "id": "s7_rules-025",
    "q": "Under the disclosure obligation of Regulation Best Interest, the firm must give the retail customer full and fair disclosure of material facts about the relationship and conflicts, in writing, and at what time?",
    "choices": [
-    "Prior to or at the time of the recommendation",
-    "Within 30 days after",
     "At year end",
-    "Only on request"
+    "Within 30 days after",
+    "Only on request",
+    "Prior to or at the time of the recommendation"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 15l-1(a)(2)(i) requires written disclosure prior to or at the time of the recommendation.",
    "source": "17 CFR 240.15l-1(a)(2)(i)"
   },
@@ -330,12 +330,12 @@
    "id": "s7_rules-026",
    "q": "Which of these is material fact the disclosure obligation requires the firm to disclose about the relationship with a retail customer?",
    "choices": [
+    "The prior year's results",
     "The material fees and costs that apply to the customer's transactions, holdings and accounts",
     "The representative's home address",
-    "The firm's profit margin",
-    "The prior year's results"
+    "The firm's profit margin"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 15l-1(a)(2)(i)(A)(2) names material fees and costs.",
    "source": "17 CFR 240.15l-1(a)(2)(i)(A)"
   },
@@ -345,8 +345,8 @@
    "choices": [
     "At least some retail customers",
     "Every customer",
-    "The firm",
-    "The issuer"
+    "The issuer",
+    "The firm"
    ],
    "answer": 0,
    "explanation": "Rule 15l-1(a)(2)(ii)(A) uses this standard.",
@@ -356,12 +356,12 @@
    "id": "s7_rules-028",
    "q": "Under the care obligation, a series of recommended transactions must not be excessive when taken together in light of the customer's:",
    "choices": [
-    "Investment profile",
-    "Age only",
     "Tax bracket only",
-    "Employer"
+    "Age only",
+    "Employer",
+    "Investment profile"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 15l-1(a)(2)(ii)(C) requires a reasonable basis that a series of transactions is not excessive and is in the customer's best interest together, in light of the investment profile.",
    "source": "17 CFR 240.15l-1(a)(2)(ii)(C)"
   },
@@ -369,12 +369,12 @@
    "id": "s7_rules-029",
    "q": "A retail customer investment profile under Regulation Best Interest includes:",
    "choices": [
-    "Age, other investments, financial situation and needs, tax status, objectives, experience, time horizon, liquidity needs and risk tolerance",
-    "Only age",
     "Only income",
-    "Only the account balance"
+    "Only the account balance",
+    "Age, other investments, financial situation and needs, tax status, objectives, experience, time horizon, liquidity needs and risk tolerance",
+    "Only age"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15l-1(b)(2) lists these factors and others the customer discloses.",
    "source": "17 CFR 240.15l-1(b)(2)"
   },
@@ -383,8 +383,8 @@
    "q": "Under the conflict of interest obligation, a firm must identify and eliminate:",
    "choices": [
     "Sales contests, sales quotas, bonuses and non-cash compensation based on sales of specific securities or types of securities within a limited period of time",
-    "All commissions",
     "All bonuses",
+    "All commissions",
     "All training"
    ],
    "answer": 0,
@@ -395,12 +395,12 @@
    "id": "s7_rules-031",
    "q": "A conflict of interest under Regulation Best Interest is an interest that might incline a broker-dealer or representative, consciously or unconsciously, to make a recommendation that is:",
    "choices": [
+    "Large",
     "Not disinterested",
     "Profitable",
-    "Large",
     "Short term"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 15l-1(b)(3) uses this definition.",
    "source": "17 CFR 240.15l-1(b)(3)"
   },
@@ -408,12 +408,12 @@
    "id": "s7_rules-032",
    "q": "Under the compliance obligation of Regulation Best Interest, the firm must establish, maintain and enforce:",
    "choices": [
-    "Written policies and procedures reasonably designed to achieve compliance with the rule",
     "Verbal guidance",
-    "Annual training only",
-    "A single supervisor"
+    "Written policies and procedures reasonably designed to achieve compliance with the rule",
+    "A single supervisor",
+    "Annual training only"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 15l-1(a)(2)(iv) requires written policies and procedures.",
    "source": "17 CFR 240.15l-1(a)(2)(iv)"
   },
@@ -421,12 +421,12 @@
    "id": "s7_rules-033",
    "q": "Under SEC Rule 144, restricted securities of a reporting issuer (current in its reports for at least 90 days) must be held for at least how long before resale by an affiliate or non-affiliate?",
    "choices": [
-    "Six months",
     "One year",
+    "90 days",
     "Two years",
-    "90 days"
+    "Six months"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 144(d)(1)(i) sets a minimum six-month holding period for reporting issuers.",
    "source": "17 CFR 230.144(d)(1)(i)"
   },
@@ -434,12 +434,12 @@
    "id": "s7_rules-034",
    "q": "Under SEC Rule 144, restricted securities of an issuer that is NOT a reporting issuer (current for at least 90 days) must be held for at least:",
    "choices": [
-    "One year",
-    "Six months",
     "Two years",
-    "90 days"
+    "90 days",
+    "Six months",
+    "One year"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 144(d)(1)(ii) sets a one-year holding period.",
    "source": "17 CFR 230.144(d)(1)(ii)"
   },
@@ -448,9 +448,9 @@
    "q": "Under SEC Rule 144, when the buyer of restricted stock pays with a promissory note, the holding period begins:",
    "choices": [
     "Only when the full purchase price is paid",
-    "On the date of the note",
     "When the note is signed",
-    "When the stock is delivered"
+    "When the stock is delivered",
+    "On the date of the note"
    ],
    "answer": 0,
    "explanation": "Rule 144(d)(1)(iii) starts the holding period only when the full purchase price or other consideration is paid; a promissory note is not deemed full payment under (d)(2).",
@@ -461,8 +461,8 @@
    "q": "Under SEC Rule 144, securities received by gift from an affiliate are deemed acquired by the donee:",
    "choices": [
     "When they were acquired by the donor",
-    "On the gift date",
     "One year later",
+    "On the gift date",
     "When sold"
    ],
    "answer": 0,
@@ -499,12 +499,12 @@
    "id": "s7_rules-039",
    "q": "Under SEC Rule 144, a non-affiliate who has not been an affiliate in the past three months and who holds restricted securities of a reporting issuer for one year:",
    "choices": [
-    "Is not subject to the current public information condition",
-    "Must still file Form 144",
     "Must still observe volume limits",
-    "Is an affiliate"
+    "Is not subject to the current public information condition",
+    "Is an affiliate",
+    "Must still file Form 144"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 144(b)(1)(i) says the (c)(1) public information requirement does not apply to such a non-affiliate after one year.",
    "source": "17 CFR 230.144(b)(1)(i)"
   },
@@ -512,12 +512,12 @@
    "id": "s7_rules-040",
    "q": "SEC Rule 506 of Regulation D limits sales under 506(b) to no more than how many non-accredited purchasers in any 90-calendar-day period?",
    "choices": [
-    "35",
-    "10",
+    "Unlimited",
     "100",
-    "Unlimited"
+    "10",
+    "35"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 506(b)(2)(i) allows no more than 35 purchasers in any 90-calendar-day period (accredited investors are not counted under Rule 501(e)).",
    "source": "17 CFR 230.506(b)(2)(i)"
   },
@@ -525,12 +525,12 @@
    "id": "s7_rules-041",
    "q": "Under Rule 506(c), all purchasers must be:",
    "choices": [
-    "Accredited investors, and the issuer must take reasonable steps to verify that status",
-    "Any adult",
     "Sophisticated persons",
-    "Non-accredited"
+    "Any adult",
+    "Non-accredited",
+    "Accredited investors, and the issuer must take reasonable steps to verify that status"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 506(c)(2) requires that all purchasers are accredited investors and requires reasonable steps to verify.",
    "source": "17 CFR 230.506(c)(2)"
   },
@@ -538,12 +538,12 @@
    "id": "s7_rules-042",
    "q": "General solicitation and general advertising are permitted under:",
    "choices": [
-    "Rule 506(c)",
     "Rule 506(b)",
     "Rule 144",
+    "Rule 506(c)",
     "Regulation S-P"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 502(c) forbids general solicitation except as provided in 504(b)(1) or 506(c).",
    "source": "17 CFR 230.502(c)"
   },
@@ -551,12 +551,12 @@
    "id": "s7_rules-043",
    "q": "Under Rule 501(a), a natural person is an accredited investor on the basis of net worth if individual or joint net worth with a spouse or spousal equivalent exceeds:",
    "choices": [
-    "$1,000,000",
+    "$250,000",
     "$500,000",
-    "$2,000,000",
-    "$250,000"
+    "$1,000,000",
+    "$2,000,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 501(a)(5) sets more than $1,000,000. Net worth excludes the primary residence under the rule's definitions.",
    "source": "17 CFR 230.501(a)(5)"
   },
@@ -564,12 +564,12 @@
    "id": "s7_rules-044",
    "q": "Under Rule 501(a), a natural person is an accredited investor on the basis of income if income exceeded $200,000 in each of the two most recent years, or joint income exceeded:",
    "choices": [
-    "$300,000 in each of those years, with a reasonable expectation of the same in the current year",
+    "$150,000",
     "$250,000",
-    "$500,000",
-    "$150,000"
+    "$300,000 in each of those years, with a reasonable expectation of the same in the current year",
+    "$500,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 501(a)(6) sets $200,000 individual or $300,000 joint income in each of the two most recent years with a reasonable expectation of the same in the current year.",
    "source": "17 CFR 230.501(a)(6)"
   },
@@ -577,12 +577,12 @@
    "id": "s7_rules-045",
    "q": "Under Rule 501(a), a corporation not formed to acquire the securities offered is an accredited investor if its total assets exceed:",
    "choices": [
-    "$5,000,000",
+    "$500,000",
     "$1,000,000",
-    "$10,000,000",
-    "$500,000"
+    "$5,000,000",
+    "$10,000,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 501(a)(3) sets total assets in excess of $5,000,000.",
    "source": "17 CFR 230.501(a)(3)"
   },
@@ -590,12 +590,12 @@
    "id": "s7_rules-046",
    "q": "Under Rule 501(a), a registered broker-dealer is:",
    "choices": [
-    "An accredited investor",
-    "Never an accredited investor",
     "Accredited only if it is large",
-    "Accredited only for bonds"
+    "Never an accredited investor",
+    "Accredited only for bonds",
+    "An accredited investor"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 501(a)(1) includes any broker or dealer registered under Section 15 of the 1934 Act.",
    "source": "17 CFR 230.501(a)(1)"
   },
@@ -604,9 +604,9 @@
    "q": "Under Rule 501(a)(8), an entity in which all the equity owners are accredited investors is:",
    "choices": [
     "An accredited investor",
-    "A non-accredited investor",
+    "An issuer",
     "Exempt from Reg D",
-    "An issuer"
+    "A non-accredited investor"
    ],
    "answer": 0,
    "explanation": "Rule 501(a)(8) provides this.",
@@ -616,12 +616,12 @@
    "id": "s7_rules-048",
    "q": "Under Rule 504 of Regulation D, the aggregate offering price in any 12-month period may not exceed:",
    "choices": [
-    "$10,000,000",
     "$1,000,000",
     "$5,000,000",
+    "$10,000,000",
     "$50,000,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 504(b)(2) caps the offering at $10,000,000, less securities sold in the prior 12 months.",
    "source": "17 CFR 230.504(b)(2)"
   },
@@ -642,12 +642,12 @@
    "id": "s7_rules-050",
    "q": "Under Rule 506(d), a \"bad actor\" disqualification can prevent use of Rule 506 if the issuer, or any director or executive officer, or a beneficial owner of what share of voting equity (calculated on voting power) has certain disqualifying events?",
    "choices": [
-    "20% or more",
     "5%",
     "10%",
+    "20% or more",
     "50%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 506(d)(1) lists beneficial owners of 20% or more of the issuer's outstanding voting equity securities.",
    "source": "17 CFR 230.506(d)(1)"
   },
@@ -655,12 +655,12 @@
    "id": "s7_rules-051",
    "q": "Under SEC Rule 17a-4(b), broker-dealers must preserve communications relating to their business for not less than:",
    "choices": [
-    "Three years, the first two in an easily accessible place",
-    "One year",
+    "Ten years",
     "Six months",
-    "Ten years"
+    "Three years, the first two in an easily accessible place",
+    "One year"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 17a-4(b)(4) requires originals of communications received and copies sent to be kept for three years, with the first two years easily accessible.",
    "source": "17 CFR 240.17a-4(b)"
   },
@@ -668,12 +668,12 @@
    "id": "s7_rules-052",
    "q": "Under SEC Rule 17a-4(a), ledgers and similar principal records (such as blotters) must be preserved for not less than:",
    "choices": [
+    "Two years",
     "Six years, the first two in an easily accessible place",
     "Three years",
-    "Two years",
     "Ten years"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 17a-4(a) sets six years, with the first two easily accessible, for records required by 17a-3(a)(1)-(3), (5) and (21), among others.",
    "source": "17 CFR 240.17a-4(a)"
   },
@@ -682,8 +682,8 @@
    "q": "Under SEC Rule 17a-4(c), account cards or records on the terms of opening and maintaining an account must be preserved for not less than:",
    "choices": [
     "Six years after the closing of the customer's account",
-    "One year",
     "Three years from opening",
+    "One year",
     "Forever"
    ],
    "answer": 0,
@@ -694,12 +694,12 @@
    "id": "s7_rules-054",
    "q": "Rule 10b-5 makes it unlawful, in connection with the purchase or sale of any security, to:",
    "choices": [
+    "Short a security",
     "Make an untrue statement of a material fact or omit a material fact needed to make statements not misleading",
     "Sell on margin",
-    "Short a security",
     "Charge commissions"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 10b-5(b) covers untrue statements and omissions of material facts.",
    "source": "17 CFR 240.10b-5(b)"
   },
@@ -707,12 +707,12 @@
    "id": "s7_rules-055",
    "q": "Under SEC Rule 15c2-1, a firm may not hypothecate customer securities in a way that permits commingling with other customers' securities unless it:",
    "choices": [
-    "First obtains the written consent of each customer",
-    "Informs the customer orally",
+    "Notifies FINRA",
     "Gets a court order",
-    "Notifies FINRA"
+    "First obtains the written consent of each customer",
+    "Informs the customer orally"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15c2-1(a)(1) makes it a fraudulent or manipulative practice without each customer's written consent.",
    "source": "17 CFR 240.15c2-1(a)(1)"
   },
@@ -720,12 +720,12 @@
    "id": "s7_rules-056",
    "q": "Under SEC Rule 15c2-1, customers' securities may not be hypothecated for a sum that exceeds:",
    "choices": [
-    "The aggregate indebtedness of all customers in respect of securities carried for their accounts",
-    "Net capital",
+    "$1,000,000",
     "The broker-dealer's capital",
-    "$1,000,000"
+    "Net capital",
+    "The aggregate indebtedness of all customers in respect of securities carried for their accounts"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 15c2-1(a)(3) prohibits liens for more than the aggregate indebtedness of customers (with limited exceptions).",
    "source": "17 CFR 240.15c2-1(a)(3)"
   },
@@ -733,12 +733,12 @@
    "id": "s7_rules-057",
    "q": "Regulation T (12 CFR 220) is issued by:",
    "choices": [
-    "The Board of Governors of the Federal Reserve System",
-    "The SEC",
+    "The OCC",
     "FINRA",
-    "The OCC"
+    "The SEC",
+    "The Board of Governors of the Federal Reserve System"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 220.1(a) says it is issued by the Board pursuant to the Securities Exchange Act of 1934 to regulate credit extended by brokers and dealers.",
    "source": "12 CFR 220.1(a)"
   },
@@ -746,12 +746,12 @@
    "id": "s7_rules-058",
    "q": "Under Regulation T, a customer's financial relations with a creditor are recorded in a margin account and:",
    "choices": [
-    "Four special purpose accounts",
     "Two special purpose accounts",
     "No other account",
+    "Four special purpose accounts",
     "Ten other accounts"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 220.1(b)(1) provides a margin account and four special purpose accounts.",
    "source": "12 CFR 220.1(b)(1)"
   },
@@ -759,12 +759,12 @@
    "id": "s7_rules-059",
    "q": "Any transaction under Regulation T that is not specifically permitted in a special purpose account must be recorded in:",
    "choices": [
-    "A margin account",
     "A cash account",
     "A trust account",
+    "A margin account",
     "The firm account"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 220.1(b)(1) says so.",
    "source": "12 CFR 220.1(b)(1)"
   },
@@ -773,9 +773,9 @@
    "q": "Under SEC Rule 147, for a period of how long from the date of the issuer's sale may a resale be made only to persons resident in the issuer's state?",
    "choices": [
     "Six months",
-    "Nine months",
+    "90 days",
     "One year",
-    "90 days"
+    "Nine months"
    ],
    "answer": 0,
    "explanation": "Rule 147(e) limits resales to in-state residents for six months from the date of the sale by the issuer.",
@@ -785,12 +785,12 @@
    "id": "s7_rules-061",
    "q": "Under SEC Rule 147, intrastate offers and sales may be made only to:",
    "choices": [
+    "Any foreign buyer",
     "Persons resident within the same state or territory in which the issuer is resident and doing business",
     "Any US resident",
-    "Accredited investors only",
-    "Any foreign buyer"
+    "Accredited investors only"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 147(b) limits offers and sales to persons resident in the issuer's state or territory.",
    "source": "17 CFR 230.147(b)"
   },
@@ -798,12 +798,12 @@
    "id": "s7_rules-062",
    "q": "Under SEC Rule 147(f), the issuer must place on the certificate a prominent legend stating the securities:",
    "choices": [
-    "Were sold under an exemption, are unregistered, and may be resold only to in-state residents for six months",
     "Are guaranteed",
-    "Are insured",
-    "Have been approved by the SEC"
+    "Were sold under an exemption, are unregistered, and may be resold only to in-state residents for six months",
+    "Have been approved by the SEC",
+    "Are insured"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 147(f)(1)(i) requires a legend about the exemption, non-registration and the six-month resale limit.",
    "source": "17 CFR 230.147(f)"
   },
@@ -811,12 +811,12 @@
    "id": "s7_rules-063",
    "q": "Under SEC Rule 10b5-1(b), a purchase or sale is \"on the basis of\" material nonpublic information if the person was:",
    "choices": [
-    "Aware of the material nonpublic information when making the purchase or sale",
     "Employed by the issuer",
+    "Aware of the material nonpublic information when making the purchase or sale",
     "An officer",
     "Making a profit"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 10b5-1(b) uses awareness at the time of the trade, subject to the affirmative defenses in paragraph (c).",
    "source": "17 CFR 240.10b5-1(b)"
   },
@@ -824,12 +824,12 @@
    "id": "s7_rules-064",
    "q": "Under SEC Rule 10b5-1(c), one affirmative defense requires that the person, before becoming aware of the information, had entered into:",
    "choices": [
-    "A binding contract to purchase or sell the security, instructed another person to do so, or adopted a written plan",
+    "A margin agreement",
     "A verbal promise",
     "A tip",
-    "A margin agreement"
+    "A binding contract to purchase or sell the security, instructed another person to do so, or adopted a written plan"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 10b5-1(c)(1)(i)(A) lists a binding contract, an instruction to another person, or a written plan, among its conditions.",
    "source": "17 CFR 240.10b5-1(c)(1)"
   },
@@ -837,12 +837,12 @@
    "id": "s7_rules-065",
    "q": "Under SEC Regulation NMS Rule 611, a trading center must establish, maintain and enforce written policies and procedures reasonably designed to prevent:",
    "choices": [
-    "Trade-throughs of protected quotations in NMS stocks",
     "Short sales",
+    "Mergers",
     "Margin calls",
-    "Mergers"
+    "Trade-throughs of protected quotations in NMS stocks"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 611(a)(1) requires policies reasonably designed to prevent trade-throughs, subject to the exceptions in paragraph (b).",
    "source": "17 CFR 242.611(a)(1)"
   },
@@ -850,12 +850,12 @@
    "id": "s7_rules-066",
    "q": "Under SEC Rule 15g-2, a broker-dealer may not effect a penny stock transaction for a customer less than how long after sending the penny stock risk disclosure document?",
    "choices": [
-    "Two business days",
-    "One hour",
     "Ten days",
-    "Thirty days"
+    "Thirty days",
+    "Two business days",
+    "One hour"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15g-2(b) bars the transaction less than two business days after the document is sent, and 15g-2(a) also requires a signed and dated acknowledgment of receipt.",
    "source": "17 CFR 240.15g-2(a)-(b)"
   },
@@ -863,12 +863,12 @@
    "id": "s7_rules-067",
    "q": "Under SEC Rule 15g-2(a), before effecting a penny stock transaction for a customer, the broker-dealer must obtain the customer's:",
    "choices": [
-    "Signed and dated acknowledgment of receipt of the risk disclosure document",
     "Tax return",
     "Bank statement",
-    "Court approval"
+    "Court approval",
+    "Signed and dated acknowledgment of receipt of the risk disclosure document"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 15g-2(a) requires the Schedule 15G document and a signed and dated acknowledgment.",
    "source": "17 CFR 240.15g-2(a)"
   },
@@ -876,12 +876,12 @@
    "id": "s7_rules-068",
    "q": "Under SEC Rule 15g-9, before selling a penny stock to a person, the broker-dealer must generally have approved the account for penny stock transactions and received the person's:",
    "choices": [
-    "Written agreement to the transaction identifying the stock and quantity",
-    "Annual report request",
+    "Power of attorney",
     "Margin agreement",
-    "Power of attorney"
+    "Annual report request",
+    "Written agreement to the transaction identifying the stock and quantity"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 15g-9(a)(2) requires account approval and an agreement identifying the identity and quantity of the penny stock, with two business days after the agreement is sent.",
    "source": "17 CFR 240.15g-9(a)(2)"
   },
@@ -889,12 +889,12 @@
    "id": "s7_rules-069",
    "q": "Penny stock sales to an established customer of the broker-dealer are:",
    "choices": [
-    "Exempt from the Rule 15g-9 approval and agreement requirements",
-    "Always prohibited",
+    "Subject to a 30 day delay",
     "Limited to 100 shares",
-    "Subject to a 30 day delay"
+    "Exempt from the Rule 15g-9 approval and agreement requirements",
+    "Always prohibited"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15g-9(c)(3) exempts transactions where the purchaser is an established customer.",
    "source": "17 CFR 240.15g-9(c)(3)"
   },
@@ -902,12 +902,12 @@
    "id": "s7_rules-070",
    "q": "Under SEC Rule 10b-18, the total volume of an issuer's repurchases on a single day must not exceed what share of the security's ADTV (in the ordinary case, without the block purchase provision)?",
    "choices": [
-    "25 percent of ADTV",
     "10 percent of ADTV",
+    "25 percent of ADTV",
     "50 percent of ADTV",
     "100 percent of ADTV"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 10b-18(b)(4) (the volume condition) sets 25 percent of ADTV.",
    "source": "17 CFR 240.10b-18(b)(4)"
   },
@@ -915,12 +915,12 @@
    "id": "s7_rules-071",
    "q": "Rule 10b-18 offers an issuer repurchasing its common stock in the market:",
    "choices": [
-    "A voluntary safe harbor from manipulation liability under Section 9(a)(2) and Rule 10b-5 based on manner, timing, price and volume",
     "A guarantee of profit",
+    "A requirement to buy only at the close",
     "An exemption from all SEC reporting",
-    "A requirement to buy only at the close"
+    "A voluntary safe harbor from manipulation liability under Section 9(a)(2) and Rule 10b-5 based on manner, timing, price and volume"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Preliminary Note 1 describes a voluntary safe harbor based on manner, timing, price and volume.",
    "source": "17 CFR 240.10b-18, Prelim. Note 1"
   },
@@ -928,12 +928,12 @@
    "id": "s7_rules-072",
    "q": "Under Rule 10b-18, repurchases must be effected from or through how many broker-dealers on any single day (subject to the stated exceptions)?",
    "choices": [
-    "One",
-    "Two",
     "Three",
-    "As many as needed"
+    "As many as needed",
+    "One",
+    "Two"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 10b-18(b)(1) is the one broker or dealer condition.",
    "source": "17 CFR 240.10b-18(b)(1)"
   }

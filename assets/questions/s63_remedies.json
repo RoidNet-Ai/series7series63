@@ -6,8 +6,8 @@
    "q": "Who administers the Uniform Securities Act in each state?",
    "choices": [
     "The administrator",
-    "The SEC",
     "FINRA",
+    "The SEC",
     "The Treasury"
    ],
    "answer": 0,
@@ -18,12 +18,12 @@
    "id": "s63_remedies-002",
    "q": "The administrator may do all of the following EXCEPT:",
    "choices": [
-    "Issue subpoenas",
-    "Conduct investigations",
     "Impose a jail sentence",
+    "Conduct investigations",
+    "Issue subpoenas",
     "Issue cease and desist orders"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Administrators investigate, subpoena, and order actions. Only courts impose criminal penalties.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -44,12 +44,12 @@
    "id": "s63_remedies-004",
    "q": "Grounds to deny or revoke a registration include:",
    "choices": [
-    "Conviction of a felony, or of a securities-related misdemeanor within the past ten years",
     "A parking fine",
-    "Moving",
-    "Small size"
+    "Conviction of a felony, or of a securities-related misdemeanor within the past ten years",
+    "Small size",
+    "Moving"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 204(a)(2)(C) lists a conviction within the past ten years of a misdemeanor involving a security or the securities business, or any felony.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(C)"
   },
@@ -57,12 +57,12 @@
    "id": "s63_remedies-005",
    "q": "The maximum criminal penalty for a willful violation of the Uniform Securities Act is:",
    "choices": [
+    "None",
     "$5,000 fine or three years in prison, or both",
     "$500 or six months",
-    "$1 million or 10 years",
-    "None"
+    "$1 million or 10 years"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The 1956 Act sets fines up to $5,000, imprisonment up to three years, or both.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -83,12 +83,12 @@
    "id": "s63_remedies-007",
    "q": "A person who violates the Act in selling a security may owe the buyer:",
    "choices": [
+    "A gift",
     "The consideration paid plus interest, less income received, with attorney fees",
     "Nothing",
-    "A fine only",
-    "A gift"
+    "A fine only"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A buyer may sue for rescission: the price paid plus interest minus income, upon tender of the security.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -96,12 +96,12 @@
    "id": "s63_remedies-008",
    "q": "Which of these is a remedy a court may grant the administrator?",
    "choices": [
+    "Pardon",
     "Injunction",
     "Execution",
-    "Pardon",
     "Arrest"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The administrator may seek an injunction, receiver or restitution in court.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -110,9 +110,9 @@
    "q": "A cease and desist order may be issued by the administrator:",
    "choices": [
     "Without a court, after notice and hearing, or immediately in some cases",
-    "Only by court",
+    "Never",
     "Only by SEC",
-    "Never"
+    "Only by court"
    ],
    "answer": 0,
    "explanation": "Administrators may issue orders, but they can be appealed.",
@@ -122,12 +122,12 @@
    "id": "s63_remedies-010",
    "q": "An administrator's final orders may be reviewed by:",
    "choices": [
-    "A court",
-    "The SEC",
+    "A newspaper",
     "FINRA",
-    "A newspaper"
+    "The SEC",
+    "A court"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Final orders may be challenged in court.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -135,12 +135,12 @@
    "id": "s63_remedies-011",
    "q": "A person in good faith who acts in conformity with an administrator's rule is:",
    "choices": [
-    "Not liable for damages for that act",
     "Always liable",
     "Fined",
+    "Not liable for damages for that act",
     "Jailed"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Good-faith reliance on a rule or order is a defense.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -148,12 +148,12 @@
    "id": "s63_remedies-012",
    "q": "The administrator may require an out-of-state issuer to file:",
    "choices": [
-    "A consent to service of process",
-    "A bank deposit",
     "A birth certificate",
-    "Nothing"
+    "Nothing",
+    "A bank deposit",
+    "A consent to service of process"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A consent to service of process lets the state serve notices on out-of-state registrants.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -161,12 +161,12 @@
    "id": "s63_remedies-013",
    "q": "The Act has jurisdiction over an offer made:",
    "choices": [
+    "In other states only",
     "In the state, including when made from the state or directed into the state",
-    "Only in the state with the office",
     "Only to residents",
-    "In other states only"
+    "Only in the state with the office"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "An offer is in the state if it originates in or is directed into the state.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -174,12 +174,12 @@
    "id": "s63_remedies-014",
    "q": "Which of the following is an unlawful practice under the antifraud provisions?",
    "choices": [
-    "Making an untrue statement of a material fact",
-    "Providing a prospectus",
     "Opening an account",
-    "Selling a registered security"
+    "Making an untrue statement of a material fact",
+    "Selling a registered security",
+    "Providing a prospectus"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Misrepresentation and omission of material facts violate Section 101.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -187,12 +187,12 @@
    "id": "s63_remedies-015",
    "q": "Under Section 403, the administrator may by rule or order require the filing of:",
    "choices": [
-    "Sales literature and advertising communications addressed to prospective investors, including advisory clients",
-    "Only prospectuses",
     "Only tax returns",
-    "Only customer statements"
+    "Sales literature and advertising communications addressed to prospective investors, including advisory clients",
+    "Only customer statements",
+    "Only prospectuses"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 403 covers any prospectus, pamphlet, circular, form letter, advertisement or other sales literature or advertising communication for prospective investors, including clients or prospective clients of an investment adviser, unless the security or transaction is exempt under Section 402 or is a federal covered security.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 403"
   },
@@ -200,12 +200,12 @@
    "id": "s63_remedies-016",
    "q": "Section 403 filing of sales literature does NOT apply to a security that is:",
    "choices": [
+    "Listed on no exchange",
     "Exempt under Section 402 or a federal covered security",
-    "Sold by an agent",
     "Sold to retail clients",
-    "Listed on no exchange"
+    "Sold by an agent"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 403 excludes securities or transactions exempted by Section 402 and federal covered securities.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 403"
   },
@@ -213,12 +213,12 @@
    "id": "s63_remedies-017",
    "q": "Under Section 404, it is unlawful to make a false or misleading statement in any document filed with the administrator if the statement is:",
    "choices": [
-    "False or misleading in any material respect",
+    "Oral",
     "Typed",
     "Late",
-    "Oral"
+    "False or misleading in any material respect"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 404 prohibits statements in filed documents or in a proceeding under the Act that are false or misleading in any material respect.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 404"
   },
@@ -226,12 +226,12 @@
    "id": "s63_remedies-018",
    "q": "Under Section 405(a), the fact that a person or security is registered means:",
    "choices": [
+    "The issuer is guaranteed",
     "The administrator has not found that the filed documents are true, complete and not misleading, and has not approved the merits",
-    "The administrator has endorsed the security",
     "The security is safe",
-    "The issuer is guaranteed"
+    "The administrator has endorsed the security"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 405(a) says registration is not a finding that any document is true, complete and not misleading, and does not mean the administrator has passed on the merits or recommended anyone.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 405(a)"
   },
@@ -239,12 +239,12 @@
    "id": "s63_remedies-019",
    "q": "An agent tells a customer that a security is a good investment because the state administrator has registered it. Under Section 405(b), this is:",
    "choices": [
-    "Unlawful",
-    "Allowed if the registration is current",
     "Allowed in writing",
-    "Required disclosure"
+    "Required disclosure",
+    "Unlawful",
+    "Allowed if the registration is current"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 405(b) makes it unlawful to make any representation to a prospective purchaser, customer or client inconsistent with the 405(a) statement that registration is not an approval.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 405(b)"
   },
@@ -252,12 +252,12 @@
    "id": "s63_remedies-020",
    "q": "Under Section 406(b), it is unlawful for the administrator or the staff to:",
    "choices": [
-    "Use for personal benefit information filed with or obtained by the administrator that is not made public",
-    "Examine a registrant",
     "Publish rules",
+    "Examine a registrant",
+    "Use for personal benefit information filed with or obtained by the administrator that is not made public",
     "Issue subpoenas"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 406(b) makes it unlawful to use non-public information for personal benefit.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 406(b)"
   },
@@ -265,12 +265,12 @@
    "id": "s63_remedies-021",
    "q": "Under Section 407(a), the administrator may make public or private investigations:",
    "choices": [
-    "Within or outside of the state as deemed necessary",
     "Only within the state",
     "Only after a criminal charge",
+    "Within or outside of the state as deemed necessary",
     "Only with a court order"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 407(a) allows public or private investigations within or outside the state to determine whether anyone has violated or is about to violate the Act.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(a)"
   },
@@ -278,12 +278,12 @@
    "id": "s63_remedies-022",
    "q": "Under Section 407(a), the administrator may also:",
    "choices": [
+    "Publish only after a verdict",
     "Publish information concerning any violation of the Act or a rule or order",
     "Never publish anything",
-    "Publish only with FINRA permission",
-    "Publish only after a verdict"
+    "Publish only with FINRA permission"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 407(a)(3) lets the administrator publish information about violations.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(a)"
   },
@@ -291,12 +291,12 @@
    "id": "s63_remedies-023",
    "q": "For an investigation or proceeding, the administrator may under Section 407(b):",
    "choices": [
-    "Administer oaths, subpoena witnesses, compel attendance and require production of books and records",
     "Only ask politely",
-    "Only call a vote",
-    "Only fine"
+    "Only fine",
+    "Administer oaths, subpoena witnesses, compel attendance and require production of books and records",
+    "Only call a vote"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 407(b) lists these powers.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(b)"
   },
@@ -305,9 +305,9 @@
    "q": "When a person refuses to obey an administrator's subpoena, under Section 407(c) the administrator may:",
    "choices": [
     "Apply to a court, which may order the person to appear and produce evidence, with contempt punishment for disobedience",
+    "Close the firm",
     "Arrest the person",
-    "Fine the person directly",
-    "Close the firm"
+    "Fine the person directly"
    ],
    "answer": 0,
    "explanation": "Section 407(c) provides for a court order on the administrator's application, enforced by contempt.",
@@ -317,12 +317,12 @@
    "id": "s63_remedies-025",
    "q": "Under Section 407(d), a person is NOT excused from testifying because:",
    "choices": [
+    "The matter is private",
     "The testimony may tend to incriminate him, but he cannot then be prosecuted for the matter after claiming the privilege (except for perjury or contempt)",
-    "The testimony is long",
     "The person is busy",
-    "The matter is private"
+    "The testimony is long"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 407(d) removes the self-incrimination excuse but gives protection from prosecution or penalty for the transaction after the person claims the privilege and is compelled to testify, except for perjury or contempt.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 407(d)"
   },
@@ -331,9 +331,9 @@
    "q": "Under Section 407(e), the administrator may issue and enforce subpoenas at the request of another state's administrator if:",
    "choices": [
     "The activities would be a violation of the Act had they occurred in this state",
+    "The amount is large",
     "The other state asks politely",
-    "The case involves a bank",
-    "The amount is large"
+    "The case involves a bank"
    ],
    "answer": 0,
    "explanation": "Section 407(e) requires that the alleged violation would be a violation of this Act if it had occurred in this state.",
@@ -343,12 +343,12 @@
    "id": "s63_remedies-027",
    "q": "Under Section 408(a), the administrator may issue a cease and desist order:",
    "choices": [
-    "With or without a prior hearing",
     "Only after a hearing",
+    "Only with a court order",
     "Only after a criminal conviction",
-    "Only with a court order"
+    "With or without a prior hearing"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 408(a) allows a cease and desist order with or without a prior hearing.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 408(a)"
   },
@@ -356,12 +356,12 @@
    "id": "s63_remedies-028",
    "q": "Under Section 408(b), the administrator may bring an action in court to:",
    "choices": [
-    "Enjoin acts or practices and enforce compliance, with a possible receiver or conservator",
-    "Send a violator to prison",
+    "Merge firms",
     "Set commissions",
-    "Merge firms"
+    "Send a violator to prison",
+    "Enjoin acts or practices and enforce compliance, with a possible receiver or conservator"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 408(b) provides for injunctions, restraining orders, writs of mandamus and appointment of a receiver or conservator.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 408(b)"
   },
@@ -369,12 +369,12 @@
    "id": "s63_remedies-029",
    "q": "In an action under Section 408(b), the court may enter an order of:",
    "choices": [
-    "Rescission, restitution or disgorgement",
-    "Imprisonment",
     "Adoption",
-    "Mortgage"
+    "Mortgage",
+    "Imprisonment",
+    "Rescission, restitution or disgorgement"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 408(b) allows rescission, restitution or disgorgement against any person who engaged in a violation.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 408(b)"
   },
@@ -382,12 +382,12 @@
    "id": "s63_remedies-030",
    "q": "In an action under Section 408(b), the court:",
    "choices": [
-    "Does not require the administrator to post a bond",
-    "Requires a bond of $5,000",
     "Requires a bond equal to 10%",
-    "Requires a surety"
+    "Requires a bond of $5,000",
+    "Requires a surety",
+    "Does not require the administrator to post a bond"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 408 says the court may not require the administrator to post a bond.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 408"
   },
@@ -397,8 +397,8 @@
    "choices": [
     "Both",
     "Neither",
-    "Probation only",
-    "A warning"
+    "A warning",
+    "Probation only"
    ],
    "answer": 0,
    "explanation": "Section 409(a) provides for a fine of not more than $5,000 or imprisonment of not more than three years, or both.",
@@ -408,12 +408,12 @@
    "id": "s63_remedies-032",
    "q": "Under Section 409(a), a person may NOT be imprisoned for violating a rule or order if the person proves that he:",
    "choices": [
+    "Was not paid",
     "Had no knowledge of the rule or order",
-    "Was unwell",
     "Paid the fine",
-    "Was not paid"
+    "Was unwell"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 409(a) bars imprisonment for a rule or order violation if the person proves no knowledge of it.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 409(a)"
   },
@@ -421,12 +421,12 @@
    "id": "s63_remedies-033",
    "q": "Under Section 409(b), the administrator may refer evidence of violations to:",
    "choices": [
-    "The attorney general or the proper district attorney",
     "The IRS only",
+    "The attorney general or the proper district attorney",
     "FINRA only",
     "The Federal Reserve"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 409(b) names the attorney general or the proper district attorney, who may also proceed without a reference.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 409(b)"
   },
@@ -436,8 +436,8 @@
    "choices": [
     "Does not limit the state's power to punish conduct that is a crime by statute or at common law",
     "Replaces all other criminal laws",
-    "Bars other prosecutions",
-    "Applies only to registrants"
+    "Applies only to registrants",
+    "Bars other prosecutions"
    ],
    "answer": 0,
    "explanation": "Section 409(c) says nothing in the Act limits that power.",
@@ -447,12 +447,12 @@
    "id": "s63_remedies-035",
    "q": "Under Section 410(a), a seller who offers or sells a security in violation of Section 201(a), 301 or 405(b) is liable to the buyer, who may recover:",
    "choices": [
-    "The consideration paid, with interest, costs and reasonable attorneys' fees, less income received, on tender of the security",
     "Only the commission",
+    "The consideration paid, with interest, costs and reasonable attorneys' fees, less income received, on tender of the security",
     "Treble damages",
     "Nothing"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 410(a) gives the buyer a right to recover the consideration paid plus interest, costs and attorneys' fees, less income received, upon tender of the security, or damages if the buyer no longer owns it.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(a)"
   },
@@ -460,12 +460,12 @@
    "id": "s63_remedies-036",
    "q": "Under Section 410(a), a buyer who no longer owns the security may sue for:",
    "choices": [
-    "Damages",
-    "Nothing",
+    "A refund of fees only",
     "Rescission only",
-    "A refund of fees only"
+    "Damages",
+    "Nothing"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 410(a) allows damages if the buyer no longer owns the security.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(a)"
   },
@@ -474,9 +474,9 @@
    "q": "Under Section 410(a), a seller who made an untrue statement or omission can avoid liability by proving that he:",
    "choices": [
     "Did not know, and in the exercise of reasonable care could not have known, of the untruth or omission",
+    "Was unpaid",
     "Was new",
-    "Was an agent",
-    "Was unpaid"
+    "Was an agent"
    ],
    "answer": 0,
    "explanation": "Section 410(a)(2) shifts the burden to the seller to prove lack of knowledge, with reasonable care.",
@@ -486,12 +486,12 @@
    "id": "s63_remedies-038",
    "q": "Under Section 410(b), an unregistered adviser or one who defrauds a person paid for advice is liable to that person to recover:",
    "choices": [
-    "The consideration paid for the advice and any loss due to the advice, with interest, costs and attorneys' fees, less income received",
-    "Nothing",
     "Only the fee",
-    "Triple the fee"
+    "Triple the fee",
+    "Nothing",
+    "The consideration paid for the advice and any loss due to the advice, with interest, costs and attorneys' fees, less income received"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 410(b) provides a recovery of consideration and loss with interest, costs and attorney's fees, less income received.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(b)"
   },
@@ -499,12 +499,12 @@
    "id": "s63_remedies-039",
    "q": "Under Section 410(c), a person who controls a liable person is liable jointly and severally unless he proves that he:",
    "choices": [
-    "Did not know, and in the exercise of reasonable care could not have known, of the facts creating the liability",
-    "Was a director",
     "Was an employee",
+    "Was a director",
+    "Did not know, and in the exercise of reasonable care could not have known, of the facts creating the liability",
     "Was absent"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 410(c) names controlling persons, partners, officers, directors, employees who materially aid, and broker-dealers or agents who materially aid, all subject to that defense.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(c)"
   },
@@ -512,12 +512,12 @@
    "id": "s63_remedies-040",
    "q": "Under Section 410(f), no person may sue under that section more than three years after the contract of sale or the rendering of advice, or after the expiration of:",
    "choices": [
+    "One year",
     "Two years after discovery of the facts constituting the violation, whichever first occurs",
-    "Five years",
     "Ten years",
-    "One year"
+    "Five years"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 410(f) says three years after the contract of sale or advice, or the expiration of two years after discovery, whichever first occurs.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(f)"
   },
@@ -525,12 +525,12 @@
    "id": "s63_remedies-041",
    "q": "Under Section 410(g), a buyer cannot sue if, before suit, the buyer received a written refund offer and failed to accept it within:",
    "choices": [
-    "Thirty days of its receipt",
     "Five days",
+    "Thirty days of its receipt",
     "One year",
     "Ninety days"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 410(g) bars suit if the buyer who owned the security received a written offer to refund the consideration with interest less income and did not accept it within thirty days.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(g)"
   },
@@ -538,12 +538,12 @@
    "id": "s63_remedies-042",
    "q": "Under Section 410(i), a condition or provision binding a buyer or advisory client to waive compliance with the Act is:",
    "choices": [
-    "Void",
-    "Binding if signed",
     "Binding if initialed",
-    "Required"
+    "Required",
+    "Void",
+    "Binding if signed"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 410(i) makes any waiver of compliance void.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(i)"
   },
@@ -564,12 +564,12 @@
    "id": "s63_remedies-044",
    "q": "Under Section 410(j), the rights and remedies in the Act are:",
    "choices": [
+    "Only for institutions",
     "In addition to other rights or remedies at law or in equity",
     "Exclusive",
-    "Barred",
-    "Only for institutions"
+    "Barred"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 410(j) says they are in addition to other rights and remedies, but the Act creates no cause of action not specified in that section or 202(e).",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 410(j)"
   },
@@ -577,12 +577,12 @@
    "id": "s63_remedies-045",
    "q": "Under Section 411(a), a person aggrieved by a final order of the administrator may petition a court for review within:",
    "choices": [
-    "Sixty days after entry of the order",
-    "Thirty days",
+    "Ten days",
     "One year",
-    "Ten days"
+    "Sixty days after entry of the order",
+    "Thirty days"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 411(a) requires a written petition within sixty days after entry of the order.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 411(a)"
   },
@@ -590,12 +590,12 @@
    "id": "s63_remedies-046",
    "q": "Under Section 411(a), the administrator's findings of fact are conclusive on judicial review if they are:",
    "choices": [
+    "Unopposed",
     "Supported by competent, material and substantial evidence",
-    "Made in writing",
     "Made by a court",
-    "Unopposed"
+    "Made in writing"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 411(a) says findings supported by competent, material and substantial evidence are conclusive.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 411(a)"
   },
@@ -603,12 +603,12 @@
    "id": "s63_remedies-047",
    "q": "Under Section 411(b), filing a petition for judicial review:",
    "choices": [
-    "Does not stay the administrator's order unless the court specifically orders a stay",
-    "Stays the order automatically",
+    "Doubles the fine",
     "Cancels the order",
-    "Doubles the fine"
+    "Does not stay the administrator's order unless the court specifically orders a stay",
+    "Stays the order automatically"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 411(b) says commencement of review does not operate as a stay unless the court orders it.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 411(b)"
   },
@@ -616,12 +616,12 @@
    "id": "s63_remedies-048",
    "q": "Under Section 414(a), Sections 101, 201(a), 301, 307, 405 and 410 apply to a seller when an offer to sell is made in the state, or:",
    "choices": [
-    "An offer to buy is made and accepted in the state",
     "The buyer is a resident abroad",
-    "The issuer is listed",
-    "The agent moves"
+    "An offer to buy is made and accepted in the state",
+    "The agent moves",
+    "The issuer is listed"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 414(a) applies when an offer to sell is made in the state or an offer to buy is made and accepted in the state.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 414(a)"
   },
@@ -629,12 +629,12 @@
    "id": "s63_remedies-049",
    "q": "Under Section 414(c), an offer is made in a state, whether or not either party is present there, when it originates from the state or:",
    "choices": [
-    "Is directed by the offeror to the state and received at the place to which it is directed",
-    "Is advertised nationally",
     "Is sent by a bank",
-    "Is oral only"
+    "Is directed by the offeror to the state and received at the place to which it is directed",
+    "Is oral only",
+    "Is advertised nationally"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 414(c) covers an offer that originates from the state or is directed to it and received there.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 414(c)"
   },
@@ -642,12 +642,12 @@
    "id": "s63_remedies-050",
    "q": "Under Section 414(e), an offer is NOT made in a state merely because of a bona fide newspaper or publication of general, regular and paid circulation that:",
    "choices": [
-    "Is not published in the state, or has had more than two-thirds of its circulation outside the state in the past twelve months",
-    "Has a free circulation",
+    "Is a trade paper",
     "Is published weekly",
-    "Is a trade paper"
+    "Has a free circulation",
+    "Is not published in the state, or has had more than two-thirds of its circulation outside the state in the past twelve months"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 414(e)(1) sets this publication exclusion. A radio or television program originating outside the state and received there is also not an offer made in the state.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 414(e)"
   },
@@ -668,12 +668,12 @@
    "id": "s63_remedies-052",
    "q": "Under Section 414(f), the adviser provisions in Sections 102 and 201(c) apply when:",
    "choices": [
-    "Any act instrumental in effecting prohibited conduct is done in the state, whether or not either party is present there",
     "Only if the adviser is based there",
+    "Any act instrumental in effecting prohibited conduct is done in the state, whether or not either party is present there",
     "Only if the client lives there",
     "Only if fees are paid there"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 414(f) applies those sections where any act instrumental in effecting the prohibited conduct is done in the state.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 414(f)"
   },
@@ -681,12 +681,12 @@
    "id": "s63_remedies-053",
    "q": "Under Section 414(g), an applicant for registration and an issuer offering a security in the state through an agent must file:",
    "choices": [
-    "An irrevocable consent appointing the administrator as attorney to receive service of process in non-criminal matters",
-    "A bond",
     "A tax return",
-    "A press release"
+    "A bond",
+    "A press release",
+    "An irrevocable consent appointing the administrator as attorney to receive service of process in non-criminal matters"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 414(g) requires an irrevocable consent to service of process in any non-criminal suit, action or proceeding.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 414(g)"
   },
@@ -707,12 +707,12 @@
    "id": "s63_remedies-055",
    "q": "Under Section 414(h), a nonresident who engages in prohibited conduct without a filed consent and cannot otherwise be reached by personal jurisdiction is treated as having:",
    "choices": [
-    "Appointed the administrator as attorney to receive service of process",
-    "Waived all rights",
+    "Left the state",
     "Admitted fault",
-    "Left the state"
+    "Appointed the administrator as attorney to receive service of process",
+    "Waived all rights"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 414(h) deems that conduct equivalent to appointing the administrator to receive service of process.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 414(h)"
   },
@@ -721,9 +721,9 @@
    "q": "Under Section 204(b)(1), the administrator may NOT enter an order against a broker-dealer for lack of qualification of any person other than:",
    "choices": [
     "The broker-dealer itself if an individual, or an agent of the broker-dealer",
-    "A client",
     "An officer's relative",
-    "Any employee"
+    "Any employee",
+    "A client"
    ],
    "answer": 0,
    "explanation": "Section 204(b)(1) limits qualification-based orders to the broker-dealer (if an individual) or its agent.",
@@ -733,12 +733,12 @@
    "id": "s63_remedies-057",
    "q": "Under Section 204(b)(3), the administrator may not enter an order solely on the basis of lack of experience if the applicant or registrant is:",
    "choices": [
-    "Qualified by training or knowledge or both",
+    "Registered elsewhere",
     "Over 40",
-    "A firm",
-    "Registered elsewhere"
+    "Qualified by training or knowledge or both",
+    "A firm"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 204(b)(3) bars an order on lack of experience alone where the person is qualified by training, knowledge, or both.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(3)"
   },
@@ -746,12 +746,12 @@
    "id": "s63_remedies-058",
    "q": "Under Section 204(b)(4), the administrator shall consider that an agent working under the supervision of a registered broker-dealer:",
    "choices": [
-    "Need not have the same qualifications as a broker-dealer",
     "Must have identical qualifications",
+    "Needs a master's degree",
     "Needs ten years of experience",
-    "Needs a master's degree"
+    "Need not have the same qualifications as a broker-dealer"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 204(b)(4) says supervised agents and adviser representatives need not have the same qualifications as the firm.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(4)"
   },
@@ -759,12 +759,12 @@
    "id": "s63_remedies-059",
    "q": "Under Section 204(b)(5), an investment adviser is:",
    "choices": [
+    "Exempt",
     "Not necessarily qualified solely on the basis of experience as a broker-dealer or agent",
     "Always qualified if a broker-dealer",
-    "Qualified after 1 year",
-    "Exempt"
+    "Qualified after 1 year"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 204(b)(5) says the administrator shall consider that such experience alone does not make an adviser qualified.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(5)"
   },
@@ -772,12 +772,12 @@
    "id": "s63_remedies-060",
    "q": "Under Section 204(b)(6), the administrator may by rule provide for an examination that is:",
    "choices": [
+    "Oral only",
     "Written or oral or both, including one developed or approved by an organization of securities administrators",
     "Written only",
-    "Oral only",
     "Not allowed"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 204(b)(6) allows a written or oral examination, or both, including one developed or approved by an organization of securities administrators.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(b)(6)"
   },
@@ -785,12 +785,12 @@
    "id": "s63_remedies-061",
    "q": "Under Section 204(c), the administrator may summarily postpone or suspend a registration pending a final determination. If a hearing is requested in writing, it will be set down within:",
    "choices": [
+    "Sixty days",
     "Fifteen days after receipt of the request",
     "Five days",
-    "Sixty days",
     "One year"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 204(c) says the matter will be set down for hearing within fifteen days after receipt of a written request.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(c)"
   },
@@ -798,12 +798,12 @@
    "id": "s63_remedies-062",
    "q": "Under Section 204(c), if no hearing is requested and none is ordered after a summary suspension, the order:",
    "choices": [
-    "Remains in effect until modified or vacated by the administrator",
-    "Expires in 30 days",
     "Becomes void",
-    "Is appealed automatically"
+    "Is appealed automatically",
+    "Expires in 30 days",
+    "Remains in effect until modified or vacated by the administrator"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 204(c) says it remains in effect until modified or vacated.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(c)"
   },
@@ -811,12 +811,12 @@
    "id": "s63_remedies-063",
    "q": "Under Section 204(c), when summarily suspending an agent's registration, the administrator must promptly notify the agent and:",
    "choices": [
-    "The employer or prospective employer",
     "The agent's clients",
     "The press",
+    "The employer or prospective employer",
     "The SEC"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 204(c) requires notice to the employer or prospective employer if the registrant is an agent or adviser representative.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(c)"
   },
@@ -826,8 +826,8 @@
    "choices": [
     "Is no longer in existence, has ceased doing business, is adjudicated mentally incompetent, or cannot be located after reasonable search",
     "Is late on fees",
-    "Changes address",
-    "Loses a customer"
+    "Loses a customer",
+    "Changes address"
    ],
    "answer": 0,
    "explanation": "Section 204(d) lists those grounds for cancellation.",
@@ -837,12 +837,12 @@
    "id": "s63_remedies-065",
    "q": "Under Section 204(e), a withdrawal from registration becomes effective, absent a pending proceeding, after:",
    "choices": [
-    "Thirty days from receipt of the application, or a shorter period the administrator determines",
-    "One year",
+    "Immediately",
     "Sixty days",
-    "Immediately"
+    "Thirty days from receipt of the application, or a shorter period the administrator determines",
+    "One year"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 204(e) sets thirty days or a shorter period.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(e)"
   },
@@ -850,12 +850,12 @@
    "id": "s63_remedies-066",
    "q": "After a withdrawal from registration becomes effective automatically, the administrator may still start a revocation or suspension proceeding under 204(a)(2)(B) within:",
    "choices": [
-    "One year after withdrawal became effective",
-    "Thirty days",
     "Five years",
-    "Never"
+    "Never",
+    "One year after withdrawal became effective",
+    "Thirty days"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 204(e) allows a proceeding within one year after withdrawal, with an order as of the last date registration was effective.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(e)"
   },
@@ -864,9 +864,9 @@
    "q": "Under Section 204(e), if a proceeding is instituted within thirty days after a withdrawal application is filed, the withdrawal becomes effective:",
    "choices": [
     "At such time and on such conditions as the administrator determines by order",
+    "Never",
     "After 30 days",
-    "Immediately",
-    "Never"
+    "Immediately"
    ],
    "answer": 0,
    "explanation": "Section 204(e) leaves effectiveness to the administrator's order when a proceeding is pending or instituted.",
@@ -876,12 +876,12 @@
    "id": "s63_remedies-068",
    "q": "Under Section 204(f), no order under Section 204 (other than the first sentence of 204(c), the summary order) may be entered without:",
    "choices": [
-    "Prior notice, an opportunity for a hearing, and written findings of fact and conclusions of law",
     "Only a hearing",
     "Only notice",
-    "A vote"
+    "A vote",
+    "Prior notice, an opportunity for a hearing, and written findings of fact and conclusions of law"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 204(f) requires those three things.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(f)"
   },
@@ -889,12 +889,12 @@
    "id": "s63_remedies-069",
    "q": "Under Section 204(a), the administrator may not start a suspension or revocation proceeding based solely on a final order made known by the applicant before the effective date of registration unless it is begun within:",
    "choices": [
-    "Ninety days after registration",
     "Thirty days",
-    "One year",
-    "Five years"
+    "Five years",
+    "Ninety days after registration",
+    "One year"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 204(a) sets a ninety-day limit, and it does not apply to renewal registrations.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)"
   },
@@ -902,12 +902,12 @@
    "id": "s63_remedies-070",
    "q": "Under Section 204(a)(2)(H), the administrator may deny a registration for insolvency only if there is:",
    "choices": [
-    "A finding that the broker-dealer or adviser is insolvent, in the sense that liabilities exceed assets or obligations cannot be met as they mature",
     "A customer complaint",
+    "A vote",
     "A late fee",
-    "A vote"
+    "A finding that the broker-dealer or adviser is insolvent, in the sense that liabilities exceed assets or obligations cannot be met as they mature"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 204(a)(2)(H) requires a finding of insolvency of the broker-dealer or adviser.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(H)"
   },
@@ -915,12 +915,12 @@
    "id": "s63_remedies-071",
    "q": "Under Section 204(a)(2)(J), the administrator may act against a broker-dealer that has failed reasonably to:",
    "choices": [
-    "Supervise its agents or employees to assure compliance with the Act",
+    "Hire",
     "Pay dividends",
     "Advertise",
-    "Hire"
+    "Supervise its agents or employees to assure compliance with the Act"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 204(a)(2)(J) lists failure to supervise agents or employees (or, for an adviser, representatives or employees).",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(J)"
   },
@@ -928,12 +928,12 @@
    "id": "s63_remedies-072",
    "q": "Under Section 412(a), the administrator may by rule:",
    "choices": [
-    "Make, amend and rescind rules, forms and orders necessary to carry out the Act, and classify securities, persons and matters",
     "Amend the statute",
+    "Make, amend and rescind rules, forms and orders necessary to carry out the Act, and classify securities, persons and matters",
     "Act only by order",
     "Set prices"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 412(a) grants rulemaking power, including classification and definitions consistent with the Act.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(a)"
   },
@@ -941,12 +941,12 @@
    "id": "s63_remedies-073",
    "q": "Under Section 412(a), the administrator may by rule exempt from the registration requirements of Sections 201 and 301 when the exemptions are:",
    "choices": [
-    "Consistent with the public interest and the purposes fairly intended by the policy and provisions of the Act",
     "Requested by an issuer",
-    "Small",
-    "Approved by the SEC"
+    "Consistent with the public interest and the purposes fairly intended by the policy and provisions of the Act",
+    "Approved by the SEC",
+    "Small"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 412(a) requires consistency with the public interest and the Act's purposes.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(a)"
   },
@@ -967,12 +967,12 @@
    "id": "s63_remedies-075",
    "q": "Under Section 412(e), no liability under the Act applies to an act done or omitted in good faith in conformity with a rule, form or order:",
    "choices": [
-    "Even if it is later amended, rescinded or found invalid",
+    "Only if written",
     "Only while valid",
-    "Only for agents",
-    "Only if written"
+    "Even if it is later amended, rescinded or found invalid",
+    "Only for agents"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 412(e) protects good-faith conformity even if the rule is later amended, rescinded or held invalid.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(e)"
   },
@@ -981,9 +981,9 @@
    "q": "Under Section 412(f), every hearing in an administrative proceeding is public unless:",
    "choices": [
     "The administrator grants a request joined in by all the respondents that it be private",
-    "A witness asks",
     "The press agrees",
-    "The SEC asks"
+    "The SEC asks",
+    "A witness asks"
    ],
    "answer": 0,
    "explanation": "Section 412(f) allows a private hearing at the administrator's discretion on a request joined in by all respondents.",
@@ -993,12 +993,12 @@
    "id": "s63_remedies-077",
    "q": "Under Section 412(c), financial statements required under the Act must be prepared in accordance with:",
    "choices": [
+    "Board rules",
     "Generally accepted accounting practices",
     "Tax rules",
-    "Board rules",
     "Federal prospectus rules only"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 412(c) requires generally accepted accounting practices.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 412(c)"
   },
@@ -1006,12 +1006,12 @@
    "id": "s63_remedies-078",
    "q": "Under Section 413(a), a document is considered filed when it is:",
    "choices": [
-    "Received by the administrator",
-    "Mailed",
+    "Paid",
     "Signed",
-    "Paid"
+    "Received by the administrator",
+    "Mailed"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 413(a) says a document is filed when received by the administrator.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 413(a)"
   },
@@ -1020,9 +1020,9 @@
    "q": "Under Section 413(b), the administrator's register of applications, orders and interpretative opinions:",
    "choices": [
     "Is available for public inspection",
-    "Is secret",
     "Is available only to registrants",
-    "Is destroyed yearly"
+    "Is destroyed yearly",
+    "Is secret"
    ],
    "answer": 0,
    "explanation": "Section 413(b) requires that the register be available for public inspection.",
@@ -1032,12 +1032,12 @@
    "id": "s63_remedies-080",
    "q": "Under Section 413(d), a copy of a public record certified by the administrator is, in a proceeding or prosecution under the Act:",
    "choices": [
-    "Prima facie evidence of the contents of the entry or document",
     "Conclusive proof",
     "Inadmissible",
-    "A mere opinion"
+    "A mere opinion",
+    "Prima facie evidence of the contents of the entry or document"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 413(d) makes certified copies prima facie evidence.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 413(d)"
   },
@@ -1045,12 +1045,12 @@
    "id": "s63_remedies-081",
    "q": "Under Section 413(e), the administrator may in discretion issue:",
    "choices": [
-    "Interpretative opinions or no-action determinations, and may charge a fee for them",
     "Only fines",
     "Only rules",
-    "Only subpoenas"
+    "Only subpoenas",
+    "Interpretative opinions or no-action determinations, and may charge a fee for them"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 413(e) permits both, and a fee may be charged.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 413(e)"
   }

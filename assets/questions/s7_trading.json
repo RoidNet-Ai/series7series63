@@ -5,12 +5,12 @@
    "id": "s7_trading-001",
    "q": "A customer buys 1,000 shares at $30 on margin in a Regulation T account. The customer's equity at the time of purchase must be at least:",
    "choices": [
+    "$5,000",
     "$10,000",
     "$15,000",
-    "$30,000",
-    "$5,000"
+    "$30,000"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "50% of $30,000 is $15,000. The firm lends the rest.",
    "source": "Federal Reserve Regulation T"
   },
@@ -18,10 +18,10 @@
    "id": "s7_trading-002",
    "q": "A customer's margin account has a market value of $40,000 and a debit balance of $15,000. The equity is:",
    "choices": [
-    "$55,000",
-    "$25,000",
     "$15,000",
-    "$40,000"
+    "$25,000",
+    "$40,000",
+    "$55,000"
    ],
    "answer": 1,
    "explanation": "Equity equals long market value minus debit balance: 40,000 minus 15,000 equals 25,000.",
@@ -31,12 +31,12 @@
    "id": "s7_trading-003",
    "q": "FINRA's minimum maintenance requirement for a long margin account is:",
    "choices": [
+    "10%",
     "25% of the market value",
     "50%",
-    "10%",
     "75%"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Equity must be at least 25% of the market value of the long securities. Firms may require more.",
    "source": "FINRA Rule 4210"
   },
@@ -58,8 +58,8 @@
    "q": "A customer sells short 500 shares at $40. The Regulation T initial margin requirement is:",
    "choices": [
     "$10,000",
-    "$20,000",
     "$10,000 only",
+    "$20,000",
     "$30,000"
    ],
    "answer": 0,
@@ -70,12 +70,12 @@
    "id": "s7_trading-006",
    "q": "A customer buys on margin and the stock rises. Excess equity in the account is called:",
    "choices": [
-    "SMA, special memorandum account",
-    "A margin call",
     "Debit",
-    "A return of capital"
+    "SMA, special memorandum account",
+    "A return of capital",
+    "A margin call"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SMA tracks buying power from excess equity.",
    "source": "FINRA Series 7 outline, Function 4"
   },
@@ -83,12 +83,12 @@
    "id": "s7_trading-007",
    "q": "A customer sells securities long. The proceeds first go to:",
    "choices": [
-    "Reduce the debit balance in the margin account",
-    "The customer's bank",
     "The SEC",
-    "The representative"
+    "The customer's bank",
+    "The representative",
+    "Reduce the debit balance in the margin account"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "In a margin account, sale proceeds are credited and reduce the debit balance.",
    "source": "FINRA Series 7 outline, Function 4"
   },
@@ -96,12 +96,12 @@
    "id": "s7_trading-008",
    "q": "A customer who purchases securities in a cash account and sells them before paying for them has committed:",
    "choices": [
+    "Wash selling",
     "Freeriding",
     "Front running",
-    "Layering",
-    "Wash selling"
+    "Layering"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Freeriding is buying and selling without paying; the account can be restricted to cash up front for 90 days.",
    "source": "Federal Reserve Regulation T"
   },
@@ -110,9 +110,9 @@
    "q": "What is the Reg T restriction after a freeriding violation?",
    "choices": [
     "The account is frozen for 90 days, requiring funds up front",
+    "No restriction",
     "A fine of $5,000",
-    "A one-day ban",
-    "No restriction"
+    "A one-day ban"
    ],
    "answer": 0,
    "explanation": "The broker must freeze the account for 90 days and require payment before the order is executed.",
@@ -122,12 +122,12 @@
    "id": "s7_trading-010",
    "q": "A security trade is reported by a FINRA member to the trade reporting facility within:",
    "choices": [
+    "3 days",
     "10 seconds of execution",
     "24 hours",
-    "30 minutes",
-    "3 days"
+    "30 minutes"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Over-the-counter trades in NMS stocks are generally reported within 10 seconds.",
    "source": "FINRA Rule 6282, 6380A"
   },
@@ -135,12 +135,12 @@
    "id": "s7_trading-011",
    "q": "A broker-dealer acting as principal sells securities from its own inventory. It must disclose:",
    "choices": [
-    "Its capacity as principal on the confirmation",
-    "Nothing",
     "Only the commission",
-    "The tax rate"
+    "Nothing",
+    "The tax rate",
+    "Its capacity as principal on the confirmation"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Confirmations must show whether the firm acted as agent or principal.",
    "source": "SEC Rule 10b-10"
   },
@@ -161,12 +161,12 @@
    "id": "s7_trading-013",
    "q": "The FINRA 5% policy provides guidance that:",
    "choices": [
-    "Markups on most trades are generally reasonable up to about 5%",
-    "Commissions must be 5%",
     "Stock spreads are 5%",
+    "Commissions must be 5%",
+    "Markups on most trades are generally reasonable up to about 5%",
     "Clients must pay 5%"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The 5% policy is a guideline, not a rule. Markups must be fair given the circumstances.",
    "source": "FINRA Rule 2121"
   },
@@ -174,12 +174,12 @@
    "id": "s7_trading-014",
    "q": "A firm that quotes the market in a security and is willing to buy or sell for its own account is a:",
    "choices": [
-    "Market maker",
     "Agent",
+    "Specialist",
     "Underwriter",
-    "Specialist"
+    "Market maker"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Market makers post two-sided quotes and take positions.",
    "source": "FINRA Series 7 outline, Function 4"
   },
@@ -188,8 +188,8 @@
    "q": "What is the main role of the designated market maker (DMM) on the NYSE?",
    "choices": [
     "Maintain a fair and orderly market in assigned stocks",
-    "Set margin",
     "Issue stock",
+    "Set margin",
     "Regulate firms"
    ],
    "answer": 0,
@@ -200,12 +200,12 @@
    "id": "s7_trading-016",
    "q": "Which trading venue connects buyers and sellers electronically outside a national exchange?",
    "choices": [
-    "Alternative trading system",
     "Federal Reserve",
     "FDIC",
-    "Treasury"
+    "Treasury",
+    "Alternative trading system"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "ATS and ECNs match orders outside exchanges. Dark pools are ATSs without displayed quotes.",
    "source": "SEC Regulation ATS"
   },
@@ -214,8 +214,8 @@
    "q": "A customer sells stock on Monday. For a regular-way trade, settlement date is:",
    "choices": [
     "Tuesday",
-    "Wednesday",
     "Friday",
+    "Wednesday",
     "Monday"
    ],
    "answer": 0,
@@ -239,12 +239,12 @@
    "id": "s7_trading-019",
    "q": "Rule 10b5-1 sets:",
    "choices": [
-    "Affirmative defenses for insider trading under a pre-arranged trading plan",
     "The 10-day rule",
+    "Settlement",
     "Margin rules",
-    "Settlement"
+    "Affirmative defenses for insider trading under a pre-arranged trading plan"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A written plan adopted before the person has material nonpublic information can serve as an affirmative defense.",
    "source": "SEC Rule 10b5-1"
   },
@@ -252,12 +252,12 @@
    "id": "s7_trading-020",
    "q": "A customer buys 1,000 shares of a marginable stock at $40 in a new margin account under Regulation T. What is the minimum initial deposit?",
    "choices": [
-    "$20,000",
-    "$40,000",
     "$10,000",
-    "$12,000"
+    "$12,000",
+    "$20,000",
+    "$40,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Market value = 1,000 x $40 = $40,000. Regulation T initial requirement is 50%, so $20,000.",
    "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
   },
@@ -265,12 +265,12 @@
    "id": "s7_trading-021",
    "q": "A customer buys 2,000 shares of a marginable stock at $25 in a new margin account under Regulation T. What is the minimum initial deposit?",
    "choices": [
-    "$25,000",
-    "$50,000",
     "$12,500",
-    "$15,000"
+    "$15,000",
+    "$25,000",
+    "$50,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Market value = 2,000 x $25 = $50,000. Regulation T initial requirement is 50%, so $25,000.",
    "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
   },
@@ -278,12 +278,12 @@
    "id": "s7_trading-022",
    "q": "A customer buys 500 shares of a marginable stock at $60 in a new margin account under Regulation T. What is the minimum initial deposit?",
    "choices": [
-    "$15,000",
-    "$30,000",
     "$7,500",
-    "$9,000"
+    "$9,000",
+    "$15,000",
+    "$30,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Market value = 500 x $60 = $30,000. Regulation T initial requirement is 50%, so $15,000.",
    "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
   },
@@ -291,12 +291,12 @@
    "id": "s7_trading-023",
    "q": "A customer buys 400 shares of a marginable stock at $80 in a new margin account under Regulation T. What is the minimum initial deposit?",
    "choices": [
-    "$16,000",
-    "$32,000",
     "$8,000",
-    "$9,600"
+    "$9,600",
+    "$16,000",
+    "$32,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Market value = 400 x $80 = $32,000. Regulation T initial requirement is 50%, so $16,000.",
    "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
   },
@@ -304,12 +304,12 @@
    "id": "s7_trading-024",
    "q": "A long margin account holds securities worth $60,000 with a debit balance of $20,000. What is the equity?",
    "choices": [
-    "$40,000",
-    "$80,000",
     "$20,000",
-    "$60,000"
+    "$40,000",
+    "$60,000",
+    "$80,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "In a long margin account, equity = market value - debit balance = 60,000 - 20,000 = $40,000.",
    "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
   },
@@ -317,12 +317,12 @@
    "id": "s7_trading-025",
    "q": "A long margin account holds securities worth $40,000 with a debit balance of $12,000. What is the equity?",
    "choices": [
-    "$28,000",
-    "$52,000",
     "$12,000",
-    "$40,000"
+    "$28,000",
+    "$40,000",
+    "$52,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "In a long margin account, equity = market value - debit balance = 40,000 - 12,000 = $28,000.",
    "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
   },
@@ -330,12 +330,12 @@
    "id": "s7_trading-026",
    "q": "A long margin account holds securities worth $80,000 with a debit balance of $30,000. What is the equity?",
    "choices": [
-    "$50,000",
-    "$110,000",
     "$30,000",
-    "$80,000"
+    "$50,000",
+    "$80,000",
+    "$110,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "In a long margin account, equity = market value - debit balance = 80,000 - 30,000 = $50,000.",
    "source": "Federal Reserve Regulation T and Series 7 outline, Function 4"
   },
@@ -343,12 +343,12 @@
    "id": "s7_trading-027",
    "q": "Under Regulation T, the required margin for a margin equity security held long in a margin account is at least what percentage of current market value?",
    "choices": [
-    "50 percent",
     "25 percent",
+    "50 percent",
     "75 percent",
     "100 percent"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 220.12(a) sets 50 percent of the current market value, or the percentage set by the regulatory authority where the trade occurs, whichever is greater.",
    "source": "12 CFR 220.12(a)"
   },
@@ -356,12 +356,12 @@
    "id": "s7_trading-028",
    "q": "Under Regulation T, the required margin for a short sale of a nonexempted equity security is what percentage of its current market value?",
    "choices": [
-    "150 percent",
     "50 percent",
     "100 percent",
+    "150 percent",
     "200 percent"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 220.12(c)(1) sets 150 percent of the current market value, which covers the sale proceeds plus 50 percent.",
    "source": "12 CFR 220.12(c)(1)"
   },
@@ -369,12 +369,12 @@
    "id": "s7_trading-029",
    "q": "Under Regulation T, a nonmargin, nonexempted equity security must be paid for with how much of its current market value?",
    "choices": [
-    "100 percent",
+    "25 percent",
     "50 percent",
-    "150 percent",
-    "25 percent"
+    "100 percent",
+    "150 percent"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 220.12(e) sets 100 percent for a nonmargin, nonexempted equity security.",
    "source": "12 CFR 220.12(e)"
   },
@@ -382,12 +382,12 @@
    "id": "s7_trading-030",
    "q": "Under Regulation T, the \"payment period\" is the number of business days in the standard US settlement cycle plus:",
    "choices": [
-    "Two business days",
     "One business day",
     "Five business days",
+    "Two business days",
     "Ten business days"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 220.2 defines it as the number of business days in the standard settlement cycle under SEC Rule 15c6-1(a), plus two business days.",
    "source": "12 CFR 220.2"
   },
@@ -395,12 +395,12 @@
    "id": "s7_trading-031",
    "q": "Under Regulation T, a margin call must be satisfied within:",
    "choices": [
+    "The next calendar day only",
     "One payment period after the margin deficiency was created or increased",
     "30 days",
-    "One year",
-    "The next calendar day only"
+    "One year"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 220.4(c)(3)(i) sets one payment period.",
    "source": "12 CFR 220.4(c)(3)"
   },
@@ -410,8 +410,8 @@
    "choices": [
     "Liquidate securities sufficient to meet the call or eliminate the deficiency, whichever is less",
     "Do nothing",
-    "Call the SEC",
-    "Wait 90 days"
+    "Wait 90 days",
+    "Call the SEC"
    ],
    "answer": 0,
    "explanation": "Section 220.4(d) requires liquidation of enough securities to meet the call or eliminate the deficiency, whichever is less.",
@@ -422,9 +422,9 @@
    "q": "In a Regulation T cash account, a creditor must obtain full cash payment for a customer purchase of a nonexempted security within:",
    "choices": [
     "One payment period of the purchase date",
+    "Five years",
     "90 days",
-    "The next month",
-    "Five years"
+    "The next month"
    ],
    "answer": 0,
    "explanation": "Section 220.8(b)(1)(i) requires full payment within one payment period.",
@@ -434,12 +434,12 @@
    "id": "s7_trading-034",
    "q": "Under Regulation T, a creditor may disregard a sum due from a cash account customer that does not exceed:",
    "choices": [
-    "$1,000",
     "$100",
-    "$10,000",
-    "$5,000"
+    "$1,000",
+    "$5,000",
+    "$10,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 220.8(b)(4) lets the creditor disregard a sum of $1,000 or less.",
    "source": "12 CFR 220.8(b)(4)"
   },
@@ -447,12 +447,12 @@
    "id": "s7_trading-035",
    "q": "Under Regulation T, if a customer sells a nonexempted security in a cash account without having paid for it in full, the privilege of delaying payment is withdrawn for:",
    "choices": [
-    "90 calendar days",
-    "30 calendar days",
     "One year",
-    "10 days"
+    "10 days",
+    "90 calendar days",
+    "30 calendar days"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 220.8(c)(1) provides a 90 calendar day freeze following the date of sale.",
    "source": "12 CFR 220.8(c)(1)"
   },
@@ -473,12 +473,12 @@
    "id": "s7_trading-037",
    "q": "Regulation T provides a margin account and how many special purpose accounts?",
    "choices": [
-    "Four",
     "Two",
+    "Four",
     "Six",
     "None"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 220.1(b)(1) provides a margin account and four special purpose accounts.",
    "source": "12 CFR 220.1(b)(1)"
   },
@@ -499,12 +499,12 @@
    "id": "s7_trading-039",
    "q": "Under Regulation SHO Rule 201, the short sale circuit breaker is triggered when a covered security's price falls from the prior day's close by at least:",
    "choices": [
-    "10 percent",
     "5 percent",
+    "10 percent",
     "20 percent",
     "50 percent"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 201(b)(1)(i) addresses a price decrease of 10 percent or more from the closing price set by the listing market at the end of regular trading hours the prior day.",
    "source": "17 CFR 242.201(b)(1)"
   },
@@ -514,8 +514,8 @@
    "choices": [
     "Long, short, or short exempt",
     "Buy or sell only",
-    "Long or short only",
-    "Odd or round"
+    "Odd or round",
+    "Long or short only"
    ],
    "answer": 0,
    "explanation": "Rule 200(g) requires each sell order to be marked long, short, or short exempt.",
@@ -525,12 +525,12 @@
    "id": "s7_trading-041",
    "q": "Under Regulation SHO Rule 203(b)(1), before accepting a short sale order, a broker-dealer must have borrowed the security, arranged a bona fide borrow, or have reasonable grounds to believe it can be borrowed, and must:",
    "choices": [
+    "Obtain a court order",
     "Document its compliance",
     "Notify the issuer",
-    "Obtain a court order",
     "Wait one week"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 203(b)(1)(iii) requires documented compliance.",
    "source": "17 CFR 242.203(b)(1)"
   },
@@ -539,9 +539,9 @@
    "q": "Under Regulation SHO Rule 203(c)(6), a threshold security has a fail to deliver position for five consecutive settlement days of at least 10,000 shares and equal to at least what share of shares outstanding?",
    "choices": [
     "0.5 percent",
+    "1 percent",
     "5 percent",
-    "10 percent",
-    "1 percent"
+    "10 percent"
    ],
    "answer": 0,
    "explanation": "Rule 203(c)(6)(i) sets 10,000 shares or more and at least 0.5 percent of total shares outstanding.",
@@ -551,12 +551,12 @@
    "id": "s7_trading-043",
    "q": "Under Regulation SHO Rule 203(b)(3), a participant must close out a fail to deliver position in a threshold security that persists for how many consecutive settlement days?",
    "choices": [
-    "Thirteen",
     "Three",
+    "Thirteen",
     "Five",
     "Thirty"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 203(b)(3) requires close out after thirteen consecutive settlement days.",
    "source": "17 CFR 242.203(b)(3)"
   }

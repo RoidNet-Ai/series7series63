@@ -5,12 +5,12 @@
    "id": "s7_accounts-001",
    "q": "Which information must be collected for a new retail customer account?",
    "choices": [
-    "Name, address, age (adult or not), employment, and investment objectives where required",
-    "Only the social security number",
     "Only the address",
-    "Nothing until the first trade"
+    "Only the social security number",
+    "Nothing until the first trade",
+    "Name, address, age (adult or not), employment, and investment objectives where required"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Firms must collect core account information and know their customer, including investment profile for recommendations.",
    "source": "FINRA Rule 4512, 2090, 2111"
   },
@@ -18,12 +18,12 @@
    "id": "s7_accounts-002",
    "q": "Who must approve a new account?",
    "choices": [
-    "A principal of the firm",
     "The customer only",
+    "FINRA",
     "The SEC",
-    "FINRA"
+    "A principal of the firm"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A principal must approve new accounts, often by signing or electronically approving the new account form.",
    "source": "FINRA Rule 4512"
   },
@@ -32,9 +32,9 @@
    "q": "A customer's investment profile includes:",
    "choices": [
     "Age, income, net worth, objectives, risk tolerance, time horizon",
-    "Only net worth",
     "Only age",
-    "The representative's goals"
+    "The representative's goals",
+    "Only net worth"
    ],
    "answer": 0,
    "explanation": "The profile helps the representative make recommendations in the customer's best interest.",
@@ -44,10 +44,10 @@
    "id": "s7_accounts-004",
    "q": "The primary investment objective of capital preservation indicates a customer should be:",
    "choices": [
-    "In high-yield bonds",
-    "In safe, liquid securities like Treasuries",
     "In penny stocks",
-    "In derivatives"
+    "In safe, liquid securities like Treasuries",
+    "In derivatives",
+    "In high-yield bonds"
    ],
    "answer": 1,
    "explanation": "Capital preservation means avoiding loss of principal.",
@@ -58,9 +58,9 @@
    "q": "A retired customer needs income and has low risk tolerance. Which recommendation is MOST suitable?",
    "choices": [
     "A diversified mix including investment-grade bonds",
-    "Speculative options",
+    "Concentrated tech stock",
     "A high-yield junk portfolio",
-    "Concentrated tech stock"
+    "Speculative options"
    ],
    "answer": 0,
    "explanation": "Income and low risk call for stable investments, not speculation.",
@@ -83,12 +83,12 @@
    "id": "s7_accounts-007",
    "q": "Which of the following is a prohibited recommendation?",
    "choices": [
-    "An unsuitable high-risk investment for a conservative investor",
     "A bond fund for an income investor",
+    "A CD",
     "A diversified fund",
-    "A CD"
+    "An unsuitable high-risk investment for a conservative investor"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Recommendations must be in the customer's best interest and consistent with their profile.",
    "source": "FINRA Rule 2111, Reg BI"
   },
@@ -96,12 +96,12 @@
    "id": "s7_accounts-008",
    "q": "Regulation Best Interest applies to recommendations made to:",
    "choices": [
-    "Retail customers",
-    "Institutional clients only",
+    "Issuers only",
     "The firm's employees only",
-    "Issuers only"
+    "Institutional clients only",
+    "Retail customers"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Reg BI covers recommendations of securities transactions or strategies to retail customers by broker-dealers.",
    "source": "SEC Regulation Best Interest"
   },
@@ -109,12 +109,12 @@
    "id": "s7_accounts-009",
    "q": "Form CRS must be delivered to:",
    "choices": [
-    "Retail investors",
     "Institutional customers",
+    "Retail investors",
     "FINRA",
     "Issuers"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Form CRS (customer relationship summary) summarizes services, fees and conflicts for retail investors.",
    "source": "SEC Rule 17a-14"
   },
@@ -122,12 +122,12 @@
    "id": "s7_accounts-010",
    "q": "A trust account requires:",
    "choices": [
-    "Trust documents and the trustee's authority",
-    "A UTMA form",
     "Nothing",
-    "An IRA agreement"
+    "An IRA agreement",
+    "Trust documents and the trustee's authority",
+    "A UTMA form"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Firms obtain the trust agreement to confirm the trustee's powers.",
    "source": "FINRA Series 7 outline, Function 2"
   },
@@ -136,9 +136,9 @@
    "q": "For a corporate account the firm should obtain:",
    "choices": [
     "The corporate resolution and charter or bylaws authorizing trading",
+    "Nothing",
     "Only the CEO's signature",
-    "A trust agreement",
-    "Nothing"
+    "A trust agreement"
    ],
    "answer": 0,
    "explanation": "Documents show who may trade for the corporation and what the corporation may buy.",
@@ -148,12 +148,12 @@
    "id": "s7_accounts-012",
    "q": "A partnership account requires:",
    "choices": [
-    "The partnership agreement identifying who may trade",
+    "The IRS letter",
     "A trust form",
     "Nothing",
-    "The IRS letter"
+    "The partnership agreement identifying who may trade"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The agreement shows who can trade and which securities are allowed.",
    "source": "FINRA Series 7 outline, Function 2"
   },
@@ -161,12 +161,12 @@
    "id": "s7_accounts-013",
    "q": "A customer's death requires the firm to:",
    "choices": [
-    "Freeze the account until the estate's authority is documented",
-    "Continue trading",
     "Close at once",
-    "Transfer to the representative"
+    "Transfer to the representative",
+    "Freeze the account until the estate's authority is documented",
+    "Continue trading"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The firm cancels open orders and freezes the account until it receives death certificate and estate documents.",
    "source": "FINRA Series 7 outline, Function 2"
   },
@@ -174,12 +174,12 @@
    "id": "s7_accounts-014",
    "q": "Which customer would NOT be eligible for a margin account?",
    "choices": [
-    "An IRA, because it cannot be margined",
     "A joint account",
     "An individual account",
+    "An IRA, because it cannot be margined",
     "A corporate account"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "IRAs are generally cash accounts and cannot be margined.",
    "source": "FINRA Series 7 outline, Function 2"
   },
@@ -201,9 +201,9 @@
    "q": "A power of attorney for a customer's account that is full gives the agent:",
    "choices": [
     "Trading and withdrawal authority",
+    "Only statements",
     "Only trading authority",
-    "Nothing",
-    "Only statements"
+    "Nothing"
    ],
    "answer": 0,
    "explanation": "A full power of attorney lets the agent trade and withdraw assets. A limited power of attorney allows trading only.",
@@ -213,12 +213,12 @@
    "id": "s7_accounts-017",
    "q": "Under SEC Rule 15c3-1, the basic standard limits a broker-dealer's aggregate indebtedness to what percentage of its net capital?",
    "choices": [
-    "1500 percent (15 to 1)",
-    "800 percent",
     "500 percent",
+    "800 percent",
+    "1500 percent (15 to 1)",
     "2,500 percent"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15c3-1(a)(1)(i) limits aggregate indebtedness to 1500 percent of net capital.",
    "source": "17 CFR 240.15c3-1(a)(1)(i)"
   },
@@ -226,12 +226,12 @@
    "id": "s7_accounts-018",
    "q": "Under SEC Rule 15c3-1, for the first 12 months after a firm begins business as a broker-dealer, aggregate indebtedness may not exceed what percentage of net capital?",
    "choices": [
-    "800 percent (8 to 1)",
-    "1500 percent",
+    "100 percent",
     "400 percent",
-    "100 percent"
+    "800 percent (8 to 1)",
+    "1500 percent"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15c3-1(a)(1)(i) applies 800 percent for 12 months after commencing business.",
    "source": "17 CFR 240.15c3-1(a)(1)(i)"
   },
@@ -252,12 +252,12 @@
    "id": "s7_accounts-020",
    "q": "A broker-dealer that carries customer accounts and holds customer funds or securities must maintain net capital of at least:",
    "choices": [
-    "$250,000",
-    "$100,000",
+    "$5,000",
     "$50,000",
-    "$5,000"
+    "$100,000",
+    "$250,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 15c3-1(a)(2)(i) sets $250,000 for a firm that carries customer accounts and receives or holds funds or securities for them.",
    "source": "17 CFR 240.15c3-1(a)(2)(i)"
   },
@@ -265,12 +265,12 @@
    "id": "s7_accounts-021",
    "q": "Under Rule 15c3-1(a)(2)(iii), a dealer must maintain net capital of at least:",
    "choices": [
-    "$100,000",
-    "$250,000",
+    "$5,000",
     "$50,000",
-    "$5,000"
+    "$100,000",
+    "$250,000"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15c3-1(a)(2)(iii) sets $100,000.",
    "source": "17 CFR 240.15c3-1(a)(2)(iii)"
   },
@@ -278,12 +278,12 @@
    "id": "s7_accounts-022",
    "q": "A broker-dealer that introduces customer accounts to another broker-dealer on a fully disclosed basis, and receives but does not hold customer securities, must maintain net capital of at least:",
    "choices": [
+    "$5,000",
     "$50,000",
-    "$250,000",
     "$100,000",
-    "$5,000"
+    "$250,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rule 15c3-1(a)(2)(iv) sets $50,000 for that kind of introducing firm.",
    "source": "17 CFR 240.15c3-1(a)(2)(iv)"
   },
@@ -305,9 +305,9 @@
    "q": "Under SEC Rule 15c3-3(b), a broker-dealer must promptly obtain and then maintain the physical possession or control of:",
    "choices": [
     "All fully paid and excess margin securities carried for customers",
-    "Only margin securities",
     "Only bonds",
-    "Only municipal securities"
+    "Only municipal securities",
+    "Only margin securities"
    ],
    "answer": 0,
    "explanation": "Rule 15c3-3(b)(1) requires possession or control of all fully paid securities and excess margin securities carried for customer accounts.",
@@ -318,9 +318,9 @@
    "q": "Under SEC Rule 15c3-3(e), a broker-dealer must maintain a special reserve bank account for the exclusive benefit of:",
    "choices": [
     "Customers",
+    "The SEC",
     "Shareholders of the firm",
-    "Officers",
-    "The SEC"
+    "Officers"
    ],
    "answer": 0,
    "explanation": "Rule 15c3-3(e)(1) requires a Special Reserve Bank Account for the Exclusive Benefit of Customers.",
@@ -331,8 +331,8 @@
    "q": "Under SEC Rule 15c3-3(e), the reserve computation to determine the required deposit is generally made:",
    "choices": [
     "Weekly",
-    "Daily",
     "Quarterly",
+    "Daily",
     "Yearly"
    ],
    "answer": 0,
@@ -343,12 +343,12 @@
    "id": "s7_accounts-027",
    "q": "Under SEC Rule 15c3-3(d), a broker-dealer must determine its fully paid and excess margin securities held in possession or control and take required action by:",
    "choices": [
-    "Not later than the next business day",
-    "Within 30 days",
     "Within a year",
-    "Within an hour"
+    "Within an hour",
+    "Within 30 days",
+    "Not later than the next business day"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 15c3-3(d) requires a determination as of the close of the preceding business day, not later than the next business day.",
    "source": "17 CFR 240.15c3-3(d)"
   },
@@ -356,12 +356,12 @@
    "id": "s7_accounts-028",
    "q": "Under SEC Rule 15c3-3(d)(2), if securities appear on the books as failed to receive for more than how many calendar days, the firm must take prompt steps to obtain possession or control?",
    "choices": [
-    "30",
     "5",
     "10",
+    "30",
     "90"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rule 15c3-3(d)(2) refers to securities failed to receive more than 30 calendar days.",
    "source": "17 CFR 240.15c3-3(d)(2)"
   }

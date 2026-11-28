@@ -18,12 +18,12 @@
    "id": "s7_options-002",
    "q": "For a call buyer, the maximum gain is:",
    "choices": [
-    "Limited to the premium",
-    "Unlimited",
+    "Zero",
     "The strike price",
-    "Zero"
+    "Limited to the premium",
+    "Unlimited"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A rise in the stock has no ceiling, so the call's potential gain is unlimited. Maximum loss is the premium.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -31,12 +31,12 @@
    "id": "s7_options-003",
    "q": "An investor sells a naked call. The maximum loss is:",
    "choices": [
-    "The premium received",
-    "Unlimited",
     "The strike price",
-    "Zero"
+    "Zero",
+    "The premium received",
+    "Unlimited"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The stock can rise indefinitely, and the writer must deliver shares at the strike.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -44,12 +44,12 @@
    "id": "s7_options-004",
    "q": "An investor writes 1 ABC Mar 40 put at 3. The maximum gain is:",
    "choices": [
+    "Unlimited",
     "$300",
-    "$4,000",
     "$3,700",
-    "Unlimited"
+    "$4,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A put writer's maximum gain is the premium received. The maximum loss is strike minus premium, times 100, if the stock goes to zero.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -57,10 +57,10 @@
    "id": "s7_options-005",
    "q": "An investor writes 1 ABC Mar 40 put at 3. The breakeven price is:",
    "choices": [
-    "43",
+    "3",
     "37",
     "40",
-    "3"
+    "43"
    ],
    "answer": 1,
    "explanation": "A put writer breaks even at strike minus premium: 40 minus 3 equals 37.",
@@ -70,12 +70,12 @@
    "id": "s7_options-006",
    "q": "A long put with a 60 strike purchased at 5 has a maximum gain of:",
    "choices": [
+    "Unlimited",
     "$500",
-    "$5,500",
     "$6,000",
-    "Unlimited"
+    "$5,500"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The stock can fall to zero, so the put is worth 60 points. The profit is 60 minus 5 equals 55 points, or $5,500.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -83,12 +83,12 @@
    "id": "s7_options-007",
    "q": "A covered call writer owns the stock and:",
    "choices": [
+    "Buys a call",
     "Sells a call against it",
-    "Buys a put against it",
     "Sells a put",
-    "Buys a call"
+    "Buys a put against it"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A covered call generates income and limits the upside above the strike. Downside protection is limited to the premium.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -96,12 +96,12 @@
    "id": "s7_options-008",
    "q": "An investor owns stock bought at 48, and sells a 50 call at 3. The maximum gain is:",
    "choices": [
-    "5 points",
     "3 points",
-    "2 points",
-    "Unlimited"
+    "5 points",
+    "Unlimited",
+    "2 points"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Maximum gain equals strike minus cost plus premium: 50 minus 48 plus 3 equals 5 points, or $500.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -109,12 +109,12 @@
    "id": "s7_options-009",
    "q": "A protective put is used to:",
    "choices": [
-    "Hedge a long stock position against a fall",
-    "Generate income",
     "Speculate on a rise",
-    "Hedge a short call"
+    "Hedge a long stock position against a fall",
+    "Hedge a short call",
+    "Generate income"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Buying a put on stock the investor owns sets a floor on the loss.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -122,12 +122,12 @@
    "id": "s7_options-010",
    "q": "A long straddle is a position in which the investor:",
    "choices": [
-    "Buys a call and a put with the same strike and expiration",
     "Sells a call and a put",
     "Buys two calls",
+    "Buys a call and a put with the same strike and expiration",
     "Sells a call, buys a put"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A long straddle profits from a large move in either direction. The loss is limited to total premiums.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -135,12 +135,12 @@
    "id": "s7_options-011",
    "q": "A bull call spread consists of:",
    "choices": [
-    "Buying a call with a lower strike and selling a call with a higher strike",
-    "Selling a call at a lower strike and buying one at higher",
+    "Selling two calls",
     "Buying a put and call",
-    "Selling two calls"
+    "Buying a call with a lower strike and selling a call with a higher strike",
+    "Selling a call at a lower strike and buying one at higher"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A bull call spread is a debit spread. Maximum gain is the strike difference minus the net debit. Maximum loss is the net debit.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -148,12 +148,12 @@
    "id": "s7_options-012",
    "q": "A bear put spread is entered by:",
    "choices": [
-    "Buying a put with a higher strike and selling a put with a lower strike",
-    "Selling a put with a higher strike and buying lower",
     "Buying a call",
-    "Selling a call"
+    "Selling a call",
+    "Buying a put with a higher strike and selling a put with a lower strike",
+    "Selling a put with a higher strike and buying lower"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A bear put spread is a debit spread that profits when the underlying falls.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -161,12 +161,12 @@
    "id": "s7_options-013",
    "q": "An investor buys a 50 call at 6 and sells a 60 call at 2. The maximum loss is:",
    "choices": [
+    "$200",
     "$400",
     "$600",
-    "$1,000",
-    "$200"
+    "$1,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Net debit is 4 points, or $400. That is the maximum loss for this bull call spread.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -174,12 +174,12 @@
    "id": "s7_options-014",
    "q": "For the spread in which an investor buys a 50 call at 6 and sells a 60 call at 2, the maximum gain is:",
    "choices": [
+    "$200",
     "$400",
     "$600",
-    "$1,000",
-    "$200"
+    "$1,000"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Strike difference is 10 points minus the net debit of 4 gives 6 points, or $600.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -188,11 +188,11 @@
    "q": "The time value of an option:",
    "choices": [
     "Rises as expiration approaches",
+    "Is negative",
     "Declines to zero at expiration",
-    "Is the same as intrinsic value",
-    "Is negative"
+    "Is the same as intrinsic value"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Time value, or extrinsic value, decays as expiration nears and is zero at expiration.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -200,12 +200,12 @@
    "id": "s7_options-016",
    "q": "A put with a strike of 70 when the stock is at 64 has an intrinsic value of:",
    "choices": [
-    "$6",
-    "$600",
     "$0",
-    "$64"
+    "$6",
+    "$64",
+    "$600"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The put is in the money by 6 points, which is $600 per contract.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -214,11 +214,11 @@
    "q": "An option that expires worthless is most likely:",
    "choices": [
     "In the money",
-    "Out of the money",
     "At the money with intrinsic value",
+    "Out of the money",
     "Exercised"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "An out-of-the-money option has no intrinsic value and expires worthless.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -227,9 +227,9 @@
    "q": "The Options Clearing Corporation (OCC) acts as:",
    "choices": [
     "The issuer and guarantor of listed option contracts",
-    "A broker",
     "A regulator",
-    "A bank"
+    "A bank",
+    "A broker"
    ],
    "answer": 0,
    "explanation": "The OCC issues and guarantees listed options, and acts as the buyer to every seller and seller to every buyer.",
@@ -239,12 +239,12 @@
    "id": "s7_options-019",
    "q": "Before accepting a customer's first options order, a firm must deliver the:",
    "choices": [
-    "Options Disclosure Document",
+    "Annual report",
     "Prospectus of the stock",
     "Form ADV",
-    "Annual report"
+    "Options Disclosure Document"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The Options Disclosure Document must be delivered at or before the approval of the account.",
    "source": "FINRA Rule 2360"
   },
@@ -265,12 +265,12 @@
    "id": "s7_options-021",
    "q": "Listed equity options expire on the:",
    "choices": [
+    "Quarterly dates only",
     "Last day of the month",
-    "Third Friday of the expiration month",
     "First Monday",
-    "Quarterly dates only"
+    "Third Friday of the expiration month"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Standard monthly listed equity options expire on the third Friday of the expiration month, and trading in them ends that day.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -278,12 +278,12 @@
    "id": "s7_options-022",
    "q": "A long-term equity anticipation security, or LEAP, has an expiration of:",
    "choices": [
-    "Up to 1 month",
     "Up to about 3 years",
     "5 years",
+    "Up to 1 month",
     "Over 10 years"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "LEAPs are long-dated listed options with expirations up to about three years.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -291,12 +291,12 @@
    "id": "s7_options-023",
    "q": "Options on a stock that splits 2-for-1 are adjusted:",
    "choices": [
-    "The strike is halved and the number of contracts doubles",
-    "No change",
+    "The contract is cancelled",
     "The strike doubles",
-    "The contract is cancelled"
+    "No change",
+    "The strike is halved and the number of contracts doubles"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "For a 2-for-1 split the strike is halved and the number of contracts doubles, with total value unchanged.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -304,12 +304,12 @@
    "id": "s7_options-024",
    "q": "A customer buys 1 XYZ 50 call for 3. What is the break-even price at expiration?",
    "choices": [
-    "$53",
+    "$3",
     "$47",
     "$50",
-    "$3"
+    "$53"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Call buyer break-even = strike + premium = 50 + 3 = 53.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (break-even points)"
   },
@@ -318,9 +318,9 @@
    "q": "A customer buys 1 XYZ 50 put for 3. What is the maximum possible gain per contract?",
    "choices": [
     "$4,700",
+    "Unlimited",
     "$300",
-    "$5,300",
-    "Unlimited"
+    "$5,300"
    ],
    "answer": 0,
    "explanation": "A put gains most if the stock goes to zero: (50 - 3) x 100 = $4,700. The premium paid is the maximum loss.",
@@ -330,12 +330,12 @@
    "id": "s7_options-026",
    "q": "A customer buys 1 XYZ 40 call for 2.5. What is the break-even price at expiration?",
    "choices": [
-    "$42.5",
+    "$2.5",
     "$37.5",
     "$40",
-    "$2.5"
+    "$42.5"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Call buyer break-even = strike + premium = 40 + 2.5 = 42.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (break-even points)"
   },
@@ -343,12 +343,12 @@
    "id": "s7_options-027",
    "q": "A customer buys 1 XYZ 40 put for 2.5. What is the maximum possible gain per contract?",
    "choices": [
-    "$3,750",
-    "$250",
+    "Unlimited",
     "$4,250",
-    "Unlimited"
+    "$3,750",
+    "$250"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A put gains most if the stock goes to zero: (40 - 2.5) x 100 = $3,750. The premium paid is the maximum loss.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (profit and loss calculations)"
   },
@@ -356,12 +356,12 @@
    "id": "s7_options-028",
    "q": "A customer buys 1 XYZ 60 call for 4. What is the break-even price at expiration?",
    "choices": [
-    "$64",
+    "$4",
     "$56",
     "$60",
-    "$4"
+    "$64"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Call buyer break-even = strike + premium = 60 + 4 = 64.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (break-even points)"
   },
@@ -370,9 +370,9 @@
    "q": "A customer buys 1 XYZ 60 put for 4. What is the maximum possible gain per contract?",
    "choices": [
     "$5,600",
+    "Unlimited",
     "$400",
-    "$6,400",
-    "Unlimited"
+    "$6,400"
    ],
    "answer": 0,
    "explanation": "A put gains most if the stock goes to zero: (60 - 4) x 100 = $5,600. The premium paid is the maximum loss.",
@@ -382,12 +382,12 @@
    "id": "s7_options-030",
    "q": "A customer buys 1 XYZ 35 call for 1.5. What is the break-even price at expiration?",
    "choices": [
-    "$36.5",
+    "$1.5",
     "$33.5",
     "$35",
-    "$1.5"
+    "$36.5"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Call buyer break-even = strike + premium = 35 + 1.5 = 36.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (break-even points)"
   },
@@ -396,9 +396,9 @@
    "q": "A customer buys 1 XYZ 35 put for 1.5. What is the maximum possible gain per contract?",
    "choices": [
     "$3,350",
+    "Unlimited",
     "$150",
-    "$3,650",
-    "Unlimited"
+    "$3,650"
    ],
    "answer": 0,
    "explanation": "A put gains most if the stock goes to zero: (35 - 1.5) x 100 = $3,350. The premium paid is the maximum loss.",
@@ -408,12 +408,12 @@
    "id": "s7_options-032",
    "q": "A customer buys 1 XYZ 80 call for 5. What is the break-even price at expiration?",
    "choices": [
-    "$85",
+    "$5",
     "$75",
     "$80",
-    "$5"
+    "$85"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Call buyer break-even = strike + premium = 80 + 5 = 85.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (break-even points)"
   },
@@ -421,12 +421,12 @@
    "id": "s7_options-033",
    "q": "A customer buys 1 XYZ 80 put for 5. What is the maximum possible gain per contract?",
    "choices": [
-    "$7,500",
-    "$500",
     "$8,500",
+    "$500",
+    "$7,500",
     "Unlimited"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A put gains most if the stock goes to zero: (80 - 5) x 100 = $7,500. The premium paid is the maximum loss.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (profit and loss calculations)"
   },
@@ -434,12 +434,12 @@
    "id": "s7_options-034",
    "q": "A customer buys 1 XYZ 40 call at 6 and sells 1 XYZ 50 call at 2. What is the maximum loss?",
    "choices": [
+    "$200",
     "$400",
-    "$1,000",
     "$600",
-    "$200"
+    "$1,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "This is a debit call spread. Maximum loss is the net debit: (6 - 2) x 100 = $400.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (spreads)"
   },
@@ -447,12 +447,12 @@
    "id": "s7_options-035",
    "q": "A customer buys 1 XYZ 40 call at 6 and sells 1 XYZ 50 call at 2. What is the break-even point?",
    "choices": [
+    "$40",
     "$44",
     "$46",
-    "$40",
     "$54"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Debit call spread break-even = lower strike + net debit = 40 + 4 = 44.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (spreads, break-even)"
   },
@@ -460,12 +460,12 @@
    "id": "s7_options-036",
    "q": "A customer buys 1 XYZ 30 call at 4 and sells 1 XYZ 35 call at 1.5. What is the maximum loss?",
    "choices": [
+    "$150",
     "$250",
-    "$500",
     "$400",
-    "$150"
+    "$500"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "This is a debit call spread. Maximum loss is the net debit: (4 - 1.5) x 100 = $250.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (spreads)"
   },
@@ -473,12 +473,12 @@
    "id": "s7_options-037",
    "q": "A customer buys 1 XYZ 30 call at 4 and sells 1 XYZ 35 call at 1.5. What is the break-even point?",
    "choices": [
+    "$30",
     "$32.5",
     "$34",
-    "$30",
     "$37.5"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Debit call spread break-even = lower strike + net debit = 30 + 2.5 = 32.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (spreads, break-even)"
   },
@@ -486,12 +486,12 @@
    "id": "s7_options-038",
    "q": "A customer buys 1 XYZ 60 call at 8 and sells 1 XYZ 70 call at 3. What is the maximum loss?",
    "choices": [
+    "$300",
     "$500",
-    "$1,000",
     "$800",
-    "$300"
+    "$1,000"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "This is a debit call spread. Maximum loss is the net debit: (8 - 3) x 100 = $500.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (spreads)"
   },
@@ -499,12 +499,12 @@
    "id": "s7_options-039",
    "q": "A customer buys 1 XYZ 60 call at 8 and sells 1 XYZ 70 call at 3. What is the break-even point?",
    "choices": [
+    "$60",
     "$65",
     "$68",
-    "$60",
     "$75"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Debit call spread break-even = lower strike + net debit = 60 + 5 = 65.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (spreads, break-even)"
   },
@@ -512,12 +512,12 @@
    "id": "s7_options-040",
    "q": "A customer buys 1 XYZ 20 call at 3.5 and sells 1 XYZ 25 call at 1. What is the maximum loss?",
    "choices": [
+    "$100",
     "$250",
-    "$500",
     "$350",
-    "$100"
+    "$500"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "This is a debit call spread. Maximum loss is the net debit: (3.5 - 1) x 100 = $250.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (spreads)"
   },
@@ -525,12 +525,12 @@
    "id": "s7_options-041",
    "q": "A customer buys 1 XYZ 20 call at 3.5 and sells 1 XYZ 25 call at 1. What is the break-even point?",
    "choices": [
+    "$20",
     "$22.5",
     "$23.5",
-    "$20",
     "$27.5"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Debit call spread break-even = lower strike + net debit = 20 + 2.5 = 22.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (spreads, break-even)"
   },
@@ -538,12 +538,12 @@
    "id": "s7_options-042",
    "q": "A customer buys 1 XYZ 50 straddle: a 50 call at 3 and a 50 put at 2. What are the two break-even prices?",
    "choices": [
-    "$55 and $45",
+    "$50 and $5",
     "$53 and $48",
-    "$55 only",
-    "$50 and $5"
+    "$55 and $45",
+    "$55 only"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Total premium is 5. Upside break-even = 50 + 5 = 55. Downside break-even = 50 - 5 = 45.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (straddles)"
   },
@@ -551,12 +551,12 @@
    "id": "s7_options-043",
    "q": "A customer buys 1 XYZ 40 straddle: a 40 call at 2 and a 40 put at 1.5. What are the two break-even prices?",
    "choices": [
-    "$43.5 and $36.5",
+    "$40 and $3.5",
     "$42 and $38.5",
-    "$43.5 only",
-    "$40 and $3.5"
+    "$43.5 and $36.5",
+    "$43.5 only"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Total premium is 3.5. Upside break-even = 40 + 3.5 = 43.5. Downside break-even = 40 - 3.5 = 36.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (straddles)"
   },
@@ -564,12 +564,12 @@
    "id": "s7_options-044",
    "q": "A customer buys 1 XYZ 70 straddle: a 70 call at 4 and a 70 put at 3. What are the two break-even prices?",
    "choices": [
-    "$77 and $63",
+    "$70 and $7",
     "$74 and $67",
-    "$77 only",
-    "$70 and $7"
+    "$77 and $63",
+    "$77 only"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Total premium is 7. Upside break-even = 70 + 7 = 77. Downside break-even = 70 - 7 = 63.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (straddles)"
   },
@@ -577,12 +577,12 @@
    "id": "s7_options-045",
    "q": "A customer buys 1 XYZ 25 straddle: a 25 call at 1.5 and a 25 put at 1. What are the two break-even prices?",
    "choices": [
-    "$27.5 and $22.5",
+    "$25 and $2.5",
     "$26.5 and $24",
-    "$27.5 only",
-    "$25 and $2.5"
+    "$27.5 and $22.5",
+    "$27.5 only"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Total premium is 2.5. Upside break-even = 25 + 2.5 = 27.5. Downside break-even = 25 - 2.5 = 22.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (straddles)"
   },
@@ -590,12 +590,12 @@
    "id": "s7_options-046",
    "q": "An XYZ 50 call trades at 3 while XYZ stock is at 56. What is the time value of the option?",
    "choices": [
-    "-3",
-    "6",
     "3",
+    "6",
+    "-3",
     "9"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Intrinsic value = 56 - 50 = 6. Time value = premium - intrinsic = 3 - 6 = -3.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (values: premium, intrinsic and time)"
   },
@@ -603,12 +603,12 @@
    "id": "s7_options-047",
    "q": "An XYZ 40 call trades at 2 while XYZ stock is at 45. What is the time value of the option?",
    "choices": [
-    "-3",
-    "5",
+    "7",
     "2",
-    "7"
+    "-3",
+    "5"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Intrinsic value = 45 - 40 = 5. Time value = premium - intrinsic = 2 - 5 = -3.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (values: premium, intrinsic and time)"
   },
@@ -617,8 +617,8 @@
    "q": "An XYZ 60 call trades at 4 while XYZ stock is at 67. What is the time value of the option?",
    "choices": [
     "-3",
-    "7",
     "4",
+    "7",
     "11"
    ],
    "answer": 0,
@@ -629,12 +629,12 @@
    "id": "s7_options-049",
    "q": "An XYZ 30 call trades at 1.5 while XYZ stock is at 33. What is the time value of the option?",
    "choices": [
-    "-1.5",
-    "3",
+    "4.5",
     "1.5",
-    "4.5"
+    "-1.5",
+    "3"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Intrinsic value = 33 - 30 = 3. Time value = premium - intrinsic = 1.5 - 3 = -1.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (values: premium, intrinsic and time)"
   }

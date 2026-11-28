@@ -3,7 +3,7 @@
 Line format: question || A || B || C || D || answer letter || explanation || source
 Lines starting with # and blank lines are ignored.
 """
-import json, os, re, sys
+import random, re, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'assets', 'questions')
@@ -44,6 +44,21 @@ def main():
             q, a, b, c, d, letter, expl, src = parts
             idx = 'ABCD'.index(letter)
             n += 1
+            ch = [a, b, c, d]
+            def num(x):
+                m = re.match(r'[$(]?\s*([\d,]*\.?\d+)', x)
+                return float(m.group(1).replace(',', '')) if m else None
+            if any(re.search(r'all of the|none of the|both |above', x, re.I) for x in ch):
+                pass
+            elif all(num(x) is not None for x in ch):
+                order = sorted(range(4), key=lambda i: num(ch[i]))
+                ch = [ch[i] for i in order]; idx = order.index(idx)
+                a, b, c, d = ch
+            else:
+                rnd = random.Random('%s-%03d' % (cid, n))
+                order = list(range(4)); rnd.shuffle(order)
+                ch = [ch[i] for i in order]; idx = order.index(idx)
+                a, b, c, d = ch
             qs.append({'id': '%s-%03d' % (cid, n), 'q': q, 'choices': [a, b, c, d],
                        'answer': idx, 'explanation': expl, 'source': src})
         with open(os.path.join(OUT, cid + '.json'), 'w', encoding='utf-8') as f:

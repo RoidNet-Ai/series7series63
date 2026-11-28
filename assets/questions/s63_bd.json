@@ -5,12 +5,12 @@
    "id": "s63_bd-001",
    "q": "Under the Uniform Securities Act, a broker-dealer is a person who:",
    "choices": [
-    "Effects transactions in securities for the accounts of others or for its own account",
-    "Only advises about securities",
+    "Only audits issuers",
     "Only issues securities",
-    "Only audits issuers"
+    "Only advises about securities",
+    "Effects transactions in securities for the accounts of others or for its own account"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A broker-dealer effects securities transactions for others (broker) or for its own account (dealer) as part of a business.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -19,9 +19,9 @@
    "q": "Which of these is NOT a broker-dealer under the Act?",
    "choices": [
     "A bank",
+    "A securities dealer",
     "A person who sells securities as a regular business",
-    "A firm underwriting for customers",
-    "A securities dealer"
+    "A firm underwriting for customers"
    ],
    "answer": 0,
    "explanation": "Banks and savings institutions, plus certain issuers dealing in their own securities, are excluded.",
@@ -31,12 +31,12 @@
    "id": "s63_bd-003",
    "q": "An issuer selling its own securities through its employees is:",
    "choices": [
-    "Not a broker-dealer",
     "A broker-dealer in all cases",
     "An investment adviser",
-    "An agent without registration"
+    "An agent without registration",
+    "Not a broker-dealer"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "An issuer effecting transactions in its own securities is excluded from the broker-dealer definition. Its representatives may still be agents.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -44,12 +44,12 @@
    "id": "s63_bd-004",
    "q": "Under the Act, an agent is an individual who:",
    "choices": [
+    "Audits companies",
     "Represents a broker-dealer or issuer in effecting securities transactions",
     "Advises on securities",
-    "Audits companies",
     "Underwrites issues"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Agents sell securities on behalf of a broker-dealer or issuer.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -57,12 +57,12 @@
    "id": "s63_bd-005",
    "q": "When an agent changes employers, the agent's registration is:",
    "choices": [
-    "Not transferable; the new firm must apply, and the old firm and the agent notify the administrator",
     "Automatically valid",
     "Void forever",
-    "Transferable without notice"
+    "Transferable without notice",
+    "Not transferable; the new firm must apply, and the old firm and the agent notify the administrator"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The agent is registered only with one broker-dealer or issuer at a time. Changes require new application and notice to the administrator.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Section 201(b)"
   },
@@ -70,12 +70,12 @@
    "id": "s63_bd-006",
    "q": "Registration of an agent is effective:",
    "choices": [
-    "Until December 31 of the year",
-    "For three years",
     "Forever",
-    "Until the SEC changes it"
+    "Until December 31 of the year",
+    "Until the SEC changes it",
+    "For three years"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Registrations expire at year end and are renewed annually.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Section 201(e)"
   },
@@ -83,12 +83,12 @@
    "id": "s63_bd-007",
    "q": "A broker-dealer must register in a state if it:",
    "choices": [
-    "Has a place of business in the state",
     "Never",
-    "Is a bank",
-    "Is federal covered only"
+    "Is federal covered only",
+    "Has a place of business in the state",
+    "Is a bank"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Broker-dealers with a place of business in the state must register there. Broker-dealers with no place of business may be exempt for certain transactions, such as with existing customers on a temporary move.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -96,12 +96,12 @@
    "id": "s63_bd-008",
    "q": "A broker-dealer with no place of business in a state is exempt from registration there when it deals only with:",
    "choices": [
-    "Issuers, other broker-dealers, and financial institutions",
     "Retail customers",
-    "Retirees",
-    "Residents only"
+    "Issuers, other broker-dealers, and financial institutions",
+    "Residents only",
+    "Retirees"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dealings with institutional or professional counterparties are exempt, as are certain existing customers on temporary residence.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -109,12 +109,12 @@
    "id": "s63_bd-009",
    "q": "An agent of a broker-dealer is hired in a state while the registration is pending. The agent may:",
    "choices": [
-    "Not transact business until registered",
     "Sell with approval",
     "Sell to institutions only",
+    "Not transact business until registered",
     "Sell anywhere"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Agents may not transact business until registered.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
@@ -123,8 +123,8 @@
    "q": "Which of the following is a dishonest or unethical practice for an agent?",
    "choices": [
     "Recommending unsuitable securities",
-    "Disclosing risk",
     "Following instructions",
+    "Disclosing risk",
     "Keeping records"
    ],
    "answer": 0,
@@ -135,12 +135,12 @@
    "id": "s63_bd-011",
    "q": "Churning a client's account is:",
    "choices": [
+    "Allowed if the client agrees",
     "Excessive trading for commission, which is unethical",
-    "Normal",
     "Required",
-    "Allowed if the client agrees"
+    "Normal"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Excessive trading inconsistent with the client's objectives to generate commissions is prohibited.",
    "source": "NASAA Model Rule"
   },
@@ -148,12 +148,12 @@
    "id": "s63_bd-012",
    "q": "Which of the following is a prohibited practice?",
    "choices": [
-    "Executing a trade without authorization from the customer",
     "Placing a customer-directed order",
+    "Executing a trade without authorization from the customer",
     "Mailing a confirmation",
     "Supervising an agent"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Unauthorized trading, executing without the customer's consent, is prohibited, unless discretion exists.",
    "source": "NASAA Model Rule"
   },
@@ -161,100 +161,87 @@
    "id": "s63_bd-013",
    "q": "Which is prohibited for an agent?",
    "choices": [
-    "Borrowing money from a customer, unless the customer is a financial institution or in the business of lending",
-    "Giving a prospectus",
     "Making a record",
-    "Following a request"
+    "Borrowing money from a customer, unless the customer is a financial institution or in the business of lending",
+    "Following a request",
+    "Giving a prospectus"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Agents may not borrow from or lend to customers except in defined circumstances.",
    "source": "NASAA Model Rule"
   },
   {
    "id": "s63_bd-014",
-   "q": "Which of the following is a violation?",
-   "choices": [
-    "Failing to deliver required confirmations",
-    "Mailing a statement",
-    "Cancelling an order",
-    "Sending a prospectus"
-   ],
-   "answer": 0,
-   "explanation": "Failing to deliver confirmations and required documents is unethical.",
-   "source": "NASAA Model Rule"
-  },
-  {
-   "id": "s63_bd-015",
    "q": "An agent must not accept orders from third parties for a customer's account without:",
    "choices": [
+    "A fee",
     "Written third-party trading authorization",
-    "Nothing",
     "A tip",
-    "A fee"
+    "Nothing"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Orders from a third party require written authorization.",
    "source": "NASAA Model Rule"
   },
   {
-   "id": "s63_bd-016",
+   "id": "s63_bd-015",
    "q": "An agent who guarantees a customer's account against loss:",
    "choices": [
-    "Commits a prohibited practice",
     "Is protected",
-    "Is fully legal",
-    "Has SIPC cover"
+    "Commits a prohibited practice",
+    "Has SIPC cover",
+    "Is fully legal"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Guarantees against loss are prohibited.",
    "source": "NASAA Model Rule"
   },
   {
-   "id": "s63_bd-017",
+   "id": "s63_bd-016",
    "q": "Which of these is a prohibited practice for a broker-dealer?",
    "choices": [
-    "Effecting transactions at prices not reasonably related to market, without disclosure",
     "Charging reasonable commissions",
+    "Complying with rules",
     "Providing prompt confirmations",
-    "Complying with rules"
+    "Effecting transactions at prices not reasonably related to market, without disclosure"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Charging unreasonable markups or excessive commissions is unethical.",
    "source": "NASAA Model Rule"
   },
   {
-   "id": "s63_bd-018",
+   "id": "s63_bd-017",
    "q": "Front running a customer order is:",
    "choices": [
-    "Trading for the firm's own benefit ahead of a customer order, which is unethical",
     "A normal practice",
     "Allowed",
-    "Required"
+    "Required",
+    "Trading for the firm's own benefit ahead of a customer order, which is unethical"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Trading ahead of a customer to benefit from expected price movement is prohibited.",
    "source": "NASAA Model Rule"
   },
   {
-   "id": "s63_bd-019",
+   "id": "s63_bd-018",
    "q": "A broker-dealer must keep books and records and make them available to the administrator for:",
    "choices": [
+    "Only with FINRA permission",
     "Examination",
-    "Never",
     "Only with a court order",
-    "Only with FINRA permission"
+    "Never"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The administrator may examine records with or without prior notice.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA"
   },
   {
-   "id": "s63_bd-020",
+   "id": "s63_bd-019",
    "q": "Under Section 101, it is unlawful for any person, in connection with the offer, sale or purchase of a security, to do which of the following?",
    "choices": [
     "Omit a material fact needed to keep a statement from being misleading",
-    "Deliver a written confirmation",
     "Offer a security to an institutional buyer",
+    "Deliver a written confirmation",
     "Charge a commission"
    ],
    "answer": 0,
@@ -262,38 +249,38 @@
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 101"
   },
   {
-   "id": "s63_bd-021",
+   "id": "s63_bd-020",
    "q": "Section 101 of the Act covers conduct in connection with the offer, sale or:",
    "choices": [
-    "Purchase of a security",
     "Issuance of a tax return",
-    "Appraisal of real estate",
-    "Registration of a vehicle"
+    "Purchase of a security",
+    "Registration of a vehicle",
+    "Appraisal of real estate"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 101 covers the offer, sale or purchase of any security. The purchase side is included, so it is not limited to sellers.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 101"
   },
   {
-   "id": "s63_bd-022",
+   "id": "s63_bd-021",
    "q": "Which of the following is an antifraud prohibition listed in Section 101?",
    "choices": [
-    "Using any device, scheme or artifice to defraud",
     "Failing to renew a registration by December 31",
-    "Giving a client a Form ADV brochure late",
-    "Opening a margin account"
+    "Using any device, scheme or artifice to defraud",
+    "Opening a margin account",
+    "Giving a client a Form ADV brochure late"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 101(1) prohibits employing any device, scheme or artifice to defraud. Registration renewal and brochure delivery are covered in other sections.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 101"
   },
   {
-   "id": "s63_bd-023",
+   "id": "s63_bd-022",
    "q": "Under Section 201(a), it is unlawful to transact business in a state as a broker-dealer or agent unless the person is:",
    "choices": [
     "Registered under the Act",
-    "Licensed by the IRS",
     "A member of a local bar association",
+    "Licensed by the IRS",
     "Listed in a prospectus"
    ],
    "answer": 0,
@@ -301,33 +288,33 @@
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(a)"
   },
   {
-   "id": "s63_bd-024",
+   "id": "s63_bd-023",
    "q": "Under Section 201(b), it is unlawful for a broker-dealer or issuer to employ an agent unless the agent is:",
    "choices": [
-    "Registered",
     "Over 30 years old",
     "A resident of the state for one year",
+    "Registered",
     "Licensed as an investment adviser"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 201(b) makes it unlawful for a broker-dealer or issuer to employ an agent who is not registered.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(b)"
   },
   {
-   "id": "s63_bd-025",
+   "id": "s63_bd-024",
    "q": "An agent's registration is NOT effective during any period when the agent is:",
    "choices": [
-    "Not associated with a particular registered broker-dealer or issuer",
-    "On vacation",
     "Working in a branch office",
-    "Receiving commissions"
+    "On vacation",
+    "Receiving commissions",
+    "Not associated with a particular registered broker-dealer or issuer"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 201(b) says the registration of an agent is not effective while the agent is not associated with a particular registered broker-dealer or issuer.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(b)"
   },
   {
-   "id": "s63_bd-026",
+   "id": "s63_bd-025",
    "q": "When an agent begins or ends a connection with a broker-dealer, who must promptly notify the administrator?",
    "choices": [
     "Both the agent and the broker-dealer",
@@ -340,20 +327,20 @@
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(b)"
   },
   {
-   "id": "s63_bd-027",
+   "id": "s63_bd-026",
    "q": "Under Section 201(e), every registration or notice filing expires on:",
    "choices": [
-    "December 31 unless renewed",
     "The anniversary of filing",
     "June 30",
-    "The agent's birthday"
+    "The agent's birthday",
+    "December 31 unless renewed"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 201(e) states that every registration or notice filing under that section expires December 31 unless renewed.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 201(e)"
   },
   {
-   "id": "s63_bd-028",
+   "id": "s63_bd-027",
    "q": "Under Section 203(a), a registered broker-dealer must make and keep which of the following?",
    "choices": [
     "Accounts, correspondence, memoranda, papers and books as the administrator prescribes",
@@ -366,215 +353,215 @@
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 203(a)"
   },
   {
-   "id": "s63_bd-029",
+   "id": "s63_bd-028",
    "q": "Under Section 203(d), if information in a filed document becomes inaccurate or incomplete in a material respect, the registrant must:",
    "choices": [
-    "File a correcting amendment promptly",
-    "Wait until the next renewal",
+    "Do nothing if the error was unintentional",
     "Notify only its customers",
-    "Do nothing if the error was unintentional"
+    "Wait until the next renewal",
+    "File a correcting amendment promptly"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 203(d) requires a correcting amendment promptly when the filed information is or becomes materially inaccurate or incomplete.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 203(d)"
   },
   {
-   "id": "s63_bd-030",
+   "id": "s63_bd-029",
    "q": "Under Section 203(e), the administrator may examine a registrant's records:",
    "choices": [
-    "At any time or from time to time, as deemed necessary or appropriate in the public interest",
     "Only once a year",
+    "Only after a customer complaint",
     "Only with a court order",
-    "Only after a customer complaint"
+    "At any time or from time to time, as deemed necessary or appropriate in the public interest"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 203(e) subjects the required records to reasonable periodic, special or other examinations at any time or from time to time.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 203(e)"
   },
   {
-   "id": "s63_bd-031",
+   "id": "s63_bd-030",
    "q": "Under Section 204(a), the administrator may deny, suspend or revoke a registration only if the order is in the public interest and the applicant or registrant:",
    "choices": [
-    "Has done one of the listed things, such as willfully violating the Act",
     "Has a competitor complaint",
     "Is located out of state",
-    "Charges high commissions"
+    "Charges high commissions",
+    "Has done one of the listed things, such as willfully violating the Act"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 204(a) requires a public interest finding plus one of the listed grounds, such as a willful violation of the Act or a material false statement in an application.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)"
   },
   {
-   "id": "s63_bd-032",
+   "id": "s63_bd-031",
    "q": "Which of these is a ground for denial, suspension or revocation under Section 204(a)(2)?",
    "choices": [
-    "A conviction in the past ten years of any felony",
     "A misdemeanor unrelated to securities committed 15 years ago",
     "Opening a branch office",
+    "A conviction in the past ten years of any felony",
     "Hiring an assistant"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 204(a)(2)(C) lists a conviction within the past ten years of any misdemeanor involving a security or any aspect of the securities business, or any felony.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(C)"
   },
   {
-   "id": "s63_bd-033",
+   "id": "s63_bd-032",
    "q": "A registrant convicted of a misdemeanor that involved a security 4 years ago:",
    "choices": [
-    "Can be subject to an order under Section 204(a)",
     "Is immune after one year",
+    "Must be reinstated",
     "Can only be fined",
-    "Must be reinstated"
+    "Can be subject to an order under Section 204(a)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A misdemeanor involving a security within the past ten years is a listed ground for an order if the order is in the public interest.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(C)"
   },
   {
-   "id": "s63_bd-034",
+   "id": "s63_bd-033",
    "q": "A broker-dealer may be sanctioned under Section 204(a)(2)(J) if it:",
    "choices": [
-    "Failed reasonably to supervise its agents or employees to assure compliance with the Act",
+    "Pays dividends",
     "Has too many branch offices",
-    "Refuses to sponsor interns",
-    "Pays dividends"
+    "Failed reasonably to supervise its agents or employees to assure compliance with the Act",
+    "Refuses to sponsor interns"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 204(a)(2)(J) lists failure reasonably to supervise agents or employees as a ground.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(J)"
   },
   {
-   "id": "s63_bd-035",
+   "id": "s63_bd-034",
    "q": "An investment adviser may be sanctioned under Section 204(a)(2)(J) if it fails reasonably to supervise:",
    "choices": [
-    "Its investment adviser representatives or employees",
     "Its custodians",
     "Its clients",
+    "Its investment adviser representatives or employees",
     "Its competitors"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "For an investment adviser, the supervision ground covers its adviser representatives or employees.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(J)"
   },
   {
-   "id": "s63_bd-036",
+   "id": "s63_bd-035",
    "q": "Under Section 204(a)(2)(H), an order against a broker-dealer or investment adviser for insolvency requires:",
    "choices": [
-    "A finding of insolvency of that broker-dealer or investment adviser",
+    "A vote of the state legislature",
     "Only a customer complaint",
-    "A criminal conviction",
-    "A vote of the state legislature"
+    "A finding of insolvency of that broker-dealer or investment adviser",
+    "A criminal conviction"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The insolvency ground says the administrator may not enter an order against a broker-dealer or investment adviser without a finding of insolvency of that firm.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(H)"
   },
   {
-   "id": "s63_bd-037",
+   "id": "s63_bd-036",
    "q": "Under Section 204(a)(2)(K), a failure to pay the proper filing fee allows the administrator to enter:",
    "choices": [
-    "Only a denial order, which must be vacated when the deficiency is corrected",
-    "A permanent bar",
     "A criminal referral",
-    "A revocation"
+    "A revocation",
+    "Only a denial order, which must be vacated when the deficiency is corrected",
+    "A permanent bar"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 204(a)(2)(K) limits the remedy for an unpaid fee to a denial order, vacated once the deficiency is corrected.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)(2)(K)"
   },
   {
-   "id": "s63_bd-038",
+   "id": "s63_bd-037",
    "q": "Besides denying, suspending or revoking, the administrator under Section 204(a) may also:",
    "choices": [
-    "Bar or censure a registrant, or restrict or limit a function of the business",
     "Only issue a verbal warning",
-    "Remove a firm's SIPC coverage",
-    "Set the firm's commission rates"
+    "Bar or censure a registrant, or restrict or limit a function of the business",
+    "Set the firm's commission rates",
+    "Remove a firm's SIPC coverage"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 204(a) lists bar, censure, and restriction or limitation of a function or activity as available orders.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 204(a)"
   },
   {
-   "id": "s63_bd-039",
+   "id": "s63_bd-038",
    "q": "Under Section 401(b), an agent is an individual other than a broker-dealer who:",
    "choices": [
+    "Audits a broker-dealer",
     "Represents a broker-dealer or issuer in effecting or attempting to effect purchases or sales of securities",
     "Manages only real estate",
-    "Audits a broker-dealer",
     "Publishes a newsletter"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 401(b) defines an agent as an individual other than a broker-dealer who represents a broker-dealer or issuer in effecting or attempting to effect purchases or sales of securities.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(b)"
   },
   {
-   "id": "s63_bd-040",
+   "id": "s63_bd-039",
    "q": "Under Section 401(b), an individual who represents an issuer in effecting transactions in an exempt security under 402(a)(1), (2), (3), (10) or (11) is:",
    "choices": [
-    "Not an agent",
-    "An agent only if paid a bonus",
     "Always an agent",
-    "An investment adviser"
+    "An agent only if paid a bonus",
+    "An investment adviser",
+    "Not an agent"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The definition of agent excludes an individual who represents an issuer in effecting transactions in those exempt securities.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(b)"
   },
   {
-   "id": "s63_bd-041",
+   "id": "s63_bd-040",
    "q": "An issuer's employee sells the issuer's securities to existing employees, partners or directors and is paid no commission or other remuneration for soliciting anyone in the state. Under Section 401(b), the employee is:",
    "choices": [
-    "Not an agent",
+    "An investment adviser",
     "An agent",
-    "A broker-dealer",
-    "An investment adviser"
+    "Not an agent",
+    "A broker-dealer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 401(b)(1)(D) excludes an individual who represents an issuer in transactions with existing employees, partners or directors if no commission or other remuneration is paid for soliciting any person in the state.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(b)"
   },
   {
-   "id": "s63_bd-042",
+   "id": "s63_bd-041",
    "q": "Under Section 401(b), a director or officer of a broker-dealer is an agent:",
    "choices": [
-    "Only if the person otherwise comes within the agent definition",
-    "Always",
     "Never",
-    "Only if the person owns stock"
+    "Only if the person owns stock",
+    "Always",
+    "Only if the person otherwise comes within the agent definition"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The last sentence of 401(b) says a partner, officer or director of a broker-dealer or issuer is an agent only if the person otherwise comes within the definition.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(b)"
   },
   {
-   "id": "s63_bd-043",
+   "id": "s63_bd-042",
    "q": "Under Section 401(c), a broker-dealer is any person engaged in the business of effecting transactions in securities:",
    "choices": [
+    "Only on an exchange",
     "For the account of others or for his own account",
     "Only for the account of others",
-    "Only for his own account",
-    "Only on an exchange"
+    "Only for his own account"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The definition covers effecting transactions in securities for the account of others or for the person's own account.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c)"
   },
   {
-   "id": "s63_bd-044",
+   "id": "s63_bd-043",
    "q": "Which of the following is excluded from the definition of broker-dealer in Section 401(c)?",
    "choices": [
-    "A bank, savings institution or trust company",
-    "A person who sells securities to retail customers",
     "A firm with a branch office in the state",
+    "A person who sells securities to retail customers",
+    "A bank, savings institution or trust company",
     "An individual who solicits retail orders as a business"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 401(c) excludes an agent, an issuer, and a bank, savings institution or trust company.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c)"
   },
   {
-   "id": "s63_bd-045",
+   "id": "s63_bd-044",
    "q": "A person with no place of business in the state is not a broker-dealer under Section 401(c) if the person effects transactions in the state exclusively with:",
    "choices": [
     "Issuers, other broker-dealers, or institutions such as banks and insurance companies",
@@ -587,150 +574,150 @@
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c)"
   },
   {
-   "id": "s63_bd-046",
+   "id": "s63_bd-045",
    "q": "Under Section 401(c)(4)(B), a person licensed in a state where it has a place of business is not a broker-dealer in this state if it sells to:",
    "choices": [
     "An existing customer whose residence is not in this state",
-    "Any new customer in this state",
+    "Only agents",
     "Only issuers",
-    "Only agents"
+    "Any new customer in this state"
    ],
    "answer": 0,
    "explanation": "The exclusion covers offers and sales to a person who is an existing customer and whose residence is not in the state.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c)(4)(B)"
   },
   {
-   "id": "s63_bd-047",
+   "id": "s63_bd-046",
    "q": "Under Section 401(c1), a federal covered adviser is a person registered under:",
    "choices": [
-    "Section 203 of the Investment Advisers Act of 1940",
     "The Trust Indenture Act",
+    "Section 203 of the Investment Advisers Act of 1940",
     "Section 12 of the Exchange Act",
     "Rule 144"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The definition refers to a person registered under section 203 of the Investment Advisers Act of 1940.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(c1)"
   },
   {
-   "id": "s63_bd-048",
+   "id": "s63_bd-047",
    "q": "Under Section 401(d), the terms fraud, deceit and defraud are:",
    "choices": [
-    "Not limited to common-law deceit",
     "Limited to common-law deceit",
-    "Limited to criminal cases",
-    "Limited to written statements"
+    "Limited to written statements",
+    "Not limited to common-law deceit",
+    "Limited to criminal cases"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 401(d) says these terms are not limited to common-law deceit.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(d)"
   },
   {
-   "id": "s63_bd-049",
+   "id": "s63_bd-048",
    "q": "Under Section 401(e), the term guaranteed means guaranteed as to payment of:",
    "choices": [
+    "Commissions",
     "Principal, interest or dividends",
     "Market price only",
-    "Commissions",
     "Account value only"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 401(e) defines guaranteed as guaranteed as to payment of principal, interest or dividends.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(e)"
   },
   {
-   "id": "s63_bd-050",
+   "id": "s63_bd-049",
    "q": "Under Section 401(i), non-issuer means:",
    "choices": [
-    "Not directly or indirectly for the benefit of the issuer",
     "Any bank",
-    "Any federal agency",
-    "Any registered adviser"
+    "Any registered adviser",
+    "Not directly or indirectly for the benefit of the issuer",
+    "Any federal agency"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 401(i) defines non-issuer as not directly or indirectly for the benefit of the issuer.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(i)"
   },
   {
-   "id": "s63_bd-051",
+   "id": "s63_bd-050",
    "q": "Under Section 401(k), a sale includes every contract of sale, contract to sell, or disposition of a security or interest in a security:",
    "choices": [
-    "For value",
-    "Only for cash",
     "Only on an exchange",
-    "Only in writing"
+    "Only in writing",
+    "Only for cash",
+    "For value"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 401(k)(1) includes every contract of sale or disposition for value.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(1)"
   },
   {
-   "id": "s63_bd-052",
+   "id": "s63_bd-051",
    "q": "Under Section 401(k)(3), a security given as a bonus with the purchase of another security is:",
    "choices": [
-    "Considered part of the purchase and offered and sold for value",
+    "Not a sale",
     "A free gift outside the Act",
-    "Exempt automatically",
-    "Not a sale"
+    "Considered part of the purchase and offered and sold for value",
+    "Exempt automatically"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 401(k)(3) treats a security given with, or as a bonus on account of, a purchase as part of the subject of the purchase and as offered and sold for value.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(3)"
   },
   {
-   "id": "s63_bd-053",
+   "id": "s63_bd-052",
    "q": "Under Section 401(k)(4), a purported gift of assessable stock is considered to involve:",
    "choices": [
-    "An offer and sale",
     "A private gift",
-    "An exempt transaction",
-    "A pledge"
+    "A pledge",
+    "An offer and sale",
+    "An exempt transaction"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 401(k)(4) says a purported gift of assessable stock is considered to involve an offer and sale.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(4)"
   },
   {
-   "id": "s63_bd-054",
+   "id": "s63_bd-053",
    "q": "Under Section 401(k)(5), an offer of a convertible security is considered to include an offer of:",
    "choices": [
     "The security into which it converts",
+    "A margin account",
     "Nothing else",
-    "A bank loan",
-    "A margin account"
+    "A bank loan"
    ],
    "answer": 0,
    "explanation": "Section 401(k)(5) says an offer of a warrant, right or convertible security includes an offer of the other security.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(k)(5)"
   },
   {
-   "id": "s63_bd-055",
+   "id": "s63_bd-054",
    "q": "Under Section 202(a), if no denial order is in effect and no proceeding is pending under Section 204, an application for registration becomes effective at noon of the:",
    "choices": [
+    "Next business day",
     "Thirtieth day after the application is filed",
     "Tenth day",
-    "Sixtieth day",
-    "Next business day"
+    "Sixtieth day"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Section 202(a) sets effectiveness at noon of the thirtieth day after filing, unless the administrator specifies an earlier date or defers the date by order.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
   },
   {
-   "id": "s63_bd-056",
+   "id": "s63_bd-055",
    "q": "Under Section 202(a), an application for registration must be accompanied by:",
    "choices": [
-    "A consent to service of process under Section 414(g)",
+    "A newspaper ad",
     "A bond",
-    "A tax return",
-    "A newspaper ad"
+    "A consent to service of process under Section 414(g)",
+    "A tax return"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 202(a) requires the application to be filed together with a consent to service of process under Section 414(g).",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
   },
   {
-   "id": "s63_bd-057",
+   "id": "s63_bd-056",
    "q": "Under Section 202(a), the registration of a broker-dealer automatically constitutes registration of:",
    "choices": [
     "An agent who is a partner, officer or director, or a person with a similar status or function",
@@ -743,119 +730,119 @@
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
   },
   {
-   "id": "s63_bd-058",
+   "id": "s63_bd-057",
    "q": "Under Section 202(a), registration of an investment adviser automatically constitutes registration of:",
    "choices": [
-    "An investment adviser representative who is a partner, officer or director, or has a similar status or function",
     "Every client",
     "Every custodian",
-    "Any attorney"
+    "Any attorney",
+    "An investment adviser representative who is a partner, officer or director, or has a similar status or function"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 202(a) provides this for adviser representatives who are partners, officers, directors or similar persons.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
   },
   {
-   "id": "s63_bd-059",
+   "id": "s63_bd-058",
    "q": "Under Section 202(a), the administrator may require an applicant for initial registration to:",
    "choices": [
-    "Publish an announcement of the application in specified newspapers published in the state",
-    "Post a billboard",
     "Hold a meeting",
-    "Hire counsel"
+    "Hire counsel",
+    "Post a billboard",
+    "Publish an announcement of the application in specified newspapers published in the state"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 202(a) allows the administrator by rule or order to require a newspaper announcement of the application.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)"
   },
   {
-   "id": "s63_bd-060",
+   "id": "s63_bd-059",
    "q": "Among the matters an application under Section 202(a) may cover is any injunction, administrative order or conviction of a misdemeanor involving a security, and any conviction of:",
    "choices": [
-    "A felony",
-    "A traffic violation",
     "A civil suit",
-    "A parking ticket"
+    "A parking ticket",
+    "A traffic violation",
+    "A felony"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 202(a)(4) covers injunctions, administrative orders, securities misdemeanor convictions and any felony conviction.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(a)(4)"
   },
   {
-   "id": "s63_bd-061",
+   "id": "s63_bd-060",
    "q": "Under Section 202(b), a federal covered adviser must file with the administrator, before acting as an adviser in the state:",
    "choices": [
     "Documents filed with the SEC, as the administrator requires by rule or order",
     "Nothing",
-    "A new Form ADV on paper only",
-    "A bond"
+    "A bond",
+    "A new Form ADV on paper only"
    ],
    "answer": 0,
    "explanation": "Section 202(b) requires a notice filing of such SEC documents, except for federal covered advisers whose only clients are those in Section 201(c)(2).",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(b)"
   },
   {
-   "id": "s63_bd-062",
+   "id": "s63_bd-061",
    "q": "Under Section 202(d), a registered broker-dealer or adviser may file an application for registration of a successor for the unexpired portion of the year:",
    "choices": [
     "With no filing fee",
     "With a double fee",
-    "With a fee of half",
-    "Only after a year"
+    "Only after a year",
+    "With a fee of half"
    ],
    "answer": 0,
    "explanation": "Section 202(d) says there is no filing fee.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(d)"
   },
   {
-   "id": "s63_bd-063",
+   "id": "s63_bd-062",
    "q": "Under Section 202(e), the administrator may require a minimum capital for registered broker-dealers, subject to the limits of:",
    "choices": [
-    "Section 15 of the Securities Exchange Act of 1934",
     "The Securities Act of 1933",
     "The Trust Indenture Act",
-    "The Banking Act"
+    "The Banking Act",
+    "Section 15 of the Securities Exchange Act of 1934"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 202(e) subjects broker-dealer minimum capital rules to Section 15 of the 1934 Act. Adviser financial requirements are subject to Section 222 of the Investment Advisers Act of 1940.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(e)"
   },
   {
-   "id": "s63_bd-064",
+   "id": "s63_bd-063",
    "q": "Under Section 202(f), the administrator may require registered broker-dealers, agents and advisers with custody of or discretionary authority over client funds or securities to:",
    "choices": [
     "Post bonds in amounts the administrator prescribes, with a deposit of cash or securities accepted in lieu",
     "Close their accounts",
-    "Hire an auditor monthly",
-    "Report daily"
+    "Report daily",
+    "Hire an auditor monthly"
    ],
    "answer": 0,
    "explanation": "Section 202(f) allows bonds, and any appropriate deposit of cash or securities is accepted in lieu of the bond.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(f)"
   },
   {
-   "id": "s63_bd-065",
+   "id": "s63_bd-064",
    "q": "Under Section 202(f), a bond may NOT be required of a registrant whose:",
    "choices": [
-    "Net capital, or for an adviser the minimum financial requirements, exceeds the amounts required by the administrator",
-    "Clients are few",
     "Staff are new",
-    "Fee is low"
+    "Fee is low",
+    "Clients are few",
+    "Net capital, or for an adviser the minimum financial requirements, exceeds the amounts required by the administrator"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 202(f) says no bond may be required where net capital or financial requirements exceed the amounts the administrator requires.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(f)"
   },
   {
-   "id": "s63_bd-066",
+   "id": "s63_bd-065",
    "q": "Under Section 202(f), every bond must provide for suit by any person who has a cause of action under Section 410 and that suits must be brought within:",
    "choices": [
-    "The time limits of Section 410(f)",
+    "One month",
     "30 days",
     "10 years",
-    "One month"
+    "The time limits of Section 410(f)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 202(f) ties the time limit for suit on a bond to Section 410(f).",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 202(f)"
   }

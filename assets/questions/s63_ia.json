@@ -715,6 +715,526 @@
    "answer": 1,
    "explanation": "Rule 204A-1(a)(4) requires prompt reporting to the chief compliance officer or another person designated in the code.",
    "source": "17 CFR 275.204A-1(a)(4)"
+  },
+  {
+   "id": "s63_ia-056",
+   "q": "Under Section 201(a), it is unlawful to transact business in the state as a broker-dealer or agent unless:",
+   "choices": [
+    "Licensed by a city",
+    "Insured by SIPC",
+    "Registered under the Act",
+    "Approved by the issuer"
+   ],
+   "answer": 2,
+   "explanation": "Section 201(a) requires registration.",
+   "source": "USA 1956, Sec. 201(a)"
+  },
+  {
+   "id": "s63_ia-057",
+   "q": "Under Section 201(b), it is unlawful for a broker-dealer or issuer to employ an agent unless the agent is:",
+   "choices": [
+    "Registered",
+    "Over 30",
+    "A lawyer",
+    "A relative"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(b) bars employing an unregistered agent.",
+   "source": "USA 1956, Sec. 201(b)"
+  },
+  {
+   "id": "s63_ia-058",
+   "q": "An agent's registration is not effective during any period when the agent is:",
+   "choices": [
+    "Out of state",
+    "Not associated with a particular registered broker-dealer or issuer",
+    "Under 40",
+    "On vacation"
+   ],
+   "answer": 1,
+   "explanation": "Section 201(b) ties agent registration to an employer.",
+   "source": "USA 1956, Sec. 201(b)"
+  },
+  {
+   "id": "s63_ia-059",
+   "q": "When an agent begins or ends a connection with a broker-dealer, who must promptly notify the Administrator?",
+   "choices": [
+    "Only the client",
+    "Only the SEC",
+    "The agent and the broker-dealer",
+    "Nobody"
+   ],
+   "answer": 2,
+   "explanation": "Section 201(b) requires both agent and employer to notify.",
+   "source": "USA 1956, Sec. 201(b)"
+  },
+  {
+   "id": "s63_ia-060",
+   "q": "When an agent moves between firms, the Official Comment says which parties must notify the Administrator?",
+   "choices": [
+    "Only the new employer",
+    "Only the agent",
+    "The agent, the old employer and the new employer",
+    "Only FINRA"
+   ],
+   "answer": 2,
+   "explanation": "Comment .01 says all three must notify.",
+   "source": "USA 1956, Sec. 201(b), Official Comment"
+  },
+  {
+   "id": "s63_ia-061",
+   "q": "Under Section 201(c), it is unlawful to transact business as an investment adviser or representative unless registered or:",
+   "choices": [
+    "Excepted by the no place of business and limited client rules",
+    "Employed by a bank",
+    "Over 21",
+    "Wealthy"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(c) allows the stated exceptions.",
+   "source": "USA 1956, Sec. 201(c)"
+  },
+  {
+   "id": "s63_ia-062",
+   "q": "An out-of-state adviser with no place of business in the state needs no registration if during the last twelve months it had no more than how many clients other than the listed institutions?",
+   "choices": [
+    "Five",
+    "Ten",
+    "Two",
+    "Twenty"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(c)(2)(B) sets five clients.",
+   "source": "USA 1956, Sec. 201(c)(2)(B)"
+  },
+  {
+   "id": "s63_ia-063",
+   "q": "Under Section 201(c)(2)(A), an employee benefit plan counts as an excepted institutional client if it has assets of not less than:",
+   "choices": [
+    "$500",
+    "$100,000",
+    "$1,000,000",
+    "$10,000,000"
+   ],
+   "answer": 2,
+   "explanation": "Section 201(c)(2)(A) sets $1,000,000.",
+   "source": "USA 1956, Sec. 201(c)(2)(A)"
+  },
+  {
+   "id": "s63_ia-064",
+   "q": "Which is an excepted institutional client under Section 201(c)(2)(A)?",
+   "choices": [
+    "A small business owner",
+    "A retail customer",
+    "A student",
+    "An insurance company"
+   ],
+   "answer": 3,
+   "explanation": "Insurance companies are listed.",
+   "source": "USA 1956, Sec. 201(c)(2)(A)"
+  },
+  {
+   "id": "s63_ia-065",
+   "q": "Which is an excepted institutional client under Section 201(c)(2)(A)?",
+   "choices": [
+    "A hobby club",
+    "A bank",
+    "A single parent",
+    "A retiree"
+   ],
+   "answer": 1,
+   "explanation": "Banks are listed.",
+   "source": "USA 1956, Sec. 201(c)(2)(A)"
+  },
+  {
+   "id": "s63_ia-066",
+   "q": "Which is an excepted institutional client under Section 201(c)(2)(A)?",
+   "choices": [
+    "A neighbor",
+    "A sole proprietor",
+    "A cousin",
+    "A governmental agency or instrumentality"
+   ],
+   "answer": 3,
+   "explanation": "Governmental agencies are listed.",
+   "source": "USA 1956, Sec. 201(c)(2)(A)"
+  },
+  {
+   "id": "s63_ia-067",
+   "q": "Under Section 201(d), an investment adviser required to register may employ an adviser representative only if the representative is:",
+   "choices": [
+    "Over 50",
+    "A shareholder",
+    "Unpaid",
+    "Registered under the Act"
+   ],
+   "answer": 3,
+   "explanation": "Section 201(d)(i) requires representatives to be registered.",
+   "source": "USA 1956, Sec. 201(d)"
+  },
+  {
+   "id": "s63_ia-068",
+   "q": "An investment adviser representative's registration is not effective when the person is not employed by:",
+   "choices": [
+    "A bank",
+    "A broker-dealer only",
+    "A registered investment adviser",
+    "A school"
+   ],
+   "answer": 2,
+   "explanation": "Section 201(d) ties representative registration to an adviser.",
+   "source": "USA 1956, Sec. 201(d)"
+  },
+  {
+   "id": "s63_ia-069",
+   "q": "Under Section 201(e), every registration or notice filing expires:",
+   "choices": [
+    "December 31 unless renewed",
+    "June 30",
+    "On the filer's birthday",
+    "After 10 years"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(e) sets December 31.",
+   "source": "USA 1956, Sec. 201(e)"
+  },
+  {
+   "id": "s63_ia-070",
+   "q": "Under Section 201(f), a federal covered adviser doing business in the state must comply with:",
+   "choices": [
+    "Section 409",
+    "Section 306",
+    "Section 204",
+    "Section 202(b) (notice filing)"
+   ],
+   "answer": 3,
+   "explanation": "Section 201(f) refers to 202(b).",
+   "source": "USA 1956, Sec. 201(f)"
+  },
+  {
+   "id": "s63_ia-071",
+   "q": "Under Section 201-A, a Canadian broker-dealer registered under that section may serve a Canadian temporarily resident in the state if it had a bona fide relationship with the person:",
+   "choices": [
+    "Before the person entered the United States",
+    "Only online",
+    "Never",
+    "After the person arrived"
+   ],
+   "answer": 0,
+   "explanation": "Section 201-A(a)(1) requires a prior relationship.",
+   "source": "USA 1956, Sec. 201-A(a)(1)"
+  },
+  {
+   "id": "s63_ia-072",
+   "q": "Under Section 201-A, a Canadian broker-dealer may also effect transactions for a Canadian resident of the state in a:",
+   "choices": [
+    "Self-directed tax advantaged retirement plan in Canada",
+    "Trust",
+    "Margin account",
+    "Savings account"
+   ],
+   "answer": 0,
+   "explanation": "Section 201-A(a)(2) covers such plans.",
+   "source": "USA 1956, Sec. 201-A(a)(2)"
+  },
+  {
+   "id": "s63_ia-073",
+   "q": "A Canadian broker-dealer seeking registration under Section 201-A must file a:",
+   "choices": [
+    "Marketing brochure",
+    "Tax return",
+    "Business plan",
+    "Consent to service of process"
+   ],
+   "answer": 3,
+   "explanation": "Section 201-A(c)(2) requires a consent to service.",
+   "source": "USA 1956, Sec. 201-A(c)(2)"
+  },
+  {
+   "id": "s63_ia-074",
+   "q": "A Canadian broker-dealer registered under Section 201-A must be a member of:",
+   "choices": [
+    "A self-regulatory organization or stock exchange in Canada",
+    "The SIPC",
+    "A state bar",
+    "The OCC"
+   ],
+   "answer": 0,
+   "explanation": "Section 201-A(c)(4) requires SRO or exchange membership.",
+   "source": "USA 1956, Sec. 201-A(c)(4)"
+  },
+  {
+   "id": "s63_ia-075",
+   "q": "Under Section 201-A(e), absent a denial order or proceeding, a Canadian registration becomes effective on:",
+   "choices": [
+    "The next day",
+    "The 90th day",
+    "The 30th day after the application is filed",
+    "Immediately"
+   ],
+   "answer": 2,
+   "explanation": "Section 201-A(e) sets the 30th day.",
+   "source": "USA 1956, Sec. 201-A(e)"
+  },
+  {
+   "id": "s63_ia-076",
+   "q": "A person with no place of business in the state whose only clients here are other investment advisers needs to register as an adviser?",
+   "choices": [
+    "No, under Section 201(c)(2)(A)",
+    "Only after a year",
+    "Yes, always",
+    "Yes, with a $1,000 fee"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(c)(2)(A) excepts advisers whose only clients are listed institutions.",
+   "source": "USA 1956, Sec. 201(c)(2)(A)"
+  },
+  {
+   "id": "s63_ia-077",
+   "q": "An agent of a broker-dealer must be registered:",
+   "choices": [
+    "Only in the home state",
+    "Only with FINRA",
+    "In each state where the agent transacts business, unless excepted",
+    "Only federally"
+   ],
+   "answer": 2,
+   "explanation": "Section 201(a) requires registration where business is transacted.",
+   "source": "USA 1956, Sec. 201(a)"
+  },
+  {
+   "id": "s63_ia-078",
+   "q": "A broker-dealer that employs an unregistered agent in the state has violated:",
+   "choices": [
+    "Section 409(b)",
+    "Section 306",
+    "Section 412",
+    "Section 201(b)"
+   ],
+   "answer": 3,
+   "explanation": "Section 201(b) bars employing unregistered agents.",
+   "source": "USA 1956, Sec. 201(b)"
+  },
+  {
+   "id": "s63_ia-079",
+   "q": "The Official Comment says the registration of agents and advisers on a fixed date each year is tied to:",
+   "choices": [
+    "Birthdays",
+    "The SEC schedule",
+    "Fiscal years",
+    "December 31 renewal"
+   ],
+   "answer": 3,
+   "explanation": "The comment discusses December 31 renewal and the alternative scheme.",
+   "source": "USA 1956, Sec. 201, Official Comment"
+  },
+  {
+   "id": "s63_ia-080",
+   "q": "The 1986 NASAA comment says Section 201(c) was extended to require registration of:",
+   "choices": [
+    "Issuers",
+    "Investment adviser representatives",
+    "Exchanges",
+    "Banks"
+   ],
+   "answer": 1,
+   "explanation": "Comment .15 says the subsection was extended to representatives.",
+   "source": "USA 1956, Sec. 201(c), 1986 NASAA Comment"
+  },
+  {
+   "id": "s63_ia-081",
+   "q": "An out-of-state adviser who qualifies for the limited client exception remains subject to the antifraud provisions of:",
+   "choices": [
+    "Section 102",
+    "Section 411",
+    "Section 305",
+    "Section 301"
+   ],
+   "answer": 0,
+   "explanation": "The comment says such advisers remain subject to Section 102.",
+   "source": "USA 1956, Sec. 201(c), 1986 NASAA Comment"
+  },
+  {
+   "id": "s63_ia-082",
+   "q": "Broker-dealer registration is required for a person who:",
+   "choices": [
+    "Owns stock",
+    "Transacts business in the state in securities for others",
+    "Pays taxes",
+    "Reads a prospectus"
+   ],
+   "answer": 1,
+   "explanation": "Section 201(a) requires registration to transact business as a broker-dealer.",
+   "source": "USA 1956, Sec. 201(a)"
+  },
+  {
+   "id": "s63_ia-083",
+   "q": "An adviser representative who ends employment with an adviser must be:",
+   "choices": [
+    "Re-hired",
+    "Reported promptly to the Administrator",
+    "Fined",
+    "Ignored"
+   ],
+   "answer": 1,
+   "explanation": "Section 201(d) requires prompt notice when employment begins or ends.",
+   "source": "USA 1956, Sec. 201(d)"
+  },
+  {
+   "id": "s63_ia-084",
+   "q": "Under Section 201(e), a notice filing by a federal covered adviser expires:",
+   "choices": [
+    "After two years",
+    "Never",
+    "March 31",
+    "December 31 unless renewed"
+   ],
+   "answer": 3,
+   "explanation": "Section 201(e) covers registrations and notice filings.",
+   "source": "USA 1956, Sec. 201(e)"
+  },
+  {
+   "id": "s63_ia-085",
+   "q": "A Canadian agent registered under Section 201-A must be registered in good standing in:",
+   "choices": [
+    "Every US state",
+    "The jurisdiction from which the agent effects transactions into the state",
+    "Only the state he visits",
+    "No jurisdiction"
+   ],
+   "answer": 1,
+   "explanation": "Section 201-A(d)(3) requires good standing there.",
+   "source": "USA 1956, Sec. 201-A(d)(3)"
+  },
+  {
+   "id": "s63_ia-086",
+   "q": "Under Section 201(c)(2)(B), the five-client test is measured over the preceding:",
+   "choices": [
+    "Five years",
+    "Month",
+    "Twelve months",
+    "Day"
+   ],
+   "answer": 2,
+   "explanation": "Section 201(c)(2)(B) uses the preceding twelve-month period.",
+   "source": "USA 1956, Sec. 201(c)(2)(B)"
+  },
+  {
+   "id": "s63_ia-087",
+   "q": "An adviser with a place of business in the state and only one individual client must be:",
+   "choices": [
+    "Registered, since the exception requires no place of business here",
+    "Exempt",
+    "Unregistered",
+    "Notice filed only"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(c)(2) requires no place of business in the state.",
+   "source": "USA 1956, Sec. 201(c)(2)"
+  },
+  {
+   "id": "s63_ia-088",
+   "q": "An employee benefit plan with assets of $500,000 as the adviser's only client in a state, no place of business: the adviser may:",
+   "choices": [
+    "Use the institutional exception",
+    "Register as an agent",
+    "Skip all rules",
+    "Rely on the five-client exception only"
+   ],
+   "answer": 3,
+   "explanation": "The plan is below the $1,000,000 institutional threshold, so only the five-client exception can apply.",
+   "source": "USA 1956, Sec. 201(c)(2)"
+  },
+  {
+   "id": "s63_ia-089",
+   "q": "Registration of a Canadian broker-dealer under Section 201-A requires an application in the form required by the jurisdiction of its:",
+   "choices": [
+    "Regulator abroad",
+    "Head office",
+    "Branch",
+    "Clients"
+   ],
+   "answer": 1,
+   "explanation": "Section 201-A(c)(1) refers to the head office jurisdiction.",
+   "source": "USA 1956, Sec. 201-A(c)(1)"
+  },
+  {
+   "id": "s63_ia-090",
+   "q": "A Canadian broker-dealer registered under Section 201-A must maintain its:",
+   "choices": [
+    "Tax status only",
+    "Provincial or territorial registration and SRO membership",
+    "No registration",
+    "US registration only"
+   ],
+   "answer": 1,
+   "explanation": "Section 201-A(f)(1) requires maintaining both.",
+   "source": "USA 1956, Sec. 201-A(f)(1)"
+  },
+  {
+   "id": "s63_ia-091",
+   "q": "Under the Act, 'agent' status ends registration effectiveness when the agent:",
+   "choices": [
+    "Stops being associated with the employer",
+    "Retires from cooking",
+    "Moves home",
+    "Travels"
+   ],
+   "answer": 0,
+   "explanation": "Section 201(b) ties effectiveness to association.",
+   "source": "USA 1956, Sec. 201(b)"
+  },
+  {
+   "id": "s63_ia-092",
+   "q": "Who may employ a registered agent?",
+   "choices": [
+    "A bank only",
+    "An exchange only",
+    "A registered broker-dealer or an issuer",
+    "Any person"
+   ],
+   "answer": 2,
+   "explanation": "Section 201(b) covers broker-dealers and issuers.",
+   "source": "USA 1956, Sec. 201(b)"
+  },
+  {
+   "id": "s63_ia-093",
+   "q": "Which of these must notify the Administrator when an agent's connection ends?",
+   "choices": [
+    "The transfer agent",
+    "The client",
+    "The broker-dealer or issuer, and the agent",
+    "The agent's spouse"
+   ],
+   "answer": 2,
+   "explanation": "Section 201(b) requires both to notify promptly.",
+   "source": "USA 1956, Sec. 201(b)"
+  },
+  {
+   "id": "s63_ia-094",
+   "q": "The Act treats a person who both advises and effects securities transactions:",
+   "choices": [
+    "Under both broker-dealer and adviser provisions as applicable",
+    "As exempt",
+    "As a regulator",
+    "As an issuer"
+   ],
+   "answer": 0,
+   "explanation": "Comment to 201(c) discusses dual functions.",
+   "source": "USA 1956, Sec. 201(c), Official Comment"
+  },
+  {
+   "id": "s63_ia-095",
+   "q": "An adviser's only clients are insurance companies and it has no place of business in the state. Is registration required?",
+   "choices": [
+    "Yes",
+    "Only after a year",
+    "No, under Section 201(c)(2)(A)",
+    "Only for the principal"
+   ],
+   "answer": 2,
+   "explanation": "Insurance companies are listed institutional clients.",
+   "source": "USA 1956, Sec. 201(c)(2)(A)"
   }
  ]
 }

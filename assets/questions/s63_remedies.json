@@ -1053,6 +1053,747 @@
    "answer": 3,
    "explanation": "Section 413(e) permits both, and a fee may be charged.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 413(e)"
+  },
+  {
+   "id": "s63_remedies-082",
+   "q": "Under Section 406(b), it is unlawful for the Administrator or staff to use for personal benefit information that is:",
+   "choices": [
+    "Published in the annual report",
+    "Contained in a newspaper article",
+    "Filed with or obtained by the Administrator and not made public",
+    "Already in a court record"
+   ],
+   "answer": 2,
+   "explanation": "Section 406(b) bars personal use of nonpublic information filed with or obtained by the Administrator.",
+   "source": "USA 1956, Sec. 406(b)"
+  },
+  {
+   "id": "s63_remedies-083",
+   "q": "Under Section 406(b), the Administrator's staff may disclose nonpublic filed information:",
+   "choices": [
+    "To an issuer's competitors",
+    "To any broker-dealer who asks",
+    "Among themselves or when necessary in a proceeding or investigation",
+    "To the press on request"
+   ],
+   "answer": 2,
+   "explanation": "Section 406(b) allows disclosure only among staff or when necessary or appropriate in a proceeding or investigation.",
+   "source": "USA 1956, Sec. 406(b)"
+  },
+  {
+   "id": "s63_remedies-084",
+   "q": "Under Section 407(a), the Administrator may make investigations:",
+   "choices": [
+    "Within or outside the state, public or private, as deemed necessary",
+    "Only inside the state",
+    "Only after a customer complaint",
+    "Only with a court order"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(a)(1) allows public or private investigations within or outside the state.",
+   "source": "USA 1956, Sec. 407(a)"
+  },
+  {
+   "id": "s63_remedies-085",
+   "q": "Under Section 407(a), the Administrator may publish information about:",
+   "choices": [
+    "Nothing about pending matters",
+    "Only criminal convictions",
+    "Only settled cases",
+    "Any violation of the Act or a rule or order"
+   ],
+   "answer": 3,
+   "explanation": "Section 407(a)(3) allows publishing information concerning any violation.",
+   "source": "USA 1956, Sec. 407(a)(3)"
+  },
+  {
+   "id": "s63_remedies-086",
+   "q": "Under Section 407(b), for an investigation the Administrator may administer oaths, subpoena witnesses and:",
+   "choices": [
+    "Set criminal bail",
+    "Seize property without notice",
+    "Require the production of books, papers and records",
+    "Arrest witnesses"
+   ],
+   "answer": 2,
+   "explanation": "Section 407(b) covers oaths, subpoenas, compelling attendance, taking evidence and requiring production of records.",
+   "source": "USA 1956, Sec. 407(b)"
+  },
+  {
+   "id": "s63_remedies-087",
+   "q": "If a person refuses to obey a Section 407 subpoena, the Administrator may apply to a court, which may:",
+   "choices": [
+    "Order the person to appear and produce evidence, with contempt as the penalty",
+    "Grant the person immunity",
+    "Fine the Administrator",
+    "Dismiss the investigation"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(c) allows a court order, and failure to obey may be punished as contempt.",
+   "source": "USA 1956, Sec. 407(c)"
+  },
+  {
+   "id": "s63_remedies-088",
+   "q": "Under Section 407(d), a person may be compelled to testify but no individual may be prosecuted for the matter, except for:",
+   "choices": [
+    "Perjury or contempt committed in testifying",
+    "Any civil matter",
+    "Fraud in any later year",
+    "Tax violations"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(d) preserves prosecution for perjury or contempt committed in testifying.",
+   "source": "USA 1956, Sec. 407(d)"
+  },
+  {
+   "id": "s63_remedies-089",
+   "q": "Under Section 407(e), the Administrator may issue and enforce subpoenas at the request of:",
+   "choices": [
+    "A trade association",
+    "A foreign bank",
+    "A securities administrator of another state, if the conduct would violate this Act here",
+    "Any private litigant"
+   ],
+   "answer": 2,
+   "explanation": "Section 407(e) covers requests from another state's securities agency or administrator.",
+   "source": "USA 1956, Sec. 407(e)"
+  },
+  {
+   "id": "s63_remedies-090",
+   "q": "Under Section 408, the Administrator may issue a cease and desist order:",
+   "choices": [
+    "Only after a criminal conviction",
+    "Only after a jury trial",
+    "With or without a prior hearing",
+    "Only with the SEC's consent"
+   ],
+   "answer": 2,
+   "explanation": "Section 408(a) allows a cease and desist order with or without a prior hearing.",
+   "source": "USA 1956, Sec. 408(a)"
+  },
+  {
+   "id": "s63_remedies-091",
+   "q": "Under Section 408(b), a court action by the Administrator may seek an injunction, restraining order or:",
+   "choices": [
+    "Revocation of a driver's licence",
+    "Imprisonment of the defendant",
+    "A tax lien only",
+    "Writ of mandamus, and appointment of a receiver or conservator"
+   ],
+   "answer": 3,
+   "explanation": "Section 408(b) lists injunction, restraining order, mandamus, and a receiver or conservator.",
+   "source": "USA 1956, Sec. 408(b)"
+  },
+  {
+   "id": "s63_remedies-092",
+   "q": "Under Section 408(b), on a proper showing a court may order rescission, restitution or:",
+   "choices": [
+    "Deportation",
+    "Probation",
+    "Disgorgement",
+    "Forfeiture of citizenship"
+   ],
+   "answer": 2,
+   "explanation": "Section 408(b) lets the court order rescission, restitution or disgorgement.",
+   "source": "USA 1956, Sec. 408(b)"
+  },
+  {
+   "id": "s63_remedies-093",
+   "q": "Under Section 408(b), the court may not require the Administrator to:",
+   "choices": [
+    "Give notice",
+    "Appear in person",
+    "Post a bond",
+    "File a complaint"
+   ],
+   "answer": 2,
+   "explanation": "Section 408(b) says the court may not require the Administrator to post a bond.",
+   "source": "USA 1956, Sec. 408(b)"
+  },
+  {
+   "id": "s63_remedies-094",
+   "q": "Under Section 409(a), a willful violation of the Act is punishable by a fine of not more than $5,000 or imprisonment of not more than:",
+   "choices": [
+    "Six months, or both",
+    "Three years, or both",
+    "Ten years, or both",
+    "One year, or both"
+   ],
+   "answer": 1,
+   "explanation": "Section 409(a) sets a fine up to $5,000 or up to three years, or both.",
+   "source": "USA 1956, Sec. 409(a)"
+  },
+  {
+   "id": "s63_remedies-095",
+   "q": "Under Section 409(a), a person may not be imprisoned for violating a rule or order if he proves he:",
+   "choices": [
+    "Paid the fine",
+    "Had no knowledge of the rule or order",
+    "Held a licence",
+    "Was a first-time offender"
+   ],
+   "answer": 1,
+   "explanation": "Section 409(a) excludes imprisonment where the person proves no knowledge of the rule or order.",
+   "source": "USA 1956, Sec. 409(a)"
+  },
+  {
+   "id": "s63_remedies-096",
+   "q": "Under Section 409(a), a willful violation of Section 404 is criminal only if the person made the statement:",
+   "choices": [
+    "Knowing it to be false or misleading in a material respect",
+    "In writing only",
+    "Without a lawyer",
+    "To a regulator abroad"
+   ],
+   "answer": 0,
+   "explanation": "Section 409(a) covers willful 404 violations knowing the statement was false or misleading.",
+   "source": "USA 1956, Sec. 409(a)"
+  },
+  {
+   "id": "s63_remedies-097",
+   "q": "Under the bracketed text of Section 409(a), an indictment or information may not be returned more than how long after the alleged violation?",
+   "choices": [
+    "One year",
+    "Two years",
+    "Ten years",
+    "Five years"
+   ],
+   "answer": 3,
+   "explanation": "The bracketed sentence in Section 409(a) sets five years.",
+   "source": "USA 1956, Sec. 409(a)"
+  },
+  {
+   "id": "s63_remedies-098",
+   "q": "Under Section 409(b), the Administrator may refer evidence of violations to the:",
+   "choices": [
+    "Attorney general or proper district attorney",
+    "Customer",
+    "Stock exchange",
+    "Issuer's board"
+   ],
+   "answer": 0,
+   "explanation": "Section 409(b) names the attorney general or proper district attorney.",
+   "source": "USA 1956, Sec. 409(b)"
+  },
+  {
+   "id": "s63_remedies-099",
+   "q": "Under Section 409(c), the Act's criminal penalties:",
+   "choices": [
+    "Replace all other criminal laws",
+    "Do not limit the state's power to punish crimes by statute or common law",
+    "Bar prosecution under other laws",
+    "Apply only to brokers"
+   ],
+   "answer": 1,
+   "explanation": "Section 409(c) says nothing in the Act limits other state criminal power.",
+   "source": "USA 1956, Sec. 409(c)"
+  },
+  {
+   "id": "s63_remedies-100",
+   "q": "Under Section 410(a), a seller who violates Section 201(a) or 301 is liable to the buyer, who may recover the consideration paid plus:",
+   "choices": [
+    "Triple damages",
+    "Interest, costs and reasonable attorneys' fees, less income received",
+    "Nothing but the price",
+    "Only the commission"
+   ],
+   "answer": 1,
+   "explanation": "Section 410(a) allows recovery of consideration with interest, costs and attorneys' fees, less income received.",
+   "source": "USA 1956, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-101",
+   "q": "Under Section 410(a), a seller escapes liability for an untrue statement or omission by proving he:",
+   "choices": [
+    "Was paid on commission",
+    "Sold to few buyers",
+    "Is licensed",
+    "Did not know and, with reasonable care, could not have known"
+   ],
+   "answer": 3,
+   "explanation": "Section 410(a) puts the burden on the seller to prove lack of knowledge despite reasonable care.",
+   "source": "USA 1956, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-102",
+   "q": "Under Section 410(a), a buyer who no longer owns the security may recover:",
+   "choices": [
+    "Only interest",
+    "Damages",
+    "Nothing",
+    "A new security"
+   ],
+   "answer": 1,
+   "explanation": "Section 410(a) allows damages if the buyer no longer owns the security.",
+   "source": "USA 1956, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-103",
+   "q": "Under Section 410(a), to recover the consideration paid a buyer must tender:",
+   "choices": [
+    "A bond",
+    "A written apology",
+    "An affidavit only",
+    "The security and any income received on it"
+   ],
+   "answer": 3,
+   "explanation": "Section 410(a) recovery is upon tender of the security and any income received.",
+   "source": "USA 1956, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-104",
+   "q": "Under Section 410(b), an adviser who violates Section 102 or 405(b) is liable to the client for the consideration paid for advice and:",
+   "choices": [
+    "Only the fee",
+    "Any loss due to the advice, with interest, costs and attorneys' fees",
+    "Triple damages",
+    "The adviser's profit only"
+   ],
+   "answer": 1,
+   "explanation": "Section 410(b) covers consideration paid and any loss due to the advice, with interest, costs and fees.",
+   "source": "USA 1956, Sec. 410(b)"
+  },
+  {
+   "id": "s63_remedies-105",
+   "q": "Under Section 410(b)(2), a person who receives consideration for advice and uses a scheme to defraud the client is liable to:",
+   "choices": [
+    "Only the Administrator",
+    "The client",
+    "Only the SEC",
+    "No one"
+   ],
+   "answer": 1,
+   "explanation": "Section 410(b)(2) makes the adviser liable to that person.",
+   "source": "USA 1956, Sec. 410(b)(2)"
+  },
+  {
+   "id": "s63_remedies-106",
+   "q": "Under Section 410(c), who is also jointly and severally liable with a liable person?",
+   "choices": [
+    "Only the issuer's customers",
+    "Only the Administrator",
+    "Only foreign firms",
+    "Controlling persons, partners, officers and directors, unless they prove lack of knowledge"
+   ],
+   "answer": 3,
+   "explanation": "Section 410(c) extends liability to controlling persons and others unless they prove they could not have known.",
+   "source": "USA 1956, Sec. 410(c)"
+  },
+  {
+   "id": "s63_remedies-107",
+   "q": "Under Section 410(c), an employee is liable with a liable person if he:",
+   "choices": [
+    "Receives a salary",
+    "Reads the prospectus",
+    "Works at the firm",
+    "Materially aids in the conduct giving rise to the liability"
+   ],
+   "answer": 3,
+   "explanation": "Section 410(c) covers every employee who materially aids in the conduct.",
+   "source": "USA 1956, Sec. 410(c)"
+  },
+  {
+   "id": "s63_remedies-108",
+   "q": "Under Section 411(a), a person aggrieved by a final order may petition for judicial review within:",
+   "choices": [
+    "Six months",
+    "Sixty days after the order",
+    "One year",
+    "Ten days"
+   ],
+   "answer": 1,
+   "explanation": "Section 411(a) sets sixty days after entry of the order.",
+   "source": "USA 1956, Sec. 411(a)"
+  },
+  {
+   "id": "s63_remedies-109",
+   "q": "Under Section 411(a), the Administrator's findings of fact are conclusive if supported by:",
+   "choices": [
+    "A majority of staff",
+    "A jury",
+    "Competent, material and substantial evidence",
+    "Any evidence"
+   ],
+   "answer": 2,
+   "explanation": "Section 411(a) makes findings conclusive if supported by competent, material and substantial evidence.",
+   "source": "USA 1956, Sec. 411(a)"
+  },
+  {
+   "id": "s63_remedies-110",
+   "q": "Under Section 411(b), starting a judicial review proceeding:",
+   "choices": [
+    "Always stays the order",
+    "Does not stay the Administrator's order unless the court orders it",
+    "Waives the fine",
+    "Cancels the order"
+   ],
+   "answer": 1,
+   "explanation": "Section 411(b) says commencement is not a stay unless the court specifically orders one.",
+   "source": "USA 1956, Sec. 411(b)"
+  },
+  {
+   "id": "s63_remedies-111",
+   "q": "Under Section 412(a), the Administrator may adopt exemptions from the registration requirements of Sections 201 and 301 by rule when consistent with:",
+   "choices": [
+    "A vote of issuers",
+    "His own preference",
+    "SEC approval only",
+    "The public interest and the purposes of the Act"
+   ],
+   "answer": 3,
+   "explanation": "Section 412(a) allows rule exemptions consistent with the public interest and the Act's purposes.",
+   "source": "USA 1956, Sec. 412(a)"
+  },
+  {
+   "id": "s63_remedies-112",
+   "q": "Under Section 412(b), the Administrator may make, amend or rescind a rule only if the action is necessary or appropriate in the public interest or:",
+   "choices": [
+    "For staff convenience",
+    "For the protection of investors",
+    "For tax reasons",
+    "For issuer profit"
+   ],
+   "answer": 1,
+   "explanation": "Section 412(b) requires public interest or investor protection findings.",
+   "source": "USA 1956, Sec. 412(b)"
+  },
+  {
+   "id": "s63_remedies-113",
+   "q": "Under Section 412(c), the Administrator may by rule prescribe the form and content of financial statements and whether they must be:",
+   "choices": [
+    "Notarized only",
+    "Certified by independent or certified public accountants",
+    "Filed daily",
+    "Written in verse"
+   ],
+   "answer": 1,
+   "explanation": "Section 412(c) covers form, content, consolidation and certification of financial statements.",
+   "source": "USA 1956, Sec. 412(c)"
+  },
+  {
+   "id": "s63_remedies-114",
+   "q": "Under Section 412(c), required financial statements must be prepared in accordance with:",
+   "choices": [
+    "Tax code only",
+    "Foreign law only",
+    "Generally accepted accounting practices",
+    "Issuer's choice"
+   ],
+   "answer": 2,
+   "explanation": "Section 412(c) requires generally accepted accounting practices.",
+   "source": "USA 1956, Sec. 412(c)"
+  },
+  {
+   "id": "s63_remedies-115",
+   "q": "Under Section 412(b), in prescribing rules the Administrator may cooperate with other states and the SEC to achieve maximum:",
+   "choices": [
+    "Fees",
+    "Delays",
+    "Uniformity in registration statements and reports where practicable",
+    "Penalties"
+   ],
+   "answer": 2,
+   "explanation": "Section 412(b) encourages uniformity in form and content.",
+   "source": "USA 1956, Sec. 412(b)"
+  },
+  {
+   "id": "s63_remedies-116",
+   "q": "Under Section 304 qualification, which applies to registration?",
+   "choices": [
+    "Only large issuers",
+    "A security may be registered by qualification",
+    "Only bonds",
+    "Only foreign issuers"
+   ],
+   "answer": 1,
+   "explanation": "Section 304(a) says any security may be registered by qualification.",
+   "source": "USA 1956, Sec. 304(a)"
+  },
+  {
+   "id": "s63_remedies-117",
+   "q": "Under Section 303, registration by coordination applies to a security for which:",
+   "choices": [
+    "Only an exemption exists",
+    "Only a state filing exists",
+    "No federal filing exists",
+    "A registration statement has been filed under the Securities Act of 1933"
+   ],
+   "answer": 3,
+   "explanation": "Section 303(a) applies to a security with a Securities Act registration statement filed.",
+   "source": "USA 1956, Sec. 303(a)"
+  },
+  {
+   "id": "s63_remedies-118",
+   "q": "Under Section 302, registration by filing is limited to securities of issuers that meet:",
+   "choices": [
+    "Only SEC rules",
+    "The listed requirements in Section 302(a)",
+    "No requirements",
+    "Any requirement"
+   ],
+   "answer": 1,
+   "explanation": "Section 302(a) lists the securities that may be registered by filing.",
+   "source": "USA 1956, Sec. 302(a)"
+  },
+  {
+   "id": "s63_remedies-119",
+   "q": "The Official Comment to Section 306 says the fact that a statement became misleading after its effective date:",
+   "choices": [
+    "Is not a ground for a stop order revoking effectiveness under Clause (A)",
+    "Requires a new filing fee",
+    "Always requires a stop order",
+    "Voids the issuer's licence"
+   ],
+   "answer": 0,
+   "explanation": "Official Comment .01 to Section 306(a) says later developments are not a ground under Clause (A).",
+   "source": "USA 1956, Sec. 306, Official Comment .01"
+  },
+  {
+   "id": "s63_remedies-120",
+   "q": "Under the Official Comment to Section 306(a), Clause (D) is aimed at an enterprise like:",
+   "choices": [
+    "A farm",
+    "A department store",
+    "A bank",
+    "A racetrack or gambling casino in a state where such an enterprise is illegal"
+   ],
+   "answer": 3,
+   "explanation": "Comment .01 uses a racetrack or casino illegal where conducted as the example.",
+   "source": "USA 1956, Sec. 306, Official Comment .01"
+  },
+  {
+   "id": "s63_remedies-121",
+   "q": "Under Section 306(a)(2)(B), a stop order may follow a willful violation by the issuer, an underwriter or the person who:",
+   "choices": [
+    "Filed the registration statement",
+    "Read the prospectus",
+    "Audited the market",
+    "Bought the security"
+   ],
+   "answer": 0,
+   "explanation": "Section 306(a)(2)(B) covers willful violations in connection with the offering by listed persons.",
+   "source": "USA 1956, Sec. 306(a)(2)(B)"
+  },
+  {
+   "id": "s63_remedies-122",
+   "q": "Section 305(b) provides that when a registration statement is withdrawn before the effective date, the Administrator shall:",
+   "choices": [
+    "Refund the full fee",
+    "Retain part of the fee",
+    "Double the fee",
+    "Charge a penalty to the underwriter"
+   ],
+   "answer": 1,
+   "explanation": "Section 305(b) says a stated amount of the fee is retained on withdrawal or a pre-effective stop order.",
+   "source": "USA 1956, Sec. 305(b)"
+  },
+  {
+   "id": "s63_remedies-123",
+   "q": "Under Section 305(k), an amendment adding to the securities offered requires a late registration fee and:",
+   "choices": [
+    "No fee",
+    "A filing fee on the additional securities",
+    "A new prospectus only",
+    "A court order"
+   ],
+   "answer": 1,
+   "explanation": "Section 305(k) requires a late registration fee and a filing fee for the additional securities.",
+   "source": "USA 1956, Sec. 305(k)"
+  },
+  {
+   "id": "s63_remedies-124",
+   "q": "Under Section 305(k), an amendment relates back to the date of the sale if filed, with fees, within:",
+   "choices": [
+    "Six months of the sale",
+    "One month",
+    "One year",
+    "Ten days"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(k) sets six months from the date of the sale.",
+   "source": "USA 1956, Sec. 305(k)"
+  },
+  {
+   "id": "s63_remedies-125",
+   "q": "Under Section 305(f), in a non-issuer distribution, information may be required only if known to the filer or:",
+   "choices": [
+    "Required abroad",
+    "Requested by the press",
+    "Can be furnished without unreasonable effort or expense",
+    "Held by the SEC"
+   ],
+   "answer": 2,
+   "explanation": "Section 305(f) limits required information in non-issuer distributions.",
+   "source": "USA 1956, Sec. 305(f)"
+  },
+  {
+   "id": "s63_remedies-126",
+   "q": "Under Section 305(i), outstanding securities of the same class are considered registered for non-issuer transactions:",
+   "choices": [
+    "Only for a day",
+    "Never",
+    "So long as the registration statement is effective",
+    "Only for bonds"
+   ],
+   "answer": 2,
+   "explanation": "Section 305(i) treats outstanding securities of the class as registered while the statement is effective.",
+   "source": "USA 1956, Sec. 305(i)"
+  },
+  {
+   "id": "s63_remedies-127",
+   "q": "Section 405(a) says that filing a registration statement is not a finding by the Administrator that documents are:",
+   "choices": [
+    "Signed",
+    "True, complete and not misleading",
+    "Filed on time",
+    "Longer than a page"
+   ],
+   "answer": 1,
+   "explanation": "Section 405(a) says filing or registration is not such a finding.",
+   "source": "USA 1956, Sec. 405(a)"
+  },
+  {
+   "id": "s63_remedies-128",
+   "q": "A salesperson says a security is exempt and therefore approved by the state. Under Section 405 this is:",
+   "choices": [
+    "An unlawful representation",
+    "A required disclosure",
+    "Permitted to retail clients",
+    "Safe if accurate"
+   ],
+   "answer": 0,
+   "explanation": "Section 405(a) says an available exemption does not mean the Administrator approved the security.",
+   "source": "USA 1956, Sec. 405"
+  },
+  {
+   "id": "s63_remedies-129",
+   "q": "Under Section 404, a statement in a filing is judged by whether it is misleading:",
+   "choices": [
+    "Only years later",
+    "Only by the issuer",
+    "At the time and in light of the circumstances in which it is made",
+    "Only in court"
+   ],
+   "answer": 2,
+   "explanation": "Section 404 uses the time and circumstances standard.",
+   "source": "USA 1956, Sec. 404"
+  },
+  {
+   "id": "s63_remedies-130",
+   "q": "Under Section 406(b), the Act creates or derogates from which privilege?",
+   "choices": [
+    "It creates a new privilege",
+    "It grants immunity",
+    "It abolishes all privilege",
+    "Neither, as to existing privileges when evidence is subpoenaed from the Administrator"
+   ],
+   "answer": 3,
+   "explanation": "Section 406(b) says the Act neither creates nor derogates from existing privileges.",
+   "source": "USA 1956, Sec. 406(b)"
+  },
+  {
+   "id": "s63_remedies-131",
+   "q": "Section 408 lets the Administrator use a cease and desist order, a court action, or:",
+   "choices": [
+    "Only in federal court",
+    "Neither",
+    "Either or both",
+    "Only one, never both"
+   ],
+   "answer": 2,
+   "explanation": "Section 408 says either or both remedies.",
+   "source": "USA 1956, Sec. 408"
+  },
+  {
+   "id": "s63_remedies-132",
+   "q": "Under Section 410(a), a seller who offers a security in violation of Section 405(b) is liable to the:",
+   "choices": [
+    "Person buying the security",
+    "Issuer's board",
+    "Stock exchange",
+    "SEC"
+   ],
+   "answer": 0,
+   "explanation": "Section 410(a) lists 405(b) among violations giving the buyer a claim.",
+   "source": "USA 1956, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-133",
+   "q": "Under Section 410(a), a buyer may sue:",
+   "choices": [
+    "Only at law",
+    "Either at law or in equity",
+    "Only before the Administrator",
+    "Only in equity"
+   ],
+   "answer": 1,
+   "explanation": "Section 410(a) says the buyer may sue either at law or in equity.",
+   "source": "USA 1956, Sec. 410(a)"
+  },
+  {
+   "id": "s63_remedies-134",
+   "q": "Under Section 410(c), there is contribution among liable persons as in cases of:",
+   "choices": [
+    "Tax",
+    "Contract",
+    "Probate",
+    "Crime"
+   ],
+   "answer": 1,
+   "explanation": "Section 410(c) says there is contribution as in cases of contract.",
+   "source": "USA 1956, Sec. 410(c)"
+  },
+  {
+   "id": "s63_remedies-135",
+   "q": "Under Section 407(a)(2), the Administrator may require a person to file a statement in writing about the facts under investigation, under oath or:",
+   "choices": [
+    "Otherwise as he determines",
+    "Only by mail",
+    "Only before a judge",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "Section 407(a)(2) allows a written statement under oath or otherwise as determined.",
+   "source": "USA 1956, Sec. 407(a)(2)"
+  },
+  {
+   "id": "s63_remedies-136",
+   "q": "Section 409(a) fine for a willful violation is not more than:",
+   "choices": [
+    "$1 million",
+    "$500",
+    "$5,000",
+    "$50,000"
+   ],
+   "answer": 2,
+   "explanation": "Section 409(a) sets a fine of not more than $5,000.",
+   "source": "USA 1956, Sec. 409(a)"
+  },
+  {
+   "id": "s63_remedies-137",
+   "q": "Under Section 411(a), after the petition is served, the Administrator must certify and file in court:",
+   "choices": [
+    "A new order",
+    "A copy of the filing and the evidence on which the order was based",
+    "A bond",
+    "A fine"
+   ],
+   "answer": 1,
+   "explanation": "Section 411(a) requires certifying and filing the record.",
+   "source": "USA 1956, Sec. 411(a)"
+  },
+  {
+   "id": "s63_remedies-138",
+   "q": "Under Section 412(a), the Administrator may classify securities, persons and matters and:",
+   "choices": [
+    "Prescribe different requirements for different classes",
+    "Avoid rules entirely",
+    "Apply one rule to all",
+    "Ignore classes"
+   ],
+   "answer": 0,
+   "explanation": "Section 412(a) allows classification and different requirements.",
+   "source": "USA 1956, Sec. 412(a)"
   }
  ]
 }

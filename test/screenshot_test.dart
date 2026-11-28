@@ -98,7 +98,11 @@ Future<void> _snap(
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('generate store screenshots', (tester) async {
+  testWidgets(
+    'generate store screenshots',
+    // Goldens are generated on demand, not compared in the default run.
+    skip: Platform.environment['STORE_SHOTS'] == null,
+    (tester) async {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
@@ -216,5 +220,6 @@ void main() {
 
     await _snap(tester, const HomePage(), prefs, '10_home_dark',
         brightness: Brightness.dark);
-  });
+    },
+  );
 }

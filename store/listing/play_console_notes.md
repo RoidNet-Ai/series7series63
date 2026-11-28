@@ -17,7 +17,7 @@ Subscription metadata (read from lib/core/billing: product ids pro_monthly, pro_
 - pro_lifetime (12/40) one-time product, Name "Pro - Lifetime" (14/55)
 Prices are set by the user in the console.
 
-iOS (flutter-ios-store-listing): name "Series 7, 63 & SIE Exam Prep" (28), subtitle "FINRA and NASAA practice tests" (30), keyword field 98 chars with no word repeated from name or subtitle, no pricing in the description (renewal terms go in the IAP metadata and in the app).
+iOS (flutter-ios-store-listing): name "Series 7 63 SIE Exam Prep 2027" (28), subtitle "FINRA and NASAA practice tests" (30), keyword field 98 chars with no word repeated from name or subtitle, no pricing in the description (renewal terms go in the IAP metadata and in the app).
 
 Keyword cross-check: anthonyhayes.io/keyword-intent is the upstream data source behind keywords.roidnet.com (the tool's page calls that API), so it is the same Google Ads data and not an independent check. Its direct API returned 502 on 2026-11-27; the roidnet proxy answered. No differences could be measured.
 

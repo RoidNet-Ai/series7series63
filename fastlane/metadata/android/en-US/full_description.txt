@@ -1,0 +1,9 @@
+Original practice questions and timed mock exams for the SIE, Series 7 and Series 63.
+
+- Topic practice per exam, with explanations and rule references on every question
+- Mock exams at the real question count, time limit and pass mark (SIE 75q/105min, Series 7 125q/225min, Series 63 60q/75min)
+- Missed-question queue, bookmarks, search and stats by topic
+- No pass-probability claims: you see your own accuracy next to the pass mark
+- Offline-first, English.
+
+Prep material, not affiliated with FINRA or NASAA.

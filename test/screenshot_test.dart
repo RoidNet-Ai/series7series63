@@ -11,6 +11,8 @@ import 'package:series7series63/features/home/home_page.dart';
 import 'package:series7series63/features/quiz/quiz_page.dart';
 import 'package:series7series63/features/quiz/session.dart';
 import 'package:series7series63/features/stats/stats_page.dart';
+import 'package:series7series63/features/practice/practice_page.dart';
+import 'package:series7series63/features/search/search_page.dart';
 import 'package:series7series63/core/data/question_repository.dart';
 import 'package:series7series63/core/state/app_state.dart';
 import 'package:series7series63/core/theme/app_theme.dart';
@@ -49,8 +51,9 @@ Future<void> _loadFonts() async {
 Future<void> _pumpScreen(
   WidgetTester tester,
   Widget child,
-  SharedPreferences prefs,
-) async {
+  SharedPreferences prefs, {
+  Brightness brightness = Brightness.light,
+}) async {
   // Phone logical size (390x844 dp) at 3x so store-frame text reads
   // like a real phone, not a tablet.
   tester.view.physicalSize = const Size(1170, 2532);
@@ -65,7 +68,7 @@ Future<void> _pumpScreen(
         supportedLocales: const [Locale('en'), Locale('ar')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
         theme: () {
-          final t = AppTheme.build(Brightness.light);
+          final t = AppTheme.build(brightness);
           return t.copyWith(
               textTheme: t.textTheme.apply(fontFamilyFallback: ['NotoArabic']));
         }(),
@@ -73,6 +76,8 @@ Future<void> _pumpScreen(
       ),
     ),
   );
+  // Question bank loads over real async IO; give it time before settling.
+  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 2)));
   await tester.pumpAndSettle();
 }
 
@@ -80,9 +85,10 @@ Future<void> _snap(
   WidgetTester tester,
   Widget child,
   SharedPreferences prefs,
-  String name,
-) async {
-  await _pumpScreen(tester, child, prefs);
+  String name, {
+  Brightness brightness = Brightness.light,
+}) async {
+  await _pumpScreen(tester, child, prefs, brightness: brightness);
   await expectLater(
     find.byType(MaterialApp),
     matchesGoldenFile('$_dir/$name.png'),
@@ -188,5 +194,27 @@ void main() {
 
     await _snap(tester, const ExamPage(), prefs, '04_exam');
     await _snap(tester, const StatsPage(), prefs, '05_stats');
+    await _snap(tester, const PracticePage(), prefs, '07_practice');
+    // Dark quiz question (settings page overflows in golden layout).
+    await _pumpScreen(tester, QuizPage(key: UniqueKey(), config: quiz), prefs,
+        brightness: Brightness.dark);
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('$_dir/08_dark_quiz.png'),
+    );
+
+    // Search with a real query so results lead the frame.
+    await _pumpScreen(tester, const SearchPage(), prefs);
+    await tester.enterText(find.byType(TextField), 'straddle');
+    await tester.pumpAndSettle();
+    await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 1)));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('$_dir/09_search.png'),
+    );
+
+    await _snap(tester, const HomePage(), prefs, '10_home_dark',
+        brightness: Brightness.dark);
   });
 }

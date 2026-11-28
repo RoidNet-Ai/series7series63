@@ -936,6 +936,58 @@
    "answer": 2,
    "explanation": "Rule 10b-18(b)(1) is the one broker or dealer condition.",
    "source": "17 CFR 240.10b-18(b)(1)"
+  },
+  {
+   "id": "s7_rules-073",
+   "q": "Under SEC Rule 10b-10, a broker-dealer must give a customer written confirmation of a transaction:",
+   "choices": [
+    "At or before completion of the transaction",
+    "At year end",
+    "Only on request",
+    "Within 90 days"
+   ],
+   "answer": 0,
+   "explanation": "Rule 10b-10(a) requires disclosure in writing at or before completion of the transaction.",
+   "source": "17 CFR 240.10b-10(a)"
+  },
+  {
+   "id": "s7_rules-074",
+   "q": "A Rule 10b-10 confirmation must state whether the broker-dealer acted as agent or as:",
+   "choices": [
+    "Transfer agent",
+    "Clearing exchange",
+    "Issuer's counsel",
+    "Principal for its own account"
+   ],
+   "answer": 3,
+   "explanation": "Rule 10b-10(a)(2) requires disclosure of whether the firm acted as agent, agent for both sides, or principal.",
+   "source": "17 CFR 240.10b-10(a)(2)"
+  },
+  {
+   "id": "s7_rules-075",
+   "q": "Rule 10b-10 does not require confirmations for transactions in:",
+   "choices": [
+    "Common stocks",
+    "Corporate bonds",
+    "Listed options",
+    "U.S. Savings Bonds"
+   ],
+   "answer": 3,
+   "explanation": "Rule 10b-10(a) excludes U.S. Savings Bonds and municipal securities from its confirmation requirement.",
+   "source": "17 CFR 240.10b-10(a)"
+  },
+  {
+   "id": "s7_rules-076",
+   "q": "For a callable debt security, a Rule 10b-10 confirmation must include a statement that the bond:",
+   "choices": [
+    "Is insured",
+    "Pays no interest",
+    "Has no market",
+    "May be redeemed before maturity, which could affect the yield"
+   ],
+   "answer": 3,
+   "explanation": "Rule 10b-10(a)(4) requires a statement that the debt security may be redeemed before maturity and that this could affect yield.",
+   "source": "17 CFR 240.10b-10(a)(4)"
   }
  ]
 }

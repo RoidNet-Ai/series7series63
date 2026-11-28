@@ -546,6 +546,175 @@
    "answer": 3,
    "explanation": "Section 401(g)(4) lists soliciting, offering or negotiating for the sale of, or selling, investment advisory services.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 401(g)"
+  },
+  {
+   "id": "s63_ia-043",
+   "q": "Under SEC Rule 206(4)-2 (the custody rule), an adviser with custody of client funds must keep them with a:",
+   "choices": [
+    "Client's employer",
+    "Qualified custodian",
+    "State agency",
+    "Related broker only"
+   ],
+   "answer": 1,
+   "explanation": "Rule 206(4)-2(a)(1) requires client funds and securities to be maintained by a qualified custodian.",
+   "source": "17 CFR 275.206(4)-2(a)(1)"
+  },
+  {
+   "id": "s63_ia-044",
+   "q": "Under the custody rule, an adviser that opens a custodial account for a client must notify the client in writing of:",
+   "choices": [
+    "The custodian's name, address and how assets are held",
+    "The names of other clients",
+    "The custodian's tax rate",
+    "The adviser's profit for the year"
+   ],
+   "answer": 0,
+   "explanation": "Rule 206(4)-2(a)(2) requires written notice of the qualified custodian's name, address, and the manner in which funds or securities are maintained.",
+   "source": "17 CFR 275.206(4)-2(a)(2)"
+  },
+  {
+   "id": "s63_ia-045",
+   "q": "Under the custody rule, the adviser must have a reasonable basis, after due inquiry, for believing the custodian sends each client an account statement at least:",
+   "choices": [
+    "Monthly only",
+    "Annually",
+    "Every two years",
+    "Quarterly"
+   ],
+   "answer": 3,
+   "explanation": "Rule 206(4)-2(a)(3) requires statements at least quarterly.",
+   "source": "17 CFR 275.206(4)-2(a)(3)"
+  },
+  {
+   "id": "s63_ia-046",
+   "q": "Under the custody rule, client funds and securities over which an adviser has custody must generally be verified by an independent public accountant by actual examination:",
+   "choices": [
+    "Only at registration",
+    "Only when a client complains",
+    "Every five years",
+    "At least once each calendar year"
+   ],
+   "answer": 3,
+   "explanation": "Rule 206(4)-2(a)(4) requires verification at least once during each calendar year, except as the rule provides.",
+   "source": "17 CFR 275.206(4)-2(a)(4)"
+  },
+  {
+   "id": "s63_ia-047",
+   "q": "Under the custody rule, an adviser may use a mutual fund's transfer agent instead of a qualified custodian for:",
+   "choices": [
+    "Bank deposits",
+    "Real estate",
+    "Shares of an open-end investment company",
+    "Any listed stock"
+   ],
+   "answer": 2,
+   "explanation": "Rule 206(4)-2(b)(1) permits the transfer agent for shares of a mutual fund.",
+   "source": "17 CFR 275.206(4)-2(b)(1)"
+  },
+  {
+   "id": "s63_ia-048",
+   "q": "Under SEC Rule 204-3, an adviser must deliver its current brochure to a client or prospective client:",
+   "choices": [
+    "Within one year after the contract",
+    "After the first fee is paid",
+    "Before or at the time of entering into the advisory contract",
+    "Only on request"
+   ],
+   "answer": 2,
+   "explanation": "Rule 204-3(b)(1) requires delivery before or at the time of entering the contract.",
+   "source": "17 CFR 275.204-3(b)(1)"
+  },
+  {
+   "id": "s63_ia-049",
+   "q": "Under Rule 204-3, if the brochure has material changes since the last annual update, the adviser must deliver the brochure or a summary of changes to each client annually within how many days after fiscal year end?",
+   "choices": [
+    "30 days",
+    "60 days",
+    "120 days",
+    "180 days"
+   ],
+   "answer": 2,
+   "explanation": "Rule 204-3(b)(2) sets 120 days after the end of the adviser's fiscal year, without charge.",
+   "source": "17 CFR 275.204-3(b)(2)"
+  },
+  {
+   "id": "s63_ia-050",
+   "q": "Under Rule 204-3, a brochure need not be delivered to a client who receives only impersonal advice for which the adviser charges less than:",
+   "choices": [
+    "$50 per year",
+    "$500 per year",
+    "$1,000 per month",
+    "$5,000 per year"
+   ],
+   "answer": 1,
+   "explanation": "Rule 204-3(c)(1)(ii) exempts impersonal advice priced below $500 per year.",
+   "source": "17 CFR 275.204-3(c)(1)(ii)"
+  },
+  {
+   "id": "s63_ia-051",
+   "q": "Under SEC Rule 204A-1, a registered adviser's code of ethics must require access persons to submit quarterly transaction reports no later than how many days after quarter end?",
+   "choices": [
+    "10 days",
+    "30 days",
+    "45 days",
+    "90 days"
+   ],
+   "answer": 1,
+   "explanation": "Rule 204A-1(b)(2)(ii) sets 30 days after the end of each calendar quarter.",
+   "source": "17 CFR 275.204A-1(b)(2)(ii)"
+  },
+  {
+   "id": "s63_ia-052",
+   "q": "Under Rule 204A-1, an access person must submit an initial holdings report no later than how many days after becoming an access person?",
+   "choices": [
+    "10 days",
+    "30 days",
+    "45 days",
+    "60 days"
+   ],
+   "answer": 0,
+   "explanation": "Rule 204A-1(b)(1)(ii)(A) requires the report within 10 days, with information current as of a date no more than 45 days before.",
+   "source": "17 CFR 275.204A-1(b)(1)(ii)(A)"
+  },
+  {
+   "id": "s63_ia-053",
+   "q": "Under Rule 204A-1, access persons must submit a holdings report at least once in each:",
+   "choices": [
+    "Month",
+    "12-month period",
+    "Quarter",
+    "Five-year period"
+   ],
+   "answer": 1,
+   "explanation": "Rule 204A-1(b)(1)(ii)(B) requires a report at least once each 12-month period.",
+   "source": "17 CFR 275.204A-1(b)(1)(ii)(B)"
+  },
+  {
+   "id": "s63_ia-054",
+   "q": "Under Rule 204A-1, an adviser's code of ethics must require access persons to get the adviser's approval before acquiring beneficial ownership in:",
+   "choices": [
+    "A US Treasury bill",
+    "Any mutual fund",
+    "A bank deposit",
+    "An initial public offering or a limited offering"
+   ],
+   "answer": 3,
+   "explanation": "Rule 204A-1(c) requires pre-approval for IPOs and limited offerings.",
+   "source": "17 CFR 275.204A-1(c)"
+  },
+  {
+   "id": "s63_ia-055",
+   "q": "Under Rule 204A-1, a code of ethics must require supervised persons to report violations promptly to the:",
+   "choices": [
+    "Local newspaper",
+    "Chief compliance officer or a designated person",
+    "State legislature",
+    "Client"
+   ],
+   "answer": 1,
+   "explanation": "Rule 204A-1(a)(4) requires prompt reporting to the chief compliance officer or another person designated in the code.",
+   "source": "17 CFR 275.204A-1(a)(4)"
   }
  ]
 }

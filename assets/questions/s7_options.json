@@ -637,6 +637,331 @@
    "answer": 2,
    "explanation": "Intrinsic value = 33 - 30 = 3. Time value = premium - intrinsic = 1.5 - 3 = -1.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (values: premium, intrinsic and time)"
+  },
+  {
+   "id": "s7_options-050",
+   "q": "An investor buys 1 XYZ 50 call at a premium of $3. The break-even at expiration is:",
+   "choices": [
+    "$47",
+    "$50",
+    "$53",
+    "$56"
+   ],
+   "answer": 2,
+   "explanation": "Call break-even is strike plus premium: 50 + 3 = 53.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-051",
+   "q": "An investor buys 1 XYZ 40 put at a premium of $2. The break-even at expiration is:",
+   "choices": [
+    "$36",
+    "$38",
+    "$40",
+    "$42"
+   ],
+   "answer": 1,
+   "explanation": "Put break-even is strike minus premium: 40 - 2 = 38.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-052",
+   "q": "The maximum loss for the buyer of a call is:",
+   "choices": [
+    "The premium paid",
+    "The strike price",
+    "Zero",
+    "Unlimited"
+   ],
+   "answer": 0,
+   "explanation": "A long option's risk is limited to the premium.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-053",
+   "q": "The maximum loss for an uncovered call writer is:",
+   "choices": [
+    "Zero",
+    "The strike price",
+    "The premium received",
+    "Unlimited"
+   ],
+   "answer": 3,
+   "explanation": "A naked call has unlimited upside risk.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-054",
+   "q": "The maximum gain for the writer of a put is:",
+   "choices": [
+    "The premium received",
+    "Zero",
+    "The strike price",
+    "Unlimited"
+   ],
+   "answer": 0,
+   "explanation": "Short option gains are limited to the premium.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-055",
+   "q": "An investor owns 100 XYZ and sells a call on it. This is a:",
+   "choices": [
+    "Straddle",
+    "Protective put",
+    "Covered call",
+    "Naked call"
+   ],
+   "answer": 2,
+   "explanation": "Selling a call against owned stock is a covered call.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-056",
+   "q": "An investor owns 100 XYZ and buys a put on it. This is a:",
+   "choices": [
+    "Spread",
+    "Protective put",
+    "Covered call",
+    "Straddle"
+   ],
+   "answer": 1,
+   "explanation": "A long put on owned stock is a protective put.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-057",
+   "q": "A long straddle consists of:",
+   "choices": [
+    "Selling two puts",
+    "Selling a call and buying a put",
+    "Buying a call and a put with the same strike and expiration",
+    "Buying two calls"
+   ],
+   "answer": 2,
+   "explanation": "A long straddle buys both a call and a put at the same strike.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-058",
+   "q": "An investor who buys a straddle expects the stock to:",
+   "choices": [
+    "Move sharply in either direction",
+    "Stay flat",
+    "Rise slowly",
+    "Pay a dividend"
+   ],
+   "answer": 0,
+   "explanation": "A long straddle profits from a large move.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-059",
+   "q": "A short straddle profits most when the stock:",
+   "choices": [
+    "Moves sharply up",
+    "Splits",
+    "Moves sharply down",
+    "Stays near the strike"
+   ],
+   "answer": 3,
+   "explanation": "A short straddle gains if the price stays near the strike.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-060",
+   "q": "A bull call spread is created by:",
+   "choices": [
+    "Buying a lower strike call and selling a higher strike call",
+    "Buying a higher strike call and selling a lower strike call",
+    "Buying two puts",
+    "Selling two calls"
+   ],
+   "answer": 0,
+   "explanation": "Bull call spreads buy the lower strike and sell the higher strike.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-061",
+   "q": "A bear put spread is created by:",
+   "choices": [
+    "Selling two calls",
+    "Buying two calls",
+    "Buying a lower strike put and selling a higher strike put",
+    "Buying a higher strike put and selling a lower strike put"
+   ],
+   "answer": 3,
+   "explanation": "Bear put spreads buy the higher strike put.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-062",
+   "q": "An option's time value equals:",
+   "choices": [
+    "Intrinsic value only",
+    "Premium minus intrinsic value",
+    "Strike minus price",
+    "Premium plus intrinsic value"
+   ],
+   "answer": 1,
+   "explanation": "Time value is the premium over intrinsic value.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-063",
+   "q": "A call option with a strike of 50 on a stock at 56 has intrinsic value of:",
+   "choices": [
+    "$0",
+    "$6",
+    "$50",
+    "$56"
+   ],
+   "answer": 1,
+   "explanation": "Intrinsic value of a call is stock price minus strike when positive: 56 - 50 = 6.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-064",
+   "q": "A put option with a strike of 50 on a stock at 56 has intrinsic value of:",
+   "choices": [
+    "$0",
+    "$6",
+    "$50",
+    "$56"
+   ],
+   "answer": 0,
+   "explanation": "A put is out of the money when stock is above strike, so intrinsic value is zero.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-065",
+   "q": "A put with a strike of 60 on a stock at 52 has intrinsic value of:",
+   "choices": [
+    "$0",
+    "$8",
+    "$52",
+    "$60"
+   ],
+   "answer": 1,
+   "explanation": "Intrinsic value of a put is strike minus price: 60 - 52 = 8.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-066",
+   "q": "The Options Clearing Corporation (OCC):",
+   "choices": [
+    "Sets stock prices",
+    "Underwrites bonds",
+    "Issues and guarantees listed options",
+    "Writes tax rules"
+   ],
+   "answer": 2,
+   "explanation": "The OCC issues and guarantees listed options.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-067",
+   "q": "A listed equity option generally expires on the:",
+   "choices": [
+    "Third Friday of the expiration month",
+    "Last day of the year",
+    "Tenth of the month",
+    "First Monday"
+   ],
+   "answer": 0,
+   "explanation": "Standard monthly equity options expire the third Friday.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-068",
+   "q": "Before a customer's options account may trade, the firm must obtain a signed options agreement within:",
+   "choices": [
+    "15 days after approval",
+    "One year",
+    "30 days after",
+    "One day before"
+   ],
+   "answer": 0,
+   "explanation": "FINRA Rule 2360 requires the signed agreement within 15 days after account approval.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-069",
+   "q": "The options disclosure document that must be given to customers is:",
+   "choices": [
+    "The prospectus",
+    "Form U4",
+    "Form ADV",
+    "Characteristics and Risks of Standardized Options"
+   ],
+   "answer": 3,
+   "explanation": "The OCC options disclosure document has this name.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-070",
+   "q": "An investor sells a call on stock the investor does not own. The investor is:",
+   "choices": [
+    "Protected",
+    "Naked, with unlimited risk",
+    "Hedged",
+    "Covered"
+   ],
+   "answer": 1,
+   "explanation": "An uncovered call has unlimited risk.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-071",
+   "q": "A LEAPS option has an expiration of up to about:",
+   "choices": [
+    "Ten years",
+    "One week",
+    "Three years",
+    "One month"
+   ],
+   "answer": 2,
+   "explanation": "Long-term equity anticipation securities run up to about three years.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-072",
+   "q": "A customer who sells a put expects the stock to:",
+   "choices": [
+    "Be delisted",
+    "Fall sharply",
+    "Split",
+    "Stay flat or rise"
+   ],
+   "answer": 3,
+   "explanation": "A put writer is neutral to bullish.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-073",
+   "q": "A customer buys a call. The customer is:",
+   "choices": [
+    "Hedged",
+    "Bearish",
+    "Bullish",
+    "Neutral"
+   ],
+   "answer": 2,
+   "explanation": "A long call is a bullish position.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
+  },
+  {
+   "id": "s7_options-074",
+   "q": "A customer buys a put. The customer is:",
+   "choices": [
+    "Bullish",
+    "Bearish",
+    "Neutral",
+    "Long stock"
+   ],
+   "answer": 1,
+   "explanation": "A long put is a bearish position.",
+   "source": "FINRA Series 7 content outline, Function 4 (options and securities products)"
   }
  ]
 }

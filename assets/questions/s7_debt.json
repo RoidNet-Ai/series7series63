@@ -663,6 +663,266 @@
    "answer": 2,
    "explanation": "Each 32nd is 1/32 of a point. 99 + 12/32 = 99.37500 points, so $993.7500 per $1,000, $993.75 rounded.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (Treasury quotations)"
+  },
+  {
+   "id": "s7_debt-052",
+   "q": "A bond with a $1,000 par pays 6% and trades at 90. Its current yield is closest to:",
+   "choices": [
+    "5.4%",
+    "6.0%",
+    "6.7%",
+    "9.0%"
+   ],
+   "answer": 2,
+   "explanation": "Current yield is annual interest over price: $60 divided by $900 is 6.67%.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-053",
+   "q": "A bond with a $1,000 par pays 8% and trades at 110. Its current yield is closest to:",
+   "choices": [
+    "7.3%",
+    "8.0%",
+    "8.8%",
+    "11.0%"
+   ],
+   "answer": 0,
+   "explanation": "Current yield is $80 divided by $1,100, about 7.27%.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-054",
+   "q": "A bond's yield to maturity is the:",
+   "choices": [
+    "Coupon rate",
+    "Annualized return if held to maturity and coupons reinvested",
+    "Dividend yield",
+    "Current yield only"
+   ],
+   "answer": 1,
+   "explanation": "YTM is the annualized return to maturity.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-055",
+   "q": "For a premium bond, which relationship holds?",
+   "choices": [
+    "All equal",
+    "Current yield < YTM",
+    "Coupon rate < current yield",
+    "Coupon rate > current yield > yield to maturity"
+   ],
+   "answer": 3,
+   "explanation": "Premium bonds have coupon above current yield and YTM.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-056",
+   "q": "For a discount bond, which relationship holds?",
+   "choices": [
+    "Coupon rate > current yield",
+    "All equal",
+    "Coupon rate < current yield < yield to maturity",
+    "YTM < coupon"
+   ],
+   "answer": 2,
+   "explanation": "Discount bonds have a coupon below current yield and YTM.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-057",
+   "q": "A callable bond is most likely to be called when interest rates:",
+   "choices": [
+    "Double",
+    "Fall",
+    "Rise",
+    "Stay the same"
+   ],
+   "answer": 1,
+   "explanation": "Issuers call bonds to refinance at lower rates.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-058",
+   "q": "Which bond has the longest duration, all else equal?",
+   "choices": [
+    "A long maturity, low coupon bond",
+    "A short maturity, high coupon bond",
+    "A T-bill",
+    "A money market instrument"
+   ],
+   "answer": 0,
+   "explanation": "Longer maturity and lower coupon increase duration.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-059",
+   "q": "A general obligation municipal bond is backed by:",
+   "choices": [
+    "The federal government",
+    "The issuer's taxing power",
+    "A bank letter",
+    "Project revenue"
+   ],
+   "answer": 1,
+   "explanation": "GO bonds rely on taxing power.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-060",
+   "q": "A revenue bond is backed by:",
+   "choices": [
+    "FDIC insurance",
+    "The taxing power",
+    "Revenue from the financed facility",
+    "The Treasury"
+   ],
+   "answer": 2,
+   "explanation": "Revenue bonds are repaid from project revenue.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-061",
+   "q": "A corporate bond rated BBB or higher by S&P is considered:",
+   "choices": [
+    "Investment grade",
+    "Defaulted",
+    "Speculative",
+    "High yield"
+   ],
+   "answer": 0,
+   "explanation": "BBB-/Baa3 and above are investment grade.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-062",
+   "q": "Bonds rated below investment grade are commonly called:",
+   "choices": [
+    "Agencies",
+    "Municipals",
+    "Treasuries",
+    "High yield or junk bonds"
+   ],
+   "answer": 3,
+   "explanation": "Below BBB- is speculative grade.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-063",
+   "q": "A Treasury inflation-protected security (TIPS) adjusts its:",
+   "choices": [
+    "Issuer",
+    "Currency",
+    "Principal for inflation",
+    "Maturity"
+   ],
+   "answer": 2,
+   "explanation": "TIPS principal adjusts with CPI.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-064",
+   "q": "Accrued interest on a corporate bond is calculated using a:",
+   "choices": [
+    "365-day year",
+    "360-day year with 30-day months",
+    "Actual calendar",
+    "252-day year"
+   ],
+   "answer": 1,
+   "explanation": "Corporate and municipal accruals use 30/360.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-065",
+   "q": "Accrued interest on a Treasury note is calculated using:",
+   "choices": [
+    "Monthly basis",
+    "30/360",
+    "Actual days elapsed over actual days in the year",
+    "360-day year only"
+   ],
+   "answer": 2,
+   "explanation": "Treasuries use actual/actual.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-066",
+   "q": "Corporate bonds settle regular way on:",
+   "choices": [
+    "T+5",
+    "T+3",
+    "Same day",
+    "The next business day after the trade (T+1)"
+   ],
+   "answer": 3,
+   "explanation": "Since 2024, regular-way settlement for most securities is T+1.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-067",
+   "q": "A sinking fund is used to:",
+   "choices": [
+    "Fund options",
+    "Retire part of a bond issue before maturity",
+    "Buy stock",
+    "Pay dividends"
+   ],
+   "answer": 1,
+   "explanation": "Sinking funds retire debt in stages.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-068",
+   "q": "A debenture is a bond backed by:",
+   "choices": [
+    "The issuer's general credit",
+    "Federal guarantee",
+    "Real estate",
+    "Specific collateral"
+   ],
+   "answer": 0,
+   "explanation": "Debentures are unsecured.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-069",
+   "q": "A mortgage bond is secured by:",
+   "choices": [
+    "Treasury stock",
+    "The SEC",
+    "The issuer's name",
+    "Real property"
+   ],
+   "answer": 3,
+   "explanation": "Mortgage bonds are backed by real property.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-070",
+   "q": "Ginnie Mae securities are backed by:",
+   "choices": [
+    "The full faith and credit of the US government",
+    "A bank",
+    "The state",
+    "Fannie Mae"
+   ],
+   "answer": 0,
+   "explanation": "GNMA securities carry the full faith and credit of the US.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_debt-071",
+   "q": "A collateralized mortgage obligation (CMO) divides mortgage cash flows into:",
+   "choices": [
+    "Shares",
+    "Warrants",
+    "Options",
+    "Tranches"
+   ],
+   "answer": 3,
+   "explanation": "CMOs are structured into tranches.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
   }
  ]
 }

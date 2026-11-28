@@ -13,7 +13,7 @@ The Series 7 is a long exam, so short and focused sessions work well. Pick a top
 
 The Series 7 also tests numbers. Calculation questions on yields, margin and options breakeven have their answers computed by code, so the math is checked.
 
-✅ 331 Series 7 practice questions
+✅ 396 Series 7 practice questions
 ✅ A missed-questions list, where a question leaves the list after two correct answers in a row
 
 📊 SIE Practice Test by Topic
@@ -36,7 +36,7 @@ Set a daily goal, keep your streak and watch your accuracy by topic. Search ever
 
 🔒 Original Content
 
-Every question was written for this app. None are copied from an exam provider, and none are the questions on the real exam. The app has 918 questions today, which is smaller than the real exam pools, and the bank keeps growing. Your accuracy in the app shows how your practice is going. It does not predict your result on the real exam.
+Every question was written for this app. None are copied from an exam provider, and none are the questions on the real exam. The app has 983 questions today, which is smaller than the real exam pools, and the bank keeps growing. Your accuracy in the app shows how your practice is going. It does not predict your result on the real exam.
 
 💎 Free and Pro
 

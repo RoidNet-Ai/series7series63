@@ -611,6 +611,266 @@
    "answer": 0,
    "explanation": "EBIT = 2000 - 1200 - 300 = 500. EBT = 500 - 100 = 400. Net income = 400 x (1 - 0.40) = 240.0.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (income statement: EBIT, EBT, net profit)"
+  },
+  {
+   "id": "s7_equity-048",
+   "q": "A stock pays a $2.00 annual dividend and trades at $50. The dividend yield is:",
+   "choices": [
+    "2%",
+    "4%",
+    "5%",
+    "25%"
+   ],
+   "answer": 1,
+   "explanation": "Dividend yield is dividend over price: 2 divided by 50 is 4%.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-049",
+   "q": "A company earned $5 million with 2 million shares outstanding. Earnings per share is:",
+   "choices": [
+    "$0.40",
+    "$2.50",
+    "$5.00",
+    "$10.00"
+   ],
+   "answer": 1,
+   "explanation": "EPS is net income divided by shares: 5 divided by 2.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-050",
+   "q": "A stock trading at $60 with EPS of $3 has a price-to-earnings ratio of:",
+   "choices": [
+    "5",
+    "18",
+    "20",
+    "180"
+   ],
+   "answer": 2,
+   "explanation": "P/E is price over earnings: 60 divided by 3.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-051",
+   "q": "Current assets of $400,000 and current liabilities of $200,000 give a current ratio of:",
+   "choices": [
+    "0.5 to 1",
+    "1 to 1",
+    "2 to 1",
+    "4 to 1"
+   ],
+   "answer": 2,
+   "explanation": "Current ratio is current assets over current liabilities.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-052",
+   "q": "The quick (acid test) ratio excludes:",
+   "choices": [
+    "Receivables",
+    "Cash",
+    "Inventory",
+    "Marketable securities"
+   ],
+   "answer": 2,
+   "explanation": "Quick ratio removes inventory from current assets.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-053",
+   "q": "Book value per share equals:",
+   "choices": [
+    "Net worth divided by shares outstanding",
+    "Price times shares",
+    "Dividends per share",
+    "Revenue per share"
+   ],
+   "answer": 0,
+   "explanation": "Book value is equity divided by shares.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-054",
+   "q": "Working capital equals:",
+   "choices": [
+    "Current assets minus current liabilities",
+    "Sales minus costs",
+    "Total assets minus liabilities",
+    "Cash plus debt"
+   ],
+   "answer": 0,
+   "explanation": "Working capital is current assets less current liabilities.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-055",
+   "q": "A company with a high debt-to-equity ratio has:",
+   "choices": [
+    "High financial leverage",
+    "More equity than debt",
+    "No risk",
+    "No dividends possible"
+   ],
+   "answer": 0,
+   "explanation": "A high ratio signals heavy use of debt.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-056",
+   "q": "Cumulative preferred stock means that:",
+   "choices": [
+    "It converts automatically",
+    "It carries votes",
+    "It matures",
+    "Missed dividends must be paid before common dividends"
+   ],
+   "answer": 3,
+   "explanation": "Cumulative preferred accumulates unpaid dividends.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-057",
+   "q": "Convertible preferred stock can be exchanged for:",
+   "choices": [
+    "Treasuries",
+    "Bonds",
+    "Cash only",
+    "Common stock at a set ratio"
+   ],
+   "answer": 3,
+   "explanation": "Convertible preferred is convertible into common.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-058",
+   "q": "A bond convertible at $50 per share, par $1,000, converts into:",
+   "choices": [
+    "10 shares",
+    "20 shares",
+    "50 shares",
+    "200 shares"
+   ],
+   "answer": 1,
+   "explanation": "Conversion ratio is par over conversion price: 1,000 divided by 50.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-059",
+   "q": "Treasury stock is stock that:",
+   "choices": [
+    "Is held by the US Treasury",
+    "Pays no dividends only",
+    "Was issued and later repurchased by the issuer",
+    "Has never been issued"
+   ],
+   "answer": 2,
+   "explanation": "Treasury stock is issued stock bought back by the company.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-060",
+   "q": "Stock dividends are paid in:",
+   "choices": [
+    "Bonds",
+    "Additional shares",
+    "Options",
+    "Cash"
+   ],
+   "answer": 1,
+   "explanation": "A stock dividend gives extra shares.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-061",
+   "q": "The ex-dividend date is the first day on which the stock trades:",
+   "choices": [
+    "At par",
+    "Through the SEC",
+    "Without the right to the declared dividend",
+    "With the dividend"
+   ],
+   "answer": 2,
+   "explanation": "Buyers on or after the ex-date do not receive the dividend.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-062",
+   "q": "With T+1 settlement, the ex-dividend date is:",
+   "choices": [
+    "The same day as the record date",
+    "One day after",
+    "One day before the record date",
+    "Two days before"
+   ],
+   "answer": 0,
+   "explanation": "With T+1 the ex-date equals the record date.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-063",
+   "q": "Which dividend date is the date the board declares the dividend?",
+   "choices": [
+    "Payable date",
+    "Ex-date",
+    "Record date",
+    "Declaration date"
+   ],
+   "answer": 3,
+   "explanation": "The board announces on the declaration date.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-064",
+   "q": "Rule 144 covers:",
+   "choices": [
+    "Resales of restricted and control securities",
+    "Margin loans",
+    "Options trading",
+    "IPO pricing"
+   ],
+   "answer": 0,
+   "explanation": "Rule 144 provides a safe harbor for resales of restricted and control securities.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-065",
+   "q": "Holders of common stock typically have:",
+   "choices": [
+    "A fixed maturity",
+    "Voting rights and preemptive rights where provided",
+    "Guaranteed dividends",
+    "A claim ahead of bondholders"
+   ],
+   "answer": 1,
+   "explanation": "Common holders vote and may have preemptive rights.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-066",
+   "q": "A growth stock typically pays:",
+   "choices": [
+    "Little or no dividend",
+    "Fixed coupons",
+    "Only bond interest",
+    "High dividends"
+   ],
+   "answer": 0,
+   "explanation": "Growth companies reinvest earnings.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
+  },
+  {
+   "id": "s7_equity-067",
+   "q": "Beta measures a security's:",
+   "choices": [
+    "Dividend yield",
+    "Credit rating",
+    "Maturity",
+    "Volatility relative to the market"
+   ],
+   "answer": 3,
+   "explanation": "Beta is relative market volatility.",
+   "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
   }
  ]
 }

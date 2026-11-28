@@ -1196,6 +1196,396 @@
    "answer": 0,
    "explanation": "The study guide says the Series 63 does not test the Uniform Securities Act of 2002.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
+  },
+  {
+   "id": "s63_secs-093",
+   "q": "Under Section 306(a), a stop order requires that the order be in the public interest and that:",
+   "choices": [
+    "The issuer be insolvent",
+    "The offering exceed $1 million",
+    "One of the listed grounds exists",
+    "A customer file a complaint"
+   ],
+   "answer": 2,
+   "explanation": "Section 306(a)(1) requires the public interest finding and 306(a)(2) lists the grounds.",
+   "source": "USA 1956, Sec. 306(a)"
+  },
+  {
+   "id": "s63_secs-094",
+   "q": "A stop order under Section 306(a)(2)(A) may be based on a registration statement that, as of its effective date, is:",
+   "choices": [
+    "Filed by a broker-dealer",
+    "Written in plain English",
+    "Longer than the prospectus",
+    "Incomplete in a material respect or misleading about a material fact"
+   ],
+   "answer": 3,
+   "explanation": "Section 306(a)(2)(A) covers statements incomplete in a material respect or false or misleading about a material fact.",
+   "source": "USA 1956, Sec. 306(a)(2)(A)"
+  },
+  {
+   "id": "s63_secs-095",
+   "q": "Which is a Section 306(a)(2) ground for a stop order?",
+   "choices": [
+    "The issuer has one office only",
+    "The issuer has lost money in two years",
+    "The issuer sells only one product",
+    "The issuer's business includes activities that are illegal where performed"
+   ],
+   "answer": 3,
+   "explanation": "Section 306(a)(2)(D) covers an enterprise or method of business that includes activities illegal where performed.",
+   "source": "USA 1956, Sec. 306(a)(2)(D)"
+  },
+  {
+   "id": "s63_secs-096",
+   "q": "Which is a Section 306(a)(2) ground for a stop order?",
+   "choices": [
+    "A security with a high stock price",
+    "An issuer with foreign directors",
+    "A security registered by notification that is not eligible for that registration",
+    "An offering with many underwriters"
+   ],
+   "answer": 2,
+   "explanation": "Section 306(a)(2)(G) covers a security sought to be registered by notification that is not eligible for it.",
+   "source": "USA 1956, Sec. 306(a)(2)(G)"
+  },
+  {
+   "id": "s63_secs-097",
+   "q": "Which is a Section 306(a)(2) ground for a stop order?",
+   "choices": [
+    "A change in the issuer's logo",
+    "A late tax filing by an investor",
+    "Failure to comply with the Section 303(b)(4) undertaking for a registration by coordination",
+    "An increase in the stock price"
+   ],
+   "answer": 2,
+   "explanation": "Section 306(a)(2)(H) covers a failure to comply with the Section 303(b)(4) undertaking.",
+   "source": "USA 1956, Sec. 306(a)(2)(H)"
+  },
+  {
+   "id": "s63_secs-098",
+   "q": "If a registrant fails to pay the proper filing fee, under Section 306(a)(2)(I) the Administrator may enter:",
+   "choices": [
+    "A permanent bar on all offerings",
+    "A fine of $10,000",
+    "A criminal referral only",
+    "Only a denial order, vacated when the deficiency is corrected"
+   ],
+   "answer": 3,
+   "explanation": "Section 306(a)(2)(I) limits the Administrator to a denial order, to be vacated once the deficiency is corrected.",
+   "source": "USA 1956, Sec. 306(a)(2)(I)"
+  },
+  {
+   "id": "s63_secs-099",
+   "q": "Under Section 306(a)(2)(C), the Administrator may not institute a proceeding against an effective registration statement based on another order or injunction more than how long after that order or injunction?",
+   "choices": [
+    "30 days",
+    "One year",
+    "Six months",
+    "Five years"
+   ],
+   "answer": 1,
+   "explanation": "Section 306(a)(2)(C)(i) sets one year from the date of the order or injunction relied on.",
+   "source": "USA 1956, Sec. 306(a)(2)(C)"
+  },
+  {
+   "id": "s63_secs-100",
+   "q": "Under Section 306(a), the Administrator may not begin a stop order proceeding against an effective registration statement on a fact known when it became effective unless the proceeding begins within:",
+   "choices": [
+    "One year",
+    "Ninety days",
+    "Ten days",
+    "Thirty days"
+   ],
+   "answer": 3,
+   "explanation": "The last paragraph of Section 306(a) sets thirty days after the effective date.",
+   "source": "USA 1956, Sec. 306(a)"
+  },
+  {
+   "id": "s63_secs-101",
+   "q": "Under Section 306(b), the Administrator may summarily postpone or suspend a registration statement's effectiveness:",
+   "choices": [
+    "For one year only",
+    "Only after a final hearing",
+    "With the issuer's consent only",
+    "Pending final determination of the proceeding"
+   ],
+   "answer": 3,
+   "explanation": "Section 306(b) allows a summary order pending final determination.",
+   "source": "USA 1956, Sec. 306(b)"
+  },
+  {
+   "id": "s63_secs-102",
+   "q": "After a summary order under Section 306(b), the Administrator must notify each affected person that a hearing will be set down within fifteen days after receipt of a:",
+   "choices": [
+    "Court order",
+    "Complaint from a customer",
+    "Written request",
+    "Federal filing"
+   ],
+   "answer": 2,
+   "explanation": "Section 306(b) says the matter will be set for hearing within fifteen days after receipt of a written request.",
+   "source": "USA 1956, Sec. 306(b)"
+  },
+  {
+   "id": "s63_secs-103",
+   "q": "Except for a summary order, Section 306(c) says a stop order may not be entered without notice, an opportunity for hearing, and:",
+   "choices": [
+    "A jury verdict",
+    "Written findings of fact and conclusions of law",
+    "The issuer's consent",
+    "An SEC approval"
+   ],
+   "answer": 1,
+   "explanation": "Section 306(c) requires appropriate prior notice, opportunity for hearing and written findings of fact and conclusions of law.",
+   "source": "USA 1956, Sec. 306(c)"
+  },
+  {
+   "id": "s63_secs-104",
+   "q": "Section 306(d) allows the Administrator to vacate or modify a stop order if the conditions that prompted it have:",
+   "choices": [
+    "Been paid by the issuer",
+    "Never existed",
+    "Changed, or it is otherwise in the public interest",
+    "Been reported by the press"
+   ],
+   "answer": 2,
+   "explanation": "Section 306(d) lets the Administrator vacate or modify if conditions changed or it is otherwise in the public interest.",
+   "source": "USA 1956, Sec. 306(d)"
+  },
+  {
+   "id": "s63_secs-105",
+   "q": "In a Section 306 proceeding against an effective registration statement, accuracy of the statement is judged as of:",
+   "choices": [
+    "Its effective date",
+    "The date of the first sale",
+    "The date of the hearing",
+    "The issuer's fiscal year end"
+   ],
+   "answer": 0,
+   "explanation": "Section 306(a)(2)(A) tests the registration statement as of its effective date, as the official comment explains.",
+   "source": "USA 1956, Sec. 306, Official Comment .01"
+  },
+  {
+   "id": "s63_secs-106",
+   "q": "Under Section 305(a), a registration statement may be filed by the issuer, another person on whose behalf the offering is made, or a:",
+   "choices": [
+    "Transfer agent only",
+    "Stock exchange only",
+    "Customer of the issuer",
+    "Registered broker-dealer"
+   ],
+   "answer": 3,
+   "explanation": "Section 305(a) lists the issuer, any other person on whose behalf the offering is to be made, or a registered broker-dealer.",
+   "source": "USA 1956, Sec. 305(a)"
+  },
+  {
+   "id": "s63_secs-107",
+   "q": "Under Section 305(c), every registration statement must specify the amount of securities to be offered in the state, the states where filings are made, and any:",
+   "choices": [
+    "Marketing budget",
+    "Adverse order, judgment or decree in connection with the offering",
+    "Customer list",
+    "Executive salaries"
+   ],
+   "answer": 1,
+   "explanation": "Section 305(c)(3) requires disclosure of adverse orders, judgments or decrees from regulators or courts.",
+   "source": "USA 1956, Sec. 305(c)"
+  },
+  {
+   "id": "s63_secs-108",
+   "q": "Under Section 305(d), a document filed under the Act may be incorporated by reference in a registration statement to the extent that it is:",
+   "choices": [
+    "Filed in another country",
+    "Unsigned",
+    "Currently accurate",
+    "Over five years old"
+   ],
+   "answer": 2,
+   "explanation": "Section 305(d) allows incorporation by reference to the extent the document is currently accurate.",
+   "source": "USA 1956, Sec. 305(d)"
+  },
+  {
+   "id": "s63_secs-109",
+   "q": "Under Section 305(g), the Administrator may require securities issued to a promoter for a consideration substantially different from the offering price to be:",
+   "choices": [
+    "Cancelled",
+    "Registered twice",
+    "Sold at once",
+    "Deposited in escrow"
+   ],
+   "answer": 3,
+   "explanation": "Section 305(g)(1) allows an escrow requirement, and (g)(2) allows impounding of proceeds.",
+   "source": "USA 1956, Sec. 305(g)"
+  },
+  {
+   "id": "s63_secs-110",
+   "q": "Under Section 305(g), the Administrator may require that proceeds from sales of a registered security in the state be:",
+   "choices": [
+    "Impounded until the issuer receives a specified amount",
+    "Returned to the issuer monthly",
+    "Paid to the Administrator",
+    "Invested in bonds"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(g)(2) allows impounding of proceeds until a specified amount is received.",
+   "source": "USA 1956, Sec. 305(g)(2)"
+  },
+  {
+   "id": "s63_secs-111",
+   "q": "Under Section 305(h), the Administrator may require that a signed copy of each subscription or sale contract be filed or preserved for up to:",
+   "choices": [
+    "Three years",
+    "One year",
+    "Ten years",
+    "Six months"
+   ],
+   "answer": 0,
+   "explanation": "Section 305(h) allows preservation for any period up to three years specified in the rule or order.",
+   "source": "USA 1956, Sec. 305(h)"
+  },
+  {
+   "id": "s63_secs-112",
+   "q": "Under Section 305(i), a registration statement is effective for how long, or for any longer period during which the security is being offered in a non-exempted transaction by or for the issuer?",
+   "choices": [
+    "Two years",
+    "Six months",
+    "Five years",
+    "One year"
+   ],
+   "answer": 3,
+   "explanation": "Section 305(i) sets one year from the effective date.",
+   "source": "USA 1956, Sec. 305(i)"
+  },
+  {
+   "id": "s63_secs-113",
+   "q": "Under Section 305(i), a registration statement may not be withdrawn for one year from its effective date if:",
+   "choices": [
+    "The state fee was waived",
+    "The issuer is profitable",
+    "A broker-dealer objects",
+    "Securities of the same class are outstanding"
+   ],
+   "answer": 3,
+   "explanation": "Section 305(i) bars withdrawal for one year from the effective date if any securities of the same class are outstanding.",
+   "source": "USA 1956, Sec. 305(i)"
+  },
+  {
+   "id": "s63_secs-114",
+   "q": "Under Section 305(j), while a registration statement is effective, the Administrator may require reports to keep it current no more often than:",
+   "choices": [
+    "Weekly",
+    "Daily",
+    "Quarterly",
+    "Monthly"
+   ],
+   "answer": 2,
+   "explanation": "Section 305(j) allows reports not more often than quarterly.",
+   "source": "USA 1956, Sec. 305(j)"
+  },
+  {
+   "id": "s63_secs-115",
+   "q": "Under Section 305(k), a post-effective amendment that increases the securities offered is allowed if the public offering price and underwriters' discounts and commissions are:",
+   "choices": [
+    "Doubled",
+    "Waived",
+    "Not changed",
+    "Raised"
+   ],
+   "answer": 2,
+   "explanation": "Section 305(k) requires that the price and discounts and commissions not change from the amounts the Administrator was told.",
+   "source": "USA 1956, Sec. 305(k)"
+  },
+  {
+   "id": "s63_secs-116",
+   "q": "Under Section 305(l), the Administrator may require that a prospectus be sent or given to each person to whom an offer is made:",
+   "choices": [
+    "Within a year",
+    "After the sale",
+    "Only on request",
+    "Before the sale of the security"
+   ],
+   "answer": 3,
+   "explanation": "Section 305(l) allows a prospectus to be given before the sale, following Securities Act prospectus delivery requirements.",
+   "source": "USA 1956, Sec. 305(l)"
+  },
+  {
+   "id": "s63_secs-117",
+   "q": "Under Section 305(e), the Administrator may by rule or otherwise permit the omission of:",
+   "choices": [
+    "The issuer's name",
+    "The filing fee",
+    "Any item of information or document from a registration statement",
+    "The effective date"
+   ],
+   "answer": 2,
+   "explanation": "Section 305(e) allows omission of any item of information or document.",
+   "source": "USA 1956, Sec. 305(e)"
+  },
+  {
+   "id": "s63_secs-118",
+   "q": "Under Section 404, it is unlawful to make a statement in a filed document that is false or misleading in any material respect:",
+   "choices": [
+    "At the time and in light of the circumstances it was made",
+    "Only if the filer profited",
+    "Only if later proven in court",
+    "Only in a prospectus"
+   ],
+   "answer": 0,
+   "explanation": "Section 404 prohibits statements false or misleading in any material respect at the time and in light of the circumstances.",
+   "source": "USA 1956, Sec. 404"
+  },
+  {
+   "id": "s63_secs-119",
+   "q": "Under Section 405(a), the fact that a security is effectively registered means the Administrator has:",
+   "choices": [
+    "Verified every filing",
+    "Not passed on its merits or recommended it",
+    "Guaranteed its value",
+    "Approved its price"
+   ],
+   "answer": 1,
+   "explanation": "Section 405(a) says registration is not a finding that documents are true and complete, nor approval of merits.",
+   "source": "USA 1956, Sec. 405(a)"
+  },
+  {
+   "id": "s63_secs-120",
+   "q": "Under Section 405(b), it is unlawful to tell a customer that registration means:",
+   "choices": [
+    "The filing was made",
+    "The Administrator approved or recommended the security",
+    "The security may be sold in the state",
+    "The security is registered"
+   ],
+   "answer": 1,
+   "explanation": "Section 405(b) bars any representation inconsistent with 405(a).",
+   "source": "USA 1956, Sec. 405(b)"
+  },
+  {
+   "id": "s63_secs-121",
+   "q": "Under Section 405(a), the availability of an exemption for a security means the Administrator has:",
+   "choices": [
+    "Reviewed its financials",
+    "Approved its merits",
+    "Guaranteed its sale",
+    "Not approved or recommended the security"
+   ],
+   "answer": 3,
+   "explanation": "Section 405(a) says the availability of an exemption does not mean the Administrator passed on its merits.",
+   "source": "USA 1956, Sec. 405(a)"
+  },
+  {
+   "id": "s63_secs-122",
+   "q": "A broker-dealer tells a client that a state-registered offering is safe because the state \"approved\" it. Under Section 405 this is:",
+   "choices": [
+    "Permitted for retail clients",
+    "Required disclosure",
+    "An unlawful representation",
+    "Permitted if in writing"
+   ],
+   "answer": 2,
+   "explanation": "Section 405(b) makes it unlawful to represent that registration means approval of the merits.",
+   "source": "USA 1956, Sec. 405(b)"
   }
  ]
 }

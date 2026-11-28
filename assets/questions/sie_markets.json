@@ -312,6 +312,136 @@
    "answer": 3,
    "explanation": "Crossing the 5% threshold triggers a beneficial ownership report, Schedule 13D or the shorter 13G where eligible.",
    "source": "Securities Exchange Act of 1934, Section 13(d)"
+  },
+  {
+   "id": "sie_markets-025",
+   "q": "The primary market is where:",
+   "choices": [
+    "Issuers sell new securities and receive the proceeds",
+    "Investors trade with each other",
+    "Only bonds trade",
+    "Only options trade"
+   ],
+   "answer": 0,
+   "explanation": "New issues are sold in the primary market.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-026",
+   "q": "The secondary market is where:",
+   "choices": [
+    "Issuers sell new shares",
+    "The SEC trades",
+    "Investors trade previously issued securities with each other",
+    "Banks lend"
+   ],
+   "answer": 2,
+   "explanation": "Secondary trading does not raise capital for the issuer.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-027",
+   "q": "An initial public offering (IPO) is:",
+   "choices": [
+    "A stock split",
+    "A dividend",
+    "A bond redemption",
+    "The first sale of a company's stock to the public"
+   ],
+   "answer": 3,
+   "explanation": "An IPO is the first public offering of equity.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-028",
+   "q": "An investment banker that underwrites a new issue acts as:",
+   "choices": [
+    "The issuer's auditor",
+    "A transfer agent only",
+    "An intermediary between issuer and investors",
+    "A regulator"
+   ],
+   "answer": 2,
+   "explanation": "Underwriters distribute securities for the issuer.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-029",
+   "q": "In a firm commitment underwriting, the underwriter:",
+   "choices": [
+    "Guarantees no price",
+    "Buys the whole issue and bears the risk of resale",
+    "Acts only as agent",
+    "Only advises"
+   ],
+   "answer": 1,
+   "explanation": "Firm commitment means the underwriter takes the unsold risk.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-030",
+   "q": "In a best efforts underwriting, the underwriter:",
+   "choices": [
+    "Guarantees the price",
+    "Pays the issuer first",
+    "Acts as agent and does not guarantee the sale of the issue",
+    "Buys all the shares"
+   ],
+   "answer": 2,
+   "explanation": "Best efforts means no purchase commitment.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-031",
+   "q": "The offering price of a new issue is set:",
+   "choices": [
+    "By FINRA",
+    "By the SEC",
+    "By each investor",
+    "By the issuer and underwriter at the time of the offering"
+   ],
+   "answer": 3,
+   "explanation": "The issuer and underwriters negotiate the price.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-032",
+   "q": "A market maker:",
+   "choices": [
+    "Works only for the SEC",
+    "Only buys",
+    "Quotes two-sided prices and stands ready to buy or sell",
+    "Only sells"
+   ],
+   "answer": 2,
+   "explanation": "Market makers quote bid and ask prices.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-033",
+   "q": "The bid price is the price at which a market maker is willing to:",
+   "choices": [
+    "Issue",
+    "Sell",
+    "Lend",
+    "Buy"
+   ],
+   "answer": 3,
+   "explanation": "Bid is the buy price.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_markets-034",
+   "q": "The spread is the difference between:",
+   "choices": [
+    "The bid and the ask",
+    "Par and maturity",
+    "Issue and call",
+    "Cost and tax"
+   ],
+   "answer": 0,
+   "explanation": "The spread is ask minus bid.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
   }
  ]
 }

@@ -676,6 +676,149 @@
    "answer": 1,
    "explanation": "Rule 3110(c)(1) requires an annual review reasonably designed to detect and prevent violations.",
    "source": "FINRA Rule 3110(c)(1)"
+  },
+  {
+   "id": "sie_regs-053",
+   "q": "The SEC was created by the:",
+   "choices": [
+    "Securities Exchange Act of 1934",
+    "Investment Company Act of 1940",
+    "Securities Act of 1933",
+    "Trust Indenture Act"
+   ],
+   "answer": 0,
+   "explanation": "The 1934 Act created the SEC.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-054",
+   "q": "The Securities Act of 1933 mainly regulates:",
+   "choices": [
+    "Mutual fund taxation",
+    "Bank deposits",
+    "The primary market and new issues",
+    "Secondary trading"
+   ],
+   "answer": 2,
+   "explanation": "The 1933 Act governs registration of new offerings.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-055",
+   "q": "The Investment Advisers Act of 1940 regulates:",
+   "choices": [
+    "Banks",
+    "Exchanges",
+    "Mutual funds only",
+    "Investment advisers"
+   ],
+   "answer": 3,
+   "explanation": "The Advisers Act regulates advice providers.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-056",
+   "q": "The Investment Company Act of 1940 regulates:",
+   "choices": [
+    "Exchanges",
+    "Advisers only",
+    "Banks",
+    "Mutual funds and other investment companies"
+   ],
+   "answer": 3,
+   "explanation": "It regulates investment companies.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-057",
+   "q": "FINRA is:",
+   "choices": [
+    "A stock exchange",
+    "A self-regulatory organization for broker-dealers",
+    "A federal bank",
+    "A court"
+   ],
+   "answer": 1,
+   "explanation": "FINRA is the SRO overseeing broker-dealers.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-058",
+   "q": "The Municipal Securities Rulemaking Board (MSRB) writes rules for:",
+   "choices": [
+    "Mutual funds",
+    "Banks",
+    "Municipal securities dealers",
+    "Insurers"
+   ],
+   "answer": 2,
+   "explanation": "The MSRB regulates municipal securities dealers.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-059",
+   "q": "Insider trading is trading on:",
+   "choices": [
+    "Old reports",
+    "Material nonpublic information",
+    "Public news",
+    "Analyst opinions"
+   ],
+   "answer": 1,
+   "explanation": "Trading on material nonpublic information is prohibited.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-060",
+   "q": "Front running is:",
+   "choices": [
+    "Posting a quote",
+    "Tracking a trade",
+    "Filling an order first-in first-out",
+    "Trading ahead of a customer order to profit from its expected impact"
+   ],
+   "answer": 3,
+   "explanation": "Front running misuses customer order information.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-061",
+   "q": "Churning is:",
+   "choices": [
+    "Splitting stock",
+    "Excessive trading in a customer account to generate commissions",
+    "Paying dividends",
+    "Rolling a bond"
+   ],
+   "answer": 1,
+   "explanation": "Churning is excessive trading for commissions.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-062",
+   "q": "A broker-dealer's customer recommendation must be:",
+   "choices": [
+    "Limited to proprietary products",
+    "In the customer's best interest",
+    "Most profitable to the firm",
+    "Random"
+   ],
+   "answer": 1,
+   "explanation": "Reg BI requires acting in a retail customer's best interest.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
+  },
+  {
+   "id": "sie_regs-063",
+   "q": "A customer complaint must be kept by the firm for at least:",
+   "choices": [
+    "Ten years",
+    "Four years",
+    "One year",
+    "One month"
+   ],
+   "answer": 1,
+   "explanation": "FINRA Rule 4513 requires keeping complaint records for four years.",
+   "source": "FINRA SIE content outline, Section 1 (markets)"
   }
  ]
 }

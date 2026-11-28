@@ -364,6 +364,253 @@
    "answer": 1,
    "explanation": "Broker-dealers file a SAR for transactions of at least $5,000 that they know or suspect involve illegal activity. They cannot tell the customer a SAR was filed.",
    "source": "FINRA Rule 3310, Bank Secrecy Act"
+  },
+  {
+   "id": "sie_trading-029",
+   "q": "A limit order to buy executes only at:",
+   "choices": [
+    "The close",
+    "The limit price or lower",
+    "The limit price or higher",
+    "Any price"
+   ],
+   "answer": 1,
+   "explanation": "A buy limit executes at the limit or better (lower).",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-030",
+   "q": "A market order is executed:",
+   "choices": [
+    "Only at a stated price",
+    "Next week",
+    "Immediately at the best available price",
+    "At the close only"
+   ],
+   "answer": 2,
+   "explanation": "Market orders prioritize speed.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-031",
+   "q": "A stop order becomes a market order when:",
+   "choices": [
+    "The order is entered",
+    "The customer calls",
+    "The stop price is reached or passed",
+    "The market closes"
+   ],
+   "answer": 2,
+   "explanation": "A stop converts to a market order when triggered.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-032",
+   "q": "A buy stop order is placed:",
+   "choices": [
+    "Above the current market price",
+    "Below the current price",
+    "At par",
+    "At the bid only"
+   ],
+   "answer": 0,
+   "explanation": "A buy stop is entered above the market.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-033",
+   "q": "A sell stop order is placed:",
+   "choices": [
+    "Below the current market price",
+    "Above the current price",
+    "At the ask",
+    "At par"
+   ],
+   "answer": 0,
+   "explanation": "A sell stop is entered below the market.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-034",
+   "q": "A day order that is not executed by the close is:",
+   "choices": [
+    "Cancelled",
+    "Filled at par",
+    "Doubled",
+    "Carried to tomorrow"
+   ],
+   "answer": 0,
+   "explanation": "Day orders expire at the close.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-035",
+   "q": "A good-til-cancelled (GTC) order stays in force until:",
+   "choices": [
+    "The customer sleeps",
+    "Filled, cancelled or the firm's maximum period",
+    "One hour",
+    "The close"
+   ],
+   "answer": 1,
+   "explanation": "GTC orders remain until executed or cancelled, subject to firm policy.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-036",
+   "q": "A fill-or-kill order must be:",
+   "choices": [
+    "Partly filled",
+    "Filled at the close",
+    "Held overnight",
+    "Filled in its entirety immediately or cancelled"
+   ],
+   "answer": 3,
+   "explanation": "FOK requires immediate full execution.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-037",
+   "q": "An immediate-or-cancel order allows:",
+   "choices": [
+    "Overnight holding",
+    "Execution at any price",
+    "Partial execution with the rest cancelled",
+    "Only full execution"
+   ],
+   "answer": 2,
+   "explanation": "IOC fills what it can immediately and cancels the rest.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-038",
+   "q": "A short sale is the sale of a security the seller:",
+   "choices": [
+    "Owns and holds",
+    "Does not own, borrowed for delivery",
+    "Just bought",
+    "Is gifting"
+   ],
+   "answer": 1,
+   "explanation": "Short sellers borrow securities to deliver.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-039",
+   "q": "A short seller profits if the price of the stock:",
+   "choices": [
+    "Is split",
+    "Stays unchanged",
+    "Rises",
+    "Falls"
+   ],
+   "answer": 3,
+   "explanation": "Short sales gain when prices fall.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-040",
+   "q": "A cash account customer must pay for a purchase in full:",
+   "choices": [
+    "After one year",
+    "Within the settlement and payment period",
+    "At the next statement",
+    "Never"
+   ],
+   "answer": 1,
+   "explanation": "Cash accounts require full payment promptly under Regulation T.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-041",
+   "q": "A margin account allows a customer to:",
+   "choices": [
+    "Trade without ID",
+    "Receive free research",
+    "Borrow part of the purchase price from the broker-dealer",
+    "Avoid all fees"
+   ],
+   "answer": 2,
+   "explanation": "Margin accounts permit borrowing against securities.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-042",
+   "q": "A customer buys stock on margin. The loan from the broker-dealer is the:",
+   "choices": [
+    "Par value",
+    "Equity",
+    "Debit balance",
+    "Credit balance"
+   ],
+   "answer": 2,
+   "explanation": "The amount borrowed is the debit balance.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-043",
+   "q": "A joint account with right of survivorship passes the deceased owner's share to:",
+   "choices": [
+    "The firm",
+    "The surviving owner",
+    "The estate",
+    "The state"
+   ],
+   "answer": 1,
+   "explanation": "JTWROS passes to the survivor.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-044",
+   "q": "A trust account is opened with the:",
+   "choices": [
+    "Beneficiary only",
+    "Trustee, acting under the trust document",
+    "Regulator",
+    "Firm's lawyer"
+   ],
+   "answer": 1,
+   "explanation": "The trustee is authorized to act.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-045",
+   "q": "A discretionary account allows the registered representative to:",
+   "choices": [
+    "Decide which security, how much, and when, within written authority",
+    "Change the client's name",
+    "Lend client money",
+    "Trade without any paperwork"
+   ],
+   "answer": 0,
+   "explanation": "Discretion requires written authorization and approval.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-046",
+   "q": "A customer account record must include the customer's:",
+   "choices": [
+    "Favorite color",
+    "Pet's name",
+    "Passwords",
+    "Name, address and whether of legal age"
+   ],
+   "answer": 3,
+   "explanation": "Account records need identifying information.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
+  },
+  {
+   "id": "sie_trading-047",
+   "q": "The Securities Investor Protection Corporation (SIPC) protects customers if:",
+   "choices": [
+    "A fund underperforms",
+    "A stock loses value",
+    "The market falls",
+    "A member brokerage fails and assets are missing"
+   ],
+   "answer": 3,
+   "explanation": "SIPC protects against brokerage failure, not market loss.",
+   "source": "FINRA SIE content outline, Section 3 (trading and customer accounts)"
   }
  ]
 }

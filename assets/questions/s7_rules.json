@@ -1066,6 +1066,97 @@
    "answer": 0,
    "explanation": "Rule 433(c)(2)(i) requires a legend, and (c)(2)(ii) allows an email address and web location for getting the documents.",
    "source": "17 CFR 230.433(c)(2)"
+  },
+  {
+   "id": "s7_rules-083",
+   "q": "Under Regulation S-P, a broker-dealer may disclose a consumer's nonpublic personal information to a nonaffiliated third party under the general rule only if the consumer was given an initial notice, an opt out notice and a reasonable chance to opt out, and:",
+   "choices": [
+    "The SEC approves each case",
+    "The firm pays a fee",
+    "The consumer does not opt out",
+    "The consumer is over 65"
+   ],
+   "answer": 2,
+   "explanation": "Rule 248.10(a)(1) lists four conditions, ending with the consumer not opting out.",
+   "source": "17 CFR 248.10(a)(1)"
+  },
+  {
+   "id": "s7_rules-084",
+   "q": "Under Regulation S-P, if a firm mails the notices, a reasonable opportunity to opt out includes allowing at least how many days to opt out?",
+   "choices": [
+    "5 days",
+    "10 days",
+    "30 days",
+    "90 days"
+   ],
+   "answer": 2,
+   "explanation": "Rule 248.10(a)(3)(i) gives the example of 30 days after the date the notices were mailed.",
+   "source": "17 CFR 248.10(a)(3)(i)"
+  },
+  {
+   "id": "s7_rules-085",
+   "q": "Under Regulation S-P, a firm must give a new customer an initial privacy notice:",
+   "choices": [
+    "Within one year",
+    "Only if the customer asks",
+    "Not later than when the customer relationship is established",
+    "After the first trade settles"
+   ],
+   "answer": 2,
+   "explanation": "Rule 248.4(a)(1) requires the notice not later than when the customer relationship is established, except as the rule provides.",
+   "source": "17 CFR 248.4(a)(1)"
+  },
+  {
+   "id": "s7_rules-086",
+   "q": "Under Regulation S-P, a firm that is not relying on the exception must provide an annual privacy notice to customers:",
+   "choices": [
+    "At least once in any 12 consecutive months during the relationship",
+    "Every five years",
+    "Only when policies change",
+    "Only to former customers"
+   ],
+   "answer": 0,
+   "explanation": "Rule 248.5(a)(1) says annually means at least once in any period of 12 consecutive months during the relationship, except as 248.5(e) provides.",
+   "source": "17 CFR 248.5(a)(1)"
+  },
+  {
+   "id": "s7_rules-087",
+   "q": "Under Regulation S-P, a firm is not required to send an annual privacy notice to a:",
+   "choices": [
+    "Former customer",
+    "Joint account holder",
+    "New customer",
+    "Current retail customer"
+   ],
+   "answer": 0,
+   "explanation": "Rule 248.5(b)(1) says no annual notice is required for a former customer, for example after a brokerage account is closed.",
+   "source": "17 CFR 248.5(b)"
+  },
+  {
+   "id": "s7_rules-088",
+   "q": "Under SEC Rule 17a-4(c), a broker-dealer must keep account cards and records on the terms of opening and maintaining a customer account for at least how long after the account is closed?",
+   "choices": [
+    "Three years",
+    "One year",
+    "Six years",
+    "Ten years"
+   ],
+   "answer": 2,
+   "explanation": "Rule 17a-4(c) sets not less than six years after the closing of the account.",
+   "source": "17 CFR 240.17a-4(c)"
+  },
+  {
+   "id": "s7_rules-089",
+   "q": "Under SEC Rule 17a-4(a), records such as the blotters required by Rule 17a-3(a)(1) must be preserved for at least how long, with the first two years in an easily accessible place?",
+   "choices": [
+    "Three years",
+    "Six years",
+    "Ten years",
+    "Two years"
+   ],
+   "answer": 1,
+   "explanation": "Rule 17a-4(a) covers records under 17a-3(a)(1) through (3) and (5) with a six-year retention.",
+   "source": "17 CFR 240.17a-4(a)"
   }
  ]
 }

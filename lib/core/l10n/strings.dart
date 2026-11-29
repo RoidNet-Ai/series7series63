@@ -225,7 +225,7 @@ class Strings {
       'paywallSub': 'Free keeps core practice and one mock exam a day. Pro removes the limits.',
       'paywallB1': 'Unlimited full mock exams',
       'paywallB2': 'Weak-area drills built from your mistakes',
-      'paywallB3': 'Remove ads',
+      'paywallB3': 'Supports ongoing development',
       'paywallB4': 'Everything works offline',
       'plansUnavailable':
           'Plans could not be loaded. Check your connection and try again.',
@@ -423,7 +423,7 @@ class Strings {
       'paywallSub': 'المجاني يشمل التدريب الأساسي واختباراً تجريبياً واحداً يومياً. وPro يزيل الحدود.',
       'paywallB1': 'اختبارات تجريبية كاملة بلا حد',
       'paywallB2': 'تدريب على نقاط الضعف من أخطائك',
-      'paywallB3': 'إزالة الإعلانات',
+      'paywallB3': 'يدعم استمرار التطوير',
       'paywallB4': 'كل شيء يعمل دون اتصال',
       'plansUnavailable': 'تعذّر تحميل الخطط. تحقق من اتصالك وحاول مرة أخرى.',
       'perWeek': '{price} أسبوعياً',

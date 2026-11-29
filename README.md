@@ -19,7 +19,7 @@ SIE, Series 7 and Series 63. Flutter, offline-first, English.
 - Ads: AdMob banner ids passed at build time
   (`--dart-define=ADMOB_BANNER_ANDROID=... --dart-define=ADMOB_BANNER_IOS=...`,
   Android app id via `-PADMOB_APP_ID=...`). Debug builds use Google test ids;
-  a release build without ids shows no ads.
+  a release build without ids shows no banner.
 - CI: `ci.yml` (analyze, test, build), `android_release.yml` (manual signed
   release), `screenshots.yml` (renders screenshots).
 

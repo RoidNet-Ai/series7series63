@@ -4,7 +4,7 @@ import 'package:flutter/foundation.dart';
 /// `--dart-define=ADMOB_BANNER_ANDROID=ca-app-pub-.../...` and
 /// `--dart-define=ADMOB_BANNER_IOS=ca-app-pub-.../...`.
 /// Debug and profile builds always use Google's official test ids. A release
-/// build without ids shows no ads.
+/// build without ids shows no banner.
 class AdConfig {
   AdConfig._();
 

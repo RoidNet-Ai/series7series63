@@ -435,9 +435,9 @@
    "q": "Under FINRA Rule 2210(d)(1), communications must be fair and balanced and must NOT:",
    "choices": [
     "Predict or project performance, or imply that past performance will recur",
-    "Mention risks",
-    "Use plain language",
-    "Be accurate"
+    "Mention risks, in order to keep the piece from being too negative toward the securities it describes",
+    "Use plain language, since a piece in simple terms is not suitable for the retail investors who read it",
+    "Be accurate, since a piece that is fully accurate may not also be fair and balanced to the reader"
    ],
    "answer": 0,
    "explanation": "Rule 2210(d)(1)(F) prohibits predicting or projecting performance or implying that past performance will recur.",
@@ -447,9 +447,9 @@
    "id": "sie_regs-035",
    "q": "Under FINRA Rule 2210(d)(1)(F), a communication may include:",
    "choices": [
-    "A guarantee of returns",
-    "A promise of profit",
-    "A projection of the stock price",
+    "A guarantee of returns, so long as the guarantee is made by the issuer in writing and in a footnote",
+    "A promise of profit, so long as the promise is limited to customers who have held for a full year",
+    "A projection of the stock price, so long as the projection is labeled as an estimate in the piece",
     "A hypothetical illustration of mathematical principles that does not predict or project investment performance"
    ],
    "answer": 3,
@@ -460,10 +460,10 @@
    "id": "sie_regs-036",
    "q": "Under FINRA Rule 2210(d)(1), information may be placed in a legend or footnote only if:",
    "choices": [
-    "It is small",
+    "It is printed in a small font, so that readers are less likely to notice what the legend says",
     "Doing so would not inhibit an investor's understanding of the communication",
-    "It is legal",
-    "It is in red"
+    "It is required by the issuer's attorney, whatever its effect on a reader's understanding of the piece",
+    "It is printed in red ink, which satisfies the rule that all disclosures be prominent in the piece"
    ],
    "answer": 1,
    "explanation": "Rule 2210(d)(1)(C) sets this condition.",
@@ -486,9 +486,9 @@
    "id": "sie_regs-038",
    "q": "Under FINRA Rule 2210, member communications must be based on:",
    "choices": [
-    "Sales targets",
-    "Issuer wishes",
-    "Customer opinions",
+    "Sales targets set by the firm, and must be fair to the firm and to the representatives who write it",
+    "The wishes of the issuer, and must be approved by the issuer before it is shown to any customer",
+    "Customer opinions gathered by the firm, and must be balanced with the opinions of the firm's analysts",
     "Principles of fair dealing and good faith, and must be fair and balanced"
    ],
    "answer": 3,
@@ -500,9 +500,9 @@
    "q": "FINRA Rule 4512 requires a member to maintain for each account the customer's name and residence, whether the customer is of legal age, and:",
    "choices": [
     "The name of the associated person responsible for the account, and the signature of the partner, officer or manager who accepted the account",
-    "The customer's tax return",
-    "The customer's credit score",
-    "The customer's income"
+    "The customer's employer and annual income, and the signature of the firm's chief compliance officer",
+    "The customer's credit score and tax return, and the signature of the associated person who opened the account",
+    "The customer's income and net worth, and the signature of the customer on the new account form"
    ],
    "answer": 0,
    "explanation": "Rule 4512(a)(1) lists name and residence, legal age, responsible associated person(s), and signature of the partner, officer or manager accepting the account, plus other items.",
@@ -525,10 +525,10 @@
    "id": "sie_regs-041",
    "q": "Under FINRA Rule 4512.06(b), the absence of a trusted contact person's name:",
    "choices": [
-    "Requires closing the account",
+    "Requires the member to close the account, after thirty days, if the customer still has not given a name",
     "Does not prevent a member from opening or maintaining the account, if the member makes reasonable efforts to get it",
-    "Voids the account",
-    "Prevents opening the account"
+    "Voids the account, whether or not the member made reasonable efforts to get the contact information",
+    "Prevents the member from opening the account, until the customer provides a trusted contact person"
    ],
    "answer": 1,
    "explanation": "Rule 4512.06(b) says this.",
@@ -564,9 +564,9 @@
    "id": "sie_regs-044",
    "q": "Under FINRA Rule 4512.01, a member must preserve a record of updated customer account information for at least:",
    "choices": [
-    "One year",
-    "Three years",
-    "Ten years",
+    "One year after the date of the update, in a place that is easily accessible to examiners",
+    "Three years after the date of the update, in a place that is easily accessible to examiners",
+    "Ten years after the date of the update, in a place that is easily accessible to examiners",
     "Six years after the date of the update"
    ],
    "answer": 3,
@@ -630,9 +630,9 @@
    "q": "Under FINRA Rule 3110(e), if an applicant for registration was previously registered with FINRA or another SRO, the member must review the most recent Form U5 within:",
    "choices": [
     "60 days of the filing date of the application",
-    "90 days",
-    "5 days",
-    "One year"
+    "5 business days of the filing date of the application for registration",
+    "90 days of the filing date of the application for registration",
+    "One year of the filing date of the application for registration"
    ],
    "answer": 0,
    "explanation": "Rule 3110(e) requires review within 60 days of the filing date, or a showing of reasonable efforts.",
@@ -642,10 +642,10 @@
    "id": "sie_regs-050",
    "q": "Under FINRA Rule 3110(e), written procedures must verify the accuracy and completeness of an applicant's initial or transfer Form U4 no later than:",
    "choices": [
-    "60 days",
+    "5 business days after the form is filed with FINRA",
     "30 calendar days after the form is filed with FINRA",
-    "5 days",
-    "One year"
+    "60 calendar days after the form is filed with FINRA",
+    "One year after the form is filed with FINRA, with annual updates"
    ],
    "answer": 1,
    "explanation": "Rule 3110(e) sets 30 calendar days after the form is filed, with a search of reasonably available public records.",
@@ -655,10 +655,10 @@
    "id": "sie_regs-051",
    "q": "Under FINRA Rule 3110(e), before applying to register an applicant, the member must investigate the applicant's:",
    "choices": [
-    "Home value",
-    "Social media",
+    "Net worth, annual income, tax filings and the amount of the applicant's personal savings",
+    "Age, marital status, place of birth and any religious or political affiliation of the applicant",
     "Good character, business reputation, qualifications and experience",
-    "Credit score"
+    "Credit history, home value, social media accounts and any outside political activity of the applicant"
    ],
    "answer": 2,
    "explanation": "Rule 3110(e) requires that investigation before the member applies to register the applicant.",
@@ -720,9 +720,9 @@
    "id": "sie_regs-056",
    "q": "The Investment Company Act of 1940 regulates:",
    "choices": [
-    "Exchanges",
-    "Advisers only",
-    "Banks",
+    "Exchanges and the broker-dealers that trade securities on them, including their listing standards",
+    "Investment advisers only, including their registration, their fees and the contents of their contracts",
+    "Banks that take deposits and make loans, including the investment of those deposits in securities",
     "Mutual funds and other investment companies"
    ],
    "answer": 3,
@@ -733,10 +733,10 @@
    "id": "sie_regs-057",
    "q": "FINRA is:",
    "choices": [
-    "A stock exchange",
+    "A stock exchange that lists securities and operates the market on which brokers trade them",
     "A self-regulatory organization for broker-dealers",
-    "A federal bank",
-    "A court"
+    "A federal bank regulator that examines banks and other lenders, and insures customers' deposits",
+    "A court that hears the disputes between broker-dealers, and enforces the awards in arbitration"
    ],
    "answer": 1,
    "explanation": "FINRA is the SRO overseeing broker-dealers.",
@@ -785,10 +785,10 @@
    "id": "sie_regs-061",
    "q": "Churning is:",
    "choices": [
-    "Splitting stock",
+    "Splitting a stock to lower its price per share and make it more affordable to retail customers",
     "Excessive trading in a customer account to generate commissions",
-    "Paying dividends",
-    "Rolling a bond"
+    "Paying dividends to customers on a schedule that is set by the issuer and approved by its directors",
+    "Rolling a bond into a new issue to extend maturity and reduce the interest the customer pays"
    ],
    "answer": 1,
    "explanation": "Churning is excessive trading for commissions.",

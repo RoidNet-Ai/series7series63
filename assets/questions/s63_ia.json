@@ -161,10 +161,10 @@
    "id": "s63_ia-013",
    "q": "An adviser that takes custody of client funds in a state must generally:",
    "choices": [
-    "Do nothing",
-    "Hold in its own name",
+    "Do nothing, since custody of client funds is not regulated for advisers registered in the state",
+    "Hold the funds in its own name, commingled with the adviser's assets, with a notice to the clients",
     "Meet custody requirements, such as qualified custodian and notice to clients",
-    "Register with FINRA"
+    "Register with FINRA, which then supervises the adviser's custody of the client funds in the state"
    ],
    "answer": 2,
    "explanation": "Custody triggers extra requirements such as a qualified custodian, account statements and, in some states, a bond or net worth requirement.",
@@ -239,9 +239,9 @@
    "id": "s63_ia-019",
    "q": "An adviser who recommends securities should have:",
    "choices": [
-    "No basis required",
-    "A guarantee",
-    "Only a hunch",
+    "No basis required, as long as the client has signed an agreement that waives the adviser's duty",
+    "A guarantee from the issuer of the security, so that the client is protected against any loss",
+    "Only a hunch, as long as the adviser tells the client that the recommendation is not firm",
     "A reasonable basis for the recommendation, suitable for the client"
    ],
    "answer": 3,
@@ -266,9 +266,9 @@
    "q": "An investment adviser who engages in a transaction as principal with a client must:",
    "choices": [
     "Disclose in writing and obtain consent before completion",
-    "Say nothing",
-    "Wait a year",
-    "Charge no fee"
+    "Say nothing to the client if the price is fair and the transaction is disclosed on the next account statement",
+    "Wait one year after the transaction, and then give the client a summary of it in the annual report",
+    "Charge no fee on the transaction and keep a record of the trade, with no disclosure or consent needed"
    ],
    "answer": 0,
    "explanation": "Principal and agency cross transactions require written disclosure and client consent before the transaction is completed.",
@@ -279,9 +279,9 @@
    "q": "Soft dollars are:",
    "choices": [
     "Research and other benefits an adviser receives from a broker-dealer for directing client trades",
-    "Commissions paid in cash",
-    "Illegal always",
-    "Dividends"
+    "Commissions paid in cash by a client to an adviser, in return for the adviser's investment advice",
+    "Illegal payments that an adviser receives from an issuer in return for recommending its securities",
+    "Dividends that an adviser receives on securities it holds for the account of its clients"
    ],
    "answer": 0,
    "explanation": "Soft dollars can be used for research that benefits clients, within the Section 28(e) safe harbor. They must be disclosed.",
@@ -356,10 +356,10 @@
    "id": "s63_ia-028",
    "q": "An investment adviser organized as a partnership must provide in its advisory contract that it will notify the client of:",
    "choices": [
-    "Changes in the market index",
-    "Its own tax filings",
+    "Changes in the market index that the partnership follows, within a reasonable time of the change",
+    "Its own tax filings, within a reasonable time after it has made each of them with the IRS",
     "Any change in the membership of the partnership within a reasonable time",
-    "Every trade"
+    "Every trade it makes for the client's account, within a reasonable time after each trade"
    ],
    "answer": 2,
    "explanation": "Section 102(c)(3) requires a partnership adviser to notify the other party of any change in membership within a reasonable time.",
@@ -434,10 +434,10 @@
    "id": "s63_ia-034",
    "q": "Under Section 401(f), an investment adviser is a person who, for compensation, engages in the business of advising others about:",
    "choices": [
-    "Only insurance products",
+    "Only insurance products, and the value of those contracts or the advisability of buying or selling them",
     "The value of securities or the advisability of investing in, purchasing or selling securities",
-    "Only commodities futures",
-    "Only real estate"
+    "Only commodities futures, and the value of those contracts or the advisability of trading them",
+    "Only real estate, and the value of real property or the advisability of investing in or buying it"
    ],
    "answer": 1,
    "explanation": "Section 401(f) covers advising others, directly or through publications or writings, as to the value of securities or the advisability of investing in, purchasing or selling them, for compensation.",
@@ -447,10 +447,10 @@
    "id": "s63_ia-035",
    "q": "Under Section 401(f), the term investment adviser also includes:",
    "choices": [
-    "Only registered banks",
+    "Only registered banks that provide investment advice to their trust customers for a fee",
     "Financial planners who provide investment advice as an integral part of other financially related services for compensation",
-    "Only issuers",
-    "Only exchange specialists"
+    "Only issuers that give advice about their own securities to purchasers in the course of an offering",
+    "Only exchange specialists who give advice about the securities in which they make a market"
    ],
    "answer": 1,
    "explanation": "The definition expressly includes financial planners and others who provide the advice as an integral component of other financial services, or who hold themselves out as providing it.",
@@ -473,9 +473,9 @@
    "id": "s63_ia-037",
    "q": "A broker-dealer is excluded from the investment adviser definition when its advice is:",
    "choices": [
-    "Given in a newsletter for a fee",
-    "Given for a separate fee",
-    "Its main business",
+    "Given in a newsletter that is sold for a fee, with the brokerage business being only incidental to it",
+    "Given for a separate fee, in addition to the commissions the firm receives on its brokerage business",
+    "The main business of the firm, with the brokerage business being only a small part of what it does",
     "Solely incidental to its brokerage business and it receives no special compensation for the advice"
    ],
    "answer": 3,
@@ -538,9 +538,9 @@
    "id": "s63_ia-042",
    "q": "An individual who solicits or sells investment advisory services for a registered adviser is, under Section 401(g):",
    "choices": [
-    "A bank",
-    "An issuer",
-    "A non-issuer",
+    "A bank, with the advisory services being those the bank offers to its trust customers",
+    "An issuer, with the advisory services being those the issuer offers for its own securities",
+    "A non-issuer, with the advisory services being those the non-issuer offers on an exempt basis",
     "An investment adviser representative"
    ],
    "answer": 3,
@@ -734,9 +734,9 @@
    "q": "An agent's registration is not effective during any period when the agent is:",
    "choices": [
     "Not associated with a particular registered broker-dealer or issuer",
-    "Out of state",
-    "Under 40",
-    "On vacation"
+    "Located out of state while on a business trip, even if the agent remains employed by the firm",
+    "Under forty years of age, since the Act sets a minimum experience requirement for registered agents",
+    "On vacation for a period of more than two weeks, even if the firm continues to pay the agent"
    ],
    "answer": 0,
    "explanation": "Section 201(b) ties agent registration to an employer.",
@@ -772,10 +772,10 @@
    "id": "s63_ia-060",
    "q": "Under Section 201(c), it is unlawful to transact business as an investment adviser or representative unless registered or:",
    "choices": [
-    "Over 21",
-    "Wealthy",
+    "Over 21 years of age, with at least two years of experience as an adviser in any state",
+    "Wealthy, with a net worth that exceeds the amount set by the administrator for accredited clients",
     "Excepted by the no place of business and limited client rules",
-    "Employed by a bank"
+    "Employed by a bank, trust company or savings institution that is regulated by the state"
    ],
    "answer": 2,
    "explanation": "Section 201(c) allows the stated exceptions.",
@@ -916,9 +916,9 @@
    "q": "Under Section 201-A, a Canadian broker-dealer may also effect transactions for a Canadian resident of the state in a:",
    "choices": [
     "Self-directed tax advantaged retirement plan in Canada",
-    "Savings account",
-    "Trust",
-    "Margin account"
+    "Savings account in Canada, held at a Canadian bank by a Canadian resident who lives in the state",
+    "Trust arrangement in Canada, set up by a Canadian lawyer for a resident of the state who is a client",
+    "Margin account in Canada, opened with a Canadian broker-dealer for a resident of the state who is not Canadian"
    ],
    "answer": 0,
    "explanation": "Section 201-A(a)(2) covers such plans.",
@@ -941,9 +941,9 @@
    "id": "s63_ia-073",
    "q": "A Canadian broker-dealer registered under Section 201-A must be a member of:",
    "choices": [
-    "A state bar",
-    "The SIPC",
-    "The OCC",
+    "A state bar association, which licenses the lawyers who advise Canadian brokers on United States securities laws",
+    "The Securities Investor Protection Corporation, which insures customers of Canadian brokers in the United States",
+    "The Options Clearing Corporation, which issues and guarantees listed options in Canada and in the United States",
     "A self-regulatory organization or stock exchange in Canada"
    ],
    "answer": 3,
@@ -981,9 +981,9 @@
    "q": "An agent of a broker-dealer must be registered:",
    "choices": [
     "In each state where the agent transacts business, unless excepted",
-    "Only with FINRA",
-    "Only in the home state",
-    "Only federally"
+    "Only with FINRA, which then notifies the administrators of the states in which the agent works",
+    "Only in the home state of the broker-dealer that employs the agent, unless excepted",
+    "Only with the federal government, which keeps a national register of agents of broker-dealers"
    ],
    "answer": 0,
    "explanation": "Section 201(a) requires registration where business is transacted.",
@@ -1019,9 +1019,9 @@
    "id": "s63_ia-079",
    "q": "The 1986 NASAA comment says Section 201(c) was extended to require registration of:",
    "choices": [
-    "Issuers",
-    "Banks",
-    "Exchanges",
+    "Issuers that offer their own securities to investors in the state, whether or not they give any advice",
+    "Banks that act as custodians of securities held for clients who use the services of an adviser",
+    "Exchanges that list securities in which investment advisers invest on behalf of their clients",
     "Investment adviser representatives"
    ],
    "answer": 3,
@@ -1046,9 +1046,9 @@
    "q": "Broker-dealer registration is required for a person who:",
    "choices": [
     "Transacts business in the state in securities for others",
-    "Owns stock",
-    "Pays taxes",
-    "Reads a prospectus"
+    "Owns stock in a company located in the state, and sells it from time to time through a broker-dealer",
+    "Pays taxes in the state on income earned from securities that the person holds for long-term investment",
+    "Reads a prospectus issued in the state, in order to give an opinion to a friend who is a customer"
    ],
    "answer": 0,
    "explanation": "Section 201(a) requires registration to transact business as a broker-dealer.",
@@ -1058,10 +1058,10 @@
    "id": "s63_ia-082",
    "q": "An adviser representative who ends employment with an adviser must be:",
    "choices": [
-    "Fined",
+    "Fined by the administrator, unless the representative has been licensed for more than five years",
     "Reported promptly to the Administrator",
-    "Re-hired",
-    "Ignored"
+    "Re-hired by the adviser, unless the administrator has given its prior written approval to the change",
+    "Reported promptly to the administrator, with the registration fee for that adviser refunded in full"
    ],
    "answer": 1,
    "explanation": "Section 201(d) requires prompt notice when employment begins or ends.",
@@ -1084,9 +1084,9 @@
    "id": "s63_ia-084",
    "q": "A Canadian agent registered under Section 201-A must be registered in good standing in:",
    "choices": [
-    "Every US state",
-    "Only the state he visits",
-    "No jurisdiction",
+    "Every US state in which the agent's Canadian broker-dealer employer has customers who are residents",
+    "Only the state he visits, for a period of no more than thirty days in each calendar year",
+    "No jurisdiction, since a Canadian agent need only be registered with the administrator of the state",
     "The jurisdiction from which the agent effects transactions into the state"
    ],
    "answer": 3,
@@ -1110,10 +1110,10 @@
    "id": "s63_ia-086",
    "q": "An adviser with a place of business in the state and only one individual client must be:",
    "choices": [
-    "Notice filed only",
-    "Exempt",
+    "Notice filed only, since a single individual client is below the minimum asset threshold",
+    "Exempt, since the exception depends only on the number of clients that the adviser serves",
     "Registered, since the exception requires no place of business here",
-    "Unregistered"
+    "Unregistered, since the Act exempts an adviser with fewer than five clients in the state"
    ],
    "answer": 2,
    "explanation": "Section 201(c)(2) requires no place of business in the state.",
@@ -1202,9 +1202,9 @@
    "q": "The Act treats a person who both advises and effects securities transactions:",
    "choices": [
     "Under both broker-dealer and adviser provisions as applicable",
-    "As exempt",
-    "As a regulator",
-    "As an issuer"
+    "As exempt from the Act, since both activities are performed by a single person and a single firm",
+    "As a regulator, with the authority to examine the books and records of the customer's other accounts",
+    "As an issuer, with all of the duties of an issuer to file a registration statement for its securities"
    ],
    "answer": 0,
    "explanation": "Comment to 201(c) discusses dual functions.",

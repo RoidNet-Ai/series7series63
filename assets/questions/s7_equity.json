@@ -5,9 +5,9 @@
    "id": "s7_equity-001",
    "q": "A holder of common stock with preemptive rights can:",
    "choices": [
-    "Force a dividend",
-    "Convert to bonds",
-    "Vote twice",
+    "Vote twice on any matter put to shareholders, in order to keep their percentage voting power",
+    "Receive a dividend in advance of other holders, in order to keep their percentage ownership",
+    "Convert the shares into bonds of the issuer, in order to keep their percentage ownership",
     "Buy new shares before they are offered to the public, to keep their percentage ownership"
    ],
    "answer": 3,
@@ -239,10 +239,10 @@
    "id": "s7_equity-019",
    "q": "Which of these is a control person under Rule 144?",
    "choices": [
-    "Any broker",
+    "Any broker who executes sales of the issuer's stock, for the volume and notice rules of the Rule",
     "A director or 10% holder, for the volume and notice rules",
-    "An accountant",
-    "Any retail client"
+    "An outside accountant who audits the issuer, for the volume and notice rules of the Rule",
+    "Any retail client of the firm who holds shares, for the volume and notice rules of the Rule"
    ],
    "answer": 1,
    "explanation": "Officers, directors and large holders are affiliates and must follow volume and filing rules when selling.",
@@ -252,12 +252,12 @@
    "id": "s7_equity-020",
    "q": "Rule 144 volume limit for an affiliate's sales in any three months is the greater of:",
    "choices": [
+    "5% of shares outstanding or average weekly trading volume over four weeks, whichever is greater",
     "1% of shares outstanding or average weekly trading volume over four weeks",
-    "5% of shares outstanding",
-    "10,000 shares",
-    "Total float"
+    "1% of shares outstanding or average daily trading volume over thirty days, whichever is greater",
+    "1% of the total float or 10,000 shares, whichever is less, in any three-month period"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "An affiliate may sell in any three-month period the greater of 1% of outstanding shares or the average weekly volume of the prior four weeks.",
    "source": "SEC Rule 144"
   },
@@ -266,9 +266,9 @@
    "q": "Which of these is an accredited investor under Regulation D?",
    "choices": [
     "An individual with net worth over $1 million excluding the primary residence",
-    "A person with $100,000 in savings",
-    "Any employee",
-    "Any retiree"
+    "A person with $100,000 in savings and an annual salary of $50,000 over the past two years",
+    "Any employee of a bank, whatever the employee's net worth or income in the past two years",
+    "Any retiree who receives a pension of at least $50,000 per year and owns a primary residence"
    ],
    "answer": 0,
    "explanation": "The net worth test is over $1 million excluding the primary residence. The income test is $200,000 individual or $300,000 joint for two years.",

@@ -148,10 +148,10 @@
    "id": "sie_trading-012",
    "q": "A margin account requires that securities be pledged as:",
    "choices": [
-    "A donation",
-    "A gift",
+    "A donation to the broker-dealer, to be held without return until the loan is repaid in full",
+    "A gift to the lender, to be sold at the lender's option whenever the loan is more than thirty days old",
     "Collateral for a loan from the broker-dealer",
-    "Insurance"
+    "Insurance against the loss of the customer's equity, to be held by the clearing firm for the customer"
    ],
    "answer": 2,
    "explanation": "Margin means borrowing from the broker-dealer, secured by the securities and cash in the account.",
@@ -447,10 +447,10 @@
    "id": "sie_trading-035",
    "q": "A good-til-cancelled (GTC) order stays in force until:",
    "choices": [
-    "The customer sleeps",
+    "The customer's next login to the account, when the customer must confirm the order again",
     "Filled, cancelled or the firm's maximum period",
-    "One hour",
-    "The close"
+    "One hour after the order is entered, unless it is then filled or the customer cancels it",
+    "The close of the trading day on which the order was entered, unless it is then filled"
    ],
    "answer": 1,
    "explanation": "GTC orders remain until executed or cancelled, subject to firm policy.",

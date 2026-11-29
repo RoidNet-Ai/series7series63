@@ -32,9 +32,9 @@
    "q": "Before denying, suspending or revoking a registration, the administrator must generally give:",
    "choices": [
     "Notice and an opportunity for a hearing",
-    "Nothing",
-    "A warrant",
-    "Fifty days"
+    "Nothing, because the administrator may act first and give the registrant a hearing afterward",
+    "A warrant from a court, which the administrator must obtain before it may act against the registrant",
+    "Fifty days of notice, with no hearing unless the registrant asks for one after that period has passed"
    ],
    "answer": 0,
    "explanation": "Notice and a hearing are required except in specified situations, such as summary action.",
@@ -44,10 +44,10 @@
    "id": "s63_remedies-004",
    "q": "Grounds to deny or revoke a registration include:",
    "choices": [
-    "A parking fine",
+    "A parking fine or a similar municipal violation, received within the past ten years by the applicant",
     "Conviction of a felony, or of a securities-related misdemeanor within the past ten years",
-    "Small size",
-    "Moving"
+    "The small size of the firm, measured by the number of its customers or its total revenue",
+    "A decision to relocate the business to a different state, made during the past twelve months"
    ],
    "answer": 1,
    "explanation": "Section 204(a)(2)(C) lists a conviction within the past ten years of a misdemeanor involving a security or the securities business, or any felony.",
@@ -71,9 +71,9 @@
    "q": "Who can bring criminal prosecution under the Act?",
    "choices": [
     "The state, by referral from the administrator",
-    "The SEC only",
-    "Customers",
-    "FINRA"
+    "The SEC only, by referral from the administrator after a hearing under the Act",
+    "Customers who were harmed, by filing a complaint with the court of the county where they live",
+    "FINRA, by referral from the administrator after a finding that a registrant violated its rules"
    ],
    "answer": 0,
    "explanation": "The administrator refers criminal violations to the prosecutor.",
@@ -83,10 +83,10 @@
    "id": "s63_remedies-007",
    "q": "A person who violates the Act in selling a security may owe the buyer:",
    "choices": [
-    "A gift",
+    "Only the commission the agent earned, returned without interest, once the buyer files a written complaint",
     "The consideration paid plus interest, less income received, with attorney fees",
-    "Nothing",
-    "A fine only"
+    "A fine payable to the state only, with the buyer receiving nothing from the seller of the security",
+    "Treble damages set by the administrator, paid by the seller whether or not the buyer owns the security"
    ],
    "answer": 1,
    "explanation": "A buyer may sue for rescission: the price paid plus interest minus income, upon tender of the security.",
@@ -110,9 +110,9 @@
    "q": "A cease and desist order may be issued by the administrator:",
    "choices": [
     "Without a court, after notice and hearing, or immediately in some cases",
-    "Never",
-    "Only by SEC",
-    "Only by court"
+    "Never, because the Act gives the administrator no power to order a person to stop an act or practice",
+    "Only by the SEC, after the administrator refers the matter to the federal agency for a decision",
+    "Only by a court, after the administrator files an action seeking an injunction against the person"
    ],
    "answer": 0,
    "explanation": "Administrators may issue orders, but they can be appealed.",
@@ -135,10 +135,10 @@
    "id": "s63_remedies-011",
    "q": "A person in good faith who acts in conformity with an administrator's rule is:",
    "choices": [
-    "Always liable",
-    "Fined",
+    "Always liable for damages, because the rule is later found to be invalid by a court or the administrator",
+    "Fined by the administrator, in an amount that is set by rule, for each act done in conformity with it",
     "Not liable for damages for that act",
-    "Jailed"
+    "Jailed for up to one year, if the person knew that the rule was in conflict with the federal statute"
    ],
    "answer": 2,
    "explanation": "Good-faith reliance on a rule or order is a defense.",
@@ -187,10 +187,10 @@
    "id": "s63_remedies-015",
    "q": "Under Section 403, the administrator may by rule or order require the filing of:",
    "choices": [
-    "Only tax returns",
+    "Only tax returns of registrants, including those of their advisory clients and their agents or representatives",
     "Sales literature and advertising communications addressed to prospective investors, including advisory clients",
-    "Only customer statements",
-    "Only prospectuses"
+    "Only customer account statements sent by registrants, including those of their advisory clients",
+    "Only prospectuses prepared by issuers, including those sent to investors of the registrant's advisory clients"
    ],
    "answer": 1,
    "explanation": "Section 403 covers any prospectus, pamphlet, circular, form letter, advertisement or other sales literature or advertising communication for prospective investors, including clients or prospective clients of an investment adviser, unless the security or transaction is exempt under Section 402 or is a federal covered security.",
@@ -213,9 +213,9 @@
    "id": "s63_remedies-017",
    "q": "Under Section 404, it is unlawful to make a false or misleading statement in any document filed with the administrator if the statement is:",
    "choices": [
-    "Oral",
-    "Typed",
-    "Late",
+    "Oral, in any proceeding held before the administrator or before an officer the administrator designates",
+    "Typed rather than handwritten, in any document filed with the administrator or used in a proceeding",
+    "Late, in any document filed with the administrator after the applicable filing deadline has passed",
     "False or misleading in any material respect"
    ],
    "answer": 3,
@@ -226,10 +226,10 @@
    "id": "s63_remedies-018",
    "q": "Under Section 405(a), the fact that a person or security is registered means:",
    "choices": [
-    "The issuer is guaranteed",
+    "The issuer is guaranteed to pay its obligations, since the administrator has examined its books",
     "The administrator has not found that the filed documents are true, complete and not misleading, and has not approved the merits",
-    "The security is safe",
-    "The administrator has endorsed the security"
+    "The security is safe for investors, since the administrator has examined the issuer's business plan",
+    "The administrator has endorsed the security as a sound investment, after reviewing the issuer's finances"
    ],
    "answer": 1,
    "explanation": "Section 405(a) says registration is not a finding that any document is true, complete and not misleading, and does not mean the administrator has passed on the merits or recommended anyone.",
@@ -252,10 +252,10 @@
    "id": "s63_remedies-020",
    "q": "Under Section 406(b), it is unlawful for the administrator or the staff to:",
    "choices": [
-    "Publish rules",
-    "Examine a registrant",
+    "Share nonpublic information among the staff when it is necessary in a proceeding or investigation under the Act",
+    "Examine a registrant, publish rules, or issue subpoenas in the course of an investigation of the registrant",
     "Use for personal benefit information filed with or obtained by the administrator that is not made public",
-    "Issue subpoenas"
+    "Make public any information that has been filed with the administrator, once an investigation is concluded"
    ],
    "answer": 2,
    "explanation": "Section 406(b) makes it unlawful to use non-public information for personal benefit.",
@@ -291,10 +291,10 @@
    "id": "s63_remedies-023",
    "q": "For an investigation or proceeding, the administrator may under Section 407(b):",
    "choices": [
-    "Only ask politely",
-    "Only fine",
+    "Only ask a witness politely to appear and answer questions, with no power to compel anyone to attend",
+    "Only fine a witness for failing to appear, with no power to take evidence or require any records",
     "Administer oaths, subpoena witnesses, compel attendance and require production of books and records",
-    "Only call a vote"
+    "Only call a vote of the state securities board on whether to open an investigation of the matter"
    ],
    "answer": 2,
    "explanation": "Section 407(b) lists these powers.",
@@ -305,9 +305,9 @@
    "q": "When a person refuses to obey an administrator's subpoena, under Section 407(c) the administrator may:",
    "choices": [
     "Apply to a court, which may order the person to appear and produce evidence, with contempt punishment for disobedience",
-    "Close the firm",
-    "Arrest the person",
-    "Fine the person directly"
+    "Close the person's firm at once, without notice or hearing, until the subpoena has been obeyed in full",
+    "Arrest the person on a warrant that the administrator issues, and hold the person until the evidence is given",
+    "Fine the person directly, in an amount the administrator sets, with no court having any part in the matter"
    ],
    "answer": 0,
    "explanation": "Section 407(c) provides for a court order on the administrator's application, enforced by contempt.",
@@ -317,10 +317,10 @@
    "id": "s63_remedies-025",
    "q": "Under Section 407(d), a person is NOT excused from testifying because:",
    "choices": [
-    "The matter is private",
+    "The matter is private and the person has asked that it not be made public in any proceeding",
     "The testimony may tend to incriminate him, but he cannot then be prosecuted for the matter after claiming the privilege (except for perjury or contempt)",
-    "The person is busy",
-    "The testimony is long"
+    "The person is busy and cannot attend the hearing on the date that the subpoena specifies",
+    "The testimony is long and would take the administrator more than one day to hear in full"
    ],
    "answer": 1,
    "explanation": "Section 407(d) removes the self-incrimination excuse but gives protection from prosecution or penalty for the transaction after the person claims the privilege and is compelled to testify, except for perjury or contempt.",
@@ -356,9 +356,9 @@
    "id": "s63_remedies-028",
    "q": "Under Section 408(b), the administrator may bring an action in court to:",
    "choices": [
-    "Merge firms",
-    "Set commissions",
-    "Send a violator to prison",
+    "Merge two registrants whose combined capital would better protect customers of each of the firms",
+    "Set the commissions a registrant may charge and enforce the schedule against the registrant",
+    "Send a violator to prison for a term set by the administrator, after notice and a hearing",
     "Enjoin acts or practices and enforce compliance, with a possible receiver or conservator"
    ],
    "answer": 3,
@@ -369,9 +369,9 @@
    "id": "s63_remedies-029",
    "q": "In an action under Section 408(b), the court may enter an order of:",
    "choices": [
-    "Adoption",
-    "Mortgage",
-    "Imprisonment",
+    "Adoption of a compliance plan, drawn up by the administrator, with a fine paid to the state",
+    "A mortgage on the violator's property, in favor of the state, to secure payment of the penalties",
+    "Imprisonment of the violator, for a term set by the court, together with a fine paid to the state",
     "Rescission, restitution or disgorgement"
    ],
    "answer": 3,
@@ -421,10 +421,10 @@
    "id": "s63_remedies-033",
    "q": "Under Section 409(b), the administrator may refer evidence of violations to:",
    "choices": [
-    "The IRS only",
+    "The IRS only, which then decides whether to bring a civil case under the Act",
     "The attorney general or the proper district attorney",
-    "FINRA only",
-    "The Federal Reserve"
+    "FINRA only, which then decides whether to bring a disciplinary case against the registrant",
+    "The Federal Reserve, which then decides whether to bring an enforcement case against the person"
    ],
    "answer": 1,
    "explanation": "Section 409(b) names the attorney general or the proper district attorney, who may also proceed without a reference.",
@@ -447,10 +447,10 @@
    "id": "s63_remedies-035",
    "q": "Under Section 410(a), a seller who offers or sells a security in violation of Section 201(a), 301 or 405(b) is liable to the buyer, who may recover:",
    "choices": [
-    "Only the commission",
+    "Only the commission the seller earned, with no interest, costs or attorneys' fees recoverable by the buyer",
     "The consideration paid, with interest, costs and reasonable attorneys' fees, less income received, on tender of the security",
-    "Treble damages",
-    "Nothing"
+    "Treble damages set by the administrator, with no tender of the security required from the buyer",
+    "Nothing, because only the administrator may bring an action for these violations under the Act"
    ],
    "answer": 1,
    "explanation": "Section 410(a) gives the buyer a right to recover the consideration paid plus interest, costs and attorneys' fees, less income received, upon tender of the security, or damages if the buyer no longer owns it.",
@@ -474,9 +474,9 @@
    "q": "Under Section 410(a), a seller who made an untrue statement or omission can avoid liability by proving that he:",
    "choices": [
     "Did not know, and in the exercise of reasonable care could not have known, of the untruth or omission",
-    "Was unpaid",
-    "Was new",
-    "Was an agent"
+    "Was not paid a commission or other compensation on the sale of the security to the buyer",
+    "Was a newly hired agent who had not yet received any training or compliance materials from the firm",
+    "Was acting as an agent and not as a principal when the sale to the buyer was made"
    ],
    "answer": 0,
    "explanation": "Section 410(a)(2) shifts the burden to the seller to prove lack of knowledge, with reasonable care.",
@@ -486,9 +486,9 @@
    "id": "s63_remedies-038",
    "q": "Under Section 410(b), an unregistered adviser or one who defrauds a person paid for advice is liable to that person to recover:",
    "choices": [
-    "Only the fee",
-    "Triple the fee",
-    "Nothing",
+    "Triple the consideration paid for the advice, plus punitive damages set by the administrator",
+    "The adviser's net profit for the year, paid to the state rather than to the person advised",
+    "The consideration paid for the advice only, with no interest, costs or attorneys' fees recoverable",
     "The consideration paid for the advice and any loss due to the advice, with interest, costs and attorneys' fees, less income received"
    ],
    "answer": 3,
@@ -499,10 +499,10 @@
    "id": "s63_remedies-039",
    "q": "Under Section 410(c), a person who controls a liable person is liable jointly and severally unless he proves that he:",
    "choices": [
-    "Was an employee",
-    "Was a director",
+    "Was an employee who did not materially aid in the conduct, as well as an officer of the firm",
+    "Was a director of the liable person, so that the director is relieved of the duty to supervise",
     "Did not know, and in the exercise of reasonable care could not have known, of the facts creating the liability",
-    "Was absent"
+    "Was absent from the firm on the date of the sale and had no knowledge of any customer's account"
    ],
    "answer": 2,
    "explanation": "Section 410(c) names controlling persons, partners, officers, directors, employees who materially aid, and broker-dealers or agents who materially aid, all subject to that defense.",
@@ -512,10 +512,10 @@
    "id": "s63_remedies-040",
    "q": "Under Section 410(f), no person may sue under that section more than three years after the contract of sale or the rendering of advice, or after the expiration of:",
    "choices": [
-    "One year",
+    "One year after the contract of sale, whichever comes first, with no extension of that period",
     "Two years after discovery of the facts constituting the violation, whichever first occurs",
-    "Ten years",
-    "Five years"
+    "Ten years after the contract of sale, with no discovery rule applying to the buyer",
+    "Five years after discovery of the facts constituting the violation, whichever first occurs"
    ],
    "answer": 1,
    "explanation": "Section 410(f) says three years after the contract of sale or advice, or the expiration of two years after discovery, whichever first occurs.",
@@ -564,10 +564,10 @@
    "id": "s63_remedies-044",
    "q": "Under Section 410(j), the rights and remedies in the Act are:",
    "choices": [
-    "Only for institutions",
+    "Available only to institutions, so that individual investors must rely on the common law for relief",
     "In addition to other rights or remedies at law or in equity",
-    "Exclusive",
-    "Barred"
+    "Exclusive, so that no other right or remedy at law or in equity is available to an aggrieved person",
+    "Barred after one year, so that an aggrieved person may use only the remedies of the administrator"
    ],
    "answer": 1,
    "explanation": "Section 410(j) says they are in addition to other rights and remedies, but the Act creates no cause of action not specified in that section or 202(e).",
@@ -577,10 +577,10 @@
    "id": "s63_remedies-045",
    "q": "Under Section 411(a), a person aggrieved by a final order of the administrator may petition a court for review within:",
    "choices": [
-    "Ten days",
-    "One year",
+    "Ten days after entry of the order, with the filing of the petition with the SEC and the court",
+    "One year after entry of the order, with the filing of the petition with the administrator",
     "Sixty days after entry of the order",
-    "Thirty days"
+    "Thirty days after entry of the order, with an extension permitted only by the administrator"
    ],
    "answer": 2,
    "explanation": "Section 411(a) requires a written petition within sixty days after entry of the order.",
@@ -590,10 +590,10 @@
    "id": "s63_remedies-046",
    "q": "Under Section 411(a), the administrator's findings of fact are conclusive on judicial review if they are:",
    "choices": [
-    "Unopposed",
+    "Unopposed by any party to the proceeding, whether or not the evidence in the record supports them",
     "Supported by competent, material and substantial evidence",
-    "Made by a court",
-    "Made in writing"
+    "Made by a court of the state, after a trial that is held on the petition of the aggrieved person",
+    "Made in writing by the administrator and filed with the court within sixty days of the order"
    ],
    "answer": 1,
    "explanation": "Section 411(a) says findings supported by competent, material and substantial evidence are conclusive.",
@@ -603,10 +603,10 @@
    "id": "s63_remedies-047",
    "q": "Under Section 411(b), filing a petition for judicial review:",
    "choices": [
-    "Doubles the fine",
-    "Cancels the order",
+    "Doubles the fine in the administrator's order, if the court denies the petition for review",
+    "Cancels the administrator's order, until the court has decided the merits of the petition",
     "Does not stay the administrator's order unless the court specifically orders a stay",
-    "Stays the order automatically"
+    "Stays the administrator's order automatically, unless the court specifically orders that it be effective"
    ],
    "answer": 2,
    "explanation": "Section 411(b) says commencement of review does not operate as a stay unless the court orders it.",
@@ -629,10 +629,10 @@
    "id": "s63_remedies-049",
    "q": "Under Section 414(c), an offer is made in a state, whether or not either party is present there, when it originates from the state or:",
    "choices": [
-    "Is sent by a bank",
+    "Is sent by a bank, whether or not it is directed to the state or received at the place of direction",
     "Is directed by the offeror to the state and received at the place to which it is directed",
-    "Is oral only",
-    "Is advertised nationally"
+    "Is oral only, so that written offers sent into the state are not offers made in the state",
+    "Is advertised nationally, even if it is not directed to the state or received in the state"
    ],
    "answer": 1,
    "explanation": "Section 414(c) covers an offer that originates from the state or is directed to it and received there.",
@@ -642,9 +642,9 @@
    "id": "s63_remedies-050",
    "q": "Under Section 414(e), an offer is NOT made in a state merely because of a bona fide newspaper or publication of general, regular and paid circulation that:",
    "choices": [
-    "Is a trade paper",
-    "Is published weekly",
-    "Has a free circulation",
+    "Is a trade paper aimed at securities dealers, so that most of its readers in the state are professionals",
+    "Is published weekly rather than daily, so that fewer readers in the state see each issue of it",
+    "Has a free circulation, so that readers in the state may receive it without any subscription charge",
     "Is not published in the state, or has had more than two-thirds of its circulation outside the state in the past twelve months"
    ],
    "answer": 3,
@@ -668,10 +668,10 @@
    "id": "s63_remedies-052",
    "q": "Under Section 414(f), the adviser provisions in Sections 102 and 201(c) apply when:",
    "choices": [
-    "Only if the adviser is based there",
+    "Only if the adviser is based in the state, whether or not any act is done there to effect the conduct",
     "Any act instrumental in effecting prohibited conduct is done in the state, whether or not either party is present there",
-    "Only if the client lives there",
-    "Only if fees are paid there"
+    "Only if the client lives in the state, whether or not any act is done there to effect the conduct",
+    "Only if the fees are paid in the state, whether or not any act is done there to effect the conduct"
    ],
    "answer": 1,
    "explanation": "Section 414(f) applies those sections where any act instrumental in effecting the prohibited conduct is done in the state.",
@@ -681,9 +681,9 @@
    "id": "s63_remedies-053",
    "q": "Under Section 414(g), an applicant for registration and an issuer offering a security in the state through an agent must file:",
    "choices": [
-    "A tax return",
-    "A bond",
-    "A press release",
+    "A copy of the applicant's most recent federal tax return, filed with the administrator each year",
+    "A surety bond issued by an insurer naming the administrator as the sole beneficiary of the bond",
+    "A notice published in a newspaper of general circulation in the state before any offer is made",
     "An irrevocable consent appointing the administrator as attorney to receive service of process in non-criminal matters"
    ],
    "answer": 3,
@@ -707,10 +707,10 @@
    "id": "s63_remedies-055",
    "q": "Under Section 414(h), a nonresident who engages in prohibited conduct without a filed consent and cannot otherwise be reached by personal jurisdiction is treated as having:",
    "choices": [
-    "Left the state",
-    "Admitted fault",
+    "Left the state, so that the administrator may not proceed until the person has returned to it",
+    "Admitted fault, so that the administrator may enter an order without a hearing or findings of fact",
     "Appointed the administrator as attorney to receive service of process",
-    "Waived all rights"
+    "Waived all rights to defend, so that the administrator may enter a default judgment against the person"
    ],
    "answer": 2,
    "explanation": "Section 414(h) deems that conduct equivalent to appointing the administrator to receive service of process.",
@@ -721,9 +721,9 @@
    "q": "Under Section 204(b)(1), the administrator may NOT enter an order against a broker-dealer for lack of qualification of any person other than:",
    "choices": [
     "The broker-dealer itself if an individual, or an agent of the broker-dealer",
-    "An officer's relative",
-    "Any employee",
-    "A client"
+    "Any employee of the broker-dealer who has no authority over customers or their accounts",
+    "Any person who owns less than ten percent of the broker-dealer, if that person is not a registrant",
+    "A client of the broker-dealer, or an officer's relative who is a customer of the broker-dealer"
    ],
    "answer": 0,
    "explanation": "Section 204(b)(1) limits qualification-based orders to the broker-dealer (if an individual) or its agent.",
@@ -733,10 +733,10 @@
    "id": "s63_remedies-057",
    "q": "Under Section 204(b)(3), the administrator may not enter an order solely on the basis of lack of experience if the applicant or registrant is:",
    "choices": [
-    "Registered elsewhere",
-    "Over 40",
+    "Registered elsewhere as an adviser for at least one year, and has no disciplinary history",
+    "Over 40 years of age, and has passed the examination that the administrator requires",
     "Qualified by training or knowledge or both",
-    "A firm"
+    "A firm, rather than an individual, and registered as an investment adviser in another state"
    ],
    "answer": 2,
    "explanation": "Section 204(b)(3) bars an order on lack of experience alone where the person is qualified by training, knowledge, or both.",
@@ -759,10 +759,10 @@
    "id": "s63_remedies-059",
    "q": "Under Section 204(b)(5), an investment adviser is:",
    "choices": [
-    "Exempt",
+    "Exempt from the qualification requirement if the adviser is registered as a broker-dealer in another state",
     "Not necessarily qualified solely on the basis of experience as a broker-dealer or agent",
-    "Always qualified if a broker-dealer",
-    "Qualified after 1 year"
+    "Always qualified if a broker-dealer, since broker-dealer experience satisfies the requirement in full",
+    "Qualified after one year of experience as an agent, if the applicant has passed the required examination"
    ],
    "answer": 1,
    "explanation": "Section 204(b)(5) says the administrator shall consider that such experience alone does not make an adviser qualified.",
@@ -772,10 +772,10 @@
    "id": "s63_remedies-060",
    "q": "Under Section 204(b)(6), the administrator may by rule provide for an examination that is:",
    "choices": [
-    "Oral only",
+    "Oral only, given at the administrator's office and recorded for the permanent file of each applicant",
     "Written or oral or both, including one developed or approved by an organization of securities administrators",
-    "Written only",
-    "Not allowed"
+    "Written only, administered by the administrator and not developed or approved by any outside organization",
+    "Not permitted, because the Act requires registration on the basis of the applicant's filed application alone"
    ],
    "answer": 1,
    "explanation": "Section 204(b)(6) allows a written or oral examination, or both, including one developed or approved by an organization of securities administrators.",
@@ -785,10 +785,10 @@
    "id": "s63_remedies-061",
    "q": "Under Section 204(c), the administrator may summarily postpone or suspend a registration pending a final determination. If a hearing is requested in writing, it will be set down within:",
    "choices": [
-    "Sixty days",
+    "Sixty days after receipt of the request, unless the registrant agrees to a later date",
     "Fifteen days after receipt of the request",
-    "Five days",
-    "One year"
+    "Five days after receipt of the request, with no extension permitted to the administrator",
+    "One year after receipt of the request, if the administrator is reviewing the registrant's books"
    ],
    "answer": 1,
    "explanation": "Section 204(c) says the matter will be set down for hearing within fifteen days after receipt of a written request.",
@@ -825,9 +825,9 @@
    "q": "Under Section 204(d), the administrator may by order cancel a registration if the registrant:",
    "choices": [
     "Is no longer in existence, has ceased doing business, is adjudicated mentally incompetent, or cannot be located after reasonable search",
-    "Is late on fees",
-    "Loses a customer",
-    "Changes address"
+    "Is late on fees, changes its address, loses a customer or is the subject of a single customer complaint",
+    "Has been fined by a stock exchange, changed its name or reduced the number of its agents",
+    "Has merged with another registrant, moved to another state or hired a new chief compliance officer"
    ],
    "answer": 0,
    "explanation": "Section 204(d) lists those grounds for cancellation.",
@@ -837,10 +837,10 @@
    "id": "s63_remedies-065",
    "q": "Under Section 204(e), a withdrawal from registration becomes effective, absent a pending proceeding, after:",
    "choices": [
-    "Immediately",
-    "Sixty days",
+    "Immediately upon receipt of the application, even if a proceeding is already pending against the registrant",
+    "One year from receipt of the application, whether or not a proceeding has been started",
     "Thirty days from receipt of the application, or a shorter period the administrator determines",
-    "One year"
+    "Sixty days from receipt of the application, with no shorter period permitted under any circumstances"
    ],
    "answer": 2,
    "explanation": "Section 204(e) sets thirty days or a shorter period.",
@@ -850,10 +850,10 @@
    "id": "s63_remedies-066",
    "q": "After a withdrawal from registration becomes effective automatically, the administrator may still start a revocation or suspension proceeding under 204(a)(2)(B) within:",
    "choices": [
-    "Five years",
-    "Never",
+    "Five years after withdrawal became effective, with the administrator needing a court order to start the case",
+    "Never, because after withdrawal becomes effective the administrator may no longer bring any proceeding",
     "One year after withdrawal became effective",
-    "Thirty days"
+    "Thirty days after withdrawal became effective, after which the administrator loses jurisdiction over the registrant"
    ],
    "answer": 2,
    "explanation": "Section 204(e) allows a proceeding within one year after withdrawal, with an order as of the last date registration was effective.",
@@ -864,9 +864,9 @@
    "q": "Under Section 204(e), if a proceeding is instituted within thirty days after a withdrawal application is filed, the withdrawal becomes effective:",
    "choices": [
     "At such time and on such conditions as the administrator determines by order",
-    "Never",
-    "After 30 days",
-    "Immediately"
+    "Never, because a withdrawal may not be made while any proceeding is pending against the registrant",
+    "After thirty days from the filing, by an order the administrator may enter only without a hearing",
+    "Immediately on filing, because a withdrawal always becomes effective on the day it is submitted"
    ],
    "answer": 0,
    "explanation": "Section 204(e) leaves effectiveness to the administrator's order when a proceeding is pending or instituted.",
@@ -876,9 +876,9 @@
    "id": "s63_remedies-068",
    "q": "Under Section 204(f), no order under Section 204 (other than the first sentence of 204(c), the summary order) may be entered without:",
    "choices": [
-    "Only a hearing",
-    "Only notice",
-    "A vote",
+    "A hearing only, with no prior notice to the registrant and no written findings by the administrator",
+    "Notice only, with no opportunity for a hearing and no written findings of fact or conclusions of law",
+    "A vote of the state securities board, with written findings filed only if the registrant appeals",
     "Prior notice, an opportunity for a hearing, and written findings of fact and conclusions of law"
    ],
    "answer": 3,
@@ -902,9 +902,9 @@
    "id": "s63_remedies-070",
    "q": "Under Section 204(a)(2)(H), the administrator may deny a registration for insolvency only if there is:",
    "choices": [
-    "A customer complaint",
-    "A vote",
-    "A late fee",
+    "A finding that the registrant has had a customer complaint filed against it within the preceding twelve months",
+    "A finding that the registrant has lost a majority of its client accounts during the current fiscal year",
+    "A finding that the registrant has paid a late filing fee on any prior registration renewal application",
     "A finding that the broker-dealer or adviser is insolvent, in the sense that liabilities exceed assets or obligations cannot be met as they mature"
    ],
    "answer": 3,
@@ -915,9 +915,9 @@
    "id": "s63_remedies-071",
    "q": "Under Section 204(a)(2)(J), the administrator may act against a broker-dealer that has failed reasonably to:",
    "choices": [
-    "Hire",
-    "Pay dividends",
-    "Advertise",
+    "Disclose its fees to the public, keep a branch office in the state or train its customers on securities",
+    "Pay dividends to its shareholders, advertise its services in the state or hire a compliance officer",
+    "Obtain a surety bond, renew its registration every year or file a copy of its annual financial statements",
     "Supervise its agents or employees to assure compliance with the Act"
    ],
    "answer": 3,
@@ -928,10 +928,10 @@
    "id": "s63_remedies-072",
    "q": "Under Section 412(a), the administrator may by rule:",
    "choices": [
-    "Amend the statute",
+    "Amend the statute itself, so that the Act's text is changed by order of the administrator alone",
     "Make, amend and rescind rules, forms and orders necessary to carry out the Act, and classify securities, persons and matters",
-    "Act only by order",
-    "Set prices"
+    "Act only by order in each case, and never adopt rules or forms of general application",
+    "Set the prices at which issuers may offer securities and the commissions underwriters may charge"
    ],
    "answer": 1,
    "explanation": "Section 412(a) grants rulemaking power, including classification and definitions consistent with the Act.",
@@ -941,10 +941,10 @@
    "id": "s63_remedies-073",
    "q": "Under Section 412(a), the administrator may by rule exempt from the registration requirements of Sections 201 and 301 when the exemptions are:",
    "choices": [
-    "Requested by an issuer",
+    "Requested by an issuer in writing, whether or not the exemption serves the public interest at all",
     "Consistent with the public interest and the purposes fairly intended by the policy and provisions of the Act",
-    "Approved by the SEC",
-    "Small"
+    "Approved by the SEC in advance of the rule, with no finding by the administrator being required",
+    "Small enough that the administrator believes no purchaser of the security is likely to lose money"
    ],
    "answer": 1,
    "explanation": "Section 412(a) requires consistency with the public interest and the Act's purposes.",
@@ -955,9 +955,9 @@
    "q": "Under Section 412(b), a rule, form or order may be made only if the administrator finds that it is:",
    "choices": [
     "Necessary or appropriate in the public interest or for the protection of investors and consistent with the Act",
-    "Popular",
-    "Requested by a registrant",
-    "Approved by FINRA"
+    "Popular with registrants, as shown by a vote of the registrants taken before the rule is adopted",
+    "Requested by a registrant in writing, so that the rule is made only to serve that registrant",
+    "Approved by FINRA in advance, since the administrator may not adopt rules without a self-regulatory review"
    ],
    "answer": 0,
    "explanation": "Section 412(b) states this finding requirement.",
@@ -981,9 +981,9 @@
    "q": "Under Section 412(f), every hearing in an administrative proceeding is public unless:",
    "choices": [
     "The administrator grants a request joined in by all the respondents that it be private",
-    "The press agrees",
-    "The SEC asks",
-    "A witness asks"
+    "The press agrees to keep the proceeding confidential, and the administrator agrees to the request",
+    "The SEC asks that it be private, and the administrator then closes the proceeding to the public",
+    "A witness asks that it be private, and the administrator agrees that the witness may then testify"
    ],
    "answer": 0,
    "explanation": "Section 412(f) allows a private hearing at the administrator's discretion on a request joined in by all respondents.",
@@ -1006,10 +1006,10 @@
    "id": "s63_remedies-078",
    "q": "Under Section 413(a), a document is considered filed when it is:",
    "choices": [
-    "Paid",
-    "Signed",
+    "Paid for by the filer, with the fee received by the administrator, even if the document is not delivered",
+    "Signed by the filer, whether or not it is delivered to the administrator, so long as it is notarized",
     "Received by the administrator",
-    "Mailed"
+    "Mailed by the filer, whether or not the administrator receives it, so long as it is properly addressed"
    ],
    "answer": 2,
    "explanation": "Section 413(a) says a document is filed when received by the administrator.",
@@ -1032,9 +1032,9 @@
    "id": "s63_remedies-080",
    "q": "Under Section 413(d), a copy of a public record certified by the administrator is, in a proceeding or prosecution under the Act:",
    "choices": [
-    "Conclusive proof",
-    "Inadmissible",
-    "A mere opinion",
+    "Conclusive proof of the contents of the entry or document, which the court may not question at all",
+    "Inadmissible in the proceeding, since only the original document filed with the administrator may be offered",
+    "A mere opinion of the administrator, which the court may weigh with the other evidence in the matter",
     "Prima facie evidence of the contents of the entry or document"
    ],
    "answer": 3,
@@ -1045,9 +1045,9 @@
    "id": "s63_remedies-081",
    "q": "Under Section 413(e), the administrator may in discretion issue:",
    "choices": [
-    "Only fines",
-    "Only rules",
-    "Only subpoenas",
+    "Only fines against registrants, with no opinions or determinations issued to any other person",
+    "Only rules and forms of general application, with no opinions issued for any particular person",
+    "Only subpoenas for books and records, with the requesting person bearing the cost of production",
     "Interpretative opinions or no-action determinations, and may charge a fee for them"
    ],
    "answer": 3,
@@ -1149,10 +1149,10 @@
    "id": "s63_remedies-089",
    "q": "Under Section 407(e), the Administrator may issue and enforce subpoenas at the request of:",
    "choices": [
-    "A trade association",
-    "A foreign bank",
+    "A trade association that has asked for information about a registrant that is also a member of it",
+    "A foreign bank that has asked for information about a registrant that is also a customer of the bank",
     "A securities administrator of another state, if the conduct would violate this Act here",
-    "Any private litigant"
+    "Any private litigant who is in a dispute with a registrant and who needs records in the matter"
    ],
    "answer": 2,
    "explanation": "Section 407(e) covers requests from another state's securities agency or administrator.",
@@ -1292,10 +1292,10 @@
    "id": "s63_remedies-100",
    "q": "Under Section 410(a), a seller who violates Section 201(a) or 301 is liable to the buyer, who may recover the consideration paid plus:",
    "choices": [
-    "Triple damages",
+    "Triple damages, costs and reasonable attorneys' fees, less income received on the security",
     "Interest, costs and reasonable attorneys' fees, less income received",
-    "Nothing but the price",
-    "Only the commission"
+    "Nothing but the price, with no interest, costs or attorneys' fees, less income received",
+    "Only the commission that the seller received, together with interest, less income received"
    ],
    "answer": 1,
    "explanation": "Section 410(a) allows recovery of consideration with interest, costs and attorneys' fees, less income received.",
@@ -1344,10 +1344,10 @@
    "id": "s63_remedies-104",
    "q": "Under Section 410(b), an adviser who violates Section 102 or 405(b) is liable to the client for the consideration paid for advice and:",
    "choices": [
-    "Only the fee",
+    "Only the fee paid for the advice, with no interest, costs or attorneys' fees recoverable",
     "Any loss due to the advice, with interest, costs and attorneys' fees",
-    "Triple damages",
-    "The adviser's profit only"
+    "Triple the damages caused by the advice, with interest, costs and attorneys' fees recoverable",
+    "The adviser's profit only, with no interest, costs or attorneys' fees recoverable by the client"
    ],
    "answer": 1,
    "explanation": "Section 410(b) covers consideration paid and any loss due to the advice, with interest, costs and fees.",
@@ -1370,9 +1370,9 @@
    "id": "s63_remedies-106",
    "q": "Under Section 410(c), who is also jointly and severally liable with a liable person?",
    "choices": [
-    "Only the issuer's customers",
-    "Only the Administrator",
-    "Only foreign firms",
+    "Only the issuer's customers, who are jointly liable with it unless they prove they lacked knowledge",
+    "Only the Administrator, who is jointly liable with the person unless the Administrator proves lack of knowledge",
+    "Only foreign firms that are affiliated with the person, unless they prove they had no knowledge",
     "Controlling persons, partners, officers and directors, unless they prove lack of knowledge"
    ],
    "answer": 3,
@@ -1461,10 +1461,10 @@
    "id": "s63_remedies-113",
    "q": "Under Section 412(c), the Administrator may by rule prescribe the form and content of financial statements and whether they must be:",
    "choices": [
-    "Notarized only",
+    "Notarized only, with no audit by any accountant, in a form that the administrator may prescribe",
     "Certified by independent or certified public accountants",
-    "Filed daily",
-    "Written in verse"
+    "Filed daily with the administrator, in a form that the administrator may prescribe by rule or order",
+    "Written in verse, in a form that the administrator may prescribe by rule for each issuer"
    ],
    "answer": 1,
    "explanation": "Section 412(c) covers form, content, consolidation and certification of financial statements.",
@@ -1487,10 +1487,10 @@
    "id": "s63_remedies-115",
    "q": "Under Section 412(b), in prescribing rules the Administrator may cooperate with other states and the SEC to achieve maximum:",
    "choices": [
-    "Fees",
-    "Delays",
+    "Penalty schedules that are the same in every state for each category of violation under the Act",
+    "Delays in processing so that each state can review the filing after the SEC completes its review",
     "Uniformity in registration statements and reports where practicable",
-    "Penalties"
+    "Filing fees that are identical in every state for registration statements, applications and reports"
    ],
    "answer": 2,
    "explanation": "Section 412(b) encourages uniformity in form and content.",
@@ -1552,9 +1552,9 @@
    "id": "s63_remedies-120",
    "q": "Under the Official Comment to Section 306(a), Clause (D) is aimed at an enterprise like:",
    "choices": [
-    "A farm",
-    "A department store",
-    "A bank",
+    "A farm cooperative that is lawful where conducted but would be unlawful if conducted elsewhere",
+    "A department store that violated a price maintenance or minimum wage statute in the past",
+    "A bank that is lawfully chartered in the state where the registration statement is filed",
     "A racetrack or gambling casino in a state where such an enterprise is illegal"
    ],
    "answer": 3,
@@ -1630,10 +1630,10 @@
    "id": "s63_remedies-126",
    "q": "Under Section 305(i), outstanding securities of the same class are considered registered for non-issuer transactions:",
    "choices": [
-    "Only for a day",
-    "Never",
+    "Only for a day, beginning on the date the registration statement is declared effective by the administrator",
+    "Never, because a non-issuer transaction in an outstanding security must be registered each time",
     "So long as the registration statement is effective",
-    "Only for bonds"
+    "Only for bonds, so that outstanding shares of the same class must be registered in each transaction"
    ],
    "answer": 2,
    "explanation": "Section 305(i) treats outstanding securities of the class as registered while the statement is effective.",
@@ -1669,10 +1669,10 @@
    "id": "s63_remedies-129",
    "q": "Under Section 404, a statement in a filing is judged by whether it is misleading:",
    "choices": [
-    "Only years later",
-    "Only by the issuer",
+    "Only years later, with the benefit of hindsight about the results of the issuer's business",
+    "Only by the issuer, which decides for itself whether the statement was misleading to its investors",
     "At the time and in light of the circumstances in which it is made",
-    "Only in court"
+    "Only in court, after a trial, with no finding by the administrator being given any weight at all"
    ],
    "answer": 2,
    "explanation": "Section 404 uses the time and circumstances standard.",
@@ -1773,10 +1773,10 @@
    "id": "s63_remedies-137",
    "q": "Under Section 411(a), after the petition is served, the Administrator must certify and file in court:",
    "choices": [
-    "A new order",
+    "A new order that replaces the one the aggrieved person is challenging, with fresh findings of fact",
     "A copy of the filing and the evidence on which the order was based",
-    "A bond",
-    "A fine"
+    "A bond posted by the Administrator to cover the costs of the aggrieved person if the order is set aside",
+    "A fine paid by the aggrieved person, as a condition of the court accepting the petition for review"
    ],
    "answer": 1,
    "explanation": "Section 411(a) requires certifying and filing the record.",

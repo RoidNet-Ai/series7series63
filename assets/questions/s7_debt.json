@@ -136,9 +136,9 @@
    "q": "Treasury securities are subject to which taxes on interest?",
    "choices": [
     "Federal only, exempt from state and local",
-    "All taxes",
-    "State only",
-    "None"
+    "All federal, state and local taxes, at the same rates as apply to interest on corporate bonds",
+    "State only, exempt from federal tax and from local tax on the interest",
+    "None, since interest on Treasury securities is exempt from all federal, state and local taxes"
    ],
    "answer": 0,
    "explanation": "Treasury interest is taxed at the federal level but exempt from state and local income tax.",
@@ -252,9 +252,9 @@
    "id": "s7_debt-020",
    "q": "MSRB Rule G-37 restricts:",
    "choices": [
-    "Municipal price quotes",
-    "Underwriting spread",
-    "Ratings",
+    "Price quotations that dealers give customers for municipal bonds, to limit the markup on each one",
+    "Underwriting spreads set by dealers for the municipal issuers whose bonds they sell in negotiated deals",
+    "Ratings assigned by agencies to municipal issuers, which dealers may not discuss with the issuer",
     "Political contributions by dealers and associated persons to issuer officials, to limit pay-to-play"
    ],
    "answer": 3,
@@ -694,10 +694,10 @@
    "id": "s7_debt-054",
    "q": "A bond's yield to maturity is the:",
    "choices": [
-    "Coupon rate",
+    "The coupon rate, which is the annual interest paid divided by the par value of the bond",
     "Annualized return if held to maturity and coupons reinvested",
-    "Dividend yield",
-    "Current yield only"
+    "The dividend yield, which is the annual dividend divided by the price of the underlying stock",
+    "The current yield only, which is the annual interest paid divided by the bond's market price"
    ],
    "answer": 1,
    "explanation": "YTM is the annualized return to maturity.",
@@ -837,10 +837,10 @@
    "id": "s7_debt-065",
    "q": "Accrued interest on a Treasury note is calculated using:",
    "choices": [
-    "Monthly basis",
-    "30/360",
+    "A monthly basis, with a full month of interest for any part of a month that has elapsed",
+    "30/360, which counts each month as thirty days and each year as 360 days in the calculation",
     "Actual days elapsed over actual days in the year",
-    "360-day year only"
+    "A 360-day year only, with the actual number of days elapsed in the calculation of the interest"
    ],
    "answer": 2,
    "explanation": "Treasuries use actual/actual.",
@@ -850,9 +850,9 @@
    "id": "s7_debt-066",
    "q": "Corporate bonds settle regular way on:",
    "choices": [
-    "T+5",
-    "T+3",
-    "Same day",
+    "Five business days after the trade (T+5), as with certain cash transactions",
+    "Three business days after the trade (T+3), the former standard for most securities",
+    "The same day as the trade, for all corporate bond transactions by retail customers",
     "The next business day after the trade (T+1)"
    ],
    "answer": 3,
@@ -863,10 +863,10 @@
    "id": "s7_debt-067",
    "q": "A sinking fund is used to:",
    "choices": [
-    "Fund options",
+    "Fund option contracts that the issuer has written on its own bonds, in order to hedge them",
     "Retire part of a bond issue before maturity",
-    "Buy stock",
-    "Pay dividends"
+    "Buy stock of the issuer in the market, in order to support its price and reduce the float",
+    "Pay dividends to the holders of the issuer's preferred stock out of the issuer's earnings"
    ],
    "answer": 1,
    "explanation": "Sinking funds retire debt in stages.",
@@ -903,9 +903,9 @@
    "q": "Ginnie Mae securities are backed by:",
    "choices": [
     "The full faith and credit of the US government",
-    "A bank",
-    "The state",
-    "Fannie Mae"
+    "A bank that originated the mortgages and holds the loan servicing rights on them",
+    "The full faith and credit of the state in which the mortgage borrowers live and own the property",
+    "The guarantee of Fannie Mae, which is itself a federal agency of the United States Treasury"
    ],
    "answer": 0,
    "explanation": "GNMA securities carry the full faith and credit of the US.",

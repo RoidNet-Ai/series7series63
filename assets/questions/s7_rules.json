@@ -57,10 +57,10 @@
    "id": "s7_rules-005",
    "q": "Sharing in a customer's account profits or losses is generally:",
    "choices": [
-    "Required",
+    "Required by FINRA for every account that is managed by the same registered representative",
     "Prohibited without written authorization and firm approval, and limits on the share",
-    "Normal",
-    "Allowed without notice"
+    "Normal practice for accounts of family members, regardless of the firm's approval or any written authorization",
+    "Allowed without notice to the firm, so long as the customer agrees to the sharing in conversation"
    ],
    "answer": 1,
    "explanation": "A representative may share in profits only with prior written approval and in proportion to their contribution.",
@@ -83,10 +83,10 @@
    "id": "s7_rules-007",
    "q": "Which action is MOST likely to be market manipulation?",
    "choices": [
-    "A short sale",
-    "A buy order",
+    "A short sale made after a stock has risen, with the intent to profit when the price falls",
+    "A buy order placed by a customer who wants to purchase shares for a long-term holding",
     "Painting the tape: trades to create the appearance of activity",
-    "A limit order"
+    "A limit order entered at a price below the market, with the intent to buy at a lower price"
    ],
    "answer": 2,
    "explanation": "Painting the tape and wash sales create false impressions of trading activity.",
@@ -96,9 +96,9 @@
    "id": "s7_rules-008",
    "q": "Selling a security and buying it back at the same price to create false volume is called:",
    "choices": [
-    "An arbitrage",
-    "A hedge",
-    "A split",
+    "An arbitrage, in the sense of trading the same security in two markets to profit from a price gap",
+    "A hedge, in the sense of buying one security to offset the risk of holding a related security",
+    "A split, in the sense of dividing a stock into more shares and lowering its price per share",
     "A wash sale in the manipulation sense"
    ],
    "answer": 3,
@@ -135,9 +135,9 @@
    "id": "s7_rules-011",
    "q": "Regulation FD requires that:",
    "choices": [
-    "Bonds be rated",
-    "Fund shares be sold",
-    "Margin be 50%",
+    "Bonds be rated by at least one nationally recognized rating agency before they are offered to the public",
+    "Fund shares be sold only to customers who have received the fund's prospectus before the sale",
+    "Margin be at least 50% of the market value of any security that an insider buys from the issuer",
     "An issuer not selectively disclose material nonpublic information to certain people"
    ],
    "answer": 3,
@@ -161,10 +161,10 @@
    "id": "s7_rules-013",
    "q": "A representative's customer complains in writing about a sale. The firm must:",
    "choices": [
-    "Delete it",
+    "Delete it from the files once the customer has been told that the firm has received the complaint",
     "Keep records of the complaint and handle it under supervisory procedures",
-    "Only tell the customer",
-    "Ignore it"
+    "Tell only the customer that the complaint was received, with no record kept of the substance of it",
+    "Ignore it unless the customer repeats the complaint in writing, and then respond within thirty days"
    ],
    "answer": 1,
    "explanation": "Firms must retain customer complaint records and report certain complaints.",
@@ -174,9 +174,9 @@
    "id": "s7_rules-014",
    "q": "Statutory disqualification can result from:",
    "choices": [
-    "A tax refund",
-    "A job change",
-    "A parking ticket",
+    "A tax refund from the IRS that the person receives for an overpayment in the prior year",
+    "A job change from one broker-dealer to another within a period of twelve months or less",
+    "A parking ticket or similar minor traffic offense, where the fine is paid within thirty days",
     "A felony conviction or bar from the securities industry"
    ],
    "answer": 3,
@@ -227,9 +227,9 @@
    "q": "Records of customer account information must be preserved for:",
    "choices": [
     "At least six years after the account is closed",
-    "Ten days",
-    "Never",
-    "One year"
+    "At least ten days after the account is closed, so long as the customer has received a final statement",
+    "Never, because account records may be discarded as soon as the customer closes the account",
+    "At least one year after the account is closed, which is the standard for all business records"
    ],
    "answer": 0,
    "explanation": "Account records must be kept at least six years after the account is closed.",
@@ -265,10 +265,10 @@
    "id": "s7_rules-021",
    "q": "Under Regulation Best Interest, a broker-dealer making a recommendation of a securities transaction to a retail customer must act in the customer's best interest and not:",
    "choices": [
-    "Recommend any security",
+    "Recommend any security that the firm sells, so long as the firm discloses its interest in the sale",
     "Place its own financial or other interest ahead of the customer's interest",
-    "Charge fees",
-    "Use a written disclosure"
+    "Charge fees that are lower than those of competitors, so long as the firm discloses them in writing",
+    "Use a written disclosure of its conflicts in place of the care and compliance obligations under the rule"
    ],
    "answer": 1,
    "explanation": "Rule 15l-1(a)(1) requires acting in the retail customer's best interest at the time of the recommendation, without placing the firm's or the representative's interest ahead of the customer's.",
@@ -304,10 +304,10 @@
    "id": "s7_rules-024",
    "q": "How many component obligations satisfy the best interest obligation under Regulation Best Interest?",
    "choices": [
-    "Three",
-    "Two",
+    "Five: disclosure, care, conflict, compliance and reporting",
+    "Three: disclosure, care and compliance only",
     "Four: disclosure, care, conflict of interest and compliance",
-    "Five"
+    "Two: disclosure and care only"
    ],
    "answer": 2,
    "explanation": "Rule 15l-1(a)(2) lists disclosure, care, conflict of interest and compliance obligations.",
@@ -369,10 +369,10 @@
    "id": "s7_rules-029",
    "q": "A retail customer investment profile under Regulation Best Interest includes:",
    "choices": [
-    "Only income",
-    "Only the account balance",
+    "Only the customer's account balance and employment history, with objectives and risk tolerance left out",
+    "Name, address, citizenship and Social Security number, plus the customer's preferred method of contact",
     "Age, other investments, financial situation and needs, tax status, objectives, experience, time horizon, liquidity needs and risk tolerance",
-    "Only age"
+    "Age and income only, since other holdings and tax status are not part of the customer's profile"
    ],
    "answer": 2,
    "explanation": "Rule 15l-1(b)(2) lists these factors and others the customer discloses.",
@@ -383,9 +383,9 @@
    "q": "Under the conflict of interest obligation, a firm must identify and eliminate:",
    "choices": [
     "Sales contests, sales quotas, bonuses and non-cash compensation based on sales of specific securities or types of securities within a limited period of time",
-    "All bonuses",
-    "All commissions",
-    "All training"
+    "Only sales contests and quotas that apply to firm principals and never to registered representatives",
+    "All commissions, all bonuses and all training expenses paid to registered representatives of the firm",
+    "Only gifts and entertainment that exceed fifty dollars in value in a given calendar year"
    ],
    "answer": 0,
    "explanation": "Rule 15l-1(a)(2)(iii)(D) requires eliminating these specific incentive practices.",
@@ -408,10 +408,10 @@
    "id": "s7_rules-032",
    "q": "Under the compliance obligation of Regulation Best Interest, the firm must establish, maintain and enforce:",
    "choices": [
-    "Verbal guidance",
+    "Verbal guidance given by supervisors to the representatives, and reviewed once a year by the firm",
     "Written policies and procedures reasonably designed to achieve compliance with the rule",
-    "A single supervisor",
-    "Annual training only"
+    "A single supervisor who personally reviews each recommendation before it is made to the customer",
+    "Annual training only, with no written policies or procedures, for the firm's retail representatives"
    ],
    "answer": 1,
    "explanation": "Rule 15l-1(a)(2)(iv) requires written policies and procedures.",
@@ -473,9 +473,9 @@
    "id": "s7_rules-037",
    "q": "Under SEC Rule 144, the amount an affiliate may sell in any three-month period is limited to the greatest of:",
    "choices": [
-    "50,000 shares",
-    "10% of the class",
-    "5% of the class",
+    "50,000 shares or $500,000 in aggregate sales price, whichever is less, within the preceding three months",
+    "10% of the class outstanding, or average daily volume over the preceding four calendar weeks (for exchange-listed securities)",
+    "5% of the class outstanding, or average weekly volume over the preceding eight calendar weeks (for exchange-listed securities)",
     "1% of the class outstanding, or average weekly volume over the preceding four calendar weeks (for exchange-listed securities)"
    ],
    "answer": 3,
@@ -487,9 +487,9 @@
    "q": "Under SEC Rule 144(h), a Form 144 notice is required if sales in any three-month period exceed 5,000 shares or:",
    "choices": [
     "An aggregate sale price above $50,000",
-    "$10,000",
-    "$500,000",
-    "1,000 shares"
+    "An aggregate sale price above $10,000, or sales of more than 5,000 shares, in any three-month period",
+    "An aggregate sale price above $500,000, or sales of more than 5,000 shares, in any three-month period",
+    "More than 1,000 shares, or an aggregate sale price above $50,000, in any six-month period"
    ],
    "answer": 0,
    "explanation": "Rule 144(h) sets thresholds of 5,000 shares or units or an aggregate sale price in excess of $50,000 in any three-month period.",
@@ -525,9 +525,9 @@
    "id": "s7_rules-041",
    "q": "Under Rule 506(c), all purchasers must be:",
    "choices": [
-    "Sophisticated persons",
-    "Any adult",
-    "Non-accredited",
+    "Sophisticated investors, and the issuer must provide each of them with audited financial statements",
+    "Any adult investors, and the issuer must take reasonable steps to confirm that each purchaser is an adult",
+    "Non-accredited investors, up to thirty-five, and the issuer must provide each of them with a disclosure document",
     "Accredited investors, and the issuer must take reasonable steps to verify that status"
    ],
    "answer": 3,
@@ -564,10 +564,10 @@
    "id": "s7_rules-044",
    "q": "Under Rule 501(a), a natural person is an accredited investor on the basis of income if income exceeded $200,000 in each of the two most recent years, or joint income exceeded:",
    "choices": [
-    "$150,000",
-    "$250,000",
+    "$150,000 in each of those years, with a reasonable expectation of the same in the current year",
+    "$250,000 in each of those years, with a reasonable expectation of the same in the current year",
     "$300,000 in each of those years, with a reasonable expectation of the same in the current year",
-    "$500,000"
+    "$500,000 in each of those years, with a reasonable expectation of the same in the current year"
    ],
    "answer": 2,
    "explanation": "Rule 501(a)(6) sets $200,000 individual or $300,000 joint income in each of the two most recent years with a reasonable expectation of the same in the current year.",
@@ -642,10 +642,10 @@
    "id": "s7_rules-050",
    "q": "Under Rule 506(d), a \"bad actor\" disqualification can prevent use of Rule 506 if the issuer, or any director or executive officer, or a beneficial owner of what share of voting equity (calculated on voting power) has certain disqualifying events?",
    "choices": [
-    "5%",
-    "10%",
+    "5% or more, of any class of the issuer's voting equity securities, calculated at the time of the sale",
+    "10% or more, of any class of the issuer's voting equity securities, calculated at the time of the sale",
     "20% or more",
-    "50%"
+    "50% or more, of any class of the issuer's voting equity securities, calculated at the time of the sale"
    ],
    "answer": 2,
    "explanation": "Rule 506(d)(1) lists beneficial owners of 20% or more of the issuer's outstanding voting equity securities.",
@@ -655,10 +655,10 @@
    "id": "s7_rules-051",
    "q": "Under SEC Rule 17a-4(b), broker-dealers must preserve communications relating to their business for not less than:",
    "choices": [
-    "Ten years",
-    "Six months",
+    "Ten years, the first five in an easily accessible place, for all business communications",
+    "One year, all of it in an easily accessible place, for all business communications",
     "Three years, the first two in an easily accessible place",
-    "One year"
+    "Six years, the first two in an easily accessible place, for all business communications"
    ],
    "answer": 2,
    "explanation": "Rule 17a-4(b)(4) requires originals of communications received and copies sent to be kept for three years, with the first two years easily accessible.",
@@ -668,10 +668,10 @@
    "id": "s7_rules-052",
    "q": "Under SEC Rule 17a-4(a), ledgers and similar principal records (such as blotters) must be preserved for not less than:",
    "choices": [
-    "Two years",
+    "Two years, the first one in an easily accessible place, for all ledgers and similar records",
     "Six years, the first two in an easily accessible place",
-    "Three years",
-    "Ten years"
+    "Three years, the first two in an easily accessible place, for all ledgers and similar records",
+    "Ten years, the first five in an easily accessible place, for all ledgers and similar records"
    ],
    "answer": 1,
    "explanation": "Rule 17a-4(a) sets six years, with the first two easily accessible, for records required by 17a-3(a)(1)-(3), (5) and (21), among others.",
@@ -682,9 +682,9 @@
    "q": "Under SEC Rule 17a-4(c), account cards or records on the terms of opening and maintaining an account must be preserved for not less than:",
    "choices": [
     "Six years after the closing of the customer's account",
-    "Three years from opening",
-    "One year",
-    "Forever"
+    "Three years from the opening of the customer's account, in an easily accessible place",
+    "One year after the closing of the customer's account, in an easily accessible place",
+    "Forever, in an easily accessible place, since the records may never be destroyed by the firm"
    ],
    "answer": 0,
    "explanation": "Rule 17a-4(c) requires six years after the closing of the account.",
@@ -694,10 +694,10 @@
    "id": "s7_rules-054",
    "q": "Rule 10b-5 makes it unlawful, in connection with the purchase or sale of any security, to:",
    "choices": [
-    "Short a security",
+    "Fail to deliver a prospectus to a customer within three business days after the customer's purchase",
     "Make an untrue statement of a material fact or omit a material fact needed to make statements not misleading",
-    "Sell on margin",
-    "Charge commissions"
+    "Sell on margin, short a security or charge commissions without the written consent of the customer",
+    "Trade ahead of a research report that the firm intends to publish within the following two weeks"
    ],
    "answer": 1,
    "explanation": "Rule 10b-5(b) covers untrue statements and omissions of material facts.",
@@ -720,9 +720,9 @@
    "id": "s7_rules-056",
    "q": "Under SEC Rule 15c2-1, customers' securities may not be hypothecated for a sum that exceeds:",
    "choices": [
-    "$1,000,000",
-    "The broker-dealer's capital",
-    "Net capital",
+    "A fixed limit of $1,000,000 for all customers, regardless of the debit balances the firm carries",
+    "The broker-dealer's total capital, including any subordinated loans that the firm has outstanding",
+    "The net capital of the broker-dealer, calculated under the net capital rule at the end of each month",
     "The aggregate indebtedness of all customers in respect of securities carried for their accounts"
    ],
    "answer": 3,
@@ -733,9 +733,9 @@
    "id": "s7_rules-057",
    "q": "Regulation T (12 CFR 220) is issued by:",
    "choices": [
-    "The OCC",
-    "FINRA",
-    "The SEC",
+    "The Options Clearing Corporation, acting under the rules it files with the SEC for listed options",
+    "The Financial Industry Regulatory Authority, acting under the rules it files with the SEC",
+    "The Securities and Exchange Commission, acting under Section 7 of the Securities Exchange Act of 1934",
     "The Board of Governors of the Federal Reserve System"
    ],
    "answer": 3,
@@ -785,10 +785,10 @@
    "id": "s7_rules-061",
    "q": "Under SEC Rule 147, intrastate offers and sales may be made only to:",
    "choices": [
-    "Any foreign buyer",
+    "Any foreign buyer, so long as the issuer does business in the state where the offering is made",
     "Persons resident within the same state or territory in which the issuer is resident and doing business",
-    "Any US resident",
-    "Accredited investors only"
+    "Any US resident, so long as the issuer is incorporated in the state where the offer is made",
+    "Accredited investors only, wherever resident, with no limit on where the issuer does business"
    ],
    "answer": 1,
    "explanation": "Rule 147(b) limits offers and sales to persons resident in the issuer's state or territory.",
@@ -798,10 +798,10 @@
    "id": "s7_rules-062",
    "q": "Under SEC Rule 147(f), the issuer must place on the certificate a prominent legend stating the securities:",
    "choices": [
-    "Are guaranteed",
+    "Are guaranteed by the issuer, are registered, and may be resold only to in-state residents for six months",
     "Were sold under an exemption, are unregistered, and may be resold only to in-state residents for six months",
-    "Have been approved by the SEC",
-    "Are insured"
+    "Have been approved by the SEC, are exempt from state law, and may be resold to residents of any state",
+    "Are insured by the SIPC, are unregistered, and may be resold to any investor after six months"
    ],
    "answer": 1,
    "explanation": "Rule 147(f)(1)(i) requires a legend about the exemption, non-registration and the six-month resale limit.",
@@ -811,10 +811,10 @@
    "id": "s7_rules-063",
    "q": "Under SEC Rule 10b5-1(b), a purchase or sale is \"on the basis of\" material nonpublic information if the person was:",
    "choices": [
-    "Employed by the issuer",
+    "Employed by the issuer of the security at the time of the purchase or sale of the security",
     "Aware of the material nonpublic information when making the purchase or sale",
-    "An officer",
-    "Making a profit"
+    "An officer of the issuer, whether or not the officer knew of the information at the time of the trade",
+    "Making a profit on the purchase or sale, whether or not the person knew of the information at the time"
    ],
    "answer": 1,
    "explanation": "Rule 10b5-1(b) uses awareness at the time of the trade, subject to the affirmative defenses in paragraph (c).",
@@ -824,9 +824,9 @@
    "id": "s7_rules-064",
    "q": "Under SEC Rule 10b5-1(c), one affirmative defense requires that the person, before becoming aware of the information, had entered into:",
    "choices": [
-    "A margin agreement",
-    "A verbal promise",
-    "A tip",
+    "A margin agreement signed with the person's broker-dealer before the person learned of the information",
+    "A verbal promise made to a friend, with no written record of the instruction or of the plan",
+    "A tip received from an officer of the issuer that the person then passed on to a family member",
     "A binding contract to purchase or sell the security, instructed another person to do so, or adopted a written plan"
    ],
    "answer": 3,
@@ -837,9 +837,9 @@
    "id": "s7_rules-065",
    "q": "Under SEC Regulation NMS Rule 611, a trading center must establish, maintain and enforce written policies and procedures reasonably designed to prevent:",
    "choices": [
-    "Short sales",
-    "Mergers",
-    "Margin calls",
+    "Short sales of NMS stocks at a price below the national best bid during a period of decline",
+    "Mergers of trading centers that execute orders in NMS stocks for customers of the member",
+    "Margin calls on customer accounts that hold NMS stocks purchased with borrowed money",
     "Trade-throughs of protected quotations in NMS stocks"
    ],
    "answer": 3,
@@ -863,9 +863,9 @@
    "id": "s7_rules-067",
    "q": "Under SEC Rule 15g-2(a), before effecting a penny stock transaction for a customer, the broker-dealer must obtain the customer's:",
    "choices": [
-    "Tax return",
-    "Bank statement",
-    "Court approval",
+    "Tax return for the two most recent years, together with a signed statement of the customer's income",
+    "Bank statement showing at least $5,000 on deposit, together with a statement of the customer's net worth",
+    "Court approval of the transaction, obtained by the broker-dealer before the order is executed",
     "Signed and dated acknowledgment of receipt of the risk disclosure document"
    ],
    "answer": 3,
@@ -876,9 +876,9 @@
    "id": "s7_rules-068",
    "q": "Under SEC Rule 15g-9, before selling a penny stock to a person, the broker-dealer must generally have approved the account for penny stock transactions and received the person's:",
    "choices": [
-    "Power of attorney",
-    "Margin agreement",
-    "Annual report request",
+    "Power of attorney given to the representative, together with a bank letter confirming the customer's funds",
+    "Margin agreement signed by the customer, together with the customer's financial statement for the past year",
+    "Annual report request from the customer, together with the customer's tax return for the past year",
     "Written agreement to the transaction identifying the stock and quantity"
    ],
    "answer": 3,
@@ -915,9 +915,9 @@
    "id": "s7_rules-071",
    "q": "Rule 10b-18 offers an issuer repurchasing its common stock in the market:",
    "choices": [
-    "A guarantee of profit",
-    "A requirement to buy only at the close",
-    "An exemption from all SEC reporting",
+    "A guarantee of profit on the repurchases, so long as the issuer buys at least ten percent of its stock",
+    "A requirement to buy only at the close of the market, so long as the issuer buys through one broker",
+    "An exemption from all SEC reporting about the repurchases, so long as the issuer buys at the market",
     "A voluntary safe harbor from manipulation liability under Section 9(a)(2) and Rule 10b-5 based on manner, timing, price and volume"
    ],
    "answer": 3,
@@ -980,9 +980,9 @@
    "id": "s7_rules-076",
    "q": "For a callable debt security, a Rule 10b-10 confirmation must include a statement that the bond:",
    "choices": [
-    "Is insured",
-    "Pays no interest",
-    "Has no market",
+    "Is insured by the FDIC up to the standard maximum, which could affect the amount a holder may recover",
+    "Pays no interest before maturity, which could affect the yield that the customer would receive on it",
+    "Has no secondary market, which could affect the price at which the customer could later sell the bond",
     "May be redeemed before maturity, which could affect the yield"
    ],
    "answer": 3,
@@ -1045,10 +1045,10 @@
    "id": "s7_rules-081",
    "q": "Under Securities Act Rule 164, an immaterial or unintentional failure to file a free writing prospectus on time does not violate Section 5(b)(1) if the issuer made a good faith effort and files it:",
    "choices": [
-    "Never",
+    "Never, since an immaterial failure may be cured without any later filing with the SEC",
     "As soon as practicable after discovering the failure",
-    "Within one year",
-    "Only on SEC request"
+    "Within one year after discovering the failure, with a copy to each recipient of the prospectus",
+    "Only on SEC request, with a copy to each recipient of the free writing prospectus"
    ],
    "answer": 1,
    "explanation": "Rule 164(b) requires a good faith and reasonable effort to comply and filing as soon as practicable after discovery.",

@@ -330,10 +330,10 @@
    "id": "sie_markets-026",
    "q": "The secondary market is where:",
    "choices": [
-    "Issuers sell new shares",
-    "The SEC trades",
+    "Issuers sell new shares to the public, and the proceeds of the sale go to the issuer",
+    "The SEC trades securities for its own account, and the proceeds go to the Treasury",
     "Investors trade previously issued securities with each other",
-    "Banks lend"
+    "Banks lend money to businesses and individuals, and the proceeds are used to buy securities"
    ],
    "answer": 2,
    "explanation": "Secondary trading does not raise capital for the issuer.",
@@ -395,9 +395,9 @@
    "id": "sie_markets-031",
    "q": "The offering price of a new issue is set:",
    "choices": [
-    "By FINRA",
-    "By the SEC",
-    "By each investor",
+    "By FINRA, after it reviews the underwriting terms and the issuer's financial statements",
+    "By the SEC, after it reviews the issuer's registration statement and approves the price range",
+    "By each investor, who submits a bid at the price the investor is willing to pay on the offering date",
     "By the issuer and underwriter at the time of the offering"
    ],
    "answer": 3,
@@ -408,10 +408,10 @@
    "id": "sie_markets-032",
    "q": "A market maker:",
    "choices": [
-    "Works only for the SEC",
-    "Only buys",
+    "Works only for the SEC, which sets its quotes and compensates it for the trades it makes",
+    "Only buys securities from customers, and does not sell any securities from its own inventory",
     "Quotes two-sided prices and stands ready to buy or sell",
-    "Only sells"
+    "Only sells securities to customers, and does not buy any securities for its own inventory"
    ],
    "answer": 2,
    "explanation": "Market makers quote bid and ask prices.",

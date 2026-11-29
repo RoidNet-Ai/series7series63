@@ -564,10 +564,10 @@
    "id": "sie_products-044",
    "q": "A right gives an existing shareholder the privilege to:",
    "choices": [
-    "Vote twice",
+    "Vote twice on matters put to shareholders, in order to maintain their percentage voting power",
     "Buy new shares, often at a discount, before the public",
-    "Receive a bond",
-    "Sell shares at par"
+    "Receive a bond from the issuer, at a discount, in place of the dividends on the common shares",
+    "Sell shares back to the issuer at par, before the shares are offered to the public"
    ],
    "answer": 1,
    "explanation": "Rights let shareholders maintain their proportional ownership.",
@@ -577,10 +577,10 @@
    "id": "sie_products-045",
    "q": "A warrant is typically issued with:",
    "choices": [
-    "A money market fund",
-    "A bank deposit",
+    "A money market fund share, as a sweetener, with a life that is no longer than one year",
+    "A municipal note, as a sweetener, with a shorter life than a right and the same strike as the bond",
     "A bond or preferred stock as a sweetener, with a longer life than a right",
-    "A municipal note"
+    "A bank deposit, as a sweetener, with a life that matches the term of the deposit itself"
    ],
    "answer": 2,
    "explanation": "Warrants are often attached to other securities and last years.",
@@ -786,9 +786,9 @@
    "q": "Commercial paper is:",
    "choices": [
     "Short-term unsecured corporate debt, up to 270 days",
-    "Equity",
-    "Long-term bonds",
-    "A government note"
+    "Equity issued by corporations in a private placement, with no fixed maturity and a variable dividend",
+    "Long-term bonds issued by corporations, with maturities of ten years or more and a fixed coupon",
+    "A government note issued by the Treasury, with a maturity of up to one year and no default risk"
    ],
    "answer": 0,
    "explanation": "Commercial paper has maturities up to 270 days to avoid SEC registration.",

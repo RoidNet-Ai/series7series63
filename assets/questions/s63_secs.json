@@ -83,9 +83,9 @@
    "id": "s63_secs-007",
    "q": "Registration by qualification means:",
    "choices": [
-    "The SEC reviews",
-    "A rule applies",
-    "No review",
+    "The SEC reviews the offering, so that no state review is needed once the federal registration is effective",
+    "A rule applies to the issuer automatically, so that the administrator need not review any of the filings",
+    "No review is made, and the offering becomes effective when the issuer files its notice with the state",
     "The administrator reviews the issuer, and the issuer must qualify with full information"
    ],
    "answer": 3,
@@ -96,9 +96,9 @@
    "id": "s63_secs-008",
    "q": "Registration by coordination becomes effective:",
    "choices": [
-    "After 90 days",
-    "On filing",
-    "When the state sets its date",
+    "Ninety days after the state filing is made, even if the federal registration has not become effective",
+    "When filed with the state, without regard to the status of the federal registration statement",
+    "When the state sets its own effective date, which may be later than the federal date for the issuer",
     "When the federal registration statement becomes effective, if the state filing is made at the same time"
    ],
    "answer": 3,
@@ -122,9 +122,9 @@
    "id": "s63_secs-010",
    "q": "Which transaction is exempt from registration?",
    "choices": [
-    "A sale to anyone",
-    "A retail sale",
-    "An IPO to retail",
+    "A sale to anyone who signs a form stating that the purchaser has read the issuer's materials",
+    "A retail sale to an individual customer of the firm, in an amount of at least $10,000",
+    "An initial public offering to retail customers, if the issuer has filed with the SEC",
     "A transaction with a bank, insurance company or institutional investor"
    ],
    "answer": 3,
@@ -148,10 +148,10 @@
    "id": "s63_secs-012",
    "q": "An unsolicited order executed by a broker-dealer is:",
    "choices": [
-    "Subject to filing",
+    "Subject to a filing with the administrator, with the filing due before the order is executed",
     "Exempt, if the transaction is unsolicited and the broker-dealer is not acting on its own solicitation",
-    "Always registered",
-    "Not allowed"
+    "Always a registered transaction, so that the issuer must file a registration statement for each order",
+    "Not allowed under the Act, because every transaction in a security must be registered with the administrator"
    ],
    "answer": 1,
    "explanation": "The Act exempts a nonissuer transaction effected by a registered broker-dealer pursuant to an unsolicited order or offer to buy, though the administrator may by rule require the customer to acknowledge on a specified form that the sale was unsolicited.",
@@ -201,9 +201,9 @@
    "q": "A stop order is used by the administrator to:",
    "choices": [
     "Halt the effectiveness of a registration or offering",
-    "Close a firm",
-    "Seize assets",
-    "Cancel an exam"
+    "Close a firm and discharge its employees, when the firm has violated the Act's registration provisions",
+    "Seize the assets of a registrant and hold them until the customers of the registrant have been repaid",
+    "Cancel an exam that a registrant has scheduled, when the registrant has violated the Act's provisions"
    ],
    "answer": 0,
    "explanation": "A stop order suspends or prevents effectiveness of registration after notice and an opportunity for hearing.",
@@ -226,10 +226,10 @@
    "id": "s63_secs-018",
    "q": "Rule 506 of Regulation D securities are:",
    "choices": [
-    "Banned",
+    "Banned from sale in the state, unless the issuer has registered them by coordination with the SEC",
     "Federal covered securities, with notice filing and fee required by the state",
-    "Subject to qualification",
-    "Exempt from antifraud"
+    "Subject to qualification, so that the issuer must file a registration statement with the state",
+    "Exempt from the antifraud provisions of the Act, so long as the notice filing and fee are made"
    ],
    "answer": 1,
    "explanation": "Rule 506 offerings are federal covered, so states can require notice filings and fees only.",
@@ -278,9 +278,9 @@
    "id": "s63_secs-022",
    "q": "A security issued by an insurance company authorized in the state is exempt under Section 402(a)(5), but the exemption does NOT apply to:",
    "choices": [
-    "A fixed annuity paying fixed dollar amounts",
-    "A bank note",
-    "A certificate of deposit",
+    "A fixed annuity paying fixed dollar amounts, whose value does not depend on any segregated fund",
+    "A bank note guaranteed by the insurance company, with a fixed term and no segregated fund behind it",
+    "A certificate of deposit issued by the insurance company, with a fixed rate and a stated maturity",
     "A variable annuity whose payments depend substantially on the results of a segregated fund invested in securities"
    ],
    "answer": 3,
@@ -291,10 +291,10 @@
    "id": "s63_secs-023",
    "q": "Under Section 402(a)(7), a security issued by a public utility or railroad is exempt if the issuer is, among other options:",
    "choices": [
-    "A new company",
-    "Listed on NASDAQ",
+    "Organized in the state in which the securities are offered, and owned in majority by residents of that state",
+    "A new company that has not yet had its first year of operations, and has registered its stock with the SEC",
     "Regulated in respect of its rates and charges by a governmental authority",
-    "Located in the state"
+    "Located in the state, and listed on a national securities exchange such as NASDAQ with an investment grade rating"
    ],
    "answer": 2,
    "explanation": "Section 402(a)(7) lists several categories, including issuers regulated as to rates and charges or as to the issuance of the security by a governmental authority.",
@@ -330,10 +330,10 @@
    "id": "s63_secs-026",
    "q": "Under Section 402(a)(10), a promissory note or bankers' acceptance is exempt if it evidences an obligation to pay cash within:",
    "choices": [
-    "5 years",
+    "5 years after the date of issuance, with a rating in one of the three highest categories",
     "9 months after the date of issuance",
-    "12 months",
-    "24 months"
+    "12 months after the date of issuance, with a rating in one of the three highest categories",
+    "24 months after the date of issuance, with a rating in one of the three highest categories"
    ],
    "answer": 1,
    "explanation": "The exemption requires payment within 9 months of issuance (exclusive of days of grace), denominations of at least $50,000, and a rating in one of the 3 highest categories.",
@@ -357,9 +357,9 @@
    "q": "Under Section 402(a)(10), the exempt note or bankers' acceptance must receive a rating in one of the:",
    "choices": [
     "3 highest rating categories from a nationally recognized statistical rating organization",
-    "Lowest 3 categories",
-    "5 highest categories",
-    "Single highest category only"
+    "Lowest 3 categories, from a nationally recognized statistical rating organization",
+    "5 highest categories, from a nationally recognized statistical rating organization",
+    "Single highest category only, from a nationally recognized statistical rating organization"
    ],
    "answer": 0,
    "explanation": "The text requires a rating in one of the 3 highest rating categories from an NRSRO.",
@@ -409,9 +409,9 @@
    "q": "Under Section 402(b)(2), a condition of that non-issuer transaction exemption is that the security is sold at:",
    "choices": [
     "A price reasonably related to the current market price",
-    "A discount of at least 10 percent",
-    "The issuer's cost",
-    "Par value"
+    "By the SEC, which must approve the price before the issuer and the underwriter may begin the offering",
+    "By FINRA, which sets the price after reviewing the issuer's financial statements and the underwriting terms",
+    "By each investor, who bids for shares at the price the investor is willing to pay in the offering"
    ],
    "answer": 0,
    "explanation": "Condition (B) requires a price reasonably related to the current market price of the security.",
@@ -422,9 +422,9 @@
    "q": "Under Section 402(b)(2), the issuer must NOT be:",
    "choices": [
     "A blank check, blind pool or shell company whose primary plan is to merge with or acquire an unidentified person",
-    "A corporation",
-    "Engaged in business",
-    "Listed on NASDAQ"
+    "A corporation, since the exemption is limited to partnerships and other unincorporated issuers",
+    "Engaged in an active business, such as manufacturing or selling a product or service to the public",
+    "Listed on NASDAQ or another national exchange, which is a condition of the exemption instead"
    ],
    "answer": 0,
    "explanation": "Condition (A) requires an issuer actually engaged in business and not in the organizational stage, bankruptcy or receivership, nor a blank check, blind pool or shell company with a plan to combine with an unidentified person.",
@@ -435,9 +435,9 @@
    "q": "Under Section 402(b)(2.2), a non-issuer transaction is exempt if the issuer has been subject to the Exchange Act reporting requirements for not less than:",
    "choices": [
     "180 days before the transaction",
-    "30 days",
-    "5 years",
-    "1 year"
+    "30 days before the transaction, with at least one annual report filed in that period",
+    "5 years before the transaction, with at least one annual report filed in that period",
+    "1 year before the transaction, with at least one annual report filed in that period"
    ],
    "answer": 0,
    "explanation": "Section 402(b)(2.2) refers to a class registered under Section 12 and subject to Section 13 or 15(d) reporting for not less than 180 days before the transaction.",
@@ -512,9 +512,9 @@
    "id": "s63_secs-040",
    "q": "Under Section 402(b)(9), the private offering exemption requires that no commission or other remuneration is paid for:",
    "choices": [
-    "Filing the notice",
-    "Shipping certificates",
-    "Preparing documents",
+    "Filing the notice with the administrator, including the notice that accompanies the filing fee",
+    "Shipping certificates to the purchasers, including the delivery by a courier of the signed instruments",
+    "Preparing documents for the issuer, including the offering memorandum and the subscription agreements",
     "Soliciting any prospective buyer in the state, other than institutional buyers"
    ],
    "answer": 3,
@@ -526,9 +526,9 @@
    "q": "Under Section 402(b)(9), the administrator may by rule or order:",
    "choices": [
     "Withdraw or further condition the exemption or change the number of offerees",
-    "Not change anything",
-    "Only extend it",
-    "Only approve it"
+    "Not change anything, since the exemption is fixed by the Act and may not be altered by rule or order",
+    "Only extend the exemption to additional issuers, and may not reduce the number of offerees permitted",
+    "Only approve the exemption, and may not withdraw it or add conditions after it has been granted"
    ],
    "answer": 0,
    "explanation": "The text lets the administrator withdraw or further condition the exemption, or increase or decrease the number of offerees, as to any security or transaction.",
@@ -577,9 +577,9 @@
    "id": "s63_secs-045",
    "q": "Under Section 402(b)(12), an offer (but not a sale) of a security is exempt if registration statements have been filed under both this Act and the Securities Act of 1933 and:",
    "choices": [
-    "The price is fixed",
-    "The issuer is a bank",
-    "The security is a bond",
+    "The issuer is a bank, and it has filed a notice with the administrator and paid the filing fee in the state",
+    "The price is fixed and disclosed to every offeree, and no public proceeding has been started in the state",
+    "The security is a bond, and the issuer is a bank that has filed a registration with the administrator",
     "No stop order or refusal order is in effect and no public proceeding looking toward one is pending"
    ],
    "answer": 3,
@@ -603,10 +603,10 @@
    "id": "s63_secs-047",
    "q": "Under Section 402(c), the administrator may deny or revoke an exemption under clause (8), (9) or (11) of subsection (a) or under subsection (b):",
    "choices": [
-    "Only by a court order",
+    "Retroactively, as to all securities that the issuer sold, without notice or hearing or written findings",
     "With respect to a specific security or transaction, after notice and opportunity for hearing and written findings",
-    "Retroactively",
-    "For all securities at once"
+    "For all securities of the issuer at once, even those not the subject of the exemption or the finding",
+    "Only by a court order, after the administrator files a petition seeking revocation of the exemption"
    ],
    "answer": 1,
    "explanation": "Section 402(c) allows an order for a specific security or transaction, with notice, opportunity for hearing and written findings, though the administrator may summarily deny or revoke pending final determination. No order operates retroactively.",
@@ -616,10 +616,10 @@
    "id": "s63_secs-048",
    "q": "Under Section 402(c), a person who offers or sells after the entry of an order denying an exemption has not violated Sections 301 or 403 if the person proves that he:",
    "choices": [
-    "Paid the filing fee",
+    "Paid the filing fee to the administrator, together with the notice that the sale had been made",
     "Did not know, and in the exercise of reasonable care could not have known, of the order",
-    "Sold to an institution",
-    "Acted on advice of an agent"
+    "Sold only to an institution, which does not need the protection of the Act's registration provisions",
+    "Acted on the advice of an agent, who told the person that the order had been withdrawn"
    ],
    "answer": 1,
    "explanation": "Section 402(c) says no person is considered to have violated Section 301 or 403 by an offer or sale after the order if he sustains the burden of proving he did not know and could not have known of the order with reasonable care.",
@@ -642,12 +642,12 @@
    "id": "s63_secs-050",
    "q": "Section 301 forbids offers as well as sales of unregistered, non-exempt securities. A promoter's statement that the issuer is about to register:",
    "choices": [
-    "Is required by law",
-    "Allows offers but not sales",
-    "Allows both",
-    "Does not allow an offer before the registration is effective, unless an exemption applies"
+    "Does not allow an offer before the registration is effective, unless an exemption applies",
+    "Allows offers but not sales before the registration is effective, so long as the promoter files a notice",
+    "Allows both offers and sales before the registration is effective, so long as the promoter says it will register",
+    "Is required by law, so that the issuer must make the statement before any offer is made in the state"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Section 301 reaches any offer or sale in the state of a security that is not registered, exempt or federal covered.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 301"
   },
@@ -655,10 +655,10 @@
    "id": "s63_secs-051",
    "q": "Under Section 302(a)(1), registration by filing requires that the issuer has actively engaged in business operations in the United States for at least:",
    "choices": [
-    "12 months",
-    "24 months",
+    "12 consecutive calendar months before the federal filing, in operation anywhere in the world",
+    "24 consecutive calendar months before the federal filing, with at least some sales in the state",
     "36 consecutive calendar months before the federal filing",
-    "60 months"
+    "60 consecutive calendar months before the federal filing, with audited statements for each"
    ],
    "answer": 2,
    "explanation": "Section 302(a)(1)(B) requires at least 36 consecutive calendar months of active business operations in the United States immediately before the filing.",
@@ -772,10 +772,10 @@
    "id": "s63_secs-060",
    "q": "For automatic effectiveness of registration by coordination, a statement of the maximum and minimum proposed offering prices and maximum underwriting discounts must have been on file for:",
    "choices": [
-    "Thirty days",
+    "Thirty days, or a longer period the administrator requires so that the filing may be reviewed",
     "Two full business days, or a shorter period the administrator permits",
-    "One year",
-    "Ten days"
+    "One year, or a shorter period the SEC permits after the federal registration becomes effective",
+    "Ten days, or a shorter period the issuer selects after the federal registration becomes effective"
    ],
    "answer": 1,
    "explanation": "Section 303(c)(3) requires two full business days or a shorter period permitted by rule or otherwise.",
@@ -785,10 +785,10 @@
    "id": "s63_secs-061",
    "q": "Under Section 303(b)(4), a registrant by coordination must forward future federal prospectus amendments to the administrator no later than:",
    "choices": [
-    "The next renewal date",
-    "The end of the month",
+    "The next registration renewal date, when the registrant files its annual report with the administrator",
+    "The end of the month in which they are filed with the SEC, together with a copy of the fee payment",
     "The first business day after they are forwarded to or filed with the SEC, whichever first occurs",
-    "30 days after filing"
+    "Thirty days after filing with the SEC, or the end of the month in which the filing was made"
    ],
    "answer": 2,
    "explanation": "The undertaking requires forwarding promptly and in any event not later than the first business day after the amendments are forwarded to or filed with the SEC, whichever occurs first.",
@@ -798,10 +798,10 @@
    "id": "s63_secs-062",
    "q": "Any security may be registered by qualification under Section 304(a). The registration statement includes information on every director and officer, such as:",
    "choices": [
-    "Only the name",
-    "Only the address",
+    "Name only, with no address or occupation, for each director, officer and partner of the issuer",
+    "Address only, with no name or occupation, for each director, officer and partner of the issuer",
     "Name, address and principal occupation for the past five years",
-    "Nothing"
+    "Name, address and principal occupation for the past year, for officers and not for directors"
    ],
    "answer": 2,
    "explanation": "Section 304(b)(2) requires name, address and principal occupation for the past five years, among other items.",
@@ -889,12 +889,12 @@
    "id": "s63_secs-069",
    "q": "Under Section 305(i), a registration statement is effective for one year from its effective date, or longer while:",
    "choices": [
-    "The issuer is profitable",
-    "The stock is listed",
-    "The administrator is on holiday",
-    "The security is being offered or distributed in a non-exempted transaction by or for the issuer or an underwriter or broker-dealer with an unsold allotment"
+    "The security is being offered or distributed in a non-exempted transaction by or for the issuer or an underwriter or broker-dealer with an unsold allotment",
+    "The issuer is profitable and has filed its annual report, or the administrator has not yet issued any stop order",
+    "The administrator is reviewing an amendment, or the stock has been listed on a national securities exchange",
+    "The stock is trading above its offering price, or the federal registration statement has remained effective"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Section 305(i) extends effectiveness while the security is still being offered or distributed in a non-exempted transaction, except during a stop order.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 305(i)"
   },
@@ -928,10 +928,10 @@
    "id": "s63_secs-072",
    "q": "Under Section 306(a), the administrator may issue a stop order only if the order is in the public interest and:",
    "choices": [
-    "The issuer is foreign",
+    "The issuer is foreign, so that its financial statements cannot be reviewed by the administrator",
     "One of the listed grounds applies, such as an incomplete or false and misleading registration statement",
-    "The offering is large",
-    "A competitor complains"
+    "The offering is large relative to the size of the issuer, whether or not purchasers would be protected",
+    "A competitor of the issuer complains in writing that the offering would harm the competitor's business"
    ],
    "answer": 1,
    "explanation": "Section 306(a) requires a public interest finding plus a listed ground such as material incompleteness or a false or misleading statement.",
@@ -954,10 +954,10 @@
    "id": "s63_secs-074",
    "q": "Which of these is a ground for a stop order under Section 306(a)?",
    "choices": [
-    "Low commissions",
-    "A fixed price",
+    "Low commissions charged by underwriters, which the administrator may find unfair to underwriters in the offering",
+    "A fixed price for the offering, so that no purchaser may buy the security at any other price",
     "Unreasonable amounts of underwriters' and sellers' discounts, commissions or promoters' profits",
-    "A large offering"
+    "A large offering relative to the size of the issuer, regardless of whether purchasers are protected"
    ],
    "answer": 2,
    "explanation": "Section 306(a)(2)(F) lists unreasonable amounts of underwriter and seller compensation or promoters' profits.",
@@ -967,9 +967,9 @@
    "id": "s63_secs-075",
    "q": "Under Section 306(a)(2)(I), failure to pay the proper filing fee allows the administrator to enter:",
    "choices": [
-    "A bar",
-    "A revocation",
-    "A fine",
+    "A permanent bar against the issuer, which stays in force even after the deficiency is corrected",
+    "A revocation of the registration statement, which may not be vacated even after the fee is paid",
+    "A fine of up to one thousand dollars, payable to the administrator, plus a stop order against the issuer",
     "Only a denial order, which must be vacated when the deficiency is corrected"
    ],
    "answer": 3,
@@ -1006,10 +1006,10 @@
    "id": "s63_secs-078",
    "q": "Under Section 307(d), the administrator may issue a stop order suspending the offer and sale of a covered security, except one under Section 18(b)(1), if the order is in the public interest and:",
    "choices": [
-    "The issuer is large",
-    "The price falls",
+    "The issuer is large, so that its securities are traded on a national securities exchange",
+    "The price falls below the offering price, as shown in the report of the issuer's last quarter",
     "There is a failure to comply with a condition established under Section 307",
-    "The issuer is a bank"
+    "The issuer is a bank, so that its securities are exempt from the Act's registration provisions"
    ],
    "answer": 2,
    "explanation": "Section 307(d) requires a public interest finding and a failure to comply with a condition established under that section.",
@@ -1383,10 +1383,10 @@
    "id": "s63_secs-107",
    "q": "Under Section 305(c), every registration statement must specify the amount of securities to be offered in the state, the states where filings are made, and any:",
    "choices": [
-    "Marketing budget",
+    "The marketing budget of the issuer for the next fiscal year, with the plans for advertising in the state",
     "Adverse order, judgment or decree in connection with the offering",
-    "Customer list",
-    "Executive salaries"
+    "The customer list of the issuer, with the names of its top ten customers and the sales to each of them",
+    "Executive salaries, bonuses and perquisites paid to officers and directors of the issuer in the prior year"
    ],
    "answer": 1,
    "explanation": "Section 305(c)(3) requires disclosure of adverse orders, judgments or decrees from regulators or courts.",
@@ -1513,10 +1513,10 @@
    "id": "s63_secs-117",
    "q": "Under Section 305(e), the Administrator may by rule or otherwise permit the omission of:",
    "choices": [
-    "The issuer's name",
-    "The filing fee",
+    "The issuer's name, in a case where the registration statement is for an offering by a new issuer",
+    "The filing fee, in a case where the registration statement is for a very small offering in the state",
     "Any item of information or document from a registration statement",
-    "The effective date"
+    "The effective date, in a case where the registration statement is for a continuous offering"
    ],
    "answer": 2,
    "explanation": "Section 305(e) allows omission of any item of information or document.",

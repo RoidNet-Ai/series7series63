@@ -44,10 +44,10 @@
    "id": "s63_bd-004",
    "q": "Under the Act, an agent is an individual who:",
    "choices": [
-    "Audits companies",
+    "Audits companies that issue securities, with the fees being paid by the companies it audits",
     "Represents a broker-dealer or issuer in effecting securities transactions",
-    "Advises on securities",
-    "Underwrites issues"
+    "Advises on securities for compensation, with the clients paying for the advice that is given",
+    "Underwrites issues of securities, with the underwriting being done as a principal for its own account"
    ],
    "answer": 1,
    "explanation": "Agents sell securities on behalf of a broker-dealer or issuer.",
@@ -57,9 +57,9 @@
    "id": "s63_bd-005",
    "q": "When an agent changes employers, the agent's registration is:",
    "choices": [
-    "Automatically valid",
-    "Void forever",
-    "Transferable without notice",
+    "Automatically valid, so that the agent may continue to act for the new firm with no application",
+    "Void forever, so that the agent may never again be registered with any broker-dealer in the state",
+    "Transferable without notice, so that the new firm need only tell the administrator in the next report",
     "Not transferable; the new firm must apply, and the old firm and the agent notify the administrator"
    ],
    "answer": 3,
@@ -96,10 +96,10 @@
    "id": "s63_bd-008",
    "q": "A broker-dealer with no place of business in a state is exempt from registration there when it deals only with:",
    "choices": [
-    "Retail customers",
+    "Retail customers, so long as the customers are not residents of the state and the sales are infrequent",
     "Issuers, other broker-dealers, and financial institutions",
-    "Residents only",
-    "Retirees"
+    "Residents only, so long as the broker-dealer has no place of business in the state and files a notice",
+    "Retirees, so long as the customers are not residents of the state and have been customers for a year"
    ],
    "answer": 1,
    "explanation": "Dealings with institutional or professional counterparties are exempt, as are certain existing customers on temporary residence.",
@@ -161,10 +161,10 @@
    "id": "s63_bd-013",
    "q": "Which is prohibited for an agent?",
    "choices": [
-    "Making a record",
+    "Making a record of each customer's order, unless the firm has already confirmed it in writing",
     "Borrowing money from a customer, unless the customer is a financial institution or in the business of lending",
-    "Following a request",
-    "Giving a prospectus"
+    "Following a customer's written request to sell a security held in the customer's own account",
+    "Giving a customer a prospectus that was prepared by the issuer, unless the customer has asked for it"
    ],
    "answer": 1,
    "explanation": "Agents may not borrow from or lend to customers except in defined circumstances.",
@@ -174,10 +174,10 @@
    "id": "s63_bd-014",
    "q": "An agent must not accept orders from third parties for a customer's account without:",
    "choices": [
-    "A fee",
+    "A fee paid by the third party to the agent for the trouble of accepting orders in the account",
     "Written third-party trading authorization",
-    "A tip",
-    "Nothing"
+    "A tip from the third party, as long as the firm's compliance department has recorded the tip",
+    "Nothing, because the customer's verbal consent given once is enough to cover any third-party orders"
    ],
    "answer": 1,
    "explanation": "Orders from a third party require written authorization.",
@@ -213,9 +213,9 @@
    "id": "s63_bd-017",
    "q": "Front running a customer order is:",
    "choices": [
-    "A normal practice",
-    "Allowed",
-    "Required",
+    "A normal practice if the firm discloses it on its website, and permitted with the customer's consent",
+    "Allowed whenever the firm's trade is smaller than the customer's order and is made at the market price",
+    "Required of a market maker who holds inventory in the security that the customer has asked to buy",
     "Trading for the firm's own benefit ahead of a customer order, which is unethical"
    ],
    "answer": 3,
@@ -369,9 +369,9 @@
    "id": "s63_bd-029",
    "q": "Under Section 203(e), the administrator may examine a registrant's records:",
    "choices": [
-    "Only once a year",
-    "Only after a customer complaint",
-    "Only with a court order",
+    "Only once a year, on a date that the administrator announces in advance to the registrant",
+    "Only after a customer complaint, which the administrator has received in writing from the customer",
+    "Only with a court order, obtained after the administrator shows that a violation has occurred",
     "At any time or from time to time, as deemed necessary or appropriate in the public interest"
    ],
    "answer": 3,
@@ -421,10 +421,10 @@
    "id": "s63_bd-033",
    "q": "A broker-dealer may be sanctioned under Section 204(a)(2)(J) if it:",
    "choices": [
-    "Pays dividends",
-    "Has too many branch offices",
+    "Pays dividends to its shareholders, measured against the net income that it reports each quarter",
+    "Has too many branch offices, measured against the number of its registered agents in the state",
     "Failed reasonably to supervise its agents or employees to assure compliance with the Act",
-    "Refuses to sponsor interns"
+    "Refuses to sponsor interns, measured against the number of its employees who are in training"
    ],
    "answer": 2,
    "explanation": "Section 204(a)(2)(J) lists failure reasonably to supervise agents or employees as a ground.",
@@ -434,10 +434,10 @@
    "id": "s63_bd-034",
    "q": "An investment adviser may be sanctioned under Section 204(a)(2)(J) if it fails reasonably to supervise:",
    "choices": [
-    "Its custodians",
-    "Its clients",
+    "Its custodians of client assets, who are responsible for holding the clients' securities",
+    "Its clients, whose accounts the adviser manages on a discretionary basis for a fee",
     "Its investment adviser representatives or employees",
-    "Its competitors"
+    "Its competitors, whose conduct may affect the adviser's business in the state and the fees it charges"
    ],
    "answer": 2,
    "explanation": "For an investment adviser, the supervision ground covers its adviser representatives or employees.",
@@ -460,10 +460,10 @@
    "id": "s63_bd-036",
    "q": "Under Section 204(a)(2)(K), a failure to pay the proper filing fee allows the administrator to enter:",
    "choices": [
-    "A criminal referral",
-    "A revocation",
+    "A criminal referral to the state attorney general, which applies once the fee is more than ten days late",
+    "A revocation of registration, which takes effect only after the registrant has had an opportunity for a hearing",
     "Only a denial order, which must be vacated when the deficiency is corrected",
-    "A permanent bar"
+    "A permanent bar, which may not be vacated even after the deficiency is corrected by the registrant"
    ],
    "answer": 2,
    "explanation": "Section 204(a)(2)(K) limits the remedy for an unpaid fee to a denial order, vacated once the deficiency is corrected.",
@@ -486,10 +486,10 @@
    "id": "s63_bd-038",
    "q": "Under Section 401(b), an agent is an individual other than a broker-dealer who:",
    "choices": [
-    "Audits a broker-dealer",
+    "Audits the books of a broker-dealer, in return for a fee that is set by the administrator",
     "Represents a broker-dealer or issuer in effecting or attempting to effect purchases or sales of securities",
-    "Manages only real estate",
-    "Publishes a newsletter"
+    "Manages only real estate for a broker-dealer, in return for a salary and an annual bonus",
+    "Publishes a newsletter that recommends securities to its readers for a fee paid by the issuers"
    ],
    "answer": 1,
    "explanation": "Section 401(b) defines an agent as an individual other than a broker-dealer who represents a broker-dealer or issuer in effecting or attempting to effect purchases or sales of securities.",
@@ -525,9 +525,9 @@
    "id": "s63_bd-041",
    "q": "Under Section 401(b), a director or officer of a broker-dealer is an agent:",
    "choices": [
-    "Never",
-    "Only if the person owns stock",
-    "Always",
+    "Never an agent, even if the person effects purchases or sales of securities on behalf of the firm",
+    "Only if the person owns stock in the broker-dealer, in an amount of at least ten percent of the shares",
+    "Always an agent, whether or not the person does the things that the agent definition describes",
     "Only if the person otherwise comes within the agent definition"
    ],
    "answer": 3,
@@ -707,10 +707,10 @@
    "id": "s63_bd-055",
    "q": "Under Section 202(a), an application for registration must be accompanied by:",
    "choices": [
-    "A newspaper ad",
-    "A bond",
+    "A copy of a newspaper advertisement announcing the application, as it was published in the state",
+    "A bond in an amount the administrator sets, with a deposit of cash in lieu of the bond for the applicant",
     "A consent to service of process under Section 414(g)",
-    "A tax return"
+    "A copy of the applicant's tax return for each of the prior three years, certified by an accountant"
    ],
    "answer": 2,
    "explanation": "Section 202(a) requires the application to be filed together with a consent to service of process under Section 414(g).",
@@ -721,9 +721,9 @@
    "q": "Under Section 202(a), the registration of a broker-dealer automatically constitutes registration of:",
    "choices": [
     "An agent who is a partner, officer or director, or a person with a similar status or function",
-    "All employees",
-    "Every branch customer",
-    "Any affiliate"
+    "Any employee of the broker-dealer who has contact with customers or who handles the customers' funds",
+    "Every customer whose account is carried at a branch office of the broker-dealer in the state",
+    "Any affiliate of the broker-dealer that is under common control with the broker-dealer"
    ],
    "answer": 0,
    "explanation": "Section 202(a) says registration of a broker-dealer automatically registers an agent who is a partner, officer or director or similar.",
@@ -733,9 +733,9 @@
    "id": "s63_bd-057",
    "q": "Under Section 202(a), registration of an investment adviser automatically constitutes registration of:",
    "choices": [
-    "Every client",
-    "Every custodian",
-    "Any attorney",
+    "Every client of the investment adviser, so that each client becomes a registered representative",
+    "Every custodian that holds client assets for the adviser, as well as every attorney it retains",
+    "Any person the adviser employs for clerical or administrative work, whether or not licensed",
     "An investment adviser representative who is a partner, officer or director, or has a similar status or function"
    ],
    "answer": 3,
@@ -746,9 +746,9 @@
    "id": "s63_bd-058",
    "q": "Under Section 202(a), the administrator may require an applicant for initial registration to:",
    "choices": [
-    "Hold a meeting",
-    "Hire counsel",
-    "Post a billboard",
+    "Take a written examination given by the administrator at its office within thirty days of filing",
+    "Hold a meeting with the administrator's staff before any registration decision is made",
+    "Post a bond in an amount the administrator sets, in cash or in securities held by a state bank",
     "Publish an announcement of the application in specified newspapers published in the state"
    ],
    "answer": 3,
@@ -773,9 +773,9 @@
    "q": "Under Section 202(b), a federal covered adviser must file with the administrator, before acting as an adviser in the state:",
    "choices": [
     "Documents filed with the SEC, as the administrator requires by rule or order",
-    "Nothing",
-    "A bond",
-    "A new Form ADV on paper only"
+    "Nothing, because a federal covered adviser is not subject to any state notice filing requirement",
+    "A bond in an amount set by the administrator, with a deposit of cash or securities in lieu of the bond",
+    "A new Form ADV on paper only, together with a copy of the adviser's most recent audited financial statement"
    ],
    "answer": 0,
    "explanation": "Section 202(b) requires a notice filing of such SEC documents, except for federal covered advisers whose only clients are those in Section 201(c)(2).",
@@ -812,9 +812,9 @@
    "q": "Under Section 202(f), the administrator may require registered broker-dealers, agents and advisers with custody of or discretionary authority over client funds or securities to:",
    "choices": [
     "Post bonds in amounts the administrator prescribes, with a deposit of cash or securities accepted in lieu",
-    "Close their accounts",
-    "Report daily",
-    "Hire an auditor monthly"
+    "Close their accounts with clients, with a deposit of cash accepted in lieu of closing the accounts",
+    "Report each day to the administrator, in writing, the balances held in every client account",
+    "Hire an independent auditor to examine client assets every month, at the registrant's own expense"
    ],
    "answer": 0,
    "explanation": "Section 202(f) allows bonds, and any appropriate deposit of cash or securities is accepted in lieu of the bond.",
@@ -824,9 +824,9 @@
    "id": "s63_bd-064",
    "q": "Under Section 202(f), a bond may NOT be required of a registrant whose:",
    "choices": [
-    "Staff are new",
-    "Fee is low",
-    "Clients are few",
+    "Staff are new, so that no employee of the registrant has worked in the securities business for a year",
+    "Fee schedule is low, so that the registrant charges less than one percent of assets under management",
+    "Client list is small, so that the registrant serves fewer than ten clients during a twelve month period",
     "Net capital, or for an adviser the minimum financial requirements, exceeds the amounts required by the administrator"
    ],
    "answer": 3,
@@ -837,9 +837,9 @@
    "id": "s63_bd-065",
    "q": "Under Section 202(f), every bond must provide for suit by any person who has a cause of action under Section 410 and that suits must be brought within:",
    "choices": [
-    "One month",
-    "30 days",
-    "10 years",
+    "10 years after the bond was filed, which is the limit for any suit that is brought on the bond",
+    "The time limits of Section 413, which applies to suits on any bond that the administrator requires",
+    "30 days after the cause of action arose, which is the limit for any suit that is brought on the bond",
     "The time limits of Section 410(f)"
    ],
    "answer": 3,

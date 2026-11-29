@@ -227,9 +227,9 @@
    "q": "The Options Clearing Corporation (OCC) acts as:",
    "choices": [
     "The issuer and guarantor of listed option contracts",
-    "A regulator",
-    "A bank",
-    "A broker"
+    "A regulator that examines option brokers and sets the margin requirements for their customers",
+    "A bank that clears option trades and holds the premiums for the buyers and sellers of contracts",
+    "A broker that takes customers' option orders and executes them on the floor of the exchange"
    ],
    "answer": 0,
    "explanation": "The OCC issues and guarantees listed options, and acts as the buyer to every seller and seller to every buyer.",
@@ -889,9 +889,9 @@
    "id": "s7_options-069",
    "q": "The options disclosure document that must be given to customers is:",
    "choices": [
-    "The prospectus",
-    "Form U4",
-    "Form ADV",
+    "The prospectus of the issuer of the underlying security, delivered before the first option trade",
+    "Form U4, which a registered representative files with FINRA to apply for registration",
+    "Form ADV, which an investment adviser must give to its clients before it opens their accounts",
     "Characteristics and Risks of Standardized Options"
    ],
    "answer": 3,

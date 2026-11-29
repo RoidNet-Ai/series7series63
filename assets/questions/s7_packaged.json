@@ -84,9 +84,9 @@
    "q": "A letter of intent for a fund lets the customer:",
    "choices": [
     "Reach a breakpoint by committing to invest over 13 months, with a backdate of up to 90 days",
-    "Switch funds freely",
-    "Redeem early",
-    "Avoid sales charges"
+    "Switch funds freely within the family by committing to invest over 12 months, with a backdate of one year",
+    "Redeem early without any charge by committing to invest over 24 months, with no backdating",
+    "Avoid sales charges altogether by committing to invest over 13 months, with a backdate of up to 30 days"
    ],
    "answer": 0,
    "explanation": "An LOI allows the lower sales charge for the intended total, valid for 13 months, with a possible 90-day backdate.",
@@ -148,10 +148,10 @@
    "id": "s7_packaged-012",
    "q": "An actively managed equity fund charges 1.2% annually. Compared with an index fund charging 0.1%, the extra cost is:",
    "choices": [
-    "A load",
-    "Tax",
+    "The higher expense ratio is irrelevant to net return, because it is already reflected in the stock prices",
+    "The higher expense ratio is a front-end load that is charged once, when the investor buys the shares",
     "Higher expense ratio reduces net return",
-    "Irrelevant"
+    "The higher expense ratio reduces the fund's net return to the investor each year, all else equal"
    ],
    "answer": 2,
    "explanation": "Expenses reduce net returns every year whatever the performance.",
@@ -161,10 +161,10 @@
    "id": "s7_packaged-013",
    "q": "A fixed annuity differs from a variable annuity because it:",
    "choices": [
-    "Has no insurer",
-    "Is a security",
+    "Has no insurer, since the contract is a pooled portfolio that the investor owns directly",
+    "Is a security, with the premiums placed in separate accounts that the investor controls",
     "Guarantees principal and a minimum interest, with the insurer bearing investment risk",
-    "Invests in stocks"
+    "Invests premiums in stocks, with the investor bearing the investment risk and no minimum interest"
    ],
    "answer": 2,
    "explanation": "Fixed annuities are insurance products with the insurer bearing the risk. Variable annuities pass the risk to the owner and are securities.",
@@ -227,9 +227,9 @@
    "q": "A limited partner's liability is generally limited to:",
    "choices": [
     "The amount invested (with a few exceptions)",
-    "Zero",
-    "Unlimited",
-    "The partnership debts"
+    "Unlimited amounts, since the limited partner shares in all of the debts of the partnership",
+    "The partnership's debts, which the limited partner must pay if the general partner cannot",
+    "Zero, since the limited partner has no money at risk in the venture beyond the time spent"
    ],
    "answer": 0,
    "explanation": "Limited partners risk the capital invested, but lose limited liability if they take part in management.",
@@ -265,10 +265,10 @@
    "id": "s7_packaged-021",
    "q": "A qualified Roth IRA withdrawal is:",
    "choices": [
-    "Taxed as income",
+    "Taxed as ordinary income, even if the holding period and age requirements are met",
     "Tax-free, if holding period and age requirements are met",
-    "Not allowed",
-    "Always taxed 10%"
+    "Not allowed before the holder reaches age 70 and a half, even if the holding period is met",
+    "Always taxed with a 10% penalty, even if the holding period and age requirements are met"
    ],
    "answer": 1,
    "explanation": "Contributions are after tax, and qualified distributions are tax free.",
@@ -279,9 +279,9 @@
    "q": "A distribution from a traditional IRA before age 59½ may be subject to:",
    "choices": [
     "A 10% additional tax, unless an exception applies",
-    "A 50% tax",
-    "No tax",
-    "A 1% tax"
+    "A 50% tax on the full amount, with no exceptions allowed for the owner's disability or death",
+    "No tax, because distributions from a traditional IRA are never taxed at any age after contributions",
+    "A 1% tax on the amount, which replaces ordinary income tax on the amount distributed"
    ],
    "answer": 0,
    "explanation": "The early withdrawal penalty is 10% on the taxable part, with exceptions for certain events.",
@@ -304,10 +304,10 @@
    "id": "s7_packaged-024",
    "q": "A 529 plan is a:",
    "choices": [
-    "Corporate bond",
-    "An ETF",
+    "Corporate bond issued by a state to fund tuition costs, and regulated by the SEC",
+    "An ETF that invests in stocks of colleges and universities, and is regulated by the SEC",
     "Municipal fund security regulated by the MSRB",
-    "A bank deposit"
+    "A bank deposit held for a student, and insured by the FDIC up to the standard maximum amount"
    ],
    "answer": 2,
    "explanation": "529 plans are municipal fund securities, so MSRB rules apply to the broker-dealer that sells them.",

@@ -40,7 +40,10 @@ Future<void> _loadFonts() async {
     await loader.load();
   }
   // Arabic glyph fallback, registered under the same family.
-  final ar = File('test/fonts/NotoSansArabic.ttf');
+  final ar = [
+    File('test/fonts/NotoSansArabic.ttf'),
+    File('/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf'),
+  ].firstWhere((f) => f.existsSync(), orElse: () => File('test/fonts/NotoSansArabic.ttf'));
   if (ar.existsSync()) {
     final loader = FontLoader('NotoArabic')
       ..addFont(Future.value(ar.readAsBytesSync().buffer.asByteData()));
@@ -77,7 +80,9 @@ Future<void> _pumpScreen(
     ),
   );
   // Question bank loads over real async IO; give it time before settling.
-  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 2)));
+  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 6)));
+  await tester.pumpAndSettle();
+  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 4)));
   await tester.pumpAndSettle();
 }
 

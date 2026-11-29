@@ -473,12 +473,12 @@
    "id": "s7_rules-037",
    "q": "Under SEC Rule 144, the amount an affiliate may sell in any three-month period is limited to the greatest of:",
    "choices": [
-    "1% of the class outstanding, or average weekly volume over the preceding four calendar weeks (for exchange-listed securities)",
-    "5% of the class",
+    "50,000 shares",
     "10% of the class",
-    "50,000 shares"
+    "5% of the class",
+    "1% of the class outstanding, or average weekly volume over the preceding four calendar weeks (for exchange-listed securities)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 144(e)(1) lists 1% of shares outstanding and average weekly volume during the four calendar weeks before the notice, among the measures; the greatest applies.",
    "source": "17 CFR 230.144(e)(1)"
   },

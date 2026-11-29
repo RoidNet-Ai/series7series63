@@ -629,12 +629,12 @@
    "id": "s63_ia-049",
    "q": "Under Rule 204-3, if the brochure has material changes since the last annual update, the adviser must deliver the brochure or a summary of changes to each client annually within how many days after fiscal year end?",
    "choices": [
-    "30 days",
-    "60 days",
+    "180 days",
     "120 days",
-    "180 days"
+    "60 days",
+    "30 days"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Rule 204-3(b)(2) sets 120 days after the end of the adviser's fiscal year, without charge.",
    "source": "17 CFR 275.204-3(b)(2)"
   },
@@ -668,12 +668,12 @@
    "id": "s63_ia-052",
    "q": "Under Rule 204A-1, an access person must submit an initial holdings report no later than how many days after becoming an access person?",
    "choices": [
-    "10 days",
-    "30 days",
+    "60 days",
     "45 days",
-    "60 days"
+    "30 days",
+    "10 days"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 204A-1(b)(1)(ii)(A) requires the report within 10 days, with information current as of a date no more than 45 days before.",
    "source": "17 CFR 275.204A-1(b)(1)(ii)(A)"
   },

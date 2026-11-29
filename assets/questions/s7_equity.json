@@ -31,12 +31,12 @@
    "id": "s7_equity-003",
    "q": "A corporation has 10 million authorized shares, 8 million issued and 1 million in treasury. How many shares are outstanding?",
    "choices": [
-    "7 million",
-    "8 million",
+    "10 million",
     "9 million",
-    "10 million"
+    "8 million",
+    "7 million"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Outstanding equals issued minus treasury, so 7 million. Dividends and votes apply only to outstanding shares.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -57,12 +57,12 @@
    "id": "s7_equity-005",
    "q": "A preferred stock with a $5 annual dividend on a $100 par has a stated rate of:",
    "choices": [
-    "0.5%",
-    "5%",
+    "50%",
     "10%",
-    "50%"
+    "5%",
+    "0.5%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "$5 divided by $100 par is 5%. The dividend is fixed.",
    "source": "FINRA Series 7 outline, Function 3"
   },
@@ -226,12 +226,12 @@
    "id": "s7_equity-018",
    "q": "Under Rule 144 the holding period for restricted stock of a reporting company is:",
    "choices": [
-    "1 year always",
-    "2 years",
+    "6 months",
     "3 months",
-    "6 months"
+    "2 years",
+    "1 year always"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Restricted securities of a reporting issuer have a six-month holding period. For non-reporting issuers it is one year.",
    "source": "SEC Rule 144"
   },
@@ -317,12 +317,12 @@
    "id": "s7_equity-025",
    "q": "A company has current assets of $500K, current liabilities of $250K and inventory of $100K. What is its acid-test (quick) ratio?",
    "choices": [
-    "0.40 to 1",
-    "1.60 to 1",
+    "2.40 to 1",
     "2.00 to 1",
-    "2.40 to 1"
+    "1.60 to 1",
+    "0.40 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Acid-test ratio = (current assets - inventory) / current liabilities = (500 - 100) / 250 = 1.60.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (quick assets, acid test ratio)"
   },
@@ -330,12 +330,12 @@
    "id": "s7_equity-026",
    "q": "A company has current assets of $360K, current liabilities of $120K and inventory of $60K. What is its current ratio?",
    "choices": [
-    "0.33 to 1",
-    "2.00 to 1",
+    "3.00 to 1",
     "2.50 to 1",
-    "3.00 to 1"
+    "2.00 to 1",
+    "0.33 to 1"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Current ratio = current assets / current liabilities = 360 / 120 = 3.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (current ratio, working capital)"
   },
@@ -343,12 +343,12 @@
    "id": "s7_equity-027",
    "q": "A company has current assets of $360K, current liabilities of $120K and inventory of $60K. What is its acid-test (quick) ratio?",
    "choices": [
-    "0.50 to 1",
-    "2.50 to 1",
+    "3.50 to 1",
     "3.00 to 1",
-    "3.50 to 1"
+    "2.50 to 1",
+    "0.50 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Acid-test ratio = (current assets - inventory) / current liabilities = (360 - 60) / 120 = 2.50.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (quick assets, acid test ratio)"
   },
@@ -421,12 +421,12 @@
    "id": "s7_equity-033",
    "q": "A company has current assets of $750K, current liabilities of $500K and inventory of $250K. What is its acid-test (quick) ratio?",
    "choices": [
-    "0.50 to 1",
-    "1.00 to 1",
+    "2.00 to 1",
     "1.50 to 1",
-    "2.00 to 1"
+    "1.00 to 1",
+    "0.50 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Acid-test ratio = (current assets - inventory) / current liabilities = (750 - 250) / 500 = 1.00.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (quick assets, acid test ratio)"
   },
@@ -447,12 +447,12 @@
    "id": "s7_equity-035",
    "q": "A company has current assets of $360K and current liabilities of $120K. What is its working capital?",
    "choices": [
-    "$120K",
-    "$240K",
+    "$480K",
     "$360K",
-    "$480K"
+    "$240K",
+    "$120K"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Working capital = current assets - current liabilities = 360 - 120 = $240K.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (working capital)"
   },
@@ -460,12 +460,12 @@
    "id": "s7_equity-036",
    "q": "A company has current assets of $900K and current liabilities of $300K. What is its working capital?",
    "choices": [
-    "$300K",
-    "$600K",
+    "$1,200K",
     "$900K",
-    "$1,200K"
+    "$600K",
+    "$300K"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Working capital = current assets - current liabilities = 900 - 300 = $600K.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (working capital)"
   },
@@ -473,12 +473,12 @@
    "id": "s7_equity-037",
    "q": "A company has current assets of $420K and current liabilities of $280K. What is its working capital?",
    "choices": [
-    "$140K",
-    "$350K",
+    "$700K",
     "$420K",
-    "$700K"
+    "$350K",
+    "$140K"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Working capital = current assets - current liabilities = 420 - 280 = $140K.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (working capital)"
   },
@@ -512,12 +512,12 @@
    "id": "s7_equity-040",
    "q": "A stock paying a $2.00 annual dividend trades at $50. What is its dividend yield?",
    "choices": [
-    "2.00%",
-    "4.00%",
+    "25.00%",
     "8.00%",
-    "25.00%"
+    "4.00%",
+    "2.00%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield = annual dividend / price = 2 / 50 = 4.00%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
@@ -551,12 +551,12 @@
    "id": "s7_equity-043",
    "q": "A stock paying a $1.50 annual dividend trades at $25. What is its dividend yield?",
    "choices": [
-    "1.50%",
-    "6.00%",
+    "16.67%",
     "12.00%",
-    "16.67%"
+    "6.00%",
+    "1.50%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield = annual dividend / price = 1.5 / 25 = 6.00%.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (stock yield)"
   },
@@ -577,12 +577,12 @@
    "id": "s7_equity-045",
    "q": "A company has revenue of $1,000K, cost of goods sold $600K, operating expenses $150K, interest expense $50K and a 30% tax rate. What is its net income?",
    "choices": [
-    "$140.0K",
-    "$175.0K",
+    "$250.0K",
     "$200.0K",
-    "$250.0K"
+    "$175.0K",
+    "$140.0K"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "EBIT = 1000 - 600 - 150 = 250. EBT = 250 - 50 = 200. Net income = 200 x (1 - 0.30) = 140.0.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (income statement: EBIT, EBT, net profit)"
   },
@@ -603,12 +603,12 @@
    "id": "s7_equity-047",
    "q": "A company has revenue of $2,000K, cost of goods sold $1,200K, operating expenses $300K, interest expense $100K and a 40% tax rate. What is its net income?",
    "choices": [
-    "$240.0K",
-    "$300.0K",
+    "$500.0K",
     "$400.0K",
-    "$500.0K"
+    "$300.0K",
+    "$240.0K"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "EBIT = 2000 - 1200 - 300 = 500. EBT = 500 - 100 = 400. Net income = 400 x (1 - 0.40) = 240.0.",
    "source": "FINRA Series 7 outline, Function 3, 3.1 (income statement: EBIT, EBT, net profit)"
   },
@@ -616,12 +616,12 @@
    "id": "s7_equity-048",
    "q": "A stock pays a $2.00 annual dividend and trades at $50. The dividend yield is:",
    "choices": [
-    "2%",
-    "4%",
+    "25%",
     "5%",
-    "25%"
+    "4%",
+    "2%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is dividend over price: 2 divided by 50 is 4%.",
    "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
   },
@@ -733,12 +733,12 @@
    "id": "s7_equity-057",
    "q": "A bond convertible at $50 per share, par $1,000, converts into:",
    "choices": [
-    "10 shares",
-    "20 shares",
+    "200 shares",
     "50 shares",
-    "200 shares"
+    "20 shares",
+    "10 shares"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Conversion ratio is par over conversion price: 1,000 divided by 50.",
    "source": "FINRA Series 7 content outline, Function 3 (customer accounts and recommendations)"
   },
@@ -889,12 +889,12 @@
    "id": "s7_equity-069",
    "q": "A company has net income of $8 million and 2 million shares outstanding. Its stock trades at $45. What is its price-to-earnings ratio?",
    "choices": [
-    "10.0",
-    "11.2",
+    "14.2",
     "12.7",
-    "14.2"
+    "11.2",
+    "10.0"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $8 divided by 2 = $4.00; P/E is 45 divided by 4.00 = 11.2.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -915,12 +915,12 @@
    "id": "s7_equity-071",
    "q": "A company has net income of $6 million and 3 million shares outstanding. Its stock trades at $40. What is its price-to-earnings ratio?",
    "choices": [
-    "18.8",
-    "20.0",
+    "23.0",
     "21.5",
-    "23.0"
+    "20.0",
+    "18.8"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $6 divided by 3 = $2.00; P/E is 40 divided by 2.00 = 20.0.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -928,12 +928,12 @@
    "id": "s7_equity-072",
    "q": "A company has net income of $24 million and 5 million shares outstanding. Its stock trades at $54. What is its price-to-earnings ratio?",
    "choices": [
-    "10.0",
-    "11.2",
+    "14.2",
     "12.7",
-    "14.2"
+    "11.2",
+    "10.0"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $24 divided by 5 = $4.80; P/E is 54 divided by 4.80 = 11.2.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -941,12 +941,12 @@
    "id": "s7_equity-073",
    "q": "A company has net income of $15 million and 1 million shares outstanding. Its stock trades at $45. What is its price-to-earnings ratio?",
    "choices": [
-    "1.8",
-    "3.0",
+    "6.0",
     "4.5",
-    "6.0"
+    "3.0",
+    "1.8"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $15 divided by 1 = $15.00; P/E is 45 divided by 15.00 = 3.0.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -954,12 +954,12 @@
    "id": "s7_equity-074",
    "q": "A company has net income of $18 million and 5 million shares outstanding. Its stock trades at $72. What is its price-to-earnings ratio?",
    "choices": [
-    "18.8",
-    "20.0",
+    "23.0",
     "21.5",
-    "23.0"
+    "20.0",
+    "18.8"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $18 divided by 5 = $3.60; P/E is 72 divided by 3.60 = 20.0.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -993,12 +993,12 @@
    "id": "s7_equity-077",
    "q": "A company has net income of $15 million and 1 million shares outstanding. Its stock trades at $90. What is its price-to-earnings ratio?",
    "choices": [
-    "4.8",
-    "6.0",
+    "9.0",
     "7.5",
-    "9.0"
+    "6.0",
+    "4.8"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $15 divided by 1 = $15.00; P/E is 90 divided by 15.00 = 6.0.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1006,12 +1006,12 @@
    "id": "s7_equity-078",
    "q": "A company has net income of $15 million and 3 million shares outstanding. Its stock trades at $72. What is its price-to-earnings ratio?",
    "choices": [
-    "13.2",
-    "14.4",
+    "17.4",
     "15.9",
-    "17.4"
+    "14.4",
+    "13.2"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $15 divided by 3 = $5.00; P/E is 72 divided by 5.00 = 14.4.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1019,12 +1019,12 @@
    "id": "s7_equity-079",
    "q": "A company has net income of $3 million and 5 million shares outstanding. Its stock trades at $54. What is its price-to-earnings ratio?",
    "choices": [
-    "88.8",
-    "90.0",
+    "93.0",
     "91.5",
-    "93.0"
+    "90.0",
+    "88.8"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $3 divided by 5 = $0.60; P/E is 54 divided by 0.60 = 90.0.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1032,12 +1032,12 @@
    "id": "s7_equity-080",
    "q": "A company has net income of $24 million and 4 million shares outstanding. Its stock trades at $60. What is its price-to-earnings ratio?",
    "choices": [
-    "8.8",
-    "10.0",
+    "13.0",
     "11.5",
-    "13.0"
+    "10.0",
+    "8.8"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $24 divided by 4 = $6.00; P/E is 60 divided by 6.00 = 10.0.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1045,12 +1045,12 @@
    "id": "s7_equity-081",
    "q": "A company has net income of $24 million and 3 million shares outstanding. Its stock trades at $30. What is its price-to-earnings ratio?",
    "choices": [
-    "2.6",
-    "3.8",
+    "6.8",
     "5.3",
-    "6.8"
+    "3.8",
+    "2.6"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $24 divided by 3 = $8.00; P/E is 30 divided by 8.00 = 3.8.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1071,12 +1071,12 @@
    "id": "s7_equity-083",
    "q": "A company has net income of $8 million and 1 million shares outstanding. Its stock trades at $30. What is its price-to-earnings ratio?",
    "choices": [
-    "2.6",
-    "3.8",
+    "6.8",
     "5.3",
-    "6.8"
+    "3.8",
+    "2.6"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $8 divided by 1 = $8.00; P/E is 30 divided by 8.00 = 3.8.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1084,12 +1084,12 @@
    "id": "s7_equity-084",
    "q": "A company has net income of $18 million and 1 million shares outstanding. Its stock trades at $80. What is its price-to-earnings ratio?",
    "choices": [
-    "3.2",
-    "4.4",
+    "7.4",
     "5.9",
-    "7.4"
+    "4.4",
+    "3.2"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $18 divided by 1 = $18.00; P/E is 80 divided by 18.00 = 4.4.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1097,12 +1097,12 @@
    "id": "s7_equity-085",
    "q": "A company has net income of $8 million and 5 million shares outstanding. Its stock trades at $80. What is its price-to-earnings ratio?",
    "choices": [
-    "48.8",
-    "50.0",
+    "53.0",
     "51.5",
-    "53.0"
+    "50.0",
+    "48.8"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "EPS is $8 divided by 5 = $1.60; P/E is 80 divided by 1.60 = 50.0.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1123,12 +1123,12 @@
    "id": "s7_equity-087",
    "q": "A stock pays an annual dividend of $2.40 and trades at $75. What is its dividend yield?",
    "choices": [
-    "2.60%",
-    "3.20%",
+    "4.60%",
     "3.90%",
-    "4.60%"
+    "3.20%",
+    "2.60%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 2.40 divided by 75 is 3.20%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1136,12 +1136,12 @@
    "id": "s7_equity-088",
    "q": "A stock pays an annual dividend of $1.20 and trades at $20. What is its dividend yield?",
    "choices": [
-    "5.40%",
-    "6.00%",
+    "7.40%",
     "6.70%",
-    "7.40%"
+    "6.00%",
+    "5.40%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 1.20 divided by 20 is 6.00%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1149,12 +1149,12 @@
    "id": "s7_equity-089",
    "q": "A stock pays an annual dividend of $2.40 and trades at $30. What is its dividend yield?",
    "choices": [
-    "7.40%",
-    "8.00%",
+    "9.40%",
     "8.70%",
-    "9.40%"
+    "8.00%",
+    "7.40%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 2.40 divided by 30 is 8.00%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1162,12 +1162,12 @@
    "id": "s7_equity-090",
    "q": "A stock pays an annual dividend of $0.50 and trades at $20. What is its dividend yield?",
    "choices": [
-    "1.90%",
-    "2.50%",
+    "3.90%",
     "3.20%",
-    "3.90%"
+    "2.50%",
+    "1.90%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 0.50 divided by 20 is 2.50%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1201,12 +1201,12 @@
    "id": "s7_equity-093",
    "q": "A stock pays an annual dividend of $0.80 and trades at $30. What is its dividend yield?",
    "choices": [
-    "2.07%",
-    "2.67%",
+    "4.07%",
     "3.37%",
-    "4.07%"
+    "2.67%",
+    "2.07%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 0.80 divided by 30 is 2.67%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1240,12 +1240,12 @@
    "id": "s7_equity-096",
    "q": "A stock pays an annual dividend of $1.80 and trades at $48. What is its dividend yield?",
    "choices": [
-    "3.15%",
-    "3.75%",
+    "5.15%",
     "4.45%",
-    "5.15%"
+    "3.75%",
+    "3.15%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 1.80 divided by 48 is 3.75%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1253,12 +1253,12 @@
    "id": "s7_equity-097",
    "q": "A stock pays an annual dividend of $0.80 and trades at $40. What is its dividend yield?",
    "choices": [
-    "1.40%",
-    "2.00%",
+    "3.40%",
     "2.70%",
-    "3.40%"
+    "2.00%",
+    "1.40%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 0.80 divided by 40 is 2.00%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1266,12 +1266,12 @@
    "id": "s7_equity-098",
    "q": "A stock pays an annual dividend of $2.40 and trades at $40. What is its dividend yield?",
    "choices": [
-    "5.40%",
-    "6.00%",
+    "7.40%",
     "6.70%",
-    "7.40%"
+    "6.00%",
+    "5.40%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 2.40 divided by 40 is 6.00%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1279,12 +1279,12 @@
    "id": "s7_equity-099",
    "q": "A stock pays an annual dividend of $3.00 and trades at $75. What is its dividend yield?",
    "choices": [
-    "3.40%",
-    "4.00%",
+    "5.40%",
     "4.70%",
-    "5.40%"
+    "4.00%",
+    "3.40%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 3.00 divided by 75 is 4.00%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1331,12 +1331,12 @@
    "id": "s7_equity-103",
    "q": "A stock pays an annual dividend of $1.20 and trades at $40. What is its dividend yield?",
    "choices": [
-    "2.40%",
-    "3.00%",
+    "4.40%",
     "3.70%",
-    "4.40%"
+    "3.00%",
+    "2.40%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Dividend yield is annual dividend divided by price: 1.20 divided by 40 is 3.00%.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1344,12 +1344,12 @@
    "id": "s7_equity-104",
    "q": "A company has current assets of $500 and current liabilities of $200 (in thousands). What is its current ratio?",
    "choices": [
-    "2 to 1",
-    "2.5 to 1",
+    "3.5 to 1",
     "3 to 1",
-    "3.5 to 1"
+    "2.5 to 1",
+    "2 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Current ratio is current assets divided by current liabilities: 500 divided by 200 = 2.5.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1357,12 +1357,12 @@
    "id": "s7_equity-105",
    "q": "A company has current assets of $750 and current liabilities of $250 (in thousands). What is its current ratio?",
    "choices": [
-    "2.5 to 1",
-    "3 to 1",
+    "4 to 1",
     "3.5 to 1",
-    "4 to 1"
+    "3 to 1",
+    "2.5 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Current ratio is current assets divided by current liabilities: 750 divided by 250 = 3.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1383,12 +1383,12 @@
    "id": "s7_equity-107",
    "q": "A company has current assets of $250 and current liabilities of $100 (in thousands). What is its current ratio?",
    "choices": [
-    "2 to 1",
-    "2.5 to 1",
+    "3.5 to 1",
     "3 to 1",
-    "3.5 to 1"
+    "2.5 to 1",
+    "2 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Current ratio is current assets divided by current liabilities: 250 divided by 100 = 2.5.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1396,12 +1396,12 @@
    "id": "s7_equity-108",
    "q": "A company has current assets of $150 and current liabilities of $100 (in thousands). What is its current ratio?",
    "choices": [
-    "1 to 1",
-    "1.5 to 1",
+    "2.5 to 1",
     "2 to 1",
-    "2.5 to 1"
+    "1.5 to 1",
+    "1 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Current ratio is current assets divided by current liabilities: 150 divided by 100 = 1.5.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1422,12 +1422,12 @@
    "id": "s7_equity-110",
    "q": "A company has current assets of $300 and current liabilities of $150 (in thousands). What is its current ratio?",
    "choices": [
-    "1.5 to 1",
-    "2 to 1",
+    "3 to 1",
     "2.5 to 1",
-    "3 to 1"
+    "2 to 1",
+    "1.5 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Current ratio is current assets divided by current liabilities: 300 divided by 150 = 2.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },
@@ -1448,12 +1448,12 @@
    "id": "s7_equity-112",
    "q": "A company has current assets of $225 and current liabilities of $150 (in thousands). What is its current ratio?",
    "choices": [
-    "1 to 1",
-    "1.5 to 1",
+    "2.5 to 1",
     "2 to 1",
-    "2.5 to 1"
+    "1.5 to 1",
+    "1 to 1"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Current ratio is current assets divided by current liabilities: 225 divided by 150 = 1.5.",
    "source": "FINRA Series 7 content outline, Function 4; computed"
   },

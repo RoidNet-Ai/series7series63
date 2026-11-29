@@ -226,12 +226,12 @@
    "id": "s7_accounts-018",
    "q": "Under SEC Rule 15c3-1, for the first 12 months after a firm begins business as a broker-dealer, aggregate indebtedness may not exceed what percentage of net capital?",
    "choices": [
-    "100 percent",
-    "400 percent",
+    "1500 percent",
     "800 percent (8 to 1)",
-    "1500 percent"
+    "400 percent",
+    "100 percent"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Rule 15c3-1(a)(1)(i) applies 800 percent for 12 months after commencing business.",
    "source": "17 CFR 240.15c3-1(a)(1)(i)"
   },
@@ -239,12 +239,12 @@
    "id": "s7_accounts-019",
    "q": "Under the alternative standard in Rule 15c3-1(a)(1)(ii), a broker-dealer's net capital may not be less than the greater of $250,000 or what share of aggregate debit items?",
    "choices": [
-    "2 percent",
-    "5 percent",
+    "15 percent",
     "10 percent",
-    "15 percent"
+    "5 percent",
+    "2 percent"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rule 15c3-1(a)(1)(ii) sets the greater of $250,000 or 2 percent of aggregate debit items.",
    "source": "17 CFR 240.15c3-1(a)(1)(ii)"
   },
@@ -369,12 +369,12 @@
    "id": "s7_accounts-029",
    "q": "A customer buys 300 shares of a marginable stock at $60 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$9,000",
-    "$13,500",
+    "$18,000",
     "$15,300",
-    "$18,000"
+    "$13,500",
+    "$9,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $18,000 is $9,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -382,12 +382,12 @@
    "id": "s7_accounts-030",
    "q": "A customer buys 1000 shares of a marginable stock at $60 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$30,000",
-    "$45,000",
+    "$60,000",
     "$51,000",
-    "$60,000"
+    "$45,000",
+    "$30,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $60,000 is $30,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -421,12 +421,12 @@
    "id": "s7_accounts-033",
    "q": "A customer buys 400 shares of a marginable stock at $60 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$12,000",
-    "$18,000",
+    "$24,000",
     "$20,400",
-    "$24,000"
+    "$18,000",
+    "$12,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $24,000 is $12,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -473,12 +473,12 @@
    "id": "s7_accounts-037",
    "q": "A customer buys 500 shares of a marginable stock at $60 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$15,000",
-    "$22,500",
+    "$30,000",
     "$25,500",
-    "$30,000"
+    "$22,500",
+    "$15,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $30,000 is $15,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -486,12 +486,12 @@
    "id": "s7_accounts-038",
    "q": "A customer buys 100 shares of a marginable stock at $60 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$3,000",
-    "$4,500",
+    "$6,000",
     "$5,100",
-    "$6,000"
+    "$4,500",
+    "$3,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $6,000 is $3,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -499,12 +499,12 @@
    "id": "s7_accounts-039",
    "q": "A customer buys 1000 shares of a marginable stock at $40 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$20,000",
-    "$30,000",
+    "$40,000",
     "$34,000",
-    "$40,000"
+    "$30,000",
+    "$20,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $40,000 is $20,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -512,12 +512,12 @@
    "id": "s7_accounts-040",
    "q": "A customer buys 300 shares of a marginable stock at $20 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$3,000",
-    "$4,500",
+    "$6,000",
     "$5,100",
-    "$6,000"
+    "$4,500",
+    "$3,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $6,000 is $3,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -564,12 +564,12 @@
    "id": "s7_accounts-044",
    "q": "A customer buys 200 shares of a marginable stock at $30 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$3,000",
-    "$4,500",
+    "$6,000",
     "$5,100",
-    "$6,000"
+    "$4,500",
+    "$3,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $6,000 is $3,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -577,12 +577,12 @@
    "id": "s7_accounts-045",
    "q": "A customer buys 500 shares of a marginable stock at $20 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$5,000",
-    "$7,500",
+    "$10,000",
     "$8,500",
-    "$10,000"
+    "$7,500",
+    "$5,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $10,000 is $5,000.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -590,12 +590,12 @@
    "id": "s7_accounts-046",
    "q": "A customer buys 1000 shares of a marginable stock at $25 in a margin account under Regulation T. What is the minimum equity the customer must deposit?",
    "choices": [
-    "$12,500",
-    "$18,750",
+    "$25,000",
     "$21,250",
-    "$25,000"
+    "$18,750",
+    "$12,500"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 50% of the purchase: 50% of $25,000 is $12,500.",
    "source": "12 CFR 220.12(a); computed"
   },
@@ -616,12 +616,12 @@
    "id": "s7_accounts-048",
    "q": "A customer sells short 200 shares at $30. Under Regulation T, what initial margin deposit is required?",
    "choices": [
-    "$3,000",
-    "$4,500",
+    "$9,000",
     "$6,600",
-    "$9,000"
+    "$4,500",
+    "$3,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 150% of the value for a short sale, and the proceeds cover 100%, so the customer deposits 50%: $3,000.",
    "source": "12 CFR 220.12(c)(1); computed"
   },
@@ -629,12 +629,12 @@
    "id": "s7_accounts-049",
    "q": "A customer sells short 100 shares at $40. Under Regulation T, what initial margin deposit is required?",
    "choices": [
-    "$2,000",
-    "$3,000",
+    "$6,000",
     "$4,400",
-    "$6,000"
+    "$3,000",
+    "$2,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 150% of the value for a short sale, and the proceeds cover 100%, so the customer deposits 50%: $2,000.",
    "source": "12 CFR 220.12(c)(1); computed"
   },
@@ -655,12 +655,12 @@
    "id": "s7_accounts-051",
    "q": "A customer sells short 500 shares at $30. Under Regulation T, what initial margin deposit is required?",
    "choices": [
-    "$7,500",
-    "$11,250",
+    "$22,500",
     "$16,500",
-    "$22,500"
+    "$11,250",
+    "$7,500"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 150% of the value for a short sale, and the proceeds cover 100%, so the customer deposits 50%: $7,500.",
    "source": "12 CFR 220.12(c)(1); computed"
   },
@@ -668,12 +668,12 @@
    "id": "s7_accounts-052",
    "q": "A customer sells short 100 shares at $50. Under Regulation T, what initial margin deposit is required?",
    "choices": [
-    "$2,500",
-    "$3,750",
+    "$7,500",
     "$5,500",
-    "$7,500"
+    "$3,750",
+    "$2,500"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 150% of the value for a short sale, and the proceeds cover 100%, so the customer deposits 50%: $2,500.",
    "source": "12 CFR 220.12(c)(1); computed"
   },
@@ -720,12 +720,12 @@
    "id": "s7_accounts-056",
    "q": "A customer sells short 500 shares at $60. Under Regulation T, what initial margin deposit is required?",
    "choices": [
-    "$15,000",
-    "$22,500",
+    "$45,000",
     "$33,000",
-    "$45,000"
+    "$22,500",
+    "$15,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 150% of the value for a short sale, and the proceeds cover 100%, so the customer deposits 50%: $15,000.",
    "source": "12 CFR 220.12(c)(1); computed"
   },
@@ -733,12 +733,12 @@
    "id": "s7_accounts-057",
    "q": "A customer sells short 300 shares at $30. Under Regulation T, what initial margin deposit is required?",
    "choices": [
-    "$4,500",
-    "$6,750",
+    "$13,500",
     "$9,900",
-    "$13,500"
+    "$6,750",
+    "$4,500"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 150% of the value for a short sale, and the proceeds cover 100%, so the customer deposits 50%: $4,500.",
    "source": "12 CFR 220.12(c)(1); computed"
   },
@@ -746,12 +746,12 @@
    "id": "s7_accounts-058",
    "q": "A customer sells short 200 shares at $40. Under Regulation T, what initial margin deposit is required?",
    "choices": [
-    "$4,000",
-    "$6,000",
+    "$12,000",
     "$8,800",
-    "$12,000"
+    "$6,000",
+    "$4,000"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Regulation T requires 150% of the value for a short sale, and the proceeds cover 100%, so the customer deposits 50%: $4,000.",
    "source": "12 CFR 220.12(c)(1); computed"
   },

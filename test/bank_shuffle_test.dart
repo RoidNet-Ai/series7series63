@@ -15,8 +15,8 @@ void main() {
       }
     }
     for (final c in counts) {
-      expect(c / total, greaterThan(0.15));
-      expect(c / total, lessThan(0.35));
+      expect(c / total, greaterThan(0.2));
+      expect(c / total, lessThan(0.3));
     }
   });
 }

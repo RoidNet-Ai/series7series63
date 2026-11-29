@@ -356,12 +356,12 @@
    "id": "sie_trading-028",
    "q": "A suspicious activity report must be filed for suspicious transactions involving at least:",
    "choices": [
-    "$1,000",
-    "$5,000",
+    "$100,000",
     "$50,000",
-    "$100,000"
+    "$5,000",
+    "$1,000"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Broker-dealers file a SAR for transactions of at least $5,000 that they know or suspect involve illegal activity. They cannot tell the customer a SAR was filed.",
    "source": "FINRA Rule 3310, Bank Secrecy Act"
   },

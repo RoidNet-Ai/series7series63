@@ -96,12 +96,12 @@
    "id": "sie_products-008",
    "q": "A 2-for-1 stock split of a $60 stock normally leaves the share price near:",
    "choices": [
-    "$20",
-    "$30",
+    "$120",
     "$60",
-    "$120"
+    "$30",
+    "$20"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Shares double and price halves, so total value is unchanged. The price becomes about $30.",
    "source": "FINRA SIE outline, Section 2"
   },
@@ -122,12 +122,12 @@
    "id": "sie_products-010",
    "q": "A bond is purchased at par $1,000 with a 5% coupon. The annual interest payment is:",
    "choices": [
-    "$5",
-    "$25 only if paid yearly",
+    "$500",
     "$50",
-    "$500"
+    "$25 only if paid yearly",
+    "$5"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "5% of $1,000 is $50 per year, usually paid semiannually in $25 payments.",
    "source": "FINRA SIE outline, Section 2"
   },
@@ -252,12 +252,12 @@
    "id": "sie_products-020",
    "q": "A taxpayer in the 30% federal bracket compares a 3.5% tax-exempt bond with a taxable bond. The taxable-equivalent yield is:",
    "choices": [
-    "3.5%",
-    "4.5%",
+    "6.0%",
     "5.0%",
-    "6.0%"
+    "4.5%",
+    "3.5%"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Taxable equivalent yield equals 3.5% divided by (1 minus 0.30), which is 5.0%.",
    "source": "FINRA SIE outline, Section 2"
   },
@@ -395,12 +395,12 @@
    "id": "sie_products-031",
    "q": "A call has a strike of 50 and the stock trades at 58. The intrinsic value is:",
    "choices": [
-    "$0",
-    "$8",
+    "$58",
     "$50",
-    "$58"
+    "$8",
+    "$0"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Intrinsic value of an in-the-money call equals stock price minus strike, here 8 points, or $800 per contract.",
    "source": "FINRA SIE outline, Section 2"
   },
@@ -421,12 +421,12 @@
    "id": "sie_products-033",
    "q": "A bond with a 5% coupon and $1,000 par pays how much interest per year?",
    "choices": [
-    "$5",
-    "$25",
+    "$500",
     "$50",
-    "$500"
+    "$25",
+    "$5"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Annual interest equals coupon rate times par: 5% of $1,000 is $50.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },

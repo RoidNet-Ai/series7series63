@@ -434,12 +434,12 @@
    "id": "s63_secs-034",
    "q": "Under Section 402(b)(2.2), a non-issuer transaction is exempt if the issuer has been subject to the Exchange Act reporting requirements for not less than:",
    "choices": [
-    "1 year",
-    "5 years",
+    "180 days before the transaction",
     "30 days",
-    "180 days before the transaction"
+    "5 years",
+    "1 year"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Section 402(b)(2.2) refers to a class registered under Section 12 and subject to Section 13 or 15(d) reporting for not less than 180 days before the transaction.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(2.2)"
   },
@@ -499,12 +499,12 @@
    "id": "s63_secs-039",
    "q": "Under Section 402(b)(9), the private offering exemption applies to an offer directed to not more than how many persons (other than institutional buyers) in the state during any 12 consecutive months?",
    "choices": [
-    "5",
-    "10",
+    "35",
     "25",
-    "35"
+    "10",
+    "5"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Section 402(b)(9) allows not more than ten persons in the state in any period of twelve consecutive months, if the seller reasonably believes they buy for investment and no commission is paid for soliciting them.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(9)"
   },
@@ -538,12 +538,12 @@
    "id": "s63_secs-042",
    "q": "Under Section 402(b)(10), a preorganization certificate or subscription is exempt only if the number of subscribers does not exceed:",
    "choices": [
-    "5",
-    "10",
+    "100",
     "25",
-    "100"
+    "10",
+    "5"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The exemption requires no commission for soliciting, no more than ten subscribers, and no payment made by any subscriber.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 402(b)(10)"
   },
@@ -707,12 +707,12 @@
    "id": "s63_secs-055",
    "q": "For registration by filing, the aggregate underwriters' commissions or discounts may not exceed what percentage of the aggregate public offering price?",
    "choices": [
-    "5%",
-    "10%",
+    "25%",
     "20%",
-    "25%"
+    "10%",
+    "5%"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Section 302(a)(1)(H) caps aggregate commissions or discounts at 10% of the aggregate price to the public.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(H)"
   },
@@ -720,12 +720,12 @@
    "id": "s63_secs-056",
    "q": "For registration by filing, for at least 30 days during the 3 months before the offering there must have been at least how many market makers in the class?",
    "choices": [
-    "1",
-    "2",
+    "10",
     "4",
-    "10"
+    "2",
+    "1"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Section 302(a)(1)(F) requires at least four market makers for at least 30 days during the 3 months before the offering.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 302(a)(1)(F)"
   },
@@ -1019,12 +1019,12 @@
    "id": "s63_secs-079",
    "q": "How many questions are on each Series 63 exam, and how many are scored?",
    "choices": [
-    "60 questions, all scored",
-    "65 questions, 60 scored",
+    "100 questions, 90 scored",
     "75 questions, 65 scored",
-    "100 questions, 90 scored"
+    "65 questions, 60 scored",
+    "60 questions, all scored"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The study guide says the exam has 65 multiple-choice questions, of which 60 count toward the score and five are pretest questions.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1032,12 +1032,12 @@
    "id": "s63_secs-080",
    "q": "Series 63 candidates are allowed how long to complete the exam?",
    "choices": [
-    "3 hours",
-    "60 minutes",
+    "105 minutes",
     "75 minutes",
-    "105 minutes"
+    "60 minutes",
+    "3 hours"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The study guide allows 75 minutes.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1084,12 +1084,12 @@
    "id": "s63_secs-084",
    "q": "After failing the Series 63 for the first time, a candidate must wait at least how long before retaking it?",
    "choices": [
-    "7 days",
-    "30 days",
+    "180 days",
     "90 days",
-    "180 days"
+    "30 days",
+    "7 days"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The study guide sets a minimum of 30 days after the first and the second failure.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },
@@ -1097,12 +1097,12 @@
    "id": "s63_secs-085",
    "q": "After failing the Series 63 a third time, a candidate must wait at least how long before the fourth attempt?",
    "choices": [
-    "1 year",
-    "30 days",
+    "180 days",
     "60 days",
-    "180 days"
+    "30 days",
+    "1 year"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The study guide sets a minimum of 180 days after the third failure.",
    "source": "NASAA Series 63 Exam Study Guide (Sept. 1, 2023), Sec. 1.1"
   },

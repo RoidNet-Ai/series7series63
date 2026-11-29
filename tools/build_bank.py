@@ -51,7 +51,7 @@ def main():
             if any(re.search(r'all of the|none of the|both |above', x, re.I) for x in ch):
                 pass
             elif all(num(x) is not None for x in ch):
-                order = sorted(range(4), key=lambda i: num(ch[i]))
+                order = sorted(range(4), key=lambda i: num(ch[i]), reverse=bool(random.Random('%s-%03d' % (cid, n)).getrandbits(1)))
                 ch = [ch[i] for i in order]; idx = order.index(idx)
                 a, b, c, d = ch
             else:

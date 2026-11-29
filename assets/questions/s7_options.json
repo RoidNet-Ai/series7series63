@@ -588,54 +588,54 @@
   },
   {
    "id": "s7_options-046",
-   "q": "An XYZ 50 call trades at 3 while XYZ stock is at 56. What is the time value of the option?",
+   "q": "An XYZ 50 call trades at 8 while XYZ stock is at 56. What is the time value of the option?",
    "choices": [
-    "3",
+    "14",
+    "8",
     "6",
-    "-3",
-    "9"
+    "2"
    ],
-   "answer": 2,
-   "explanation": "Intrinsic value = 56 - 50 = 6. Time value = premium - intrinsic = 3 - 6 = -3.",
+   "answer": 3,
+   "explanation": "Intrinsic value = 56 - 50 = 6. Time value = premium - intrinsic = 8 - 6 = 2.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (values: premium, intrinsic and time)"
   },
   {
    "id": "s7_options-047",
-   "q": "An XYZ 40 call trades at 2 while XYZ stock is at 45. What is the time value of the option?",
+   "q": "An XYZ 40 call trades at 6.5 while XYZ stock is at 45. What is the time value of the option?",
    "choices": [
-    "7",
-    "2",
-    "-3",
-    "5"
+    "1.5",
+    "5",
+    "6.5",
+    "11.5"
    ],
-   "answer": 2,
-   "explanation": "Intrinsic value = 45 - 40 = 5. Time value = premium - intrinsic = 2 - 5 = -3.",
+   "answer": 0,
+   "explanation": "Intrinsic value = 45 - 40 = 5. Time value = premium - intrinsic = 6.5 - 5 = 1.5.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (values: premium, intrinsic and time)"
   },
   {
    "id": "s7_options-048",
-   "q": "An XYZ 60 call trades at 4 while XYZ stock is at 67. What is the time value of the option?",
+   "q": "An XYZ 60 call trades at 9 while XYZ stock is at 67. What is the time value of the option?",
    "choices": [
-    "-3",
-    "4",
+    "16",
+    "9",
     "7",
-    "11"
+    "2"
    ],
-   "answer": 0,
-   "explanation": "Intrinsic value = 67 - 60 = 7. Time value = premium - intrinsic = 4 - 7 = -3.",
+   "answer": 3,
+   "explanation": "Intrinsic value = 67 - 60 = 7. Time value = premium - intrinsic = 9 - 7 = 2.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (values: premium, intrinsic and time)"
   },
   {
    "id": "s7_options-049",
-   "q": "An XYZ 30 call trades at 1.5 while XYZ stock is at 33. What is the time value of the option?",
+   "q": "An XYZ 30 call trades at 4 while XYZ stock is at 33. What is the time value of the option?",
    "choices": [
-    "4.5",
-    "1.5",
-    "-1.5",
-    "3"
+    "7",
+    "4",
+    "3",
+    "1"
    ],
-   "answer": 2,
-   "explanation": "Intrinsic value = 33 - 30 = 3. Time value = premium - intrinsic = 1.5 - 3 = -1.5.",
+   "answer": 3,
+   "explanation": "Intrinsic value = 33 - 30 = 3. Time value = premium - intrinsic = 4 - 3 = 1.",
    "source": "FINRA Series 7 outline, Function 3, 3.2 (values: premium, intrinsic and time)"
   },
   {

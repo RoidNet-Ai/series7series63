@@ -119,7 +119,7 @@ for k, c, p in [(50, 3, 2), (40, 2, 1.5), (70, 4, 3), (25, 1.5, 1)]:
         f'${k+tot:g} and ${k-tot:g}', [f'${k+c:g} and ${k-p:g}', f'${k+tot:g} only', f'${k:g} and ${tot:g}'],
         f'Total premium is {tot:g}. Upside break-even = {k} + {tot:g} = {k+tot:g}. Downside break-even = {k} - {tot:g} = {k-tot:g}.',
         'FINRA Series 7 outline, Function 3, 3.2 (straddles)')
-for k, p, mkt in [(50, 3, 56), (40, 2, 45), (60, 4, 67), (30, 1.5, 33)]:
+for k, p, mkt in [(50, 8, 56), (40, 6.5, 45), (60, 9, 67), (30, 4, 33)]:
     intr = mkt - k; tv = p - intr
     add('s7_options', f'An XYZ {k} call trades at {p} while XYZ stock is at {mkt}. What is the time value of the option?',
         f'{tv:g}', [f'{intr:g}', f'{p:g}', f'{p+intr:g}'],

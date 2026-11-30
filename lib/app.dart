@@ -112,7 +112,7 @@ class _FirstRunGate extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      final router = GoRouter.of(context);
+      final router = _router;
       final loc = router.routeInformationProvider.value.uri.path;
       if (!progress.onboarded && loc != '/onboarding') {
         router.go('/onboarding');

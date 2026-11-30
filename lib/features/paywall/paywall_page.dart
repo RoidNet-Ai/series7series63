@@ -28,6 +28,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
   String? _selected;
 
   static const _order = [
+    BillingConfig.weekly,
     BillingConfig.monthly,
     BillingConfig.yearly,
     BillingConfig.lifetime,
@@ -188,6 +189,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                         BillingConfig.yearly =>
                           '${_perWeek(context, pk[k]!)}  ·  ${_perMonth(context, pk[k]!)}',
                         BillingConfig.lifetime => context.tr('planLifetimeNote'),
+                        BillingConfig.weekly => context.tr('planWeeklyNote'),
                         _ => context.tr('planMonthlyNote'),
                       },
                       badge: k == BillingConfig.yearly

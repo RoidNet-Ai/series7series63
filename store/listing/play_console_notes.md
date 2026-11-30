@@ -22,7 +22,8 @@ Pricing decision (2026-11-30, evidence gathered live):
 - GoFINRA (app/web Q-bank, closest app comp): $9.99/month, all five FINRA exams (https://gofinra.com/en/pricing).
 - LearnZapp (mobile): securities app price not published in search results; their ISC2 app runs $16.99/month or $139.99/year (https://academy.tieronedefense.com/resources/cissp-prep-tools-compared, checked 2026-09-15 by that page).
 - Pocket Prep (mobile): $20.99/month, $124.99/year (same comparison page).
-Recommended price points (USD, US is the market): pro_monthly $9.99, pro_yearly $49.99, pro_lifetime $99.99. Basis: app-tier comps cluster at $9.99-20.99/month, course-tier at $99-199 one-time; we cover three exams in one app. A weekly plan at $4.99 was also recommended to the user (short-run option); the standing plan set is monthly + yearly + lifetime, so pro_weekly is not in code or this catalog until the user confirms it.
+Decided price points (USD, US is the market; weekly confirmed by the user 2026-11-30): pro_weekly $4.99, pro_monthly $9.99, pro_yearly $49.99, pro_lifetime $99.99. Basis: app-tier comps cluster at $9.99-20.99/month, course-tier at $99-199 one-time; we cover three exams in one app.
+- pro_weekly (10/40), Name "Pro - Weekly" (12/55), base plan "pro-weekly-plan" (15/63)
 Displayed prices always come from the store at runtime; nothing price-related is hardcoded in the UI.
 
 iOS (flutter-ios-store-listing): name "Series 7 63 SIE Exam Prep 2027" (28), subtitle "FINRA and NASAA practice tests" (30), keyword field 98 chars with no word repeated from name or subtitle, no pricing in the description (renewal terms go in the IAP metadata and in the app).

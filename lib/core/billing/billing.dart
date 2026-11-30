@@ -30,6 +30,7 @@ class BillingConfig {
   /// with "contains" because Google appends the base plan to subscription ids.
   /// Monthly and yearly are auto-renewing subscriptions; lifetime is a
   /// one-time purchase.
+  static const String weekly = 'pro_weekly';
   static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
   static const String lifetime = 'pro_lifetime';
@@ -37,7 +38,7 @@ class BillingConfig {
   /// Decided console price points (USD), reference only: the UI always shows
   /// the store price from the offering, never these values. Evidence and
   /// rationale live in store/listing/play_console_notes.md (2026-11-30):
-  /// monthly $9.99, yearly $49.99, lifetime $99.99.
+  /// weekly $4.99, monthly $9.99, yearly $49.99, lifetime $99.99.
 }
 
 class BillingState {

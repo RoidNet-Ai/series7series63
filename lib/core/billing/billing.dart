@@ -33,6 +33,11 @@ class BillingConfig {
   static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
   static const String lifetime = 'pro_lifetime';
+
+  /// Decided console price points (USD), reference only: the UI always shows
+  /// the store price from the offering, never these values. Evidence and
+  /// rationale live in store/listing/play_console_notes.md (2026-11-30):
+  /// monthly $9.99, yearly $49.99, lifetime $99.99.
 }
 
 class BillingState {

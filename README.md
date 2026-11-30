@@ -33,7 +33,7 @@ Entitlement id: `pro`. Offering: `default` (current), plus optional `welcome`.
 | Yearly | `pro_yearly` | auto-renewing subscription |
 | Lifetime | `pro_lifetime` | one-time (non-consumable) purchase |
 
-Full product ids are `com.roidnet.series7series63.<product>`; Google appends the base plan id to subscription ids, which is why matching uses "contains". All three attach to the `pro` entitlement. Prices come from the store at runtime; none are hardcoded.
+Full product ids are `com.roidnet.series7series63.<product>`; Google appends the base plan id to subscription ids, which is why matching uses "contains". All three attach to the `pro` entitlement. Prices come from the store at runtime; none are hardcoded. Decided console price points (USD): monthly $9.99, yearly $49.99, lifetime $99.99; evidence and rationale in store/listing/play_console_notes.md (2026-11-30). A weekly plan ($4.99) is proposed but not in the plan set until the user confirms it.
 
 Plan set choice, from competitor listings read on 2026-11-27: Tuli "Series 7 Exam Center" App Store lists an all-exams subscription at $9.99 per month; Cargo Teleport "Series 7 Exam Pro" lists a monthly subscription at $9.99 and a lifetime version at $24.99; Learnzapp offers 1, 3, 6 and 12 month plans at $24.99, $59.99, $99.99 and $149.99 (App Store). No weekly plan was seen on these competitors, so none is included. Exam prep is short-term, so monthly is the default; the paywall pre-selects it when the user says the test is soon.
 

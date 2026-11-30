@@ -8,14 +8,15 @@ import '../models/question.dart';
 
 /// Loads the offline question bank from bundled JSON assets.
 class QuestionRepository {
-  QuestionRepository();
+  QuestionRepository({int? debugShuffleSeed})
+      : _rng = debugShuffleSeed == null ? Random() : Random(debugShuffleSeed);
 
   static const String _manifestPath = 'assets/questions/manifest.json';
   static String _categoryPath(String id) => 'assets/questions/$id.json';
 
   List<QuizCategory>? _categories;
   final Map<String, List<Question>> _cache = {};
-  final Random _rng = Random();
+  final Random _rng;
 
   Future<List<QuizCategory>> categories() async {
     if (_categories != null) return _categories!;

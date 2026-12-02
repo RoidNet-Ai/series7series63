@@ -151,7 +151,7 @@
     "The higher expense ratio is irrelevant to net return, because it is already reflected in the stock prices",
     "The higher expense ratio is a front-end load that is charged once, when the investor buys the shares",
     "Higher expense ratio reduces net return",
-    "The higher expense ratio reduces the fund's net return to the investor each year, all else equal"
+    "The higher expense ratio matters only in years when the fund underperforms its benchmark index, and is otherwise offset by the manager's skill"
    ],
    "answer": 2,
    "explanation": "Expenses reduce net returns every year whatever the performance.",

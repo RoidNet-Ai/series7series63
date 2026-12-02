@@ -939,15 +939,15 @@
   },
   {
    "id": "s63_secs-073",
-   "q": "Which of these is a ground for a stop order under Section 306(a)?",
+   "q": "An administrator may issue a stop order against an offering that:",
    "choices": [
-    "The offering has worked or tended to work a fraud upon purchasers",
-    "The issuer has many shareholders",
-    "The issuer pays dividends",
-    "The issuer is profitable"
+    "Has very few purchasers so far",
+    "Is also being sold in other states",
+    "Is expected to be highly profitable",
+    "Has worked or tended to work a fraud upon purchasers"
    ],
-   "answer": 0,
-   "explanation": "Section 306(a)(2)(E) lists an offering that has worked or tended to work a fraud upon purchasers.",
+   "answer": 3,
+   "explanation": "Section 306(a)(1) lets the administrator stop an offering that has worked or tended to work a fraud on purchasers.",
    "source": "Uniform Securities Act of 1956 as amended by NASAA, Sec. 306(a)(2)(E)"
   },
   {
@@ -1238,28 +1238,28 @@
   },
   {
    "id": "s63_secs-096",
-   "q": "Which is a Section 306(a)(2) ground for a stop order?",
+   "q": "A security registered by notification may face a stop order under Section 306(a)(2) if:",
    "choices": [
-    "A security with a high stock price",
-    "An issuer with foreign directors",
-    "A security registered by notification that is not eligible for that registration",
-    "An offering with many underwriters"
+    "It is not eligible for that method of registration",
+    "Its share price is considered too high",
+    "It has foreign nationals as directors",
+    "It uses more than one underwriter"
    ],
-   "answer": 2,
-   "explanation": "Section 306(a)(2)(G) covers a security sought to be registered by notification that is not eligible for it.",
+   "answer": 0,
+   "explanation": "Section 306(a)(2) covers securities that are not eligible for the registration method used, such as notification.",
    "source": "USA 1956, Sec. 306(a)(2)(G)"
   },
   {
    "id": "s63_secs-097",
-   "q": "Which is a Section 306(a)(2) ground for a stop order?",
+   "q": "Failing to keep the undertaking required for registration by coordination under Section 303(b)(4) is:",
    "choices": [
-    "A change in the issuer's logo",
-    "A late tax filing by an investor",
-    "Failure to comply with the Section 303(b)(4) undertaking for a registration by coordination",
-    "An increase in the stock price"
+    "A ground for a stop order under Section 306(a)(2)",
+    "Only a private contractual issue",
+    "Punished with a criminal charge",
+    "Ignored when the offering is small"
    ],
-   "answer": 2,
-   "explanation": "Section 306(a)(2)(H) covers a failure to comply with the Section 303(b)(4) undertaking.",
+   "answer": 0,
+   "explanation": "Noncompliance with the Section 303(b)(4) undertaking is a stop-order ground under Section 306(a)(2).",
    "source": "USA 1956, Sec. 306(a)(2)(H)"
   },
   {
@@ -1459,15 +1459,15 @@
   },
   {
    "id": "s63_secs-113",
-   "q": "Under Section 305(i), a registration statement may not be withdrawn for one year from its effective date if:",
+   "q": "An issuer wants to withdraw its registration while shares of that class still trade. Under Section 305(i), the administrator:",
    "choices": [
-    "The state fee was waived",
-    "The issuer is profitable",
-    "A broker-dealer objects",
-    "Securities of the same class are outstanding"
+    "May not allow the withdrawal for one year",
+    "Must allow the withdrawal immediately",
+    "Charges triple the filing fee instead",
+    "Refers the request to the SEC"
    ],
-   "answer": 3,
-   "explanation": "Section 305(i) bars withdrawal for one year from the effective date if any securities of the same class are outstanding.",
+   "answer": 0,
+   "explanation": "Section 305(i) bars withdrawal of a registration statement for one year while any securities of the same class are outstanding.",
    "source": "USA 1956, Sec. 305(i)"
   },
   {

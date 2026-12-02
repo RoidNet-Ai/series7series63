@@ -731,28 +731,28 @@
   },
   {
    "id": "s63_ia-057",
-   "q": "An agent's registration is not effective during any period when the agent is:",
+   "q": "An agent's registration under the Uniform Securities Act takes effect when:",
    "choices": [
-    "Not associated with a particular registered broker-dealer or issuer",
-    "Located out of state while on a business trip, even if the agent remains employed by the firm",
-    "Under forty years of age, since the Act sets a minimum experience requirement for registered agents",
-    "On vacation for a period of more than two weeks, even if the firm continues to pay the agent"
+    "The administrator issues an order registering the agent",
+    "The agent passes the Series 63 exam",
+    "The broker-dealer renews its own registration",
+    "The agent completes 30 days of employment"
    ],
    "answer": 0,
-   "explanation": "Section 201(b) ties agent registration to an employer.",
+   "explanation": "Registration is effective only when the administrator issues the registration order; exams and employment alone do not register an agent.",
    "source": "USA 1956, Sec. 201(b)"
   },
   {
    "id": "s63_ia-058",
-   "q": "When an agent begins or ends a connection with a broker-dealer, who must promptly notify the Administrator?",
+   "q": "After an agent leaves a broker-dealer, notice to the administrator must be given:",
    "choices": [
-    "Only the SEC",
-    "The agent and the broker-dealer",
-    "Nobody",
-    "Only the client"
+    "Only at the annual renewal",
+    "Within ninety days of the departure",
+    "Never, the firm record is enough",
+    "Promptly, by both the agent and the broker-dealer"
    ],
-   "answer": 1,
-   "explanation": "Section 201(b) requires both agent and employer to notify.",
+   "answer": 3,
+   "explanation": "Both the agent and the broker-dealer must promptly notify the administrator when the association begins or ends.",
    "source": "USA 1956, Sec. 201(b)"
   },
   {
@@ -822,28 +822,28 @@
   },
   {
    "id": "s63_ia-064",
-   "q": "Which is an excepted institutional client under Section 201(c)(2)(A)?",
+   "q": "A bank is an excepted institutional client under Section 201(c)(2)(A), so an investment adviser:",
    "choices": [
-    "A retiree",
-    "A single parent",
-    "A hobby club",
-    "A bank"
+    "May treat it as needing less protective disclosure than a retail client",
+    "Must decline it as an advisory client",
+    "Must charge it a performance-based fee",
+    "May never take custody of its assets"
    ],
-   "answer": 3,
-   "explanation": "Banks are listed.",
+   "answer": 0,
+   "explanation": "Banks are excepted institutional clients under Section 201(c)(2)(A), so the retail-level protections are not required for them.",
    "source": "USA 1956, Sec. 201(c)(2)(A)"
   },
   {
    "id": "s63_ia-065",
-   "q": "Which is an excepted institutional client under Section 201(c)(2)(A)?",
+   "q": "Which is NOT an excepted institutional client under Section 201(c)(2)(A)?",
    "choices": [
+    "A bank",
+    "An insurance company",
     "A sole proprietor",
-    "A governmental agency or instrumentality",
-    "A neighbor",
-    "A cousin"
+    "A savings institution"
    ],
-   "answer": 1,
-   "explanation": "Governmental agencies are listed.",
+   "answer": 2,
+   "explanation": "Banks, insurance companies and savings institutions are excepted institutional clients; a sole proprietor is a retail individual.",
    "source": "USA 1956, Sec. 201(c)(2)(A)"
   },
   {

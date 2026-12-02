@@ -549,15 +549,15 @@
   },
   {
    "id": "sie_products-043",
-   "q": "An American depositary receipt (ADR) represents:",
+   "q": "The foreign shares behind an American depositary receipt are held by:",
    "choices": [
-    "A municipal bond",
-    "A mutual fund share",
-    "Shares of a foreign company traded in the US",
-    "A US Treasury note"
+    "The SEC in a custodial account",
+    "A Federal Reserve bank",
+    "A US depositary bank",
+    "The issuing company in its treasury"
    ],
    "answer": 2,
-   "explanation": "ADRs are US-traded certificates for foreign shares.",
+   "explanation": "An ADR is issued by a US depositary bank that holds the underlying foreign shares.",
    "source": "FINRA SIE content outline, Section 2 (products)"
   },
   {

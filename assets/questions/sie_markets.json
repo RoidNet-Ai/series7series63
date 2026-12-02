@@ -367,15 +367,15 @@
   },
   {
    "id": "sie_markets-029",
-   "q": "In a firm commitment underwriting, the underwriter:",
+   "q": "In a firm commitment underwriting, who bears the risk that the securities do not sell?",
    "choices": [
-    "Guarantees no price",
-    "Buys the whole issue and bears the risk of resale",
-    "Acts only as agent",
-    "Only advises"
+    "The issuer",
+    "The underwriter",
+    "The transfer agent",
+    "The purchasers"
    ],
    "answer": 1,
-   "explanation": "Firm commitment means the underwriter takes the unsold risk.",
+   "explanation": "In a firm commitment the underwriter buys the whole issue, so unsold-security risk sits with the underwriter.",
    "source": "FINRA SIE content outline, Section 1 (markets)"
   },
   {

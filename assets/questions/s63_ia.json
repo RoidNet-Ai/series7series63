@@ -733,14 +733,14 @@
    "id": "s63_ia-057",
    "q": "An agent's registration under the Uniform Securities Act takes effect when:",
    "choices": [
-    "The administrator issues an order registering the agent",
+    "At noon of the thirtieth day after the application is filed, unless a denial order is in effect or a proceeding is pending",
     "The agent passes the Series 63 exam",
     "The broker-dealer renews its own registration",
     "The agent completes 30 days of employment"
    ],
    "answer": 0,
-   "explanation": "Registration is effective only when the administrator issues the registration order; exams and employment alone do not register an agent.",
-   "source": "USA 1956, Sec. 201(b)"
+   "explanation": "Section 202(a) makes registration effective automatically at noon of the thirtieth day after an application is filed, if no denial order is in effect and no proceeding is pending under Section 204; the administrator may by rule or order specify an earlier date or defer the effective date.",
+   "source": "USA 1956, Sec. 202(a)"
   },
   {
    "id": "s63_ia-058",

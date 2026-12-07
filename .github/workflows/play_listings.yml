@@ -29,6 +29,6 @@ jobs:
                  --skip_upload_changelogs true > /tmp/out.txt 2>&1; then
               echo "LOCALE $code: ACCEPTED"
             else
-              echo "LOCALE $code: REJECTED: $(grep -iE 'error|invalid|Google Api' /tmp/out.txt | head -2 | tr '\n' ' ')"
+              echo "LOCALE $code: REJECTED"; tail -12 /tmp/out.txt
             fi
           done

@@ -35,8 +35,10 @@ class _QuizPageState extends ConsumerState<QuizPage> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted && _limitHit()) {
-        context.pushReplacement('/paywall',
-            extra: const PaywallArgs(source: PaywallSource.limit));
+        context.pushReplacement(
+          '/paywall',
+          extra: const PaywallArgs(source: PaywallSource.limit),
+        );
       }
     });
     _watch = Stopwatch()..start();
@@ -113,15 +115,18 @@ class _QuizPageState extends ConsumerState<QuizPage> {
         final q = config.questions[e.key];
         await notifier.recordAnswer(q.id, e.value == q.answerIndex);
       }
-      await notifier.recordExam(ExamResult(
-        categoryId: config.categoryId,
-        correct: outcome.correctCount,
-        total: config.questions.length,
-        passed: outcome.correctCount >=
-            (config.questions.length * config.passScore).ceil(),
-        secondsUsed: outcome.secondsUsed,
-        dateIso: DateTime.now().toIso8601String(),
-      ));
+      await notifier.recordExam(
+        ExamResult(
+          categoryId: config.categoryId,
+          correct: outcome.correctCount,
+          total: config.questions.length,
+          passed:
+              outcome.correctCount >=
+              (config.questions.length * config.passScore).ceil(),
+          secondsUsed: outcome.secondsUsed,
+          dateIso: DateTime.now().toIso8601String(),
+        ),
+      );
     }
     if (!mounted) return;
     context.pushReplacement('/results', extra: outcome);
@@ -135,11 +140,13 @@ class _QuizPageState extends ConsumerState<QuizPage> {
         content: Text(ctx.tr('quitQuizBody')),
         actions: [
           TextButton(
-              onPressed: () => Navigator.pop(ctx, false),
-              child: Text(ctx.tr('keepGoing'))),
+            onPressed: () => Navigator.pop(ctx, false),
+            child: Text(ctx.tr('keepGoing')),
+          ),
           FilledButton(
-              onPressed: () => Navigator.pop(ctx, true),
-              child: Text(ctx.tr('endSession'))),
+            onPressed: () => Navigator.pop(ctx, true),
+            child: Text(ctx.tr('endSession')),
+          ),
         ],
       ),
     );
@@ -206,14 +213,18 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                     style: Theme.of(context).textTheme.labelMedium,
                   ),
                   const SizedBox(height: 8),
-                  Text(q.question,
-                      style: Theme.of(context).textTheme.titleLarge,
-                      textDirection: TextDirection.ltr),
+                  Text(
+                    q.question,
+                    style: Theme.of(context).textTheme.titleLarge,
+                    textDirection: TextDirection.ltr,
+                  ),
                   if (Localizations.localeOf(context).languageCode != 'en')
                     Padding(
                       padding: const EdgeInsets.only(top: 4),
-                      child: Text(context.tr('questionsEnglishNote'),
-                          style: Theme.of(context).textTheme.bodySmall),
+                      child: Text(
+                        context.tr('questionsEnglishNote'),
+                        style: Theme.of(context).textTheme.bodySmall,
+                      ),
                     ),
                   const SizedBox(height: 16),
                   for (var i = 0; i < q.choices.length; i++)
@@ -229,7 +240,9 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                   if (!isExam && _checked) ...[
                     const SizedBox(height: 16),
                     _ExplanationCard(
-                        correct: _picked == q.answerIndex, question: q),
+                      correct: _picked == q.answerIndex,
+                      question: q,
+                    ),
                   ],
                 ],
               ),
@@ -242,22 +255,25 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                   child: isExam
                       ? FilledButton(
                           onPressed: _picked == null ? null : _next,
-                          child: Text(_index == config.questions.length - 1
-                              ? context.tr('finishQuiz')
-                              : context.tr('nextQuestion')),
+                          child: Text(
+                            _index == config.questions.length - 1
+                                ? context.tr('finishQuiz')
+                                : context.tr('nextQuestion'),
+                          ),
                         )
                       : _checked
-                          ? FilledButton(
-                              onPressed: _next,
-                              child: Text(
-                                  _index == config.questions.length - 1
-                                      ? context.tr('finishQuiz')
-                                      : context.tr('nextQuestion')),
-                            )
-                          : FilledButton(
-                              onPressed: _picked == null ? null : _check,
-                              child: Text(context.tr('checkAnswer')),
-                            ),
+                      ? FilledButton(
+                          onPressed: _next,
+                          child: Text(
+                            _index == config.questions.length - 1
+                                ? context.tr('finishQuiz')
+                                : context.tr('nextQuestion'),
+                          ),
+                        )
+                      : FilledButton(
+                          onPressed: _picked == null ? null : _check,
+                          child: Text(context.tr('checkAnswer')),
+                        ),
                 ),
               ),
             ),
@@ -316,7 +332,7 @@ class _ChoiceTile extends StatelessWidget {
           borderRadius: BorderRadius.circular(14),
           onTap: onTap,
           child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(14),
               border: Border.all(
@@ -326,12 +342,40 @@ class _ChoiceTile extends StatelessWidget {
             ),
             child: Row(
               children: [
-                Expanded(child: Text(text, textDirection: TextDirection.ltr)),
+                Container(
+                  width: 34,
+                  height: 34,
+                  alignment: Alignment.center,
+                  margin: const EdgeInsetsDirectional.only(end: 12),
+                  decoration: BoxDecoration(
+                    color: (border ?? Theme.of(context).colorScheme.primary)
+                        .withValues(alpha: 0.14),
+                    borderRadius: BorderRadius.circular(11),
+                  ),
+                  child: Text(
+                    String.fromCharCode(65 + index),
+                    style: TextStyle(
+                      fontWeight: FontWeight.w800,
+                      color: border ?? Theme.of(context).colorScheme.primary,
+                    ),
+                  ),
+                ),
+                Expanded(
+                  child: Text(
+                    text,
+                    style: const TextStyle(fontSize: 16, height: 1.3),
+                    textDirection: TextDirection.ltr,
+                  ),
+                ),
                 if (icon != null) ...[
                   const SizedBox(width: 8),
-                  Icon(icon,
-                      size: 20,
-                      color: isCorrect ? AppColors.correct(context) : AppColors.wrong(context)),
+                  Icon(
+                    icon,
+                    size: 20,
+                    color: isCorrect
+                        ? AppColors.correct(context)
+                        : AppColors.wrong(context),
+                  ),
                 ],
               ],
             ),
@@ -357,9 +401,13 @@ class _ExplanationCard extends StatelessWidget {
           children: [
             Row(
               children: [
-                Icon(correct ? Icons.check_circle : Icons.cancel,
-                    size: 18,
-                    color: correct ? AppColors.correct(context) : AppColors.wrong(context)),
+                Icon(
+                  correct ? Icons.check_circle : Icons.cancel,
+                  size: 18,
+                  color: correct
+                      ? AppColors.correct(context)
+                      : AppColors.wrong(context),
+                ),
                 const SizedBox(width: 6),
                 Text(
                   correct
@@ -367,14 +415,18 @@ class _ExplanationCard extends StatelessWidget {
                       : context.tr('wrongAnswer'),
                   style: TextStyle(
                     fontWeight: FontWeight.bold,
-                    color: correct ? AppColors.correct(context) : AppColors.wrong(context),
+                    color: correct
+                        ? AppColors.correct(context)
+                        : AppColors.wrong(context),
                   ),
                 ),
               ],
             ),
             const SizedBox(height: 8),
-            Text(context.tr('explanation'),
-                style: Theme.of(context).textTheme.labelLarge),
+            Text(
+              context.tr('explanation'),
+              style: Theme.of(context).textTheme.labelLarge,
+            ),
             const SizedBox(height: 4),
             Text(question.explanation, textDirection: TextDirection.ltr),
             const SizedBox(height: 10),

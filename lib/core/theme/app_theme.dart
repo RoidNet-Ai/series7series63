@@ -6,6 +6,9 @@ import 'package:material_ui/material_ui.dart';
 /// meets WCAG AA (>= 4.5:1) against the current theme's surfaces.
 class AppColors {
   static const Color seed = Color(0xFF37474F); // slate
+  static const Color heroA = Color(0xFF1B262C);
+  static const Color heroB = Color(0xFF546E7A);
+  static const Color gold = Color(0xFFFFB300);
 
   // Light-theme shades: AA on surface (#F7F9FE) and cards.
   static const Color _correctLight = Color(0xFF1B7340); // 5.6:1 / 5.0:1
@@ -65,11 +68,19 @@ class AppTheme {
       useMaterial3: true,
       colorScheme: scheme,
       textTheme: textTheme,
+      scaffoldBackgroundColor: brightness == Brightness.light
+          ? const Color(0xFFF1F4F6)
+          : null,
       cardTheme: CardThemeData(
         elevation: 0,
         margin: EdgeInsets.zero,
-        color: scheme.surfaceContainerHighest.withValues(alpha: 0.5),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        color: brightness == Brightness.light
+            ? Colors.white
+            : scheme.surfaceContainerHigh,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(20),
+          side: BorderSide(color: scheme.outlineVariant.withValues(alpha: 0.5)),
+        ),
       ),
       appBarTheme: const AppBarTheme(centerTitle: false),
       chipTheme: ChipThemeData(

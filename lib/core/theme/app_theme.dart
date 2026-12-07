@@ -5,7 +5,7 @@ import 'package:material_ui/material_ui.dart';
 /// [AppColors.wrong] or [AppColors.warning], which return a shade that
 /// meets WCAG AA (>= 4.5:1) against the current theme's surfaces.
 class AppColors {
-  static const Color seed = Color(0xFF4A148C); // deep purple
+  static const Color seed = Color(0xFF37474F); // slate
 
   // Light-theme shades: AA on surface (#F7F9FE) and cards.
   static const Color _correctLight = Color(0xFF1B7340); // 5.6:1 / 5.0:1
@@ -60,6 +60,8 @@ class AppTheme {
       labelMedium: base.labelMedium?.copyWith(fontSize: 14),
     );
     return ThemeData(
+      fontFamily: 'Ubuntu',
+      fontFamilyFallback: const ['Almarai'],
       useMaterial3: true,
       colorScheme: scheme,
       textTheme: textTheme,

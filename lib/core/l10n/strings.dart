@@ -18,7 +18,7 @@ class Strings {
 
   static const Map<String, Map<String, String>> _table = {
     'en': {
-      'appName': 'Series & SIE Prep',
+      'appName': 'Series 7 & 63',
       'nDone': '{n} done',
       'nMissed': '{n} missed',
       'passCommon': '{pct}% (commonly reported)',
@@ -264,7 +264,7 @@ class Strings {
       'translatedNote': 'واجهة التطبيق مترجمة. تبقى الأسئلة والخيارات والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
       'questionsEnglishNote':
           'الأسئلة والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
-      'appName': 'Series & SIE Prep',
+      'appName': 'Series 7 & 63',
       'tabHome': 'الرئيسية',
       'tabPractice': 'التدريب',
       'tabExam': 'الاختبار',

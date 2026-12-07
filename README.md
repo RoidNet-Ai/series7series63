@@ -39,3 +39,6 @@ Full product ids are `com.roidnet.series7series63.<product>`; Google appends the
 Plan set choice, from competitor listings read on 2026-11-27: Tuli "Series 7 Exam Center" App Store lists an all-exams subscription at $9.99 per month; Cargo Teleport "Series 7 Exam Pro" lists a monthly subscription at $9.99 and a lifetime version at $24.99; Learnzapp offers 1, 3, 6 and 12 month plans at $24.99, $59.99, $99.99 and $149.99 (App Store). No weekly plan was seen on these competitors; the user still decided to include one at $4.99 (2026-11-30). Exam prep is short-term, so monthly is the default; the paywall pre-selects it when the user says the test is soon.
 
 Renewal terms are shown on the paywall (store price, automatic renewal, cancel in store settings). The paywall never says "free trial" itself; any introductory price comes from the store and its terms are shown by the store before purchase.
+
+## RevenueCat keys
+Public RevenueCat SDK keys (not secrets) are in `revenuecat.dart_defines.json`. Build with `flutter build ... --dart-define-from-file=revenuecat.dart_defines.json`; the code reads `RC_IOS_KEY` / `RC_ANDROID_KEY` via `String.fromEnvironment`. For CI, pass the same two values as dart-defines.

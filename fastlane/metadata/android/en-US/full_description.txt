@@ -1,9 +1,12 @@
-Original practice questions and timed mock exams for the SIE, Series 7 and Series 63.
+One app for three securities exams: SIE, Series 7 and Series 63.
 
-- Topic practice per exam, with explanations and rule references on every question
-- Mock exams at the real question count, time limit and pass mark (SIE 75q/105min, Series 7 125q/225min, Series 63 60q/75min)
-- Missed-question queue, bookmarks, search and stats by topic
-- No pass-probability claims: you see your own accuracy next to the pass mark
-- Offline-first, English.
+Original practice questions on options, trading, packaged products, regulations, state law, remedies and markets, plus a glossary.
 
-Prep material, not affiliated with FINRA or NASAA.
+✅ Explained answer for every question
+✅ Topic quizzes and mock exams
+✅ Glossary of key terms
+✅ Works offline, no account
+
+Free to use. Pro removes all ads and unlocks all content.
+
+Original practice material, not real exam questions. Not affiliated with FINRA or NASAA. Check the official exam outlines for the current syllabus.

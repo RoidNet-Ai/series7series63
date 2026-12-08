@@ -18,6 +18,12 @@ class Strings {
 
   static const Map<String, Map<String, String>> _table = {
     'en': {
+      'adLabel': 'Ad',
+      'limitTitle': 'Daily free limit reached',
+      'limitBody': 'Watch a short ad for 10 more answers today, or go Pro for unlimited practice.',
+      'watchAdBonus': 'Watch ad for +10',
+      'seePro': 'See Pro plans',
+      'notNow': 'Not now',
       'appName': 'Series 7 & 63',
       'nDone': '{n} done',
       'nMissed': '{n} missed',
@@ -271,6 +277,12 @@ class Strings {
       'suffixMissed': 'missed',
     },
     'ar': {
+      'adLabel': 'إعلان',
+      'limitTitle': 'وصلت إلى الحد المجاني اليومي',
+      'limitBody': 'شاهد إعلاناً قصيراً لتحصل على 10 إجابات إضافية اليوم، أو اشترك في Pro للتدريب غير المحدود.',
+      'watchAdBonus': 'شاهد إعلاناً مقابل +10',
+      'seePro': 'عرض خطط Pro',
+      'notNow': 'ليس الآن',
       'nDone': 'أُنجز {n}',
       'nMissed': 'خاطئ {n}',
       'passCommon': '{pct}% (رقم متداول)',

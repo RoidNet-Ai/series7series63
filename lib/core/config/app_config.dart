@@ -44,6 +44,9 @@ class AppConfig {
   /// configured (RevenueCat keys passed at build time).
   static const int freeMocksPerDay = 1;
 
+  /// Practice answers a free user can check per day. Pro is unlimited.
+  static const int freePracticePerDay = 25;
+
   /// Banner ads show only when AdMob unit ids are passed at build time.
   static const bool adsEnabled = true;
   static const bool iapEnabled = false;

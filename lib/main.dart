@@ -75,7 +75,6 @@ Future<void> main() async {
     );
   }
 
-  FullScreenAds.markLaunchSeen();
   WidgetsBinding.instance.addObserver(_AdLifecycle());
   runApp(
     ProviderScope(

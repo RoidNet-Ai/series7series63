@@ -64,7 +64,7 @@ class Strings {
       'trackHeader': '{name}',
       'trackExamInfo': '{n} questions, {min} min, pass mark {pct}',
       'examFull': 'Full mock exam',
-      'examFullSub': '{n} questions from the {name} bank, timed to the real pace. The real exam has {real}.',
+      'examFullSub': '{n} questions from the {name} bank, timed to the real pace and pass mark.',
       'onboardingTrackSie': 'Start here if you have no FINRA exam yet. Required before any representative exam.',
       'onboardingTrackS7': 'General Securities Representative: the broad exam for selling most securities.',
       'onboardingTrackS63': 'State law exam for securities agents. Covers state registration and conduct rules.',
@@ -187,14 +187,14 @@ class Strings {
       // Disclaimer
       'disclaimerTitle': 'About & disclaimer',
       'disclaimerBody':
-          'Series & SIE Prep contains practice questions written by RoidNet. They are NOT official '
+          'Series 7, 63 & SIE Prep contains practice questions written by RoidNet. They are NOT official '
           'exam questions and are not copied from FINRA, NASAA or any exam provider. They are based on '
           'public rules and the published FINRA and NASAA content outlines.\n\n'
           'Rules, limits and exam formats change. Always confirm details with the current FINRA and '
           'NASAA content outlines and rule text before relying on them. Practice results do not predict '
           'your result on the real exam.\n\n'
           'This app does not give investment, legal or tax advice.\n\n'
-          'Series & SIE Prep is an independent app. It is not affiliated with or endorsed by FINRA, NASAA, '
+          'Series 7, 63 & SIE Prep is an independent app. It is not affiliated with or endorsed by FINRA, NASAA, '
           'the SEC or any exam provider. SIE, Series 7 and Series 63 are names of exams administered by '
           'FINRA.',
       'disclaimerAccept': 'I understand',
@@ -266,7 +266,7 @@ class Strings {
       'restorePurchases': 'Restore purchases',
       'restoreOk': 'Purchases restored',
       'restoreNone': 'No purchases found to restore',
-      'legalSub': 'Monthly and yearly plans are subscriptions. They renew automatically at the price shown, in the same period, until you cancel. Payment is charged to your store account at confirmation and again at each renewal. If the store shows an introductory price or free period, its terms and the date of the first full charge appear before you confirm. Manage or cancel any time in your store account settings; deleting the app does not cancel a subscription.',
+      'legalSub': 'Weekly, monthly and yearly plans are subscriptions. They renew automatically at the price shown, in the same period, until you cancel. Payment is charged to your store account at confirmation and again at each renewal. If the store shows an introductory price or free period, its terms and the date of the first full charge appear before you confirm. Manage or cancel any time in your store account settings; deleting the app does not cancel a subscription.',
       'legalOneOff':
           'One-time payment charged to your store account. It does not renew.',
       'welcomeOffer': 'One-time welcome offer',
@@ -283,8 +283,8 @@ class Strings {
       'watchAdBonus': 'شاهد إعلاناً مقابل +10',
       'seePro': 'عرض خطط Pro',
       'notNow': 'ليس الآن',
-      'nDone': 'أُنجز {n}',
-      'nMissed': 'خاطئ {n}',
+      'nDone': 'المُنجز {n}',
+      'nMissed': 'الأخطاء {n}',
       'passCommon': '{pct}% (رقم متداول)',
       'settingsLanguage': 'اللغة',
       'langSystem': 'لغة الجهاز',
@@ -318,12 +318,12 @@ class Strings {
       'trackHeader': '{name}',
       'trackExamInfo': '{n} سؤالاً، {min} دقيقة، درجة النجاح {pct}',
       'examFull': 'اختبار تجريبي كامل',
-      'examFullSub': '{n} سؤالاً من بنك {name}، بوقت مطابق للإيقاع الحقيقي. الاختبار الحقيقي فيه {real}.',
+      'examFullSub': '{n} سؤال من بنك {name}، بوقت مطابق للإيقاع الحقيقي ودرجة النجاح.',
       'onboardingTrackSie': 'ابدأ من هنا إذا لم تجتز أي اختبار FINRA بعد. مطلوب قبل أي اختبار تمثيل.',
       'onboardingTrackS7': 'ممثل الأوراق المالية العام: الاختبار الواسع لبيع معظم الأوراق المالية.',
       'onboardingTrackS63': 'اختبار قانون الولاية لوكلاء الأوراق المالية. يغطي التسجيل في الولاية وقواعد السلوك.',
       'homeDailyProgress': '{done} / {goal} اليوم',
-      'homeStreak': 'سلسلة {n} يوماً',
+      'homeStreak': 'سلسلة {n} يوم',
       'homeCategories': 'الدراسة حسب القسم',
       'homeQuickExam': 'محاكي الاختبار',
       'homeQuickMissed': 'الأسئلة الخاطئة',
@@ -331,7 +331,7 @@ class Strings {
       'homeQuickSearch': 'بحث',
       'comingSoon': 'قريباً',
       'sampleTag': 'عيّنة',
-      'questionsCount': '{n} سؤالاً',
+      'questionsCount': '{n} سؤال',
       'practiceTitle': 'التدريب',
       'smartModes': 'أوضاع سريعة',
       'smartRandom': 'عشوائي 20',
@@ -365,7 +365,7 @@ class Strings {
       'timeLeft': 'المتبقي {time}',
       'examTitle': 'محاكي الاختبار',
       'examSubtitle': 'بوقت محدد ودون ملاحظات حتى النهاية. درجات النجاح تتبع الاختبارات الحقيقية.',
-      'examQuestions': '{n} سؤالاً',
+      'examQuestions': '{n} سؤال',
       'examMinutes': '~{n} دقيقة',
       'examStart': 'ابدأ الاختبار',
       'examAllMixed': 'كل المواضيع مختلطة',
@@ -404,7 +404,7 @@ class Strings {
       'themeLight': 'فاتح',
       'themeDark': 'داكن',
       'settingsDailyGoal': 'الهدف اليومي',
-      'settingsDailyGoalSub': '{n} سؤالاً يومياً',
+      'settingsDailyGoalSub': 'هدف يومي: {n} سؤال',
       'settingsReset': 'مسح كل التقدم',
       'settingsResetConfirm':
           'سيحذف هذا كل الإجابات والسلسلة ونتائج الاختبارات. هل أنت متأكد؟',
@@ -421,7 +421,7 @@ class Strings {
       'website': 'الموقع',
       'version': 'الإصدار {v}',
       'disclaimerTitle': 'حول التطبيق وإخلاء المسؤولية',
-      'disclaimerBody': 'يحتوي Series & SIE Prep على أسئلة تدريبية كتبتها RoidNet. وهي ليست أسئلة الاختبار الرسمية ولم تُنسخ من FINRA أو NASAA أو أي جهة اختبارات. وهي مبنية على القواعد العامة وعلى مخططات المحتوى المنشورة من FINRA وNASAA.\n\nتتغير القواعد والحدود وصيغ الاختبارات. تأكد دائماً من التفاصيل في مخططات المحتوى الحالية من FINRA وNASAA ونصوص القواعد قبل الاعتماد عليها. نتائجك في التدريب لا تتنبأ بنتيجتك في الاختبار الحقيقي.\n\nلا يقدم هذا التطبيق نصائح استثمارية أو قانونية أو ضريبية.\n\nSeries & SIE Prep تطبيق مستقل، وليس تابعاً لـ FINRA أو NASAA أو SEC أو أي جهة اختبارات ولا معتمداً منها. SIE وSeries 7 وSeries 63 أسماء اختبارات تديرها FINRA.',
+      'disclaimerBody': 'يحتوي Series 7, 63 & SIE Prep على أسئلة تدريبية كتبتها RoidNet. وهي ليست أسئلة الاختبار الرسمية ولم تُنسخ من FINRA أو NASAA أو أي جهة اختبارات. وهي مبنية على القواعد العامة وعلى مخططات المحتوى المنشورة من FINRA وNASAA.\n\nتتغير القواعد والحدود وصيغ الاختبارات. تأكد دائماً من التفاصيل في مخططات المحتوى الحالية من FINRA وNASAA ونصوص القواعد قبل الاعتماد عليها. نتائجك في التدريب لا تتنبأ بنتيجتك في الاختبار الحقيقي.\n\nلا يقدم هذا التطبيق نصائح استثمارية أو قانونية أو ضريبية.\n\nSeries 7, 63 & SIE Prep تطبيق مستقل، وليس تابعاً لـ FINRA أو NASAA أو SEC أو أي جهة اختبارات ولا معتمداً منها. SIE وSeries 7 وSeries 63 أسماء اختبارات تديرها FINRA.',
       'disclaimerAccept': 'فهمت',
       'ok': 'حسناً',
       'done': 'تم',
@@ -452,7 +452,7 @@ class Strings {
       'paywallSub': 'المجاني يشمل التدريب الأساسي واختباراً تجريبياً واحداً يومياً. وPro يزيل الحدود.',
       'paywallB1': 'اختبارات تجريبية كاملة بلا حد',
       'pwColFree': 'مجاني',
-      'pwColPro': 'احترافي',
+      'pwColPro': 'Pro',
       'pwRowQ': 'أسئلة التدريب',
       'pwQFree': '{n} في اليوم',
       'pwQPro': 'غير محدود',
@@ -485,7 +485,7 @@ class Strings {
       'restorePurchases': 'استعادة المشتريات',
       'restoreOk': 'تمت استعادة المشتريات',
       'restoreNone': 'لا توجد مشتريات لاستعادتها',
-      'legalSub': 'الخطتان الشهرية والسنوية اشتراكان. يتجددان تلقائياً بالسعر المعروض ولنفس المدة حتى تلغيهما. يُخصم المبلغ من حسابك في المتجر عند التأكيد ثم عند كل تجديد. إذا عرض المتجر سعراً تمهيدياً أو فترة مجانية فستظهر شروطه وتاريخ أول خصم كامل قبل أن تؤكد. يمكنك الإدارة أو الإلغاء في أي وقت من إعدادات حسابك في المتجر، وحذف التطبيق لا يلغي الاشتراك.',
+      'legalSub': 'الخطط الأسبوعية والشهرية والسنوية اشتراكات. تتجدد تلقائياً بالسعر المعروض ولنفس المدة حتى تلغيهما. يُخصم المبلغ من حسابك في المتجر عند التأكيد ثم عند كل تجديد. إذا عرض المتجر سعراً تمهيدياً أو فترة مجانية فستظهر شروطه وتاريخ أول خصم كامل قبل أن تؤكد. يمكنك الإدارة أو الإلغاء في أي وقت من إعدادات حسابك في المتجر، وحذف التطبيق لا يلغي الاشتراك.',
       'legalOneOff': 'دفعة واحدة تُخصم من حسابك في المتجر. لا تتجدد.',
       'welcomeOffer': 'عرض ترحيبي لمرة واحدة',
       'proUpgrade': 'الترقية إلى Pro',

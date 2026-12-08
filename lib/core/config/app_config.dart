@@ -36,7 +36,7 @@ class AppConfig {
   // Identity
   static const String packageName = 'com.roidnet.series7series63';
   static const String packageSuffix = 'series7series63';
-  static const String appName = 'Series & SIE Prep';
+  static const String appName = 'Series 7, 63 & SIE Prep';
   static const String storeTitle = 'Series 7, 63 & SIE Exam Prep';
   static const String developerName = 'RoidNet';
 

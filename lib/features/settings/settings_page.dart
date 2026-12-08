@@ -38,28 +38,44 @@ class SettingsPage extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.brightness_6_outlined),
                   title: Text(context.tr('settingsTheme')),
-                  trailing: SegmentedButton<String>(
-                    segments: [
-                      ButtonSegment(
-                          value: 'system',
-                          label: Text(context.tr('themeSystem'))),
-                      ButtonSegment(
-                          value: 'light',
-                          label: Text(context.tr('themeLight'))),
-                      ButtonSegment(
-                          value: 'dark',
-                          label: Text(context.tr('themeDark'))),
+                  // Segmented control goes on its own line: as a trailing
+                  // widget it squeezed the label to one letter per line.
+                  subtitle: Row(
+                    children: [
+                      Expanded(
+                        child: SegmentedButton<String>(
+                          showSelectedIcon: false,
+                          style: const ButtonStyle(
+                            padding: WidgetStatePropertyAll(
+                                EdgeInsets.symmetric(horizontal: 4)),
+                            visualDensity: VisualDensity.compact,
+                          ),
+                          segments: [
+                          ButtonSegment(
+                              value: 'system',
+                              label: Text(context.tr('themeSystem'))),
+                          ButtonSegment(
+                              value: 'light',
+                              label: Text(context.tr('themeLight'))),
+                          ButtonSegment(
+                              value: 'dark',
+                              label: Text(context.tr('themeDark'))),
+                        ],
+                          selected: {progress.themeCode},
+                          onSelectionChanged: (s) => ref
+                              .read(progressProvider.notifier)
+                              .setTheme(s.first),
+                        ),
+                      ),
                     ],
-                    selected: {progress.themeCode},
-                    onSelectionChanged: (s) => ref
-                        .read(progressProvider.notifier)
-                        .setTheme(s.first),
                   ),
                 ),
                 ListTile(
                   leading: const Icon(Icons.language),
                   title: Text(context.tr('settingsLanguage')),
-                  trailing: DropdownButton<String>(
+                  // Dropdown under the label: as a trailing widget it
+                  // squeezed the label at small widths / large text scale.
+                  subtitle: DropdownButton<String>(
                     value: progress.localeCode,
                     underline: const SizedBox.shrink(),
                     items: [

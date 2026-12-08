@@ -2,10 +2,10 @@ One app for three securities exams: SIE, Series 7 and Series 63.
 
 Original practice questions on options, trading, packaged products, regulations, state law, remedies and markets, plus a glossary.
 
-✅ Explained answer for every question
-✅ Topic quizzes and mock exams
-✅ Glossary of key terms
-✅ Works offline, no account
+- Explained answer for every question
+- Topic quizzes and mock exams
+- Glossary of key terms
+- Works offline, no account
 
 Free to use. Pro removes all ads and unlocks all content.
 

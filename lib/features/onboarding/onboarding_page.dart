@@ -6,6 +6,7 @@ import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
+import '../../widgets/back_scope.dart';
 
 /// Four short steps: welcome and language, license class, test date, daily
 /// goal with a plan preview. The paywall follows right after the disclaimer.
@@ -40,7 +41,14 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
       2 => _dateStep(context),
       _ => _goalStep(context),
     };
-    return Scaffold(
+    return BackScope(
+      message: context.tr('pressBackAgain'),
+      onBack: () {
+        if (_step == 0) return false;
+        setState(() => _step--);
+        return true;
+      },
+      child: Scaffold(
       body: SafeArea(
         child: Column(
           children: [
@@ -82,6 +90,7 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
           ],
         ),
       ),
+    ),
     );
   }
 

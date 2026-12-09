@@ -24,8 +24,12 @@ if (keystorePropertiesFile.exists()) {
 // treated as missing, because "?: " alone only fires on null and let "" through, which
 // made MobileAds throw at start before any app code ran.
 val admobTestId = "ca-app-pub-3940256099942544~3347511713"
+// Both routes, because the pipeline passes this one as a gradle property while
+// other apps pass it as an environment variable, and a build must not silently
+// fall back to the test id because it looked in the wrong place.
 val admobAppIdResolved: String =
-    System.getenv("ADMOB_APP_ID")?.takeIf { it.isNotEmpty() } ?: admobTestId
+    ((project.findProperty("ADMOB_APP_ID") as String?)?.takeIf { it.isNotEmpty() }
+        ?: System.getenv("ADMOB_APP_ID"))?.takeIf { it.isNotEmpty() } ?: admobTestId
 
 android {
     namespace = "com.roidnet.series7series63"

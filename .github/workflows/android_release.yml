@@ -138,6 +138,12 @@ jobs:
             echo "No Firebase integration in this app, skipping."
           fi
 
+      # The release gate. A failing rule stops the build here, so nothing
+      # reaches a tester or a store with a known defect. Same script in every
+      # app: tools/release_gate.py.
+      - name: Release gate
+        run: python3 tools/release_gate.py --app-dir .
+
       - name: Build Release AAB
         if: ${{ github.event.inputs.build_type == 'aab' || github.event.inputs.build_type == 'both' }}
         env:

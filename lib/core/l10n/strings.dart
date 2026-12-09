@@ -24,7 +24,7 @@ class Strings {
       'watchAdBonus': 'Watch ad for +10',
       'seePro': 'See Pro plans',
       'notNow': 'Not now',
-      'appName': 'Series 7 & 63',
+      'appName': 'Series 7, 63 & SIE Prep',
       'nDone': '{n} done',
       'nMissed': '{n} missed',
       'passCommon': '{pct}% (commonly reported)',
@@ -291,7 +291,7 @@ class Strings {
       'translatedNote': 'واجهة التطبيق مترجمة. تبقى الأسئلة والخيارات والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
       'questionsEnglishNote':
           'الأسئلة والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
-      'appName': 'Series 7 & 63',
+      'appName': 'Series 7, 63 & SIE Prep',
       'tabHome': 'الرئيسية',
       'tabPractice': 'التدريب',
       'tabExam': 'الاختبار',

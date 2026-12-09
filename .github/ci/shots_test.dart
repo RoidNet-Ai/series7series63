@@ -183,7 +183,37 @@ void main() {
     }
 
     final sp = await SharedPreferences.getInstance();
-    await sp.setString('progress_v1', jsonEncode({'onboarded': true, 'disclaimerAccepted': true, 'welcomeShown': true, 'firstPaywallShown': true, 'resultPaywallShown': true}));
+    // Fixture: a plausible used device, for screenshots only. Never runs in a real install.
+    final _n = DateTime.now();
+    String _d(int ago) {
+      final x = _n.subtract(Duration(days: ago));
+      return '${x.year.toString().padLeft(4, '0')}-${x.month.toString().padLeft(2, '0')}-${x.day.toString().padLeft(2, '0')}';
+    }
+    await sp.setString('progress_v1', jsonEncode({
+      'attempts': {'sie_markets-001': 1, 'sie_markets-002': 1, 'sie_markets-003': 1, 'sie_markets-004': 1, 'sie_markets-005': 1, 'sie_markets-006': 1, 'sie_markets-007': 1, 'sie_markets-008': 1, 'sie_markets-009': 1, 'sie_markets-010': 1, 'sie_markets-011': 1, 'sie_markets-012': 1, 'sie_markets-013': 1, 'sie_markets-014': 1, 'sie_markets-015': 1, 'sie_products-001': 1, 'sie_products-002': 1, 'sie_products-003': 1, 'sie_products-004': 1, 'sie_products-005': 1, 'sie_products-006': 1, 'sie_products-007': 1, 'sie_products-008': 1, 'sie_products-009': 1, 'sie_products-010': 1, 'sie_products-011': 1, 'sie_products-012': 1, 'sie_products-013': 1, 'sie_products-014': 1, 'sie_products-015': 1, 'sie_trading-001': 1, 'sie_trading-002': 1, 'sie_trading-003': 2, 'sie_trading-004': 2, 'sie_trading-005': 2, 'sie_trading-006': 2, 'sie_trading-007': 1, 'sie_trading-008': 1, 'sie_trading-009': 1, 'sie_trading-010': 1},
+      'correct': {'sie_markets-001': 1, 'sie_markets-002': 1, 'sie_markets-003': 1, 'sie_markets-004': 1, 'sie_markets-005': 1, 'sie_markets-006': 1, 'sie_markets-007': 1, 'sie_markets-008': 1, 'sie_markets-009': 1, 'sie_markets-010': 1, 'sie_markets-011': 1, 'sie_markets-012': 1, 'sie_markets-013': 1, 'sie_markets-014': 1, 'sie_markets-015': 1, 'sie_products-001': 1, 'sie_products-002': 1, 'sie_products-003': 1, 'sie_products-004': 1, 'sie_products-005': 1, 'sie_products-006': 1, 'sie_products-007': 1, 'sie_products-008': 1, 'sie_products-009': 1, 'sie_products-010': 1, 'sie_products-011': 1, 'sie_products-012': 1, 'sie_products-013': 1, 'sie_products-014': 1, 'sie_products-015': 1, 'sie_trading-001': 1, 'sie_trading-002': 1, 'sie_trading-003': 1, 'sie_trading-004': 1, 'sie_trading-005': 1, 'sie_trading-006': 1, 'sie_trading-007': 0, 'sie_trading-008': 0, 'sie_trading-009': 0, 'sie_trading-010': 0},
+      'missedStreak': {'sie_trading-007': 1, 'sie_trading-008': 1},
+      'bookmarks': ['sie_markets-011', 'sie_markets-012', 'sie_markets-013'],
+      'exams': [
+        {'categoryId': 'sie_markets', 'correct': 16, 'total': 20, 'passed': true, 'secondsUsed': 842, 'dateIso': '${_d(1)}T19:20:00'},
+        {'categoryId': 'sie_markets', 'correct': 18, 'total': 20, 'passed': true, 'secondsUsed': 905, 'dateIso': '${_d(3)}T20:05:00'},
+        {'categoryId': 'sie_products', 'correct': 12, 'total': 20, 'passed': false, 'secondsUsed': 1180, 'dateIso': '${_d(5)}T18:40:00'},
+      ],
+      'daily': {_d(0): 34, _d(1): 22, _d(2): 41, _d(3): 18, _d(4): 26, _d(5): 12, _d(6): 30},
+      'practiceDaily': {_d(0): 34, _d(1): 22},
+      'themeCode': 'system',
+      'dailyGoal': 20,
+      'onboarded': true,
+      'targetClass': 'A',
+      'endorsements': <String>[],
+      'disclaimerAccepted': true,
+      'lastCategory': 'sie_markets',
+      'localeCode': 'system',
+      'testWindow': 'month',
+      'firstPaywallShown': true,
+      'resultPaywallShown': true,
+      'welcomeShown': true,
+    }));
     await Future.any([app.main(), Future<void>.delayed(const Duration(seconds: 45))]);
     await pumpFor(t, 7000);
 

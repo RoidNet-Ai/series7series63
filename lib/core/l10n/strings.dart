@@ -143,6 +143,11 @@ class Strings {
 
       // Practice
       'practiceTitle': 'Practice',
+      'bankFreePart': 'First {n} free',
+      'bankPaidPart': '{n} with Pro',
+      'practiceFreeLine': 'Free {free} questions · {paid} with Pro',
+      'bankUnlockAd': 'Watch an ad · open 10 questions',
+      'bankUnlockDone': '{n} more questions opened',
       'smartModes': 'Quick modes',
       'smartRandom': 'Random 20',
       'smartRandomSub': 'Mixed questions from every category',
@@ -395,6 +400,11 @@ class Strings {
       'sampleTag': 'عيّنة',
       'questionsCount': '{n}',
       'practiceTitle': 'التدريب',
+      'bankFreePart': 'أول {n} مجانًا',
+      'bankPaidPart': '{n} مع Pro',
+      'practiceFreeLine': 'مجاني {free} سؤالًا · مع Pro {paid} سؤالًا',
+      'bankUnlockAd': 'شاهد إعلانًا · افتح 10 أسئلة',
+      'bankUnlockDone': 'تم فتح {n} أسئلة إضافية',
       'smartModes': 'أوضاع سريعة',
       'smartRandom': 'عشوائي 20',
       'smartRandomSub': 'أسئلة متنوعة من كل الأقسام',

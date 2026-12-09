@@ -19,6 +19,14 @@ if (keystorePropertiesFile.exists()) {
     keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
 }
 
+// Resolved once, so the release refusal in buildTypes checks exactly the value the
+// manifest receives. takeIf is the point: a secret that arrives as an empty string is
+// treated as missing, because "?: " alone only fires on null and let "" through, which
+// made MobileAds throw at start before any app code ran.
+val admobTestId = "ca-app-pub-3940256099942544~3347511713"
+val admobAppIdResolved: String =
+    System.getenv("ADMOB_APP_ID")?.takeIf { it.isNotEmpty() } ?: admobTestId
+
 android {
     namespace = "com.roidnet.series7series63"
     compileSdk = 37
@@ -48,9 +56,7 @@ android {
         versionName = flutter.versionName
         // AdMob app ID: pass -PADMOB_APP_ID=ca-app-pub-xxx~yyy for release.
         // Falls back to Google's test app ID so the SDK never crashes at start.
-        manifestPlaceholders["admobAppId"] =
-            (project.findProperty("ADMOB_APP_ID") as String?)
-                ?: "ca-app-pub-3940256099942544~3347511713"
+        manifestPlaceholders["admobAppId"] = admobAppIdResolved
     }
 
     signingConfigs {
@@ -69,6 +75,16 @@ android {
             manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
         }
         release {
+            // A release build must not ship an empty or Google-test AdMob app id.
+            // An empty id throws at MobileAds init before any app code runs, and the
+            // test id earns nothing while looking like it works. Fail the build here.
+            if (gradle.startParameter.taskNames.any { it.contains("elease") } &&
+                (admobAppIdResolved.isBlank() || admobAppIdResolved == admobTestId)
+            ) {
+                throw GradleException(
+                    "Release build refused: AdMob app id resolves to '" + admobAppIdResolved + "'"
+                )
+            }
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(

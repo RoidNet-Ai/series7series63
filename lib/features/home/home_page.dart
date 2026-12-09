@@ -58,8 +58,10 @@ class HomePage extends ConsumerWidget {
           ),
         ],
       ),
-      bottomNavigationBar: const BannerAdBar(),
-      body: ListView(
+      body: Column(
+        children: [
+          Expanded(
+            child: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           Padding(
@@ -130,6 +132,10 @@ class HomePage extends ConsumerWidget {
             cats,
             (c) => _CategoryTile(category: c, icons: _icons),
           ),
+        ],
+      ),
+          ),
+          const BannerAdBar(),
         ],
       ),
     );

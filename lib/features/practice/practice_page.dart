@@ -20,13 +20,19 @@ class PracticePage extends ConsumerWidget {
     final cats = ref.watch(orderedCategoriesProvider);
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('practiceTitle'))),
-      bottomNavigationBar: const BannerAdBar(),
-      body: ListView(
+      body: Column(
+        children: [
+          Expanded(
+            child: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           const _SmartModes(),
           const SizedBox(height: 8),
           ...tilesWithTrackHeaders(cats, (c) => _PracticeTile(category: c)),
+        ],
+      ),
+          ),
+          const BannerAdBar(),
         ],
       ),
     );

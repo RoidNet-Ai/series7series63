@@ -12,9 +12,41 @@ class Strings {
   String t(String key, [Map<String, String> args = const {}]) {
     var value =
         (_table[code] ?? _table['en']!)[key] ?? _table['en']![key] ?? key;
-    args.forEach((k, v) => value = value.replaceAll('{$k}', v));
+    args.forEach((k, v) {
+      final formMap = code == 'ar' ? _arCountForms[key] : null;
+      final forms = formMap == null ? null : formMap[k];
+      final n = forms == null ? null : int.tryParse(v);
+      if (forms != null && n != null) {
+        final f = n == 1
+            ? forms[0]
+            : n == 2
+                ? forms[1]
+                : (n >= 3 && n <= 10)
+                    ? forms[2]
+                    : forms[3];
+        value = value.replaceAll('{$k}', f.replaceAll('N', '$n'));
+      } else {
+        value = value.replaceAll('{$k}', v);
+      }
+    });
     return value;
   }
+
+  /// Arabic count phrases per key+arg: [one, two, few (3-10), many (11+)].
+  /// 'N' marks where the number goes. Keeps plural agreement correct.
+  static const Map<String, Map<String, List<String>>> _arCountForms = {
+    'homeStreak': {'n': day},
+    'questionsCount': {'n': question},
+    'examQuestions': {'n': question},
+    'examMinutes': {'n': minute},
+    'settingsDailyGoalSub': {'n': question},
+    'goalPlan': {'n': question, 'days': day},
+    'trackExamInfo': {'n': question, 'min': minute},
+    'examFullSub': {'n': question},
+  };
+  static const List<String> day = ['يوم واحد', 'يومان', 'N أيام', 'N يومًا'];
+  static const List<String> question = ['سؤال واحد', 'سؤالان', 'N أسئلة', 'N سؤالًا'];
+  static const List<String> minute = ['دقيقة واحدة', 'دقيقتان', 'N دقائق', 'N دقيقة'];
 
   static const Map<String, Map<String, String>> _table = {
     'en': {
@@ -316,14 +348,14 @@ class Strings {
       'homeAccuracyNote':
           'هذه دقتك في التدريب فقط، وليست توقعاً لنتيجتك في الاختبار.',
       'trackHeader': '{name}',
-      'trackExamInfo': '{n} سؤالاً، {min} دقيقة، درجة النجاح {pct}',
+      'trackExamInfo': '{n}، {min}، درجة النجاح {pct}',
       'examFull': 'اختبار تجريبي كامل',
-      'examFullSub': '{n} سؤال من بنك {name}، بوقت مطابق للإيقاع الحقيقي ودرجة النجاح.',
+      'examFullSub': '{n} من بنك {name}، بوقت مطابق للإيقاع الحقيقي ودرجة النجاح.',
       'onboardingTrackSie': 'ابدأ من هنا إذا لم تجتز أي اختبار FINRA بعد. مطلوب قبل أي اختبار تمثيل.',
       'onboardingTrackS7': 'ممثل الأوراق المالية العام: الاختبار الواسع لبيع معظم الأوراق المالية.',
       'onboardingTrackS63': 'اختبار قانون الولاية لوكلاء الأوراق المالية. يغطي التسجيل في الولاية وقواعد السلوك.',
       'homeDailyProgress': '{done} / {goal} اليوم',
-      'homeStreak': 'سلسلة {n} يوم',
+      'homeStreak': 'سلسلة {n}',
       'homeCategories': 'الدراسة حسب القسم',
       'homeQuickExam': 'محاكي الاختبار',
       'homeQuickMissed': 'الأسئلة الخاطئة',
@@ -331,7 +363,7 @@ class Strings {
       'homeQuickSearch': 'بحث',
       'comingSoon': 'قريباً',
       'sampleTag': 'عيّنة',
-      'questionsCount': '{n} سؤال',
+      'questionsCount': '{n}',
       'practiceTitle': 'التدريب',
       'smartModes': 'أوضاع سريعة',
       'smartRandom': 'عشوائي 20',
@@ -365,8 +397,8 @@ class Strings {
       'timeLeft': 'المتبقي {time}',
       'examTitle': 'محاكي الاختبار',
       'examSubtitle': 'بوقت محدد ودون ملاحظات حتى النهاية. درجات النجاح تتبع الاختبارات الحقيقية.',
-      'examQuestions': '{n} سؤال',
-      'examMinutes': '~{n} دقيقة',
+      'examQuestions': '{n}',
+      'examMinutes': '~{n}',
       'examStart': 'ابدأ الاختبار',
       'examAllMixed': 'كل المواضيع مختلطة',
       'resultsPassed': 'عند درجة النجاح أو أعلى منها',
@@ -404,7 +436,7 @@ class Strings {
       'themeLight': 'فاتح',
       'themeDark': 'داكن',
       'settingsDailyGoal': 'الهدف اليومي',
-      'settingsDailyGoalSub': 'هدف يومي: {n} سؤال',
+      'settingsDailyGoalSub': 'هدف يومي: {n}',
       'settingsReset': 'مسح كل التقدم',
       'settingsResetConfirm':
           'سيحذف هذا كل الإجابات والسلسلة ونتائج الاختبارات. هل أنت متأكد؟',
@@ -445,7 +477,7 @@ class Strings {
       'date_none': 'لا موعد بعد',
       'goalTitle': 'اختر هدفاً يومياً',
       'goalSub': 'عادة يومية صغيرة أفضل من مذاكرة اللحظة الأخيرة.',
-      'goalPlan': '{n} سؤالاً يومياً تغطي كل الأسئلة وعددها {total} في نحو {days} يوماً.',
+      'goalPlan': '{n} يوميًا تغطي كل الأسئلة وعددها {total} في نحو {days}.',
       'paywallTitle': 'افتح كل شيء لاختبارك',
       'paywallLimitTitle': 'استخدمت اختبار اليوم التجريبي المجاني',
       'paywallResultTitle': 'هل أنت جاهز للاختبار التجريبي التالي؟',

@@ -72,6 +72,7 @@ class Strings {
     'goalPlan': {'n': question, 'days': day},
     'trackExamInfo': {'n': question, 'min': minute},
     'examFullSub': {'n': question},
+    'homeOfBank': {'done': question, 'total': question},
   };
   static const List<String> day = ['يوم واحد', 'يومان', 'N أيام', 'N يومًا', 'يومين'];
   static const List<String> question = ['سؤال واحد', 'سؤالان', 'N أسئلة', 'N سؤالًا', 'سؤالين'];
@@ -369,7 +370,7 @@ class Strings {
       'onboardingDone': 'أنشئ خطتي',
       'homeGreeting': 'هل أنت جاهز لاختبارك؟',
       'homeReadiness': 'نسبة بنك الأسئلة التي غطيتها',
-      'homeOfBank': 'أجبت عن {done} من {total} سؤالاً',
+      'homeOfBank': 'أجبت عن {done} من {total}',
       'homeContinue': 'متابعة',
       'homeDailyGoal': 'الهدف اليومي',
       'homeAccuracy': 'الدقة: {acc}% (درجة النجاح {pass})',

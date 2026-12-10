@@ -51,5 +51,4 @@ test/failures/
 # Firebase config is fetched in CI, never committed
 android/app/google-services.json
 ios/Runner/GoogleService-Info.plist
-test/screenshots/
 test/fonts/

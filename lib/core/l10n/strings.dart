@@ -364,7 +364,7 @@ class Strings {
       'translatedNote': 'واجهة التطبيق مترجمة. تبقى الأسئلة والخيارات والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
       'questionsEnglishNote':
           'الأسئلة والشروح بالإنجليزية، مثل الاختبار الحقيقي.',
-      'appName': 'Series 7, 63 & SIE Prep',
+      'appName': 'تحضير Series 7 و63 وSIE',
       'tabHome': 'الرئيسية',
       'tabPractice': 'التدريب',
       'tabExam': 'الاختبار',

@@ -152,10 +152,15 @@ void main() {
     await _snap(tester, const HomePage(), prefs, '01_home');
 
     final repo = QuestionRepository(debugShuffleSeed: 42);
+    final cats = await repo.categories();
+    // The name the app itself shows, so a capture in another language cannot
+    // end up with an English quiz header.
+    String catTitle(String id) =>
+        cats.firstWhere((c) => c.id == id, orElse: () => cats.first).title;
     final general = await repo.questionsFor('sie_products');
     final qs = general.take(5).toList();
     final quiz = QuizConfig(
-      title: 'Products and Their Risks',
+      title: catTitle('sie_products'),
       questions: qs,
       mode: QuizMode.practice,
       categoryId: 'sie_products',
@@ -186,7 +191,7 @@ void main() {
     final opts = await repo.questionsFor('s7_options');
     final calc = opts.where((x) => x.question.contains('straddle')).take(3).toList();
     final calcQuiz = QuizConfig(
-      title: 'Options',
+      title: catTitle('s7_options'),
       questions: calc,
       mode: QuizMode.practice,
       categoryId: 's7_options',

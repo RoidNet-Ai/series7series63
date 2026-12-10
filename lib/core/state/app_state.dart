@@ -204,7 +204,21 @@ class ProgressData {
       welcomeShown: welcomeShown ?? this.welcomeShown,
     );
   }
+  /// Replaces any stored value the controls cannot show with the default, so
+  /// a dropdown always has a matching item.
+  ProgressData sanitized() => copyWith(
+    themeCode: kThemeCodes.contains(themeCode) ? themeCode : 'system',
+    localeCode: kLocaleCodes.contains(localeCode) ? localeCode : 'system',
+    dailyGoal: AppConfig.dailyGoalOptions.contains(dailyGoal)
+        ? dailyGoal
+        : AppConfig.defaultDailyGoal,
+  );
 }
+
+/// Values the settings controls can show. A stored value outside these lists
+/// would leave a dropdown with no selected label, so it is clamped on load.
+const Set<String> kThemeCodes = {'system', 'light', 'dark'};
+const Set<String> kLocaleCodes = {'system', 'en', 'ar'};
 
 class ProgressNotifier extends Notifier<ProgressData> {
   static const _key = 'progress_v1';
@@ -220,7 +234,7 @@ class ProgressNotifier extends Notifier<ProgressData> {
           ((j[k] as Map<String, dynamic>?) ?? {}).map(
             (key, value) => MapEntry(key, (value as num).toInt()),
           );
-      return ProgressData(
+      final data = ProgressData(
         attempts: mapOf('attempts'),
         correct: mapOf('correct'),
         missedStreak: mapOf('missedStreak'),
@@ -244,6 +258,13 @@ class ProgressNotifier extends Notifier<ProgressData> {
         resultPaywallShown: j['resultPaywallShown'] as bool? ?? false,
         welcomeShown: j['welcomeShown'] as bool? ?? false,
       );
+      final clean = data.sanitized();
+      if (clean.themeCode != data.themeCode ||
+          clean.localeCode != data.localeCode ||
+          clean.dailyGoal != data.dailyGoal) {
+        Future.microtask(_save);
+      }
+      return clean;
     } on Exception {
       return const ProgressData();
     }

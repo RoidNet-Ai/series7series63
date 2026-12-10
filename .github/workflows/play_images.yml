@@ -23,5 +23,5 @@ jobs:
           ONLY_LOCALES: ${{ inputs.locales }}
           ONLY_TYPES: ${{ inputs.types }}
         run: |
-          printf '{'pkg': 'com.roidnet.series7series63'}' "$PLAY_SA_JSON" > play-sa.json
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
           python3 .github/play_images.py com.roidnet.series7series63

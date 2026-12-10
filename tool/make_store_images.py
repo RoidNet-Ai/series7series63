@@ -1,6 +1,8 @@
-import sys,os; sys.path.insert(0,'/tmp/frames')
-from lib import *
-R='/tmp/work/series7series63'
+import sys,os
+_HERE=os.path.dirname(os.path.abspath(__file__))
+R=os.path.dirname(_HERE)
+sys.path.insert(0,_HERE)
+from frame_lib import *
 pal=dict(bg1=(20,28,33),bg2=(84,110,122),accent=(255,179,0),fg=(255,255,255),fg2=(226,234,238))
 B=f'{R}/assets/fonts/almarai/Almarai-ExtraBold.ttf'; Rg=f'{R}/assets/fonts/almarai/Almarai-Regular.ttf'
 LB=f'{R}/assets/fonts/ubuntu/Ubuntu-Bold.ttf'; LR=f'{R}/assets/fonts/ubuntu/Ubuntu-Regular.ttf'
@@ -17,6 +19,7 @@ for loc in ('en-US','ar','tr-TR'):
         for f in os.listdir(od+'/phoneScreenshots'):
             if '_' in f: os.remove(od+'/phoneScreenshots/'+f)
     os.makedirs(od+'/phoneScreenshots',exist_ok=True)
+    src=f'{S}/ar' if loc=='ar' else S
     for i,(f,(t,s)) in enumerate(zip(files,caps[loc]),1):
-        frame(f'{S}/{f}.png',t,s,f'{od}/phoneScreenshots/{i:02d}.png',pal,B if rtl else LB,Rg if rtl else LR,rtl=rtl,lang='ar' if rtl else None,crop_top=0)
-    feature(f'{R}/assets/icon/icon.png',ft[loc][0],ft[loc][1],[f'{S}/01_home.png',f'{S}/02_quiz_answered.png'],f'{od}/featureGraphic.png',pal,B if rtl else LB,Rg if rtl else LR,rtl=rtl,lang='ar' if rtl else None)
+        frame(f'{src}/{f}.png',t,s,f'{od}/phoneScreenshots/{i:02d}.png',pal,B if rtl else LB,Rg if rtl else LR,rtl=rtl,lang='ar' if rtl else None,crop_top=0)
+    feature(f'{R}/assets/icon/icon.png',ft[loc][0],ft[loc][1],[f'{src}/01_home.png',f'{src}/02_quiz_answered.png'],f'{od}/featureGraphic.png',pal,B if rtl else LB,Rg if rtl else LR,rtl=rtl,lang='ar' if rtl else None)

@@ -1,6 +1,20 @@
 name: CI (analyze, test, debug-signed build)
 
-on: workflow_dispatch
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'fastlane/**'
+      - 'docs/**'
+      - '**.md'
+      - '.github/ISSUE_TEMPLATE/**'
+  pull_request:
+    paths-ignore:
+      - 'fastlane/**'
+      - 'docs/**'
+      - '**.md'
+      - '.github/ISSUE_TEMPLATE/**'
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -26,7 +40,7 @@ jobs:
         run: |
           if [ -n "$FIREBASE_SA_JSON" ]; then bash .github/scripts/fetch_google_services.sh; else echo "No Firebase secret, building without Firebase"; fi
       - run: flutter analyze
-      - run: flutter test test/widget_test.dart
+      - run: flutter test --exclude-tags screenshots
       - run: flutter build apk --release --target-platform android-arm64
       - uses: actions/upload-artifact@v4
         with:

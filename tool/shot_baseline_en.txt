@@ -1,5 +1,10 @@
-# package: com.roidnet.series7series63
 # Coarse 16x16 hashes of the English capture frames.
-# Written by tool/verify_shots.sh on an English run and committed here so a
-# non-English pass can be checked. Empty on purpose until that run happens:
-# the guard fails a non-English pass that has nothing to compare against.
+# package: com.roidnet.series7series63
+# Written by tool/verify_shots.sh. Commit it so a non-English pass can be checked.
+08b2650016d7cc392ce49cf2e552b1497f2e1dbadc75cfe8dad6e55255a27ff8
+54481cadf8cb5c8971627558f6903bb99d40255796e8fbc3f1640646d5a027f4
+8416a20ce0859b3360ed7f6a35df6cbebd69729c1bc27dc7e616c0d40a1dd064
+9a4f045afd38976b48ca5f29017ea3af345181396bdcdc66054e6f15d816cef8
+b49a3bb2a3c10c1de4cdb832dc135794b72609fb32bb4d175966dfc059500f09
+cb5151752eb6d8ff78df58505a8460eb1f63caa3395932cd83271d00346c39dc
+f29ad56fe324c4691b6d3cca46a6190f1919f44019d6647ab3b7a08dd039400c

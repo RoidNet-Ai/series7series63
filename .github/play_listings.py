@@ -15,5 +15,17 @@ for d in sorted(os.listdir(M)):
     r=s.put(f'{B}/edits/{eid}/listings/{code}',json=body)
     if r.ok: print(f'LOCALE {code}: ACCEPTED'); ok+=1
     else: print(f'LOCALE {code}: REJECTED {r.status_code} {r.text[:300]!r}')
+# Locales the listing must no longer carry. A PUT only writes the locales the repo
+# still has, so a locale deleted from fastlane would otherwise stay live on Play for
+# ever. These are removed explicitly, and a 404 means it was already gone.
+REMOVE=['tr-TR']
+for code in REMOVE:
+    r=s.delete(f'{B}/edits/{eid}/listings/{code}')
+    if r.ok:
+        print(f'LOCALE {code}: REMOVED')
+    elif r.status_code==404:
+        print(f'LOCALE {code}: ABSENT')
+    else:
+        print(f'LOCALE {code}: REMOVE FAILED {r.status_code} {r.text[:300]!r}')
 r=s.post(f'{B}/edits/{eid}:commit')
 print('COMMIT',r.status_code,r.text[:300].replace('\n',' '))

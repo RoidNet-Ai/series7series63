@@ -34,7 +34,7 @@
     "Par",
     "NAV minus the sales charge",
     "NAV only",
-    "NAV plus the sales charge"
+    "NAV plus the sales charge, the public offering price"
    ],
    "answer": 3,
    "explanation": "POP is NAV plus the sales charge.",
@@ -45,7 +45,7 @@
    "q": "A fund has NAV 20 and a POP 21.05. The sales charge percentage of the POP is about:",
    "choices": [
     "2%",
-    "5%",
+    "5% (about 4.99%)",
     "8.5%",
     "10%"
    ],
@@ -73,7 +73,7 @@
     "Class F",
     "Class A",
     "Class C only",
-    "Class B"
+    "Class B, with the CDSC that declines each year"
    ],
    "answer": 3,
    "explanation": "Class B shares charged a back-end load that declined each year, often converting to Class A. Class C often has a level load and a short CDSC.",
@@ -187,7 +187,7 @@
    "id": "s7_packaged-015",
    "q": "A person must hold which license to sell variable annuities?",
    "choices": [
-    "Series 6 or 7 plus an insurance license",
+    "Series 6 or 7 plus a state insurance license",
     "No license",
     "Only Series 63, the state law examination",
     "Only an insurance license"
@@ -462,7 +462,7 @@
    "choices": [
     "$10.90",
     "$9.80",
-    "$9.00",
+    "$9.00 per share",
     "$8.30"
    ],
    "answer": 2,

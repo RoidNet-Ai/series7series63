@@ -97,7 +97,7 @@
    "q": "A customer who purchases securities in a cash account and sells them before paying for them has committed:",
    "choices": [
     "Wash selling",
-    "Freeriding",
+    "Freeriding, buying and selling before paying",
     "Front running",
     "Layering"
    ],
@@ -148,7 +148,7 @@
    "id": "s7_trading-012",
    "q": "When a broker-dealer acts as agent it charges a:",
    "choices": [
-    "Commission",
+    "Commission, charged when acting as agent",
     "Markup only",
     "Spread",
     "Dividend"
@@ -213,7 +213,7 @@
    "id": "s7_trading-017",
    "q": "A customer sells stock on Monday. For a regular-way trade, settlement date is:",
    "choices": [
-    "Tuesday",
+    "Tuesday, one business day after the trade",
     "Friday",
     "Wednesday",
     "Monday"
@@ -331,7 +331,7 @@
    "q": "A long margin account holds securities worth $80,000 with a debit balance of $30,000. What is the equity?",
    "choices": [
     "$30,000",
-    "$50,000",
+    "$50,000 equity",
     "$80,000",
     "$110,000"
    ],

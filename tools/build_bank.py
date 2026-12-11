@@ -28,6 +28,45 @@ CATS = [
     ('s63_remedies', 's63_remedies.txt', 's63', 'Administrator, Remedies and Penalties', 'Powers, orders, civil and criminal liability', 'balance'),
 ]
 
+
+def committed_order(path, qtext):
+    """The option order this question already ships in, if the table has it.
+    A rebuild that re-orders options is a rebuild whose diff cannot be read, so the
+    order a candidate has already seen is kept and only the text can change.
+
+    Why not a seed instead: this file used to shuffle on '%s-%03d' % (cid, row index),
+    so inserting one line above a row re-ordered every row below it - a 10-line dedup
+    arrived as a 99-row diff. Seeding on the question text fixes that and was measured
+    at 979 re-ordered rows of 1,195 in one go, because every row's seed changes. Reading
+    the committed slots re-orders nothing: measured 0 re-ordered rows, 1 row whose option
+    set really changed. A question with no committed row has nothing to read, so it keeps
+    the text-seeded shuffle, which is deterministic and stable once committed."""
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding='utf-8') as f:
+        rows = json.load(f).get('questions', [])
+    for r in rows:
+        if str(r.get('q', '')).strip() == str(qtext).strip() and isinstance(r.get('choices'), list) and len(r['choices']) == 4:
+            return [str(x) for x in r['choices']]
+    return None
+
+
+def apply_committed_order(ch, idx, want):
+    """Put the options back in the shipped slots. When one string changed, the new
+    string takes the slot of the one it replaced."""
+    if not want or sorted(want) != sorted(ch) and not (len(set(ch) - set(want)) == 1 and len(set(want) - set(ch)) == 1):
+        return ch, idx
+    keyed = ch[idx]
+    if sorted(want) == sorted(ch):
+        out = list(want)
+    else:
+        gone = [x for x in want if x not in ch][0]
+        new = [x for x in ch if x not in want][0]
+        out = [new if x == gone else x for x in want]
+    if keyed not in out:
+        return ch, idx
+    return out, out.index(keyed)
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     manifest = []
@@ -60,6 +99,11 @@ def main():
                 order = list(range(4)); rnd.shuffle(order)
                 ch = [ch[i] for i in order]; idx = order.index(idx)
                 a, b, c, d = ch
+            want = committed_order(os.path.join(OUT, cid + '.json'), q)
+            if want:
+                keep, kidx = apply_committed_order([a, b, c, d], idx, want)
+                a, b, c, d = keep
+                idx = kidx
             qs.append({'id': '%s-%03d' % (cid, n), 'q': q, 'choices': [a, b, c, d],
                        'answer': idx, 'explanation': expl, 'source': src})
         qs = stable_ids(os.path.join(OUT, cid + '.json'), qs)

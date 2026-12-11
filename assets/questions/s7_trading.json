@@ -60,10 +60,10 @@
     "$30,000",
     "$20,000",
     "$10,000",
-    "$6,000"
+    "$5,000"
    ],
    "answer": 2,
-   "explanation": "Short sale initial margin is 50% of the proceeds: 50% of $20,000 is $10,000, so the account must hold the proceeds and the required equity of $10,000.",
+   "explanation": "Short sale initial margin is 50% of the proceeds: 50% of $20,000 is $10,000, so the account must hold the proceeds and the required equity of $10,000. The 25% figure is the maintenance requirement, not the initial one, so $5,000 is the wrong basis.",
    "source": "Federal Reserve Regulation T"
   },
   {

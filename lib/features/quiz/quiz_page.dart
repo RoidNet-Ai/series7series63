@@ -9,6 +9,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/text_direction.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
@@ -332,9 +333,8 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    q.question,
+                    isolateRun(q.question, Directionality.of(context)),
                     style: Theme.of(context).textTheme.titleLarge,
-                    textDirection: TextDirection.ltr,
                   ),
                   if (Localizations.localeOf(context).languageCode != 'en')
                     Padding(
@@ -481,9 +481,8 @@ class _ChoiceTile extends StatelessWidget {
                 ),
                 Expanded(
                   child: Text(
-                    text,
+                    isolateRun(text, Directionality.of(context)),
                     style: const TextStyle(fontSize: 16, height: 1.3),
-                    textDirection: TextDirection.ltr,
                   ),
                 ),
                 if (icon != null) ...[
@@ -547,12 +546,13 @@ class _ExplanationCard extends StatelessWidget {
               style: Theme.of(context).textTheme.labelLarge,
             ),
             const SizedBox(height: 4),
-            Text(question.explanation, textDirection: TextDirection.ltr),
+            Text(isolateRun(question.explanation, Directionality.of(context))),
             const SizedBox(height: 10),
             Chip(
               avatar: const Icon(Icons.menu_book_outlined, size: 16),
               label: Text(
-                '${context.tr('sourceLabel')}: ${question.source}',
+                '${context.tr('sourceLabel')}: '
+                '${isolateRun(question.source, Directionality.of(context))}',
                 style: Theme.of(context).textTheme.labelSmall,
               ),
             ),

@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/text_direction.dart';
 import '../../core/theme/app_theme.dart';
 import '../paywall/paywall_page.dart';
 import 'session.dart';
@@ -79,23 +80,26 @@ class ResultsPage extends ConsumerWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(outcome.config.questions[i].question, textDirection: TextDirection.ltr,
+                      Text(isolateRun(outcome.config.questions[i].question,
+                              Directionality.of(context)),
                           style: Theme.of(context).textTheme.titleSmall),
                       const SizedBox(height: 8),
                       Text(
-                        '✗ ${outcome.config.questions[i].choices[outcome.answers[i] ?? 0]}',
+                        '✗ ${isolateRun(outcome.config.questions[i].choices[outcome.answers[i] ?? 0], Directionality.of(context))}',
                         style: TextStyle(color: AppColors.wrong(context)),
                       ),
                       Text(
-                        '✓ ${outcome.config.questions[i].choices[outcome.config.questions[i].answerIndex]}',
+                        '✓ ${isolateRun(outcome.config.questions[i].choices[outcome.config.questions[i].answerIndex], Directionality.of(context))}',
                         style: TextStyle(color: AppColors.correct(context)),
                       ),
                       const SizedBox(height: 6),
-                      Text(outcome.config.questions[i].explanation,
+                      Text(isolateRun(outcome.config.questions[i].explanation,
+                          Directionality.of(context)),
                           style: Theme.of(context).textTheme.bodySmall),
                       const SizedBox(height: 6),
                       Text(
-                        '${context.tr('sourceLabel')}: ${outcome.config.questions[i].source}',
+                        '${context.tr('sourceLabel')}: '
+                        '${isolateRun(outcome.config.questions[i].source, Directionality.of(context))}',
                         style: Theme.of(context).textTheme.labelSmall,
                       ),
                     ],

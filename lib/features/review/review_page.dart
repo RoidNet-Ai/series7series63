@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/text_direction.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../quiz/session.dart';
@@ -82,8 +83,9 @@ class _QuestionList extends ConsumerWidget {
         for (final q in questions)
           Card(
             child: ListTile(
-              title: Text(q.question, textDirection: TextDirection.ltr, maxLines: 2, overflow: TextOverflow.ellipsis),
-              subtitle: Text(q.source,
+              title: Text(isolateRun(q.question, Directionality.of(context)),
+                  maxLines: 2, overflow: TextOverflow.ellipsis),
+              subtitle: Text(isolateRun(q.source, Directionality.of(context)),
                   style: Theme.of(context).textTheme.labelSmall),
               trailing: IconButton(
                 icon: const Icon(Icons.bookmark_remove_outlined),

@@ -4,6 +4,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/text_direction.dart';
 
 class _Term {
   const _Term(this.term, this.definition);
@@ -63,17 +64,14 @@ class _GlossaryPageState extends State<GlossaryPage> {
             padding: const EdgeInsets.all(16),
             itemCount: items.length,
             separatorBuilder: (_, _) => const Divider(height: 24),
-            itemBuilder: (context, i) => Directionality(
-              textDirection: TextDirection.ltr,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(items[i].term,
-                      style: Theme.of(context).textTheme.titleMedium),
-                  const SizedBox(height: 4),
-                  Text(items[i].definition),
-                ],
-              ),
+            itemBuilder: (context, i) => Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(isolateRun(items[i].term, Directionality.of(context)),
+                    style: Theme.of(context).textTheme.titleMedium),
+                const SizedBox(height: 4),
+                Text(isolateRun(items[i].definition, Directionality.of(context))),
+              ],
             ),
           );
         },

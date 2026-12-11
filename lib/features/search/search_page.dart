@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/text_direction.dart';
 import '../../core/models/question.dart';
 import '../quiz/session.dart';
 
@@ -72,9 +73,9 @@ class _SearchPageState extends ConsumerState<SearchPage> {
                     for (final q in _results)
                       Card(
                         child: ListTile(
-                          title: Text(q.question, textDirection: TextDirection.ltr,
+                          title: Text(isolateRun(q.question, Directionality.of(context)),
                               maxLines: 2, overflow: TextOverflow.ellipsis),
-                          subtitle: Text(q.source,
+                          subtitle: Text(isolateRun(q.source, Directionality.of(context)),
                               style: Theme.of(context).textTheme.labelSmall),
                         ),
                       ),

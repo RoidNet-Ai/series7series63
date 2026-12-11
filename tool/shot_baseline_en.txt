@@ -1,7 +1,6 @@
 # Coarse 16x16 hashes of the English capture frames.
 # package: com.roidnet.series7series63
 # Written by tool/verify_shots.sh. Commit it so a non-English pass can be checked.
-08b2650016d7cc392ce49cf2e552b1497f2e1dbadc75cfe8dad6e55255a27ff8
 0baa311284a46c1b6d2543c2975e6c34b743b2c9ae0cd50eb954293f777d892c
 289355e74c6b63f72d53c999ec9aa341d19f5e4fc43f0e804a7ff4c60685e9e9
 3149f406d93ac24ca9cf890b705afc1272ab2975760a5be41466266aaed6064f

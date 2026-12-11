@@ -19,7 +19,7 @@
    "q": "When an investor sells shares to another investor on an exchange, who receives the sale proceeds?",
    "choices": [
     "The selling investor",
-    "The exchange, which matches the buy and sell orders",
+    "The exchange",
     "The issuer",
     "The underwriter"
    ],
@@ -45,7 +45,7 @@
    "q": "Which body sets monetary policy in the United States?",
    "choices": [
     "The Treasury Department",
-    "Congress, which sets the rate by legislation",
+    "Congress",
     "The Federal Open Market Committee",
     "The SEC"
    ],
@@ -124,7 +124,7 @@
    "choices": [
     "Only tries to sell as much as it can",
     "Acts only as an agent and takes no risk",
-    "Sells only if all shares are sold, and cancels the entire offering otherwise",
+    "Sells only if all shares are sold",
     "Buys the whole issue from the issuer and takes the risk of reselling it"
    ],
    "answer": 3,
@@ -151,7 +151,7 @@
     "The price rises",
     "Any of the issue remains unsold at the end of the offering period",
     "The syndicate is dissolved",
-    "The market falls and demand for the issue declines sharply during the offering"
+    "The market falls"
    ],
    "answer": 1,
    "explanation": "All-or-none means the entire issue must be sold or the offering is cancelled and funds are returned.",
@@ -163,7 +163,7 @@
    "choices": [
     "Approved for investment merit by the SEC",
     "Registered only with the state",
-    "Sold only to accredited investors, without any registration",
+    "Sold only to accredited investors",
     "Registered with the SEC unless an exemption applies"
    ],
    "answer": 3,
@@ -267,7 +267,7 @@
    "choices": [
     "Investment companies only",
     "New issues only",
-    "Bank deposits, and the reserve requirements that apply to them",
+    "Bank deposits",
     "Secondary market trading, exchanges and broker-dealers"
    ],
    "answer": 3,
@@ -305,7 +305,7 @@
    "q": "An investor who acquires more than 5% of a class of a public company's voting equity must generally file:",
    "choices": [
     "Form U4",
-    "Form 10-Q, the quarterly report filed by the issuer",
+    "Form 10-Q",
     "Form S-3",
     "Schedule 13D or 13G"
    ],
@@ -319,7 +319,7 @@
    "choices": [
     "Issuers sell new securities and receive the proceeds",
     "Investors trade with each other",
-    "Only bonds trade, since stocks trade on the exchanges",
+    "Only bonds trade",
     "Only options trade"
    ],
    "answer": 0,
@@ -345,7 +345,7 @@
    "choices": [
     "A stock split",
     "A dividend",
-    "A bond redemption, in which the issuer calls the bonds",
+    "A bond redemption",
     "The first sale of a company's stock to the public"
    ],
    "answer": 3,

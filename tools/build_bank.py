@@ -1,4 +1,4 @@
-from bank_guard import guard  # refuses a build that would lose a shipped question
+from bank_guard import guard, stable_ids  # refuse a build that would lose or rewrite a shipped question
 """Builds assets/questions/*.json from the plain-text bank in tools/bank.
 
 Line format: question || A || B || C || D || answer letter || explanation || source
@@ -62,6 +62,7 @@ def main():
                 a, b, c, d = ch
             qs.append({'id': '%s-%03d' % (cid, n), 'q': q, 'choices': [a, b, c, d],
                        'answer': idx, 'explanation': expl, 'source': src})
+        qs = stable_ids(os.path.join(OUT, cid + '.json'), qs)
         guard(os.path.join(OUT, cid + '.json'), qs)
         with open(os.path.join(OUT, cid + '.json'), 'w', encoding='utf-8') as f:
             json.dump({'category': cid, 'questions': qs}, f, indent=1, ensure_ascii=False)

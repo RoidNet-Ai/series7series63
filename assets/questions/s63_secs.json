@@ -6,7 +6,7 @@
    "q": "Which securities are exempt from state registration under the Uniform Securities Act?",
    "choices": [
     "US government and state and municipal government securities",
-    "All limited partnerships",
+    "All limited partnerships, whatever the partnership invests in",
     "Any stock",
     "Any corporate bond"
    ],
@@ -47,7 +47,7 @@
     "Registered",
     "Always taxable",
     "Exempt from registration",
-    "Federal covered only"
+    "Federal covered only, since the SEC registers charities"
    ],
    "answer": 2,
    "explanation": "Nonprofit issuers are exempt from registration.",
@@ -70,7 +70,7 @@
    "id": "s63_secs-006",
    "q": "Which registration method is designed for established issuers that meet earnings and other criteria?",
    "choices": [
-    "Qualification",
+    "Qualification, which the administrator reviews case by case",
     "None",
     "Notification (also called filing)",
     "Coordination"
@@ -96,7 +96,7 @@
    "id": "s63_secs-008",
    "q": "Registration by coordination becomes effective:",
    "choices": [
-    "Ninety days after the state filing is made, even if the federal registration has not become effective",
+    "Ninety days after the state filing is made, even if the federal registration has not become effective at all",
     "When filed with the state, without regard to the status of the federal registration statement",
     "When the state sets its own effective date, which may be later than the federal date for the issuer",
     "When the federal registration statement becomes effective, if the state filing is made at the same time"
@@ -190,7 +190,7 @@
     "The issuer is small",
     "The state is slow",
     "The offering has worked or tended to work a fraud on purchasers",
-    "The security has a low price"
+    "The security has a low price relative to other issues of the same issuer"
    ],
    "answer": 2,
    "explanation": "Section 306(a)(2)(E) lists an offering that has worked or tended to work a fraud upon purchasers as a stop order ground.",
@@ -254,7 +254,7 @@
    "choices": [
     "Is rated AAA",
     "Is recognized as a valid obligation by the issuer or guarantor",
-    "Is sold only to residents of Canada",
+    "Is sold only to residents of Canada, where the issuer is located and operating",
     "Matures within one year"
    ],
    "answer": 1,
@@ -280,7 +280,7 @@
    "choices": [
     "A fixed annuity paying fixed dollar amounts, whose value does not depend on any segregated fund",
     "A bank note guaranteed by the insurance company, with a fixed term and no segregated fund behind it",
-    "A certificate of deposit issued by the insurance company, with a fixed rate and a stated maturity",
+    "A certificate of deposit issued by the insurance company, with a fixed rate and a stated maturity date that is fixed at issue",
     "A variable annuity whose payments depend substantially on the results of a segregated fund invested in securities"
    ],
    "answer": 3,
@@ -370,7 +370,7 @@
    "q": "An investment contract issued in connection with an employees' stock purchase, savings, pension or profit-sharing plan is exempt under Section 402(a)(11) if the administrator is notified in writing:",
    "choices": [
     "5 days before",
-    "Only if the administrator asks",
+    "Only if the administrator asks for notice in writing",
     "30 days before the inception of the plan",
     "90 days after the plan starts"
    ],
@@ -424,7 +424,7 @@
     "A blank check, blind pool or shell company whose primary plan is to merge with or acquire an unidentified person",
     "A corporation, since the exemption is limited to partnerships and other unincorporated issuers",
     "Engaged in an active business, such as manufacturing or selling a product or service to the public",
-    "Listed on NASDAQ or another national exchange, which is a condition of the exemption instead"
+    "Listed on NASDAQ or another national exchange, which is a condition of the exemption instead for the issuer in that case"
    ],
    "answer": 0,
    "explanation": "Condition (A) requires an issuer actually engaged in business and not in the organizational stage, bankruptcy or receivership, nor a blank check, blind pool or shell company with a plan to combine with an unidentified person.",
@@ -448,7 +448,7 @@
    "q": "A non-issuer transaction effected by or through a registered broker-dealer pursuant to an unsolicited order or offer to buy is:",
    "choices": [
     "Always prohibited",
-    "Exempt only for institutions",
+    "Exempt only for institutions, since retail orders need registration",
     "Exempt under Section 402(b)(3)",
     "Subject to registration"
    ],
@@ -460,7 +460,7 @@
    "id": "s63_secs-036",
    "q": "A transaction between an issuer and an underwriter, or among underwriters, is:",
    "choices": [
-    "Subject to coordination",
+    "Subject to coordination, since the underwriter files with the state",
     "Prohibited",
     "Subject to qualification",
     "Exempt under Section 402(b)(4)"
@@ -486,7 +486,7 @@
    "id": "s63_secs-038",
    "q": "An offer or sale to a bank, insurance company, investment company, pension trust or broker-dealer is:",
    "choices": [
-    "Exempt only if the buyer is a bank",
+    "Exempt only if the buyer is a bank, since other institutions must register the transaction with the state",
     "Exempt under Section 402(b)(8), whether the purchaser acts for itself or in a fiduciary capacity",
     "Subject to registration",
     "Allowed only with an acknowledgement form"
@@ -605,7 +605,7 @@
    "choices": [
     "Retroactively, as to all securities that the issuer sold, without notice or hearing or written findings",
     "With respect to a specific security or transaction, after notice and opportunity for hearing and written findings",
-    "For all securities of the issuer at once, even those not the subject of the exemption or the finding",
+    "For all securities of the issuer at once, even those not the subject of the exemption or the finding at issue in the proceeding",
     "Only by a court order, after the administrator files a petition seeking revocation of the exemption"
    ],
    "answer": 1,
@@ -681,7 +681,7 @@
    "id": "s63_secs-053",
    "q": "For registration by filing, the issuer must have total net worth of at least $4,000,000, or total net worth of $2,000,000 plus:",
    "choices": [
-    "Net income in the last year only",
+    "Net income in the last year only, without regard to the two years before it at all",
     "A listing on a regional exchange",
     "Net pretax income from operations in at least 2 of the 3 preceding fiscal years",
     "No debt"
@@ -852,7 +852,7 @@
    "choices": [
     "Cancelled",
     "Sold at once",
-    "Registered twice",
+    "Registered twice, once in each state where it is offered",
     "Deposited in escrow"
    ],
    "answer": 3,
@@ -863,7 +863,7 @@
    "id": "s63_secs-067",
    "q": "Under Section 305(g), the administrator may require that proceeds from the sale of the registered security in the state be:",
    "choices": [
-    "Paid to the administrator",
+    "Paid to the administrator, who holds them for the issuer's benefit",
     "Paid as commissions",
     "Refunded to buyers",
     "Impounded until the issuer receives a specified amount"
@@ -890,7 +890,7 @@
    "q": "Under Section 305(i), a registration statement is effective for one year from its effective date, or longer while:",
    "choices": [
     "The security is being offered or distributed in a non-exempted transaction by or for the issuer or an underwriter or broker-dealer with an unsold allotment",
-    "The issuer is profitable and has filed its annual report, or the administrator has not yet issued any stop order",
+    "The issuer is profitable and has filed its annual report, or the administrator has not yet issued any stop order of any kind against the registration statement in this state",
     "The administrator is reviewing an amendment, or the stock has been listed on a national securities exchange",
     "The stock is trading above its offering price, or the federal registration statement has remained effective"
    ],
@@ -943,7 +943,7 @@
    "choices": [
     "Has very few purchasers so far",
     "Is also being sold in other states",
-    "Is expected to be highly profitable",
+    "Is expected to be highly profitable for the issuer's founders",
     "Has worked or tended to work a fraud upon purchasers"
    ],
    "answer": 3,
@@ -995,7 +995,7 @@
    "choices": [
     "15 days after the first sale in the state",
     "One year",
-    "6 months after the first sale",
+    "6 months after the first sale in the state, at the latest",
     "30 days before the first sale"
    ],
    "answer": 0,
@@ -1058,7 +1058,7 @@
    "id": "s63_secs-082",
    "q": "Can a Series 63 candidate tell which of the 65 questions are the five unscored pretest questions?",
    "choices": [
-    "Yes, they appear last",
+    "Yes, they appear last, after the scored questions",
     "Yes, they are shorter",
     "Yes, they are marked",
     "No, candidates do not know which are scored"
@@ -1124,7 +1124,7 @@
    "q": "The Series 63 exam is conducted as:",
    "choices": [
     "A take-home test",
-    "An oral test",
+    "An oral test given by a FINRA examiner",
     "An open book test",
     "A closed book test"
    ],
@@ -1176,7 +1176,7 @@
    "q": "Passing the Series 63 examination:",
    "choices": [
     "Does not in itself confer the right to transact securities business in any state",
-    "Licenses the candidate in every state",
+    "Licenses the candidate in every state in which the examination is offered to the public",
     "Replaces the Series 7",
     "Replaces Form U4"
    ],
@@ -1214,7 +1214,7 @@
    "id": "s63_secs-094",
    "q": "A stop order under Section 306(a)(2)(A) may be based on a registration statement that, as of its effective date, is:",
    "choices": [
-    "Filed by a broker-dealer",
+    "Filed by a broker-dealer that is not registered in this state where the offering is made",
     "Written in plain English",
     "Longer than the prospectus",
     "Incomplete in a material respect or misleading about a material fact"
@@ -1228,7 +1228,7 @@
    "q": "Which is a Section 306(a)(2) ground for a stop order?",
    "choices": [
     "The issuer has one office only",
-    "The issuer has lost money in two years",
+    "The issuer has lost money in two of the last three fiscal years reported to the administrator",
     "The issuer sells only one product",
     "The issuer's business includes activities that are illegal where performed"
    ],
@@ -1256,7 +1256,7 @@
     "A ground for a stop order under Section 306(a)(2)",
     "Only a private contractual issue",
     "Punished with a criminal charge",
-    "Ignored when the offering is small"
+    "Ignored when the offering is small, since small issues are exempt"
    ],
    "answer": 0,
    "explanation": "Noncompliance with the Section 303(b)(4) undertaking is a stop-order ground under Section 306(a)(2).",
@@ -1306,7 +1306,7 @@
    "q": "Under Section 306(b), the Administrator may summarily postpone or suspend a registration statement's effectiveness:",
    "choices": [
     "For one year only",
-    "Only after a final hearing",
+    "Only after a final hearing at which the issuer may be heard",
     "With the issuer's consent only",
     "Pending final determination of the proceeding"
    ],
@@ -1370,7 +1370,7 @@
    "id": "s63_secs-106",
    "q": "Under Section 305(a), a registration statement may be filed by the issuer, another person on whose behalf the offering is made, or a:",
    "choices": [
-    "Transfer agent only",
+    "A transfer agent only, which keeps the issuer's records",
     "Stock exchange only",
     "Customer of the issuer",
     "Registered broker-dealer"
@@ -1462,7 +1462,7 @@
    "q": "An issuer wants to withdraw its registration while shares of that class still trade. Under Section 305(i), the administrator:",
    "choices": [
     "May not allow the withdrawal for one year",
-    "Must allow the withdrawal immediately",
+    "Must allow the withdrawal immediately, since the issuer asks for it",
     "Charges triple the filing fee instead",
     "Refers the request to the SEC"
    ],
@@ -1502,7 +1502,7 @@
    "choices": [
     "Within a year",
     "After the sale",
-    "Only on request",
+    "Only on request, if the customer asks for a copy",
     "Before the sale of the security"
    ],
    "answer": 3,
@@ -1528,7 +1528,7 @@
    "choices": [
     "At the time and in light of the circumstances it was made",
     "Only if the filer profited",
-    "Only if later proven in court",
+    "Only if later proven in court by the state administrator after a hearing",
     "Only in a prospectus"
    ],
    "answer": 0,
@@ -1539,7 +1539,7 @@
    "id": "s63_secs-119",
    "q": "Under Section 405(a), the fact that a security is effectively registered means the Administrator has:",
    "choices": [
-    "Verified every filing",
+    "Verified every filing that the issuer has submitted",
     "Not passed on its merits or recommended it",
     "Guaranteed its value",
     "Approved its price"
@@ -1554,7 +1554,7 @@
    "choices": [
     "The filing was made",
     "The Administrator approved or recommended the security",
-    "The security may be sold in the state",
+    "The security may be sold in the state without further filing",
     "The security is registered"
    ],
    "answer": 1,
@@ -1565,7 +1565,7 @@
    "id": "s63_secs-121",
    "q": "Under Section 405(a), the availability of an exemption for a security means the Administrator has:",
    "choices": [
-    "Reviewed its financials",
+    "Reviewed its financials in detail before the exemption applied",
     "Approved its merits",
     "Guaranteed its sale",
     "Not approved or recommended the security"

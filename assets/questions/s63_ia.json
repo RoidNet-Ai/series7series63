@@ -6,7 +6,7 @@
    "q": "Under the Uniform Securities Act, an investment adviser is a person who:",
    "choices": [
     "Only works for a bank",
-    "Only manages mutual funds",
+    "Only manages mutual funds, since the funds pool the money of many clients for a fee",
     "For compensation, engages in the business of advising others about securities",
     "Only sells stock"
    ],
@@ -32,7 +32,7 @@
    "q": "A broker-dealer that gives investment advice is excluded from the definition of investment adviser if the advice is:",
    "choices": [
     "Solely incidental to brokerage and without special compensation",
-    "For a separate fee",
+    "For a separate fee, which the client pays the broker-dealer directly",
     "Part of a wrap account",
     "Managed discretion"
    ],
@@ -85,7 +85,7 @@
    "choices": [
     "Make notice filings and pay fees",
     "Post a bond",
-    "Pass the Series 65",
+    "Pass the Series 65 examination before any client is taken",
     "Register again"
    ],
    "answer": 0,
@@ -97,7 +97,7 @@
    "q": "An individual who represents an investment adviser and gives advice is an:",
    "choices": [
     "Trustee",
-    "Agent of a broker-dealer",
+    "Agent of a broker-dealer, since both give advice",
     "Investment adviser representative",
     "Issuer"
    ],
@@ -109,7 +109,7 @@
    "id": "s63_ia-009",
    "q": "Registration of an investment adviser expires on:",
    "choices": [
-    "The anniversary date",
+    "The anniversary date of the registration's effective date",
     "June 30",
     "After three years",
     "December 31 each year"
@@ -125,7 +125,7 @@
     "Form ADV Part 2",
     "Form 10-K",
     "Form U4",
-    "Prospectus"
+    "Prospectus, which describes the advisory services"
    ],
    "answer": 0,
    "explanation": "The Form ADV Part 2A brochure describes services, fees and conflicts. It is delivered before or at the time of the advisory contract and updated annually.",
@@ -293,7 +293,7 @@
    "choices": [
     "Real estate loans",
     "Tax returns",
-    "Insurance premiums",
+    "Insurance premiums and the amount of coverage needed",
     "The value of securities or their purchase or sale"
    ],
    "answer": 3,
@@ -330,7 +330,7 @@
    "id": "s63_ia-026",
    "q": "Under Section 102(c), an advisory contract must provide in writing that the adviser will not be compensated based on:",
    "choices": [
-    "A fee on the total value of a fund averaged over a definite period",
+    "A fee on the total value of a fund averaged over a definite period of time",
     "An hourly rate",
     "A flat annual fee",
     "A share of capital gains or capital appreciation of the client's funds"
@@ -372,7 +372,7 @@
     "Not prohibited by the capital gains rule in 102(c)(1)",
     "Allowed only for banks",
     "Always prohibited",
-    "Allowed only for retail clients"
+    "Allowed only for retail clients, since they pay the fees directly"
    ],
    "answer": 0,
    "explanation": "Section 102(d) says 102(c)(1) does not prohibit compensation based on the total value of a fund averaged over a definite period or as of definite dates.",
@@ -410,7 +410,7 @@
    "choices": [
     "A CFA charterholder",
     "Registered under the Act",
-    "A resident of the state",
+    "A resident of the state where the clients live",
     "Over 25 years old"
    ],
    "answer": 1,
@@ -423,7 +423,7 @@
    "choices": [
     "Reported to FINRA only",
     "Licensed as a broker-dealer",
-    "Fingerprinted by the IRS",
+    "Fingerprinted by the IRS, which keeps the record on file",
     "Registered under the Act or exempt from registration"
    ],
    "answer": 3,
@@ -447,7 +447,7 @@
    "id": "s63_ia-035",
    "q": "Under Section 401(f), the term investment adviser also includes:",
    "choices": [
-    "Only registered banks that provide investment advice to their trust customers for a fee",
+    "Only registered banks that provide investment advice to their trust customers for a fee in the ordinary course of their trust business",
     "Financial planners who provide investment advice as an integral part of other financially related services for compensation",
     "Only issuers that give advice about their own securities to purchasers in the course of an offering",
     "Only exchange specialists who give advice about the securities in which they make a market"
@@ -461,7 +461,7 @@
    "q": "Which of the following is excluded from the definition of investment adviser in Section 401(f)?",
    "choices": [
     "A person paid to manage client accounts",
-    "A person who sells a paid advisory newsletter tailored to each client",
+    "A person who sells a paid advisory newsletter tailored to each client and delivered each week",
     "A lawyer whose investment advice is solely incidental to the practice of the profession",
     "A financial planner"
    ],
@@ -525,7 +525,7 @@
    "id": "s63_ia-041",
    "q": "An individual who supervises employees who give investment advice for a registered adviser is, under Section 401(g):",
    "choices": [
-    "A broker-dealer",
+    "A broker-dealer, since the supervisor places orders",
     "An agent",
     "An issuer",
     "An investment adviser representative"
@@ -567,7 +567,7 @@
     "The custodian's name, address and how assets are held",
     "The names of other clients",
     "The custodian's tax rate",
-    "The adviser's profit for the year"
+    "The adviser's profit for the year and its fee schedule"
    ],
    "answer": 0,
    "explanation": "Rule 206(4)-2(a)(2) requires written notice of the qualified custodian's name, address, and the manner in which funds or securities are maintained.",
@@ -591,7 +591,7 @@
    "q": "Under the custody rule, client funds and securities over which an adviser has custody must generally be verified by an independent public accountant by actual examination:",
    "choices": [
     "Only at registration",
-    "Only when a client complains",
+    "Only when a client complains about the account",
     "Every five years",
     "At least once each calendar year"
    ],
@@ -616,7 +616,7 @@
    "id": "s63_ia-048",
    "q": "Under SEC Rule 204-3, an adviser must deliver its current brochure to a client or prospective client:",
    "choices": [
-    "Within one year after the contract",
+    "Within one year after the advisory contract is signed by the client",
     "After the first fee is paid",
     "Before or at the time of entering into the advisory contract",
     "Only on request"
@@ -694,7 +694,7 @@
    "id": "s63_ia-054",
    "q": "Under Rule 204A-1, an adviser's code of ethics must require access persons to get the adviser's approval before acquiring beneficial ownership in:",
    "choices": [
-    "A US Treasury bill",
+    "A US Treasury bill bought at the weekly government auction",
     "Any mutual fund",
     "A bank deposit",
     "An initial public offering or a limited offering"
@@ -723,7 +723,7 @@
     "Licensed by a city",
     "Insured by SIPC",
     "Registered under the Act",
-    "Approved by the issuer"
+    "Approved by the issuer of the securities to be sold"
    ],
    "answer": 2,
    "explanation": "Section 201(a) requires registration.",
@@ -747,7 +747,7 @@
    "q": "After an agent leaves a broker-dealer, notice to the administrator must be given:",
    "choices": [
     "Only at the annual renewal",
-    "Within ninety days of the departure",
+    "Within ninety days of the departure from the member firm",
     "Never, the firm record is enough",
     "Promptly, by both the agent and the broker-dealer"
    ],
@@ -760,7 +760,7 @@
    "q": "When an agent moves between firms, the Official Comment says which parties must notify the Administrator?",
    "choices": [
     "Only the agent",
-    "Only the new employer",
+    "Only the new employer, since it files the new Form U4 with FINRA",
     "The agent, the old employer and the new employer",
     "Only FINRA"
    ],
@@ -826,7 +826,7 @@
    "choices": [
     "May treat it as needing less protective disclosure than a retail client",
     "Must decline it as an advisory client",
-    "Must charge it a performance-based fee",
+    "Must charge it a performance-based fee under Section 205 of the Advisers Act",
     "May never take custody of its assets"
    ],
    "answer": 0,
@@ -863,7 +863,7 @@
    "id": "s63_ia-067",
    "q": "An investment adviser representative's registration is not effective when the person is not employed by:",
    "choices": [
-    "A broker-dealer only",
+    "A broker-dealer only, since advice is incidental there",
     "A school",
     "A bank",
     "A registered investment adviser"
@@ -877,7 +877,7 @@
    "q": "Under Section 201(e), every registration or notice filing expires:",
    "choices": [
     "June 30",
-    "On the filer's birthday",
+    "On the filer's birthday, each year that it is filed",
     "December 31 unless renewed",
     "After 10 years"
    ],
@@ -929,7 +929,7 @@
    "q": "A Canadian broker-dealer seeking registration under Section 201-A must file a:",
    "choices": [
     "Consent to service of process",
-    "Marketing brochure",
+    "A marketing brochure filed with the Administrator",
     "Tax return",
     "Business plan"
    ],
@@ -1074,7 +1074,7 @@
     "March 31",
     "December 31 unless renewed",
     "Never",
-    "After two years"
+    "After two years from the date of the first notice"
    ],
    "answer": 1,
    "explanation": "Section 201(e) covers registrations and notice filings.",
@@ -1099,7 +1099,7 @@
    "choices": [
     "Month",
     "Twelve months",
-    "Five years",
+    "Five years before the count is made",
     "Day"
    ],
    "answer": 1,
@@ -1151,7 +1151,7 @@
    "choices": [
     "Tax status only",
     "Provincial or territorial registration and SRO membership",
-    "US registration only",
+    "US registration only, since the firm is already registered in this state",
     "No registration"
    ],
    "answer": 1,
@@ -1165,7 +1165,7 @@
     "Travels",
     "Stops being associated with the employer",
     "Moves home",
-    "Retires from cooking"
+    "Retires from cooking, which ends the association"
    ],
    "answer": 1,
    "explanation": "Section 201(b) ties effectiveness to association.",
@@ -1178,7 +1178,7 @@
     "A registered broker-dealer or an issuer",
     "Any person",
     "A bank only",
-    "An exchange only"
+    "An exchange only, which supervises its members"
    ],
    "answer": 0,
    "explanation": "Section 201(b) covers broker-dealers and issuers.",
@@ -1191,7 +1191,7 @@
     "The client",
     "The transfer agent",
     "The broker-dealer or issuer, and the agent",
-    "The agent's spouse"
+    "The agent's spouse, if the agent keeps client records at home"
    ],
    "answer": 2,
    "explanation": "Section 201(b) requires both to notify promptly.",

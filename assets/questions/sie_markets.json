@@ -19,7 +19,7 @@
    "q": "When an investor sells shares to another investor on an exchange, who receives the sale proceeds?",
    "choices": [
     "The selling investor",
-    "The exchange",
+    "The exchange, which matches the buy and sell orders",
     "The issuer",
     "The underwriter"
    ],
@@ -45,7 +45,7 @@
    "q": "Which body sets monetary policy in the United States?",
    "choices": [
     "The Treasury Department",
-    "Congress",
+    "Congress, which sets the rate by legislation",
     "The Federal Open Market Committee",
     "The SEC"
    ],
@@ -85,7 +85,7 @@
    "choices": [
     "The total value of goods and services produced in a country over a period",
     "The federal budget deficit",
-    "The trade balance only",
+    "The trade balance only, which excludes services, investment and government spending altogether",
     "The money supply"
    ],
    "answer": 0,
@@ -112,7 +112,7 @@
     "A secondary offering",
     "A rights offering",
     "An initial public offering",
-    "A private placement"
+    "A private placement, sold to a limited group of investors"
    ],
    "answer": 2,
    "explanation": "The first sale of a company's stock to the public is an IPO. It is a primary market transaction.",
@@ -124,7 +124,7 @@
    "choices": [
     "Only tries to sell as much as it can",
     "Acts only as an agent and takes no risk",
-    "Sells only if all shares are sold",
+    "Sells only if all shares are sold, and cancels the entire offering otherwise",
     "Buys the whole issue from the issuer and takes the risk of reselling it"
    ],
    "answer": 3,
@@ -151,7 +151,7 @@
     "The price rises",
     "Any of the issue remains unsold at the end of the offering period",
     "The syndicate is dissolved",
-    "The market falls"
+    "The market falls and demand for the issue declines sharply during the offering"
    ],
    "answer": 1,
    "explanation": "All-or-none means the entire issue must be sold or the offering is cancelled and funds are returned.",
@@ -163,7 +163,7 @@
    "choices": [
     "Approved for investment merit by the SEC",
     "Registered only with the state",
-    "Sold only to accredited investors",
+    "Sold only to accredited investors, without any registration",
     "Registered with the SEC unless an exemption applies"
    ],
    "answer": 3,
@@ -174,7 +174,7 @@
    "id": "sie_markets-014",
    "q": "Does SEC registration of a security mean the SEC approves it or guarantees its value?",
    "choices": [
-    "Yes, it approves the value",
+    "Yes, it approves the value of the security before the offering",
     "No, registration only means disclosure requirements were met",
     "Yes, but only for stocks",
     "Yes, it guarantees the issuer"
@@ -215,7 +215,7 @@
    "choices": [
     "Only indications of interest, not binding orders",
     "Final sales of shares",
-    "Delivery of securities",
+    "Delivery of securities already sold in the offering",
     "Confirmed orders"
    ],
    "answer": 0,
@@ -227,7 +227,7 @@
    "q": "A tombstone advertisement typically shows:",
    "choices": [
     "Only the price",
-    "Full financial statements",
+    "Full financial statements for the last three years, audited by the issuer's accountants",
     "The issuer, security type, price and underwriters, and is not an offer",
     "A guarantee of return"
    ],
@@ -255,7 +255,7 @@
     "Primarily accredited investors, and general solicitation is not allowed under Rule 506(b)",
     "Only the issuer's employees",
     "Anyone, with general advertising",
-    "Only banks"
+    "Only banks and savings institutions, which are always accredited investors under the rule"
    ],
    "answer": 0,
    "explanation": "Rule 506(b) offerings cannot use general solicitation and are mainly sold to accredited investors, with a limited number of non-accredited buyers.",
@@ -267,7 +267,7 @@
    "choices": [
     "Investment companies only",
     "New issues only",
-    "Bank deposits",
+    "Bank deposits, and the reserve requirements that apply to them",
     "Secondary market trading, exchanges and broker-dealers"
    ],
    "answer": 3,
@@ -305,7 +305,7 @@
    "q": "An investor who acquires more than 5% of a class of a public company's voting equity must generally file:",
    "choices": [
     "Form U4",
-    "Form 10-Q",
+    "Form 10-Q, the quarterly report filed by the issuer",
     "Form S-3",
     "Schedule 13D or 13G"
    ],
@@ -319,7 +319,7 @@
    "choices": [
     "Issuers sell new securities and receive the proceeds",
     "Investors trade with each other",
-    "Only bonds trade",
+    "Only bonds trade, since stocks trade on the exchanges",
     "Only options trade"
    ],
    "answer": 0,
@@ -345,7 +345,7 @@
    "choices": [
     "A stock split",
     "A dividend",
-    "A bond redemption",
+    "A bond redemption, in which the issuer calls the bonds",
     "The first sale of a company's stock to the public"
    ],
    "answer": 3,
@@ -359,7 +359,7 @@
     "The issuer's auditor",
     "A transfer agent only",
     "An intermediary between issuer and investors",
-    "A regulator"
+    "A regulator, which reviews the registration statement"
    ],
    "answer": 2,
    "explanation": "Underwriters distribute securities for the issuer.",
@@ -382,7 +382,7 @@
    "id": "sie_markets-030",
    "q": "In a best efforts underwriting, the underwriter:",
    "choices": [
-    "Guarantees the price",
+    "Guarantees the price by buying any shares that remain unsold",
     "Pays the issuer first",
     "Acts as agent and does not guarantee the sale of the issue",
     "Buys all the shares"
@@ -435,7 +435,7 @@
    "q": "The spread is the difference between:",
    "choices": [
     "The bid and the ask",
-    "Par and maturity",
+    "Par value and the maturity date of a bond",
     "Issue and call",
     "Cost and tax"
    ],

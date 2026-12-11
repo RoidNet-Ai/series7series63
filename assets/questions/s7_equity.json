@@ -70,7 +70,7 @@
    "id": "s7_equity-006",
    "q": "Participating preferred stock allows holders to:",
    "choices": [
-    "Receive more than par at liquidation always",
+    "Receive more than par at liquidation always, whatever the common receives",
     "Vote",
     "Share in extra dividends with common under certain conditions",
     "Convert to a bond"
@@ -84,7 +84,7 @@
    "q": "A warrant gives the holder the right to:",
    "choices": [
     "Sell stock at market",
-    "Vote more shares",
+    "Vote more shares, since the warrant is convertible at will",
     "Buy stock at a stated price for a long period",
     "Receive interest"
    ],
@@ -96,7 +96,7 @@
    "id": "s7_equity-008",
    "q": "A company announces a 5% stock dividend. For shareholders, this:",
    "choices": [
-    "Increases the total market value of their holdings",
+    "Increases the total market value of their holdings, since they own more shares than before",
     "Increases the share count and lowers the per-share price, with no change in total value",
     "Decreases shares",
     "Is taxed as income immediately"
@@ -151,7 +151,7 @@
     "Assets equal liabilities plus shareholders' equity",
     "Revenue equals profit",
     "Cash equals income",
-    "Assets equal liabilities minus equity"
+    "Assets equal liabilities minus equity, which gives the net worth"
    ],
    "answer": 0,
    "explanation": "The balance sheet equation always balances.",
@@ -174,7 +174,7 @@
    "id": "s7_equity-014",
    "q": "Resistance in technical analysis refers to:",
    "choices": [
-    "A price floor",
+    "A price floor, below which sellers refuse to sell any shares",
     "The bid-ask spread",
     "A price level at which rising prices tend to stall",
     "A dividend level"
@@ -200,7 +200,7 @@
    "id": "s7_equity-016",
    "q": "Diversification mainly reduces:",
    "choices": [
-    "Systematic risk",
+    "Systematic risk, since market-wide moves affect every holding",
     "All risk",
     "Unsystematic risk (issuer or sector specific)",
     "Inflation"
@@ -215,7 +215,7 @@
    "choices": [
     "Only mutual funds",
     "Restricted and control securities",
-    "Registered securities by public",
+    "Registered securities by the public, which need no holding period",
     "Municipal bonds"
    ],
    "answer": 1,
@@ -280,7 +280,7 @@
    "choices": [
     "Only issuers",
     "Qualified institutional buyers",
-    "Only accredited individuals",
+    "Only accredited individuals, whatever their net worth",
     "Any retail customer"
    ],
    "answer": 1,
@@ -697,7 +697,7 @@
     "High financial leverage",
     "No dividends possible",
     "No risk",
-    "More equity than debt"
+    "More equity than debt, which reduces the fixed charges"
    ],
    "answer": 0,
    "explanation": "A high ratio signals heavy use of debt.",
@@ -722,7 +722,7 @@
    "choices": [
     "Treasuries",
     "Bonds",
-    "Cash only",
+    "Cash only, at the conversion price then in effect",
     "Common stock at a set ratio"
    ],
    "answer": 3,
@@ -749,7 +749,7 @@
     "Pays no dividends only",
     "Was issued and later repurchased by the issuer",
     "Has never been issued",
-    "Is held by the US Treasury"
+    "Is held by the US Treasury as part of the public debt"
    ],
    "answer": 1,
    "explanation": "Treasury stock is issued stock bought back by the company.",
@@ -759,7 +759,7 @@
    "id": "s7_equity-059",
    "q": "Stock dividends are paid in:",
    "choices": [
-    "Cash",
+    "Cash, paid from the company's retained earnings",
     "Options",
     "Additional shares",
     "Bonds"
@@ -801,7 +801,7 @@
     "Declaration date",
     "Ex-date",
     "Record date",
-    "Payable date"
+    "Payable date, when the transfer agent sends the funds"
    ],
    "answer": 0,
    "explanation": "The board announces on the declaration date.",
@@ -840,7 +840,7 @@
     "Fixed coupons",
     "Little or no dividend",
     "High dividends",
-    "Only bond interest"
+    "Only bond interest, which the issuer must pay each year"
    ],
    "answer": 1,
    "explanation": "Growth companies reinvest earnings.",

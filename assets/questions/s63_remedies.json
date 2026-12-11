@@ -8,7 +8,7 @@
     "The administrator",
     "FINRA",
     "The SEC",
-    "The Treasury"
+    "The Treasury, which enforces the Act through its field offices"
    ],
    "answer": 0,
    "explanation": "The administrator is the state official who oversees securities regulation.",
@@ -164,7 +164,7 @@
     "In other states only",
     "In the state, including when made from the state or directed into the state",
     "Only to residents",
-    "Only in the state with the office"
+    "Only in the state where the broker-dealer keeps its principal office and its books"
    ],
    "answer": 1,
    "explanation": "An offer is in the state if it originates in or is directed into the state.",
@@ -176,7 +176,7 @@
    "choices": [
     "Opening an account",
     "Making an untrue statement of a material fact",
-    "Selling a registered security",
+    "Selling a registered security to a customer in this state",
     "Providing a prospectus"
    ],
    "answer": 1,
@@ -226,7 +226,7 @@
    "id": "s63_remedies-018",
    "q": "Under Section 405(a), the fact that a person or security is registered means:",
    "choices": [
-    "The issuer is guaranteed to pay its obligations, since the administrator has examined its books",
+    "The issuer is guaranteed to pay its obligations, since the administrator has examined its books and records in detail before the registration became effective",
     "The administrator has not found that the filed documents are true, complete and not misleading, and has not approved the merits",
     "The security is safe for investors, since the administrator has examined the issuer's business plan",
     "The administrator has endorsed the security as a sound investment, after reviewing the issuer's finances"
@@ -268,7 +268,7 @@
     "Only within the state",
     "Only after a criminal charge",
     "Within or outside of the state as deemed necessary",
-    "Only with a court order"
+    "Only with a court order issued by a court of competent jurisdiction"
    ],
    "answer": 2,
    "explanation": "Section 407(a) allows public or private investigations within or outside the state to determine whether anyone has violated or is about to violate the Act.",
@@ -281,7 +281,7 @@
     "Publish only after a verdict",
     "Publish information concerning any violation of the Act or a rule or order",
     "Never publish anything",
-    "Publish only with FINRA permission"
+    "Publish only with FINRA permission for each publication that the administrator makes"
    ],
    "answer": 1,
    "explanation": "Section 407(a)(3) lets the administrator publish information about violations.",
@@ -319,7 +319,7 @@
    "choices": [
     "The matter is private and the person has asked that it not be made public in any proceeding",
     "The testimony may tend to incriminate him, but he cannot then be prosecuted for the matter after claiming the privilege (except for perjury or contempt)",
-    "The person is busy and cannot attend the hearing on the date that the subpoena specifies",
+    "The person is busy and cannot attend the hearing on the date that the subpoena specifies in the notice, and has asked the administrator to move the hearing to a later date",
     "The testimony is long and would take the administrator more than one day to hear in full"
    ],
    "answer": 1,
@@ -382,7 +382,7 @@
    "id": "s63_remedies-030",
    "q": "In an action under Section 408(b), the court:",
    "choices": [
-    "Requires a bond equal to 10%",
+    "Requires a bond equal to 10% of the amount in dispute",
     "Requires a bond of $5,000",
     "Requires a surety",
     "Does not require the administrator to post a bond"
@@ -410,7 +410,7 @@
    "choices": [
     "Was not paid",
     "Had no knowledge of the rule or order",
-    "Paid the fine",
+    "Paid the fine before the hearing began",
     "Was unwell"
    ],
    "answer": 1,
@@ -488,7 +488,7 @@
    "choices": [
     "Triple the consideration paid for the advice, plus punitive damages set by the administrator",
     "The adviser's net profit for the year, paid to the state rather than to the person advised",
-    "The consideration paid for the advice only, with no interest, costs or attorneys' fees recoverable",
+    "The consideration paid for the advice only, with no interest, costs or attorneys' fees recoverable in the action, whatever the losses suffered by the person advised",
     "The consideration paid for the advice and any loss due to the advice, with interest, costs and attorneys' fees, less income received"
    ],
    "answer": 3,
@@ -502,7 +502,7 @@
     "Was an employee who did not materially aid in the conduct, as well as an officer of the firm",
     "Was a director of the liable person, so that the director is relieved of the duty to supervise",
     "Did not know, and in the exercise of reasonable care could not have known, of the facts creating the liability",
-    "Was absent from the firm on the date of the sale and had no knowledge of any customer's account"
+    "Was absent from the firm on the date of the sale and had no knowledge of any customer's account at the firm on that date or on any earlier date"
    ],
    "answer": 2,
    "explanation": "Section 410(c) names controlling persons, partners, officers, directors, employees who materially aid, and broker-dealers or agents who materially aid, all subject to that defense.",
@@ -554,7 +554,7 @@
     "Survives the death of a plaintiff or defendant",
     "Ends at death",
     "Ends at retirement",
-    "Is assigned to the state"
+    "Is assigned to the state, which collects it for the plaintiff"
    ],
    "answer": 0,
    "explanation": "Section 410(e) says every cause of action survives the death of any person who might have been a plaintiff or defendant.",
@@ -616,7 +616,7 @@
    "id": "s63_remedies-048",
    "q": "Under Section 414(a), Sections 101, 201(a), 301, 307, 405 and 410 apply to a seller when an offer to sell is made in the state, or:",
    "choices": [
-    "The buyer is a resident abroad",
+    "The buyer is a resident abroad, whatever the seller's location",
     "An offer to buy is made and accepted in the state",
     "The agent moves",
     "The issuer is listed"
@@ -642,7 +642,7 @@
    "id": "s63_remedies-050",
    "q": "Under Section 414(e), an offer is NOT made in a state merely because of a bona fide newspaper or publication of general, regular and paid circulation that:",
    "choices": [
-    "Is a trade paper aimed at securities dealers, so that most of its readers in the state are professionals",
+    "Is a trade paper aimed at securities dealers, so that most of its readers in the state are professionals in the trade rather than members of the general public",
     "Is published weekly rather than daily, so that fewer readers in the state see each issue of it",
     "Has a free circulation, so that readers in the state may receive it without any subscription charge",
     "Is not published in the state, or has had more than two-thirds of its circulation outside the state in the past twelve months"
@@ -656,7 +656,7 @@
    "q": "Under Section 414(e), a radio or television program that originates outside the state and is received in the state is:",
    "choices": [
     "Not an offer made in the state",
-    "An offer made in the state",
+    "An offer made in the state, since it is received there",
     "A filing",
     "A violation"
    ],
@@ -668,7 +668,7 @@
    "id": "s63_remedies-052",
    "q": "Under Section 414(f), the adviser provisions in Sections 102 and 201(c) apply when:",
    "choices": [
-    "Only if the adviser is based in the state, whether or not any act is done there to effect the conduct",
+    "Only if the adviser is based in the state, whether or not any act is done there to effect the conduct in question, wherever the adviser keeps its office",
     "Any act instrumental in effecting prohibited conduct is done in the state, whether or not either party is present there",
     "Only if the client lives in the state, whether or not any act is done there to effect the conduct",
     "Only if the fees are paid in the state, whether or not any act is done there to effect the conduct"
@@ -746,7 +746,7 @@
    "id": "s63_remedies-058",
    "q": "Under Section 204(b)(4), the administrator shall consider that an agent working under the supervision of a registered broker-dealer:",
    "choices": [
-    "Must have identical qualifications",
+    "Must have identical qualifications to the supervising broker-dealer",
     "Needs a master's degree",
     "Needs ten years of experience",
     "Need not have the same qualifications as a broker-dealer"
@@ -800,7 +800,7 @@
    "choices": [
     "Becomes void",
     "Is appealed automatically",
-    "Expires in 30 days",
+    "Expires in 30 days unless the registrant objects in writing to it",
     "Remains in effect until modified or vacated by the administrator"
    ],
    "answer": 3,
@@ -811,7 +811,7 @@
    "id": "s63_remedies-063",
    "q": "Under Section 204(c), when summarily suspending an agent's registration, the administrator must promptly notify the agent and:",
    "choices": [
-    "The agent's clients",
+    "The agent's clients, who must be told of the suspension",
     "The press",
     "The employer or prospective employer",
     "The SEC"
@@ -825,7 +825,7 @@
    "q": "Under Section 204(d), the administrator may by order cancel a registration if the registrant:",
    "choices": [
     "Is no longer in existence, has ceased doing business, is adjudicated mentally incompetent, or cannot be located after reasonable search",
-    "Is late on fees, changes its address, loses a customer or is the subject of a single customer complaint",
+    "Is late on fees, changes its address, loses a customer or is the subject of a single customer complaint on file with the administrator during the current licensing year",
     "Has been fined by a stock exchange, changed its name or reduced the number of its agents",
     "Has merged with another registrant, moved to another state or hired a new chief compliance officer"
    ],
@@ -904,7 +904,7 @@
    "choices": [
     "A finding that the registrant has had a customer complaint filed against it within the preceding twelve months",
     "A finding that the registrant has lost a majority of its client accounts during the current fiscal year",
-    "A finding that the registrant has paid a late filing fee on any prior registration renewal application",
+    "A finding that the registrant has paid a late filing fee on any prior registration renewal application that was filed with the administrator for any earlier licensing year",
     "A finding that the broker-dealer or adviser is insolvent, in the sense that liabilities exceed assets or obligations cannot be met as they mature"
    ],
    "answer": 3,
@@ -930,7 +930,7 @@
    "choices": [
     "Amend the statute itself, so that the Act's text is changed by order of the administrator alone",
     "Make, amend and rescind rules, forms and orders necessary to carry out the Act, and classify securities, persons and matters",
-    "Act only by order in each case, and never adopt rules or forms of general application",
+    "Act only by order in each case, and never adopt rules or forms of general application of any kind, and may act only case by case on individual applications",
     "Set the prices at which issuers may offer securities and the commissions underwriters may charge"
    ],
    "answer": 1,
@@ -1020,7 +1020,7 @@
    "q": "Under Section 413(b), the administrator's register of applications, orders and interpretative opinions:",
    "choices": [
     "Is available for public inspection",
-    "Is available only to registrants",
+    "Is available only to registrants and their attorneys",
     "Is destroyed yearly",
     "Is secret"
    ],
@@ -1072,7 +1072,7 @@
    "q": "Under Section 406(b), the Administrator's staff may disclose nonpublic filed information:",
    "choices": [
     "To an issuer's competitors",
-    "To any broker-dealer who asks",
+    "To any broker-dealer who asks for the information in writing, without a subpoena",
     "Among themselves or when necessary in a proceeding or investigation",
     "To the press on request"
    ],
@@ -1086,7 +1086,7 @@
    "choices": [
     "Within or outside the state, public or private, as deemed necessary",
     "Only inside the state",
-    "Only after a customer complaint",
+    "Only after a customer complaint has been filed in writing with the administrator",
     "Only with a court order"
    ],
    "answer": 0,
@@ -1097,7 +1097,7 @@
    "id": "s63_remedies-085",
    "q": "Under Section 407(a), the Administrator may publish information about:",
    "choices": [
-    "Nothing about pending matters",
+    "Nothing about pending matters until the matter is closed",
     "Only criminal convictions",
     "Only settled cases",
     "Any violation of the Act or a rule or order"
@@ -1230,7 +1230,7 @@
     "Paid the fine",
     "Had no knowledge of the rule or order",
     "Held a licence",
-    "Was a first-time offender"
+    "Was a first-time offender with no prior violations"
    ],
    "answer": 1,
    "explanation": "Section 409(a) excludes imprisonment where the person proves no knowledge of the rule or order.",
@@ -1281,7 +1281,7 @@
    "choices": [
     "Replace all other criminal laws",
     "Do not limit the state's power to punish crimes by statute or common law",
-    "Bar prosecution under other laws",
+    "Bar prosecution under other laws of the state or of the federal government",
     "Apply only to brokers"
    ],
    "answer": 1,
@@ -1305,7 +1305,7 @@
    "id": "s63_remedies-101",
    "q": "Under Section 410(a), a seller escapes liability for an untrue statement or omission by proving he:",
    "choices": [
-    "Was paid on commission",
+    "Was paid on commission by the issuer of the securities that were sold",
     "Sold to few buyers",
     "Is licensed",
     "Did not know and, with reasonable care, could not have known"
@@ -1385,7 +1385,7 @@
    "choices": [
     "Receives a salary",
     "Reads the prospectus",
-    "Works at the firm",
+    "Works at the firm in any capacity, whether or not he sells securities to customers",
     "Materially aids in the conduct giving rise to the liability"
    ],
    "answer": 3,
@@ -1396,7 +1396,7 @@
    "id": "s63_remedies-108",
    "q": "Under Section 411(a), a person aggrieved by a final order may petition for judicial review within:",
    "choices": [
-    "Six months",
+    "Six months after the order is entered by the administrator",
     "Sixty days after the order",
     "One year",
     "Ten days"
@@ -1409,7 +1409,7 @@
    "id": "s63_remedies-109",
    "q": "Under Section 411(a), the Administrator's findings of fact are conclusive if supported by:",
    "choices": [
-    "A majority of staff",
+    "A majority of the administrator's staff, recorded in writing",
     "A jury",
     "Competent, material and substantial evidence",
     "Any evidence"
@@ -1422,7 +1422,7 @@
    "id": "s63_remedies-110",
    "q": "Under Section 411(b), starting a judicial review proceeding:",
    "choices": [
-    "Always stays the order",
+    "Always stays the order until the review proceeding is finally decided",
     "Does not stay the Administrator's order unless the court orders it",
     "Waives the fine",
     "Cancels the order"
@@ -1437,7 +1437,7 @@
    "choices": [
     "A vote of issuers",
     "His own preference",
-    "SEC approval only",
+    "SEC approval only, since the Act is a federal statute",
     "The public interest and the purposes of the Act"
    ],
    "answer": 3,
@@ -1475,7 +1475,7 @@
    "q": "Under Section 412(c), required financial statements must be prepared in accordance with:",
    "choices": [
     "Tax code only",
-    "Foreign law only",
+    "Foreign law only, when the issuer is incorporated abroad",
     "Generally accepted accounting practices",
     "Issuer's choice"
    ],
@@ -1514,7 +1514,7 @@
    "q": "Under Section 303, registration by coordination applies to a security for which:",
    "choices": [
     "Only an exemption exists",
-    "Only a state filing exists",
+    "Only a state filing exists for the securities that are being offered to the public",
     "No federal filing exists",
     "A registration statement has been filed under the Securities Act of 1933"
    ],
@@ -1526,7 +1526,7 @@
    "id": "s63_remedies-118",
    "q": "Under Section 302, registration by filing is limited to securities of issuers that meet:",
    "choices": [
-    "Only SEC rules",
+    "Only SEC rules, whatever the state statute provides",
     "The listed requirements in Section 302(a)",
     "No requirements",
     "Any requirement"
@@ -1593,7 +1593,7 @@
    "choices": [
     "No fee",
     "A filing fee on the additional securities",
-    "A new prospectus only",
+    "A new prospectus only, with no additional filing fee",
     "A court order"
    ],
    "answer": 1,
@@ -1618,7 +1618,7 @@
    "q": "Under Section 305(f), in a non-issuer distribution, information may be required only if known to the filer or:",
    "choices": [
     "Required abroad",
-    "Requested by the press",
+    "Requested by the press under a freedom of information request",
     "Can be furnished without unreasonable effort or expense",
     "Held by the SEC"
    ],
@@ -1684,7 +1684,7 @@
    "choices": [
     "It creates a new privilege",
     "It grants immunity",
-    "It abolishes all privilege",
+    "It abolishes all privilege in proceedings before the administrator or any court of law",
     "Neither, as to existing privileges when evidence is subpoenaed from the Administrator"
    ],
    "answer": 3,
@@ -1788,7 +1788,7 @@
    "choices": [
     "Prescribe different requirements for different classes",
     "Avoid rules entirely",
-    "Apply one rule to all",
+    "Apply one rule to all classes of securities and persons",
     "Ignore classes"
    ],
    "answer": 0,

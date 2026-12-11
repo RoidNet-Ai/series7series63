@@ -8,7 +8,7 @@
     "Total assets minus liabilities, divided by shares outstanding",
     "Only at the open",
     "By the SEC",
-    "Total assets divided by shares"
+    "Total assets divided by shares, without deducting the fund's liabilities"
    ],
    "answer": 0,
    "explanation": "NAV equals fund assets minus liabilities divided by shares outstanding, and is calculated once per day after the market close.",
@@ -21,7 +21,7 @@
     "A negotiated price",
     "The prior day NAV",
     "The next calculated NAV (forward pricing)",
-    "The 11 a.m. price"
+    "The 11 a.m. price at which the order was entered"
    ],
    "answer": 2,
    "explanation": "Open-end funds use forward pricing, so orders receive the next NAV computed after receipt.",
@@ -97,7 +97,7 @@
    "q": "Selling shares of a fund just below a breakpoint to earn a higher commission is:",
    "choices": [
     "A switch",
-    "Rights of accumulation",
+    "Rights of accumulation, which count prior purchases toward a breakpoint",
     "Normal practice",
     "Breakpoint selling, a violation"
    ],
@@ -109,7 +109,7 @@
    "id": "s7_packaged-009",
    "q": "A mutual fund distribution of capital gains is taxed as:",
    "choices": [
-    "Ordinary income always",
+    "Ordinary income always, regardless of how long the fund held the securities in its portfolio",
     "A return of capital",
     "Tax-free",
     "Long-term or short-term capital gain based on how long the fund held the securities"
@@ -122,7 +122,7 @@
    "id": "s7_packaged-010",
    "q": "A unit investment trust (UIT) has which features?",
    "choices": [
-    "Variable leverage",
+    "Variable leverage through a board that changes the portfolio",
     "Trades like stock",
     "Actively managed portfolio",
     "Fixed portfolio, redeemable units, no board of directors"
@@ -137,7 +137,7 @@
    "choices": [
     "Names rule",
     "Reg SHO",
-    "Reg D",
+    "Reg D, the private placement exemption",
     "Rule 144"
    ],
    "answer": 0,
@@ -174,7 +174,7 @@
    "id": "s7_packaged-014",
    "q": "During the annuitization stage, the payout from a variable annuity depends on:",
    "choices": [
-    "Inflation only",
+    "Inflation only, as measured by the consumer price index over the payout period",
     "Only the purchase price",
     "The assumed interest rate and subaccount performance",
     "A fixed rate"
@@ -189,7 +189,7 @@
    "choices": [
     "Series 6 or 7 plus an insurance license",
     "No license",
-    "Only Series 63",
+    "Only Series 63, the state law examination",
     "Only an insurance license"
    ],
    "answer": 0,
@@ -201,7 +201,7 @@
    "q": "The tax treatment of an annuity's earnings during accumulation is:",
    "choices": [
     "Taxed each year",
-    "Taxed at capital gains",
+    "Taxed at capital gains rates as the account grows",
     "Tax-free forever",
     "Tax-deferred until withdrawn"
    ],
@@ -213,7 +213,7 @@
    "id": "s7_packaged-017",
    "q": "A direct participation program investor typically:",
    "choices": [
-    "Gets a guarantee",
+    "Gets a guarantee of income from the general partner",
     "Holds shares that trade daily",
     "Receives flow-through of income, gains and losses",
     "Has no liquidity risk"
@@ -239,7 +239,7 @@
    "id": "s7_packaged-019",
    "q": "Which of these is a general partner's responsibility?",
    "choices": [
-    "Tax-exempt status",
+    "Tax-exempt status, since the program is not a corporation",
     "Management and unlimited liability",
     "Passive ownership only",
     "Limited liability"
@@ -255,7 +255,7 @@
     "Possibly tax deductible, and withdrawals are taxed",
     "Never deductible",
     "Always tax free at withdrawal",
-    "Not allowed for employees"
+    "Not allowed for employees who already have a plan at work"
    ],
    "answer": 0,
    "explanation": "Traditional IRA contributions may be deductible depending on income and plan coverage, and distributions are taxed as ordinary income.",
@@ -294,7 +294,7 @@
     "Save for retirement",
     "Pay medical bills only",
     "Save for qualified education expenses with tax-advantaged growth",
-    "Invest in real estate"
+    "Invest in real estate, which the plan may hold directly in its portfolio"
    ],
    "answer": 2,
    "explanation": "529 plans are tax-advantaged education savings plans. Municipal fund securities rules apply to their sale.",

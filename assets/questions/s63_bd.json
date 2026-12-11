@@ -7,7 +7,7 @@
    "choices": [
     "Only audits issuers",
     "Only issues securities",
-    "Only advises about securities",
+    "Only advises about securities for a fee, and never effects a transaction for any customer account",
     "Effects transactions in securities for the accounts of others or for its own account"
    ],
    "answer": 3,
@@ -73,7 +73,7 @@
     "Forever",
     "Until December 31 of the year",
     "Until the SEC changes it",
-    "For three years"
+    "For three years from the date of the agent first sale"
    ],
    "answer": 1,
    "explanation": "Registrations expire at year end and are renewed annually.",
@@ -110,7 +110,7 @@
    "q": "An agent of a broker-dealer is hired in a state while the registration is pending. The agent may:",
    "choices": [
     "Sell with approval",
-    "Sell to institutions only",
+    "Sell to institutions only, since they are exempt from state registration",
     "Not transact business until registered",
     "Sell anywhere"
    ],
@@ -123,7 +123,7 @@
    "q": "Which of the following is a dishonest or unethical practice for an agent?",
    "choices": [
     "Recommending unsuitable securities",
-    "Following instructions",
+    "Following the customer's written instructions exactly as they are given",
     "Disclosing risk",
     "Keeping records"
    ],
@@ -135,7 +135,7 @@
    "id": "s63_bd-011",
    "q": "Churning a client's account is:",
    "choices": [
-    "Allowed if the client agrees",
+    "Allowed if the client agrees to it in writing before the trading begins",
     "Excessive trading for commission, which is unethical",
     "Required",
     "Normal"
@@ -164,7 +164,7 @@
     "Making a record of each customer's order, unless the firm has already confirmed it in writing",
     "Borrowing money from a customer, unless the customer is a financial institution or in the business of lending",
     "Following a customer's written request to sell a security held in the customer's own account",
-    "Giving a customer a prospectus that was prepared by the issuer, unless the customer has asked for it"
+    "Giving a customer a prospectus that was prepared by the issuer, unless the customer has asked for it in writing"
    ],
    "answer": 1,
    "explanation": "Agents may not borrow from or lend to customers except in defined circumstances.",
@@ -267,7 +267,7 @@
    "choices": [
     "Failing to renew a registration by December 31",
     "Using any device, scheme or artifice to defraud",
-    "Opening a margin account",
+    "Opening a margin account for a customer who signs the margin agreement",
     "Giving a client a Form ADV brochure late"
    ],
    "answer": 1,
@@ -318,7 +318,7 @@
    "q": "When an agent begins or ends a connection with a broker-dealer, who must promptly notify the administrator?",
    "choices": [
     "Both the agent and the broker-dealer",
-    "Only the customer",
+    "Only the customer, who must be told of the change in writing",
     "Only the issuer's transfer agent",
     "Only FINRA"
    ],
@@ -344,7 +344,7 @@
    "q": "Under Section 203(a), a registered broker-dealer must make and keep which of the following?",
    "choices": [
     "Accounts, correspondence, memoranda, papers and books as the administrator prescribes",
-    "Only trade confirmations",
+    "Only trade confirmations, which must be filed with the administrator every calendar month",
     "Only customer complaints",
     "Nothing, if it is a FINRA member"
    ],
@@ -382,7 +382,7 @@
    "id": "s63_bd-030",
    "q": "Under Section 204(a), the administrator may deny, suspend or revoke a registration only if the order is in the public interest and the applicant or registrant:",
    "choices": [
-    "Has a competitor complaint",
+    "Has a competitor complaint on file with the administrator about its sales practices",
     "Is located out of state",
     "Charges high commissions",
     "Has done one of the listed things, such as willfully violating the Act"
@@ -408,7 +408,7 @@
    "id": "s63_bd-032",
    "q": "A registrant convicted of a misdemeanor that involved a security 4 years ago:",
    "choices": [
-    "Is immune after one year",
+    "Is immune after one year, since the conviction is old enough to be disregarded",
     "Must be reinstated",
     "Can only be fined",
     "Can be subject to an order under Section 204(a)"
@@ -475,7 +475,7 @@
    "choices": [
     "Only issue a verbal warning",
     "Bar or censure a registrant, or restrict or limit a function of the business",
-    "Set the firm's commission rates",
+    "Set the firm's commission rates at a level the administrator considers fair to customers",
     "Remove a firm's SIPC coverage"
    ],
    "answer": 1,
@@ -540,7 +540,7 @@
    "choices": [
     "Only on an exchange",
     "For the account of others or for his own account",
-    "Only for the account of others",
+    "Only for the account of others, and never for its own inventory",
     "Only for his own account"
    ],
    "answer": 1,
@@ -566,7 +566,7 @@
    "choices": [
     "Issuers, other broker-dealers, or institutions such as banks and insurance companies",
     "Any retail customer who asks",
-    "Residents of the state who are new customers",
+    "Residents of the state who are new customers of the firm, whatever their net worth may be",
     "Retirees only"
    ],
    "answer": 0,
@@ -580,7 +580,7 @@
     "An existing customer whose residence is not in this state",
     "Only agents",
     "Only issuers",
-    "Any new customer in this state"
+    "Any new customer in this state, provided the customer signs a new account form"
    ],
    "answer": 0,
    "explanation": "The exclusion covers offers and sales to a person who is an existing customer and whose residence is not in the state.",
@@ -619,7 +619,7 @@
     "Commissions",
     "Principal, interest or dividends",
     "Market price only",
-    "Account value only"
+    "Account value only, as shown on the customer's monthly statement"
    ],
    "answer": 1,
    "explanation": "Section 401(e) defines guaranteed as guaranteed as to payment of principal, interest or dividends.",
@@ -630,7 +630,7 @@
    "q": "Under Section 401(i), non-issuer means:",
    "choices": [
     "Any bank",
-    "Any registered adviser",
+    "Any registered adviser, since an adviser never benefits an issuer",
     "Not directly or indirectly for the benefit of the issuer",
     "Any federal agency"
    ],
@@ -734,7 +734,7 @@
    "q": "Under Section 202(a), registration of an investment adviser automatically constitutes registration of:",
    "choices": [
     "Every client of the investment adviser, so that each client becomes a registered representative",
-    "Every custodian that holds client assets for the adviser, as well as every attorney it retains",
+    "Every custodian that holds client assets for the adviser, as well as every attorney it retains on the adviser's behalf",
     "Any person the adviser employs for clerical or administrative work, whether or not licensed",
     "An investment adviser representative who is a partner, officer or director, or has a similar status or function"
    ],
@@ -813,7 +813,7 @@
    "choices": [
     "Post bonds in amounts the administrator prescribes, with a deposit of cash or securities accepted in lieu",
     "Close their accounts with clients, with a deposit of cash accepted in lieu of closing the accounts",
-    "Report each day to the administrator, in writing, the balances held in every client account",
+    "Report each day to the administrator, in writing, the balances held in every client account of the firm or its affiliates",
     "Hire an independent auditor to examine client assets every month, at the registrant's own expense"
    ],
    "answer": 0,
@@ -824,7 +824,7 @@
    "id": "s63_bd-064",
    "q": "Under Section 202(f), a bond may NOT be required of a registrant whose:",
    "choices": [
-    "Staff are new, so that no employee of the registrant has worked in the securities business for a year",
+    "Staff are new, so that no employee of the registrant has worked in the securities business for a year or more at any time",
     "Fee schedule is low, so that the registrant charges less than one percent of assets under management",
     "Client list is small, so that the registrant serves fewer than ten clients during a twelve month period",
     "Net capital, or for an adviser the minimum financial requirements, exceeds the amounts required by the administrator"

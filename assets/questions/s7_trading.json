@@ -70,7 +70,7 @@
    "id": "s7_trading-006",
    "q": "A customer buys on margin and the stock rises. Excess equity in the account is called:",
    "choices": [
-    "Debit",
+    "The debit balance, which grows as the stock rises",
     "SMA, special memorandum account",
     "A return of capital",
     "A margin call"
@@ -84,7 +84,7 @@
    "q": "A customer sells securities long. The proceeds first go to:",
    "choices": [
     "The SEC",
-    "The customer's bank",
+    "The customer's bank account, by wire on settlement date",
     "The representative",
     "Reduce the debit balance in the margin account"
    ],
@@ -122,7 +122,7 @@
    "id": "s7_trading-010",
    "q": "A security trade is reported by a FINRA member to the trade reporting facility within:",
    "choices": [
-    "3 days",
+    "3 days, by the end of the settlement cycle",
     "10 seconds of execution",
     "24 hours",
     "30 minutes"
@@ -137,7 +137,7 @@
    "choices": [
     "Only the commission",
     "Nothing",
-    "The tax rate",
+    "The tax rate applied to the customer's gain on the sale",
     "Its capacity as principal on the confirmation"
    ],
    "answer": 3,
@@ -162,7 +162,7 @@
    "q": "The FINRA 5% policy provides guidance that:",
    "choices": [
     "Stock spreads are 5%",
-    "Commissions must be 5%",
+    "Commissions must be exactly 5% of the principal amount of the trade",
     "Markups on most trades are generally reasonable up to about 5%",
     "Clients must pay 5%"
    ],
@@ -174,7 +174,7 @@
    "id": "s7_trading-014",
    "q": "A firm that quotes the market in a security and is willing to buy or sell for its own account is a:",
    "choices": [
-    "Agent",
+    "Agent, which matches buyers and sellers for a commission",
     "Specialist",
     "Underwriter",
     "Market maker"
@@ -201,7 +201,7 @@
    "q": "Which trading venue connects buyers and sellers electronically outside a national exchange?",
    "choices": [
     "Federal Reserve",
-    "FDIC",
+    "FDIC, which insures the accounts at the clearing firm",
     "Treasury",
     "Alternative trading system"
    ],
@@ -229,7 +229,7 @@
     "Restricts short sales to prices above the national best bid",
     "Bans short sales",
     "Requires 100% margin",
-    "Has no effect"
+    "Has no effect, since the rule applies only to market makers"
    ],
    "answer": 0,
    "explanation": "Rule 201 restricts short sales at or below the bid for the rest of the day and the next day once a 10% decline occurs.",
@@ -411,7 +411,7 @@
     "Liquidate securities sufficient to meet the call or eliminate the deficiency, whichever is less",
     "Take no action until the customer provides the money, even if that takes more than a year",
     "Wait ninety days for the customer to deposit funds, then liquidate the entire margin account",
-    "Report the customer to the SEC and freeze the account until the SEC replies in writing"
+    "Report the customer to the SEC and freeze the entire account until the SEC replies to the firm in writing"
    ],
    "answer": 0,
    "explanation": "Section 220.4(d) requires liquidation of enough securities to meet the call or eliminate the deficiency, whichever is less.",
@@ -462,7 +462,7 @@
    "choices": [
     "Special memorandum account",
     "Cash account",
-    "Trust account",
+    "The trust account, which holds assets for a third party",
     "Retirement account"
    ],
    "answer": 0,
@@ -487,7 +487,7 @@
    "q": "Under Regulation T, margin on an exempted security or a non-equity security is the margin required by the creditor:",
    "choices": [
     "In good faith, or the percentage set by the regulatory authority where the trade occurs, whichever is greater",
-    "At exactly 50 percent of the current market value, the percentage fixed for margin equity securities",
+    "At exactly 50 percent of the current market value, the percentage fixed for margin equity securities under the rule",
     "At exactly 100 percent of the current market value, the percentage fixed for nonmargin securities",
     "At exactly 25 percent of the current market value, which applies to every account at every creditor"
    ],
@@ -514,7 +514,7 @@
    "choices": [
     "Long, short, or short exempt",
     "Buy or sell only",
-    "Odd or round",
+    "Odd or round, depending on the size of the order",
     "Long or short only"
    ],
    "answer": 0,
@@ -525,7 +525,7 @@
    "id": "s7_trading-041",
    "q": "Under Regulation SHO Rule 203(b)(1), before accepting a short sale order, a broker-dealer must have borrowed the security, arranged a bona fide borrow, or have reasonable grounds to believe it can be borrowed, and must:",
    "choices": [
-    "Obtain a court order",
+    "Obtain a court order authorizing the short sale",
     "Document its compliance",
     "Notify the issuer",
     "Wait one week"

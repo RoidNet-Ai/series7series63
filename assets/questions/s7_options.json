@@ -138,7 +138,7 @@
     "Selling two calls",
     "Buying a put and call",
     "Buying a call with a lower strike and selling a call with a higher strike",
-    "Selling a call at a lower strike and buying one at higher"
+    "Selling a call at a lower strike and buying one at a higher strike price instead"
    ],
    "answer": 2,
    "explanation": "A bull call spread is a debit spread. Maximum gain is the strike difference minus the net debit. Maximum loss is the net debit.",
@@ -151,7 +151,7 @@
     "Buying a call",
     "Selling a call",
     "Buying a put with a higher strike and selling a put with a lower strike",
-    "Selling a put with a higher strike and buying lower"
+    "Selling a put with a higher strike and buying one with a lower strike price"
    ],
    "answer": 2,
    "explanation": "A bear put spread is a debit spread that profits when the underlying falls.",
@@ -240,7 +240,7 @@
    "q": "Before accepting a customer's first options order, a firm must deliver the:",
    "choices": [
     "Annual report",
-    "Prospectus of the stock",
+    "The prospectus of the stock, since options are a security",
     "Form ADV",
     "Options Disclosure Document"
    ],
@@ -266,7 +266,7 @@
    "q": "Listed equity options expire on the:",
    "choices": [
     "Quarterly dates only",
-    "Last day of the month",
+    "The last day of the month, at the close of trading",
     "First Monday",
     "Third Friday of the expiration month"
    ],
@@ -291,7 +291,7 @@
    "id": "s7_options-023",
    "q": "Options on a stock that splits 2-for-1 are adjusted:",
    "choices": [
-    "The contract is cancelled",
+    "The contract is cancelled and the holder is paid the intrinsic value",
     "The strike doubles",
     "No change",
     "The strike is halved and the number of contracts doubles"
@@ -696,7 +696,7 @@
    "choices": [
     "The premium received",
     "Zero",
-    "The strike price",
+    "The strike price, which the writer must pay if assigned",
     "Unlimited"
    ],
    "answer": 0,
@@ -722,7 +722,7 @@
    "choices": [
     "Spread",
     "Protective put",
-    "Covered call",
+    "Covered call, since the customer owns the stock",
     "Straddle"
    ],
    "answer": 1,
@@ -801,7 +801,7 @@
     "Intrinsic value only",
     "Premium minus intrinsic value",
     "Strike minus price",
-    "Premium plus intrinsic value"
+    "Premium plus intrinsic value, which is the total cost of the option"
    ],
    "answer": 1,
    "explanation": "Time value is the premium over intrinsic value.",
@@ -850,7 +850,7 @@
    "id": "s7_options-066",
    "q": "The Options Clearing Corporation (OCC):",
    "choices": [
-    "Sets stock prices",
+    "Sets stock prices for listed securities each morning",
     "Underwrites bonds",
     "Issues and guarantees listed options",
     "Writes tax rules"
@@ -864,7 +864,7 @@
    "q": "A listed equity option generally expires on the:",
    "choices": [
     "Third Friday of the expiration month",
-    "Last day of the year",
+    "The last day of the year, when the annual contracts settle",
     "Tenth of the month",
     "First Monday"
    ],
@@ -878,7 +878,7 @@
    "choices": [
     "15 days after approval",
     "One year",
-    "30 days after",
+    "30 days after the account is approved for options",
     "One day before"
    ],
    "answer": 0,

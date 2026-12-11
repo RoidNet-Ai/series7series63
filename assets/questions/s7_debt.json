@@ -18,7 +18,7 @@
    "id": "s7_debt-002",
    "q": "In a bankruptcy, which holders are paid first?",
    "choices": [
-    "Subordinated bondholders",
+    "Subordinated bondholders, who rank behind the secured debt",
     "Common stockholders",
     "Senior secured bondholders",
     "Preferred stockholders"
@@ -174,7 +174,7 @@
    "id": "s7_debt-014",
    "q": "A revenue bond is paid from:",
    "choices": [
-    "Issuer's cash only",
+    "The issuer's cash only, whatever the project earns",
     "Federal funds",
     "The earnings of a specific project",
     "Property taxes"
@@ -203,7 +203,7 @@
     "The bond counsel",
     "The trustee",
     "The MSRB",
-    "The underwriter"
+    "The underwriter, which markets the issue to investors"
    ],
    "answer": 0,
    "explanation": "Bond counsel gives the legal opinion on validity and tax status.",
@@ -215,7 +215,7 @@
    "choices": [
     "Tombstone",
     "Indenture",
-    "Bond resolution",
+    "Bond resolution, which authorizes the issue",
     "Official statement"
    ],
    "answer": 3,
@@ -226,7 +226,7 @@
    "id": "s7_debt-018",
    "q": "A municipal bond issue is exempt from:",
    "choices": [
-    "Antifraud rules",
+    "Antifraud rules, which do not reach municipal issuers",
     "SEC registration under the 1933 Act",
     "MSRB rules",
     "Disclosure"
@@ -280,7 +280,7 @@
    "choices": [
     "Stock",
     "Par value, possibly plus a call premium",
-    "The market price only",
+    "The market price only, whatever the bond is trading at",
     "Nothing"
    ],
    "answer": 1,
@@ -294,7 +294,7 @@
     "Inflation protection",
     "Credit risk in return for higher yield",
     "Currency risk only",
-    "Interest rate risk only"
+    "Interest rate risk only, since the coupon is fixed for the life of the bond"
    ],
    "answer": 1,
    "explanation": "Lower-rated bonds pay higher yields to compensate for default risk.",
@@ -707,7 +707,7 @@
    "id": "s7_debt-055",
    "q": "For a premium bond, which relationship holds?",
    "choices": [
-    "All equal",
+    "All equal, since the bond is trading at its par value today",
     "Current yield < YTM",
     "Coupon rate < current yield",
     "Coupon rate > current yield > yield to maturity"
@@ -720,7 +720,7 @@
    "id": "s7_debt-056",
    "q": "For a discount bond, which relationship holds?",
    "choices": [
-    "Coupon rate > current yield",
+    "Coupon rate > current yield, since the bond trades above par",
     "All equal",
     "Coupon rate < current yield < yield to maturity",
     "YTM < coupon"
@@ -773,7 +773,7 @@
    "q": "A revenue bond is backed by:",
    "choices": [
     "FDIC insurance",
-    "The taxing power",
+    "The taxing power of the municipality that issued it",
     "Revenue from the financed facility",
     "The Treasury"
    ],
@@ -787,7 +787,7 @@
    "choices": [
     "Investment grade",
     "Defaulted",
-    "Speculative",
+    "Speculative, which begins at BBB by the S&P scale",
     "High yield"
    ],
    "answer": 0,
@@ -814,7 +814,7 @@
     "Issuer",
     "Currency",
     "Principal for inflation",
-    "Maturity"
+    "Maturity, which shortens as inflation rises"
    ],
    "answer": 2,
    "explanation": "TIPS principal adjusts with CPI.",

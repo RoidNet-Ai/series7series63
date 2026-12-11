@@ -19,7 +19,7 @@
    "q": "Which security has priority over common stock for dividends and in liquidation?",
    "choices": [
     "Preferred stock",
-    "Warrants",
+    "Warrants on the common stock of the issuer",
     "Options",
     "Rights"
    ],
@@ -109,7 +109,7 @@
    "id": "sie_products-009",
    "q": "An American depositary receipt (ADR) represents:",
    "choices": [
-    "A currency contract",
+    "A currency contract that settles at a fixed exchange rate set at purchase",
     "A US bond",
     "Shares of a foreign company held by a US depositary bank",
     "A mutual fund"
@@ -241,7 +241,7 @@
    "choices": [
     "Fully taxable at all levels",
     "Exempt from federal income tax",
-    "Exempt from all taxes always",
+    "Exempt from all taxes always, at every level of government",
     "Taxed only by the state"
    ],
    "answer": 1,
@@ -294,7 +294,7 @@
     "Cannot hold bonds",
     "Trade intraday on an exchange",
     "Trade only at end-of-day NAV",
-    "Are always actively managed"
+    "Are always actively managed by a portfolio manager who trades daily"
    ],
    "answer": 1,
    "explanation": "ETFs trade throughout the day on exchanges at market prices. Most track an index, though some are active.",
@@ -343,7 +343,7 @@
    "id": "sie_products-027",
    "q": "A withdrawal from an annuity before age 59½ generally may trigger:",
    "choices": [
-    "Free surrender",
+    "Free surrender, since the contract has already been held for a year",
     "A guarantee",
     "A federal 10% additional tax on earnings",
     "Nothing"
@@ -502,7 +502,7 @@
     "Never paid",
     "Behind common stockholders",
     "Ahead of common stockholders",
-    "Equal to bondholders"
+    "Equal to bondholders, since both are creditors of the issuer"
    ],
    "answer": 2,
    "explanation": "Preferred dividends are paid before common dividends.",
@@ -515,7 +515,7 @@
     "Secured creditors and bondholders",
     "Employees' friends",
     "Common stockholders",
-    "Preferred stockholders"
+    "Preferred stockholders, since they own a class of stock"
    ],
    "answer": 0,
    "explanation": "Creditors rank ahead of preferred and common stockholders.",
@@ -593,7 +593,7 @@
     "By the SEC",
     "At par",
     "Once per day at net asset value after the close",
-    "Continuously on an exchange"
+    "Continuously on an exchange, at whatever price buyers will pay"
    ],
    "answer": 2,
    "explanation": "Open-end funds are forward priced at NAV.",
@@ -605,7 +605,7 @@
    "choices": [
     "Total assets minus liabilities, divided by shares outstanding",
     "Dividends over price",
-    "Total assets divided by liabilities",
+    "Total assets divided by liabilities, which measures the fund's leverage",
     "Price times shares"
    ],
    "answer": 0,
@@ -631,7 +631,7 @@
    "choices": [
     "Issues a fixed number of shares that trade in the secondary market",
     "Has no portfolio",
-    "Is guaranteed by the FDIC",
+    "Is guaranteed by the FDIC, since the shares are sold to the investing public",
     "Redeems shares daily"
    ],
    "answer": 0,
@@ -642,7 +642,7 @@
    "id": "sie_products-050",
    "q": "A call option gives the holder the right to:",
    "choices": [
-    "Sell the underlying",
+    "Sell the underlying at the strike price at any time before expiration",
     "Buy the underlying at the strike price",
     "Receive dividends",
     "Vote the shares"
@@ -656,7 +656,7 @@
    "q": "A put option gives the holder the right to:",
    "choices": [
     "Sell the underlying at the strike price",
-    "Buy the underlying",
+    "Buy the underlying at the strike price at any time before expiration",
     "Convert to bonds",
     "Receive interest"
    ],
@@ -748,7 +748,7 @@
    "choices": [
     "Sales tax",
     "Estate tax",
-    "All taxes",
+    "All taxes, at the federal, state and local level",
     "Federal income tax"
    ],
    "answer": 3,

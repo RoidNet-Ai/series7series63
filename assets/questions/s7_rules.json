@@ -21,7 +21,7 @@
     "Illegal trade",
     "A solicited trade",
     "Unsolicited trade, which should be marked \"unsolicited\"",
-    "Discretionary trade"
+    "Discretionary trade, since the representative chose the stock"
    ],
    "answer": 2,
    "explanation": "The order ticket should be marked unsolicited since no recommendation was made.",
@@ -47,7 +47,7 @@
     "Allowed for bonds",
     "A prohibited guarantee",
     "Allowed for stocks",
-    "A fair sales pitch"
+    "A fair sales pitch, since the customer knows the risk"
    ],
    "answer": 1,
    "explanation": "Guarantees against loss or promises of gains are prohibited.",
@@ -148,7 +148,7 @@
    "id": "s7_rules-012",
    "q": "Which of these is a violation of the antifraud provisions?",
    "choices": [
-    "Giving a prospectus",
+    "Giving a prospectus that the issuer has already approved in writing",
     "Omitting a material fact that makes a statement misleading",
     "Filing a form",
     "Disclosing a fee"
@@ -187,7 +187,7 @@
    "id": "s7_rules-015",
    "q": "A sanction FINRA may impose on a member includes:",
    "choices": [
-    "Citizenship removal",
+    "Citizenship removal, since the member is licensed by the state",
     "Arrest",
     "Censure, fine, suspension, expulsion",
     "Jail"
@@ -203,7 +203,7 @@
     "Form ADV",
     "Form U5 within 30 days",
     "Form 10-K",
-    "Form U4 within 5 days"
+    "Form U4 within 5 days of the departure"
    ],
    "answer": 1,
    "explanation": "The firm files Form U5 within 30 days of termination.",
@@ -215,7 +215,7 @@
    "choices": [
     "A registered principal",
     "SEC staff",
-    "Any representative",
+    "Any representative who is licensed in the state",
     "The customer"
    ],
    "answer": 0,
@@ -253,7 +253,7 @@
    "q": "Which of these requires a firm to maintain an anti-money laundering program?",
    "choices": [
     "FINRA Rule 3310",
-    "Rule 10b5-1",
+    "Rule 10b5-1, the rule on trading plans",
     "Rule 144",
     "Reg T"
    ],
@@ -304,7 +304,7 @@
    "id": "s7_rules-024",
    "q": "How many component obligations satisfy the best interest obligation under Regulation Best Interest?",
    "choices": [
-    "Five: disclosure, care, conflict, compliance and reporting",
+    "Five: disclosure, care, conflict, compliance and reporting to the customer",
     "Three: disclosure, care and compliance only",
     "Four: disclosure, care, conflict of interest and compliance",
     "Two: disclosure and care only"
@@ -318,7 +318,7 @@
    "q": "Under the disclosure obligation of Regulation Best Interest, the firm must give the retail customer full and fair disclosure of material facts about the relationship and conflicts, in writing, and at what time?",
    "choices": [
     "At year end",
-    "Within 30 days after",
+    "Within 30 days after the recommendation is made",
     "Only on request",
     "Prior to or at the time of the recommendation"
    ],
@@ -332,7 +332,7 @@
    "choices": [
     "The prior year's results",
     "The material fees and costs that apply to the customer's transactions, holdings and accounts",
-    "The representative's home address",
+    "The representative's home address, telephone number and the length of time spent in the securities business",
     "The firm's profit margin"
    ],
    "answer": 1,
@@ -356,7 +356,7 @@
    "id": "s7_rules-028",
    "q": "Under the care obligation, a series of recommended transactions must not be excessive when taken together in light of the customer's:",
    "choices": [
-    "Tax bracket only",
+    "Tax bracket only, since taxes drive the return",
     "Age only",
     "Employer",
     "Investment profile"
@@ -383,7 +383,7 @@
    "q": "Under the conflict of interest obligation, a firm must identify and eliminate:",
    "choices": [
     "Sales contests, sales quotas, bonuses and non-cash compensation based on sales of specific securities or types of securities within a limited period of time",
-    "Only sales contests and quotas that apply to firm principals and never to registered representatives",
+    "Only sales contests and quotas that apply to firm principals and never to registered representatives of the member firm, whether they are full time or part time",
     "All commissions, all bonuses and all training expenses paid to registered representatives of the firm",
     "Only gifts and entertainment that exceed fifty dollars in value in a given calendar year"
    ],
@@ -449,7 +449,7 @@
    "choices": [
     "Only when the full purchase price is paid",
     "When the note is signed",
-    "When the stock is delivered",
+    "When the stock is delivered to the buyer's account",
     "On the date of the note"
    ],
    "answer": 0,
@@ -710,7 +710,7 @@
     "Notifies FINRA",
     "Gets a court order",
     "First obtains the written consent of each customer",
-    "Informs the customer orally"
+    "Informs the customer orally, before the securities are moved"
    ],
    "answer": 2,
    "explanation": "Rule 15c2-1(a)(1) makes it a fraudulent or manipulative practice without each customer's written consent.",
@@ -746,7 +746,7 @@
    "id": "s7_rules-058",
    "q": "Under Regulation T, a customer's financial relations with a creditor are recorded in a margin account and:",
    "choices": [
-    "Two special purpose accounts",
+    "Two special purpose accounts, one for each side of the trade",
     "No other account",
     "Four special purpose accounts",
     "Ten other accounts"
@@ -801,7 +801,7 @@
     "Are guaranteed by the issuer, are registered, and may be resold only to in-state residents for six months",
     "Were sold under an exemption, are unregistered, and may be resold only to in-state residents for six months",
     "Have been approved by the SEC, are exempt from state law, and may be resold to residents of any state",
-    "Are insured by the SIPC, are unregistered, and may be resold to any investor after six months"
+    "Are insured by the SIPC, are unregistered, and may be resold to any investor, in any state, after six months or earlier"
    ],
    "answer": 1,
    "explanation": "Rule 147(f)(1)(i) requires a legend about the exemption, non-registration and the six-month resale limit.",
@@ -824,7 +824,7 @@
    "id": "s7_rules-064",
    "q": "Under SEC Rule 10b5-1(c), one affirmative defense requires that the person, before becoming aware of the information, had entered into:",
    "choices": [
-    "A margin agreement signed with the person's broker-dealer before the person learned of the information",
+    "A margin agreement signed with the person's broker-dealer before the person learned of the information from any source at all",
     "A verbal promise made to a friend, with no written record of the instruction or of the plan",
     "A tip received from an officer of the issuer that the person then passed on to a family member",
     "A binding contract to purchase or sell the security, instructed another person to do so, or adopted a written plan"
@@ -956,7 +956,7 @@
    "choices": [
     "Transfer agent",
     "Clearing exchange",
-    "Issuer's counsel",
+    "Issuer's counsel, which prepares the registration statement",
     "Principal for its own account"
    ],
    "answer": 3,
@@ -1019,7 +1019,7 @@
    "id": "s7_rules-079",
    "q": "Under Securities Act Rule 135, which information may a notice of a proposed offering include?",
    "choices": [
-    "The offering's expected first-day price gain",
+    "The offering's expected first-day price gain, as projected by the underwriter",
     "The title, amount and basic terms of the securities",
     "Testimonials from investors",
     "A forecast of the issuer's earnings"
@@ -1061,7 +1061,7 @@
     "Tells readers how to get the registration statement and prospectus",
     "States the final price",
     "Names every investor",
-    "Guarantees the issuer's earnings"
+    "Guarantees the issuer's earnings for the next audited fiscal year, whatever the issuer projects"
    ],
    "answer": 0,
    "explanation": "Rule 433(c)(2)(i) requires a legend, and (c)(2)(ii) allows an email address and web location for getting the documents.",
@@ -1071,7 +1071,7 @@
    "id": "s7_rules-083",
    "q": "Under Regulation S-P, a broker-dealer may disclose a consumer's nonpublic personal information to a nonaffiliated third party under the general rule only if the consumer was given an initial notice, an opt out notice and a reasonable chance to opt out, and:",
    "choices": [
-    "The SEC approves each case",
+    "The SEC approves each case before the disclosure is made",
     "The firm pays a fee",
     "The consumer does not opt out",
     "The consumer is over 65"
@@ -1100,7 +1100,7 @@
     "Within one year",
     "Only if the customer asks",
     "Not later than when the customer relationship is established",
-    "After the first trade settles"
+    "After the first trade settles in the new customer's brokerage account"
    ],
    "answer": 2,
    "explanation": "Rule 248.4(a)(1) requires the notice not later than when the customer relationship is established, except as the rule provides.",
@@ -1112,7 +1112,7 @@
    "choices": [
     "At least once in any 12 consecutive months during the relationship",
     "Every five years",
-    "Only when policies change",
+    "Only when policies change in a way that affects the customer's privacy",
     "Only to former customers"
    ],
    "answer": 0,

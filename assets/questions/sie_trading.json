@@ -70,7 +70,7 @@
    "id": "sie_trading-006",
    "q": "A customer who sells shares they do not own, borrowing them first, is:",
    "choices": [
-    "Arbitraging",
+    "Arbitraging, since the borrowed shares are returned later",
     "Selling short",
     "Hedging",
     "Selling long"
@@ -98,7 +98,7 @@
    "choices": [
     "The sale price",
     "Unlimited, as the stock price can rise without limit",
-    "The margin deposit",
+    "The margin deposit, which the firm holds against the position",
     "Zero"
    ],
    "answer": 1,
@@ -109,7 +109,7 @@
    "id": "sie_trading-009",
    "q": "Most securities trades in US markets, such as stocks and corporate bonds, settle:",
    "choices": [
-    "T+3",
+    "T+3, three business days after the trade date",
     "Same day",
     "T+1, one business day after the trade",
     "T+5"
@@ -190,7 +190,7 @@
     "Partnership",
     "Custodial",
     "Joint tenants with rights of survivorship",
-    "Tenants in common"
+    "Tenants in common, where each owner holds a separate share"
    ],
    "answer": 2,
    "explanation": "In JTWROS the deceased's interest passes to the survivors. In tenants in common it passes to the estate.",
@@ -253,7 +253,7 @@
    "q": "Trading on material nonpublic information is:",
    "choices": [
     "Legal if the amount is small",
-    "Allowed for registered persons",
+    "Allowed for registered persons, who are held to a higher standard",
     "Insider trading, which violates the antifraud provisions",
     "Allowed if disclosed later"
    ],
@@ -266,7 +266,7 @@
    "q": "Selecting stocks to buy while telling a customer that a price will definitely rise is:",
    "choices": [
     "Allowed with a disclaimer",
-    "Allowed for institutions",
+    "Allowed for institutions, which can bear the risk",
     "A normal recommendation",
     "A guarantee or promise, prohibited"
    ],
@@ -382,7 +382,7 @@
    "id": "sie_trading-030",
    "q": "A market order is executed:",
    "choices": [
-    "Only at a stated price",
+    "Only at a stated price, which the customer sets in advance",
     "Next week",
     "Immediately at the best available price",
     "At the close only"
@@ -398,7 +398,7 @@
     "The order is entered",
     "The customer calls",
     "The stop price is reached or passed",
-    "The market closes"
+    "The market closes for the day at a price near the stop"
    ],
    "answer": 2,
    "explanation": "A stop converts to a market order when triggered.",
@@ -422,7 +422,7 @@
    "q": "A sell stop order is placed:",
    "choices": [
     "Below the current market price",
-    "Above the current price",
+    "Above the current price, so the sale triggers on a rise",
     "At the ask",
     "At par"
    ],
@@ -461,7 +461,7 @@
    "q": "A fill-or-kill order must be:",
    "choices": [
     "Partly filled",
-    "Filled at the close",
+    "Filled at the close of the market on the day it is entered",
     "Held overnight",
     "Filled in its entirety immediately or cancelled"
    ],
@@ -474,7 +474,7 @@
    "q": "An immediate-or-cancel order allows:",
    "choices": [
     "Overnight holding",
-    "Execution at any price",
+    "Execution at any price, however far from the quote",
     "Partial execution with the rest cancelled",
     "Only full execution"
    ],
@@ -486,7 +486,7 @@
    "id": "sie_trading-038",
    "q": "A short sale is the sale of a security the seller:",
    "choices": [
-    "Owns and holds",
+    "Owns and holds in a cash account at the firm",
     "Does not own, borrowed for delivery",
     "Just bought",
     "Is gifting"
@@ -554,7 +554,7 @@
     "The firm",
     "The surviving owner",
     "The estate",
-    "The state"
+    "The state, which holds it until a claim is filed"
    ],
    "answer": 1,
    "explanation": "JTWROS passes to the survivor.",
@@ -580,7 +580,7 @@
     "Decide which security, how much, and when, within written authority",
     "Change the client's name",
     "Lend client money",
-    "Trade without any paperwork"
+    "Trade without any paperwork, since the client has given prior consent"
    ],
    "answer": 0,
    "explanation": "Discretion requires written authorization and approval.",
@@ -603,7 +603,7 @@
    "id": "sie_trading-047",
    "q": "The Securities Investor Protection Corporation (SIPC) protects customers if:",
    "choices": [
-    "A fund underperforms",
+    "A fund underperforms the index it is measured against",
     "A stock loses value",
     "The market falls",
     "A member brokerage fails and assets are missing"

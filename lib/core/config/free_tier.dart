@@ -1,5 +1,7 @@
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../models/question.dart';
+
 /// Free tier for the question banks: 35% of each bank, capped at
 /// [kFreeQuestionsPerBank], the share the owner set for every app. The rest of a bank needs Pro, and a completed
 /// rewarded video opens 10 more questions in one bank for the rest of the day.
@@ -96,4 +98,36 @@ class BankUnlocks {
     }
     return add;
   }
+}
+
+/// The questions of one bank a free user may open: the first
+/// [freeCountFor] plus today's rewarded unlocks. Pro (gating false) gets
+/// the whole bank. Every entry point that starts a session must go through
+/// this (or [freeOpenMixed]) so no route bypasses the paid boundary.
+Future<List<Question>> freeOpenQuestions(
+  List<Question> bank,
+  String bankId, {
+  required bool gating,
+}) async {
+  if (!gating) return bank;
+  final unlocked = await BankUnlocks.of(bankId);
+  return bank.take(freeCountFor(bank.length) + unlocked).toList();
+}
+
+/// Same boundary for a pool mixed from several banks (full mock): each
+/// bank contributes only its own free share, in bank order.
+Future<List<Question>> freeOpenMixed(
+  List<Question> pool, {
+  required bool gating,
+}) async {
+  if (!gating) return pool;
+  final byBank = <String, List<Question>>{};
+  for (final q in pool) {
+    byBank.putIfAbsent(q.categoryId, () => []).add(q);
+  }
+  final open = <Question>[];
+  for (final entry in byBank.entries) {
+    open.addAll(await freeOpenQuestions(entry.value, entry.key, gating: true));
+  }
+  return open;
 }

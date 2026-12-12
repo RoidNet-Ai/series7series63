@@ -2,7 +2,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/billing/billing.dart';
 import '../../core/config/app_config.dart';
+import '../../core/config/free_tier.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -55,13 +57,13 @@ List<Question> _pick(List<Question> pool, int n) {
 
 /// Full mock for one track: up to the real question count, with the real
 /// pace (minutes per question) and pass mark.
-class _FullMockTile extends StatelessWidget {
+class _FullMockTile extends ConsumerWidget {
   const _FullMockTile({required this.track, required this.pool});
   final ExamTrack track;
   final List<Question> pool;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     if (pool.isEmpty) return const SizedBox.shrink();
     final n = pool.length < track.questions ? pool.length : track.questions;
     final timeSec = (track.minutes * 60 * n / track.questions).round();
@@ -70,15 +72,23 @@ class _FullMockTile extends StatelessWidget {
       count: n,
       timeSec: timeSec,
       icon: Icons.timer_outlined,
-      onTap: () => context.push('/quiz',
-          extra: QuizConfig(
-            title: '${track.short} ${context.tr('examSuffix')}',
-            questions: _pick(pool, n),
+      onTap: () async {
+        // The daily free mock draws only from each bank's free share; the
+        // paid questions stay locked even inside a mock.
+        final open = await freeOpenMixed(pool,
+            gating: ref.read(billingProvider).gating);
+        if (!context.mounted || open.isEmpty) return;
+        final count = open.length < n ? open.length : n;
+        context.push('/quiz',
+            extra: QuizConfig(
+              title: '${track.short} ${context.tr('examSuffix')}',
+              questions: _pick(open, count),
             mode: QuizMode.exam,
             categoryId: 'mixed_${track.id}',
-            timeLimitSec: timeSec,
-            passScore: track.passScore,
-          )),
+              timeLimitSec: timeSec,
+              passScore: track.passScore,
+            ));
+      },
     );
   }
 }
@@ -100,15 +110,21 @@ class _CategoryExamTile extends ConsumerWidget {
       count: n,
       timeSec: timeSec,
       icon: Icons.assignment_outlined,
-      onTap: () => context.push('/quiz',
-          extra: QuizConfig(
-            title: '${category.title} ${context.tr('examSuffix')}',
-            questions: _pick(questions, n),
+      onTap: () async {
+        final open = await freeOpenQuestions(questions, category.id,
+            gating: ref.read(billingProvider).gating);
+        if (!context.mounted || open.isEmpty) return;
+        final count = open.length < n ? open.length : n;
+        context.push('/quiz',
+            extra: QuizConfig(
+              title: '${category.title} ${context.tr('examSuffix')}',
+              questions: _pick(open, count),
             mode: QuizMode.exam,
             categoryId: category.id,
-            timeLimitSec: timeSec,
-            passScore: track.passScore,
-          )),
+              timeLimitSec: timeSec,
+              passScore: track.passScore,
+            ));
+      },
     );
   }
 }

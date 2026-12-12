@@ -3,7 +3,9 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/ads/banner_ad_bar.dart';
+import '../../core/billing/billing.dart';
 import '../../core/config/app_config.dart';
+import '../../core/config/free_tier.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -75,7 +77,7 @@ class HomePage extends ConsumerWidget {
           _Hero(
             progress: progress,
             total: total,
-            onContinue: () {
+            onContinue: () async {
               final id = cats.any((c) => c.id == progress.lastCategory)
                   ? progress.lastCategory
                   : (cats.isNotEmpty ? cats.first.id : '');
@@ -85,11 +87,14 @@ class HomePage extends ConsumerWidget {
                   ref.read(categoryQuestionsProvider(id)).value ??
                   const <Question>[];
               if (qs.isEmpty) return;
+              final open = await freeOpenQuestions(qs, c.id,
+                  gating: ref.read(billingProvider).gating);
+              if (!context.mounted || open.isEmpty) return;
               context.push(
                 '/quiz',
                 extra: QuizConfig(
                   title: c.title,
-                  questions: List.of(qs)..shuffle(),
+                  questions: List.of(open)..shuffle(),
                   mode: QuizMode.practice,
                   categoryId: c.id,
                 ),
@@ -369,15 +374,18 @@ class _CategoryTile extends ConsumerWidget {
             ? () => ScaffoldMessenger.of(context).showSnackBar(
                 SnackBar(content: Text(context.tr('emptyCategoryBody'))),
               )
-            : () {
+            : () async {
                 ref
                     .read(progressProvider.notifier)
                     .setLastCategory(category.id);
+                final open = await freeOpenQuestions(questions, category.id,
+                    gating: ref.read(billingProvider).gating);
+                if (!context.mounted || open.isEmpty) return;
                 context.push(
                   '/quiz',
                   extra: QuizConfig(
                     title: category.title,
-                    questions: List.of(questions)..shuffle(),
+                    questions: List.of(open)..shuffle(),
                     mode: QuizMode.practice,
                     categoryId: category.id,
                   ),

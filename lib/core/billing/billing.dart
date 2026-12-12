@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
 
+import '../config/app_config.dart';
 import '../state/app_state.dart';
 
 /// RevenueCat public SDK keys are passed at build time, for example
@@ -64,8 +65,11 @@ class BillingState {
   final bool loading;
   final String? error;
 
-  /// True when free-tier limits and paywalls apply.
-  bool get gating => !captureUnlocked && configured && !pro;
+  /// True when free-tier limits and paywalls apply. Deliberately independent
+  /// of [configured]: if RevenueCat fails to initialise (offline, bad key,
+  /// store error) the free 35% per bank stays open and the paid rest stays
+  /// locked, instead of the whole bank opening for free.
+  bool get gating => !captureUnlocked && AppConfig.iapEnabled && !pro;
 
   BillingState copyWith({
     bool? configured,

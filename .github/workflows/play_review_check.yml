@@ -1,0 +1,25 @@
+name: Play review check/send (API)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: check or send
+        required: true
+        default: check
+        type: choice
+        options: [check, send]
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet google-auth requests
+      - name: Play review check/send
+        env:
+          PLAY_SA_JSON: ${{ secrets.PLAY_SA_JSON }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          python3 .github/play_review_check.py "${{ inputs.mode }}"

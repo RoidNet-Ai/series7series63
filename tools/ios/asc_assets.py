@@ -350,8 +350,7 @@ def header_mode(client):
         sid = upload_image(client, lib_id, spath,
                            f"series7series63 search {locale}")
         if sid and locale in locs:
-            for ptype in ("SEARCH_RESULTS_ASSET", "SEARCH_ASSET",
-                          "PRODUCT_PAGE_SEARCH_ASSET"):
+            for ptype in ("APP_STORE_SEARCH_RESULTS_ASSET",):
                 status, body = client.call("POST", "/v1/appAssetLibraryPlacements", {
                     "data": {"type": "appAssetLibraryPlacements",
                              "attributes": {"placementType": ptype},
@@ -592,4 +591,5 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
 

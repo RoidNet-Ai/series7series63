@@ -29,6 +29,9 @@ for x in l.json().get("listings", []):
 t = s.get(f"{B}/edits/{eid}/tracks")
 for tr in t.json().get("tracks", []):
     print("TRACK", tr["track"], [(r.get("status"), r.get("versionCodes"), r.get("name")) for r in tr.get("releases", [])])
+    for r in tr.get("releases", []):
+        for n in r.get("releaseNotes", []):
+            print("RELEASE_NOTES", tr["track"], n.get("language"), len(n.get("text") or ""), (n.get("text") or "")[:80].replace("\n", " | "))
 if mode == "send":
     r = s.post(f"{B}/edits/{eid}:commit", params={"changesNotSentForReview": "false"})
     print("COMMIT_SEND_FOR_REVIEW", r.status_code, r.text[:2000])

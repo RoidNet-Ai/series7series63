@@ -93,9 +93,14 @@ st, d = call('PATCH', f'/v1/apps/{app}', {'data': {
 print('CONTENT_RIGHTS', st)
 
 # Free app: ensure an app price schedule exists (Apple blocker otherwise).
-st, d = call('GET', f'/v1/apps/{app}/appPriceSchedule')
-print('APP_PRICE_SCHEDULE', st, bool((d.get('data') or {}).get('id')))
-if not (d.get('data') or {}).get('id'):
+st, d = call('GET', f'/v1/apps/{app}/appPriceSchedule',
+             **{'include': 'manualPrices,automaticPrices,baseTerritory'})
+sched = (d.get('data') or {})
+incl = d.get('included') or []
+print('APP_PRICE_SCHEDULE', st, sched.get('id'),
+      'included', [(i['type'], i['id']) for i in incl])
+has_price = any(i['type'] == 'appPrices' for i in incl)
+if not sched.get('id') or not has_price:
     free_pp = None
     for pp in getall(f'/v1/apps/{app}/appPricePoints',
                      **{'filter[territory]': 'USA', 'limit': 200}):

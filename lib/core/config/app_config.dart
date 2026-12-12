@@ -54,7 +54,7 @@ class AppConfig {
   /// Numeric App Store id, filled once App Store Connect confirms the app
   /// (ios_publish dry-run prints it). Empty keeps the rate button on the
   /// in-app review prompt only.
-  static const String appStoreId = '';
+  static const String appStoreId = '6844227238';
 
   // Links (all external links carry UTM tracking).
   static const String website =

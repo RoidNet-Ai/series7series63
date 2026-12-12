@@ -119,12 +119,28 @@ def version_id(client, app, short_version, dry_run=False):
     say('version', 'no iOS version %s yet; existing: %s' % (short_version, existing))
     if dry_run:
         raise SystemExit('dry-run: version %s would be created' % short_version)
-    created = client.call('POST', '/v1/appStoreVersions', {'data': {
-        'type': 'appStoreVersions',
-        'attributes': {'platform': 'IOS', 'versionString': short_version},
-        'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
-    say('version', 'created iOS version %s' % short_version)
-    return created['data']['id'], created['data']['attributes'].get('appStoreState')
+    try:
+        created = client.call('POST', '/v1/appStoreVersions', {'data': {
+            'type': 'appStoreVersions',
+            'attributes': {'platform': 'IOS', 'versionString': short_version},
+            'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
+        say('version', 'created iOS version %s' % short_version)
+        return created['data']['id'], created['data']['attributes'].get('appStoreState')
+    except RuntimeError as exc:
+        # An open, unsubmitted version blocks creating another one; rename that
+        # open version to the pubspec version instead of failing the publish.
+        editable = [v for v in versions if v['attributes'].get('appStoreState')
+                    in ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED',
+                        'REJECTED', 'METADATA_REJECTED')]
+        if '409' not in str(exc) or not editable:
+            raise
+        v = editable[0]
+        client.call('PATCH', '/v1/appStoreVersions/%s' % v['id'], {'data': {
+            'type': 'appStoreVersions', 'id': v['id'],
+            'attributes': {'versionString': short_version}}})
+        say('version', 'renamed open version %s -> %s'
+            % (v['attributes']['versionString'], short_version))
+        return v['id'], v['attributes'].get('appStoreState')
 
 
 def sync_metadata(client, app, ver, dry_run):

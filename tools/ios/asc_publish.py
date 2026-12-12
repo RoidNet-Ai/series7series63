@@ -107,14 +107,24 @@ def app_id(client, bundle_id):
     return apps[0]['id']
 
 
-def version_id(client, app, short_version):
+def version_id(client, app, short_version, dry_run=False):
     versions = client.all('/v1/apps/%s/appStoreVersions' % app,
                           **{'filter[platform]': 'IOS', 'limit': 50})
     for v in versions:
         if v['attributes']['versionString'] == short_version:
             return v['id'], v['attributes'].get('appStoreState')
-    raise SystemExit('App Store Connect has no iOS version %s; create it (or rename '
-                     'the open one) before publishing' % short_version)
+    existing = ', '.join('%s (%s)' % (v['attributes']['versionString'],
+                                      v['attributes'].get('appStoreState'))
+                         for v in versions) or 'none'
+    say('version', 'no iOS version %s yet; existing: %s' % (short_version, existing))
+    if dry_run:
+        raise SystemExit('dry-run: version %s would be created' % short_version)
+    created = client.call('POST', '/v1/appStoreVersions', {'data': {
+        'type': 'appStoreVersions',
+        'attributes': {'platform': 'IOS', 'versionString': short_version},
+        'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
+    say('version', 'created iOS version %s' % short_version)
+    return created['data']['id'], created['data']['attributes'].get('appStoreState')
 
 
 def sync_metadata(client, app, ver, dry_run):
@@ -132,9 +142,23 @@ def sync_metadata(client, app, ver, dry_run):
         folder = os.path.join(META_DIR, locale)
         if not os.path.isdir(folder):
             continue
-        for table, files, locs, kind in (
-                (VERSION_FILES, VERSION_FILES, v_locs, 'appStoreVersionLocalizations'),
-                (APPINFO_FILES, APPINFO_FILES, i_locs, 'appInfoLocalizations')):
+        for table, files, locs, kind, parent, parent_kind in (
+                (VERSION_FILES, VERSION_FILES, v_locs, 'appStoreVersionLocalizations',
+                 ver, 'appStoreVersion'),
+                (APPINFO_FILES, APPINFO_FILES, i_locs, 'appInfoLocalizations',
+                 info, 'appInfo')):
+            if locale not in locs and not dry_run:
+                attrs = {'locale': locale}
+                for name, attr in files.items():
+                    path = os.path.join(folder, name)
+                    if os.path.exists(path):
+                        attrs[attr] = read_text(path)
+                created = client.call('POST', '/v1/%s' % kind, {'data': {
+                    'type': kind, 'attributes': attrs,
+                    'relationships': {parent_kind: {'data': {
+                        'type': parent_kind + 's', 'id': parent}}}}})
+                locs[locale] = created['data']
+                say('created', '%s %s localization' % (locale, kind))
             for name, attr in files.items():
                 path = os.path.join(folder, name)
                 if not os.path.exists(path):
@@ -142,8 +166,8 @@ def sync_metadata(client, app, ver, dry_run):
                 want = read_text(path)
                 loc = locs.get(locale)
                 if not loc:
-                    say('metadata', '%s %s: no %s localization in App Store Connect, '
-                                    'skipped' % (locale, name, kind))
+                    say('would', '%s %s: create %s localization' % (locale, name, kind))
+                    changed += 1
                     continue
                 if (loc['attributes'].get(attr) or '') == want:
                     continue
@@ -332,7 +356,8 @@ def main():
 
     client = Client(key, key_id, issuer)
     app = app_id(client, bundle)
-    ver, state = version_id(client, app, short)
+    say('app', '%s -> app %s' % (bundle, app))
+    ver, state = version_id(client, app, short, a.dry_run)
     say('app', '%s -> app %s, version %s (%s)' % (bundle, app, short, state))
 
     if not a.skip_metadata:

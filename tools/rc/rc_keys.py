@@ -69,6 +69,6 @@ if new_ids:
     # welcome packages: $rc_annual pkge56dfdf5623, $rc_lifetime pkge0d8e348e0e
     for pkg, pid in [("pkge56dfdf5623", new_ids[0])] + ([("pkge0d8e348e0e", new_ids[1])] if len(new_ids) > 1 else []):
         s, d = req("POST", f"/projects/{P}/packages/{pkg}/actions/attach_products",
-                   {"product_ids": [pid]})
+                   {"products": [{"product_id": pid, "eligibility_criteria": "all"}]})
         print("attach package", pkg, "->", s, d.get("type", ""))
 print("after:", json.dumps(flags()))

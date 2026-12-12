@@ -33,7 +33,7 @@ for lang, path in (('en-US', 'fastlane/metadata/android/en-US/changelogs/default
     if os.path.exists(path):
         notes.append({'language': lang, 'text': open(path).read().strip()[:500]})
 body = {'track': 'production', 'releases': [{
-    'name': NAME, 'versionCodes': [str(CODE)], 'status': 'draft'  # draft app: Play rejects completed (400 verbatim in run 48994815437),
+    'name': NAME, 'versionCodes': [str(CODE)], 'status': 'draft',  # draft app: Play rejects completed (run 48994815437)
     'releaseNotes': notes}]}
 r = s.put(f'{B}/edits/{eid}/tracks/production', json=body)
 print('TRACK production PUT', r.status_code, r.text[:800])

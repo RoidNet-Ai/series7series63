@@ -1,3 +1,5 @@
+> Superseded 2026-12-12 by unified pricing (weekly $3.99, monthly $9.99, yearly $39.99, yearly welcome $29.99, lifetime $79.99, lifetime welcome $59.99; see store/pricing-study-2026-12-12.md). Regional prices were scaled proportionally by .github/play_pricing.py; the table below is the previous record.
+
 # Play price table
 
 Applied 2026-12-10 through the Google Play Developer API, regions version 2026/01.

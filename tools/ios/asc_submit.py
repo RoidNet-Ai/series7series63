@@ -91,6 +91,31 @@ st, d = call('PATCH', f'/v1/apps/{app}', {'data': {
     'attributes': {'contentRightsDeclaration':
                    'DOES_NOT_USE_THIRD_PARTY_CONTENT'}}})
 print('CONTENT_RIGHTS', st)
+
+# Free app: ensure an app price schedule exists (Apple blocker otherwise).
+st, d = call('GET', f'/v1/apps/{app}/appPriceSchedule')
+print('APP_PRICE_SCHEDULE', st, bool((d.get('data') or {}).get('id')))
+if not (d.get('data') or {}).get('id'):
+    free_pp = None
+    for pp in getall(f'/v1/apps/{app}/appPricePoints',
+                     **{'filter[territory]': 'USA', 'limit': 200}):
+        if str(pp['attributes'].get('customerPrice')) in ('0', '0.0', '0.00'):
+            free_pp = pp['id']
+            break
+    print('FREE_PRICE_POINT', free_pp)
+    if free_pp:
+        price = {'type': 'appPrices', 'id': '${price1}',
+                 'attributes': {'startDate': None},
+                 'relationships': {'appPricePoint': {'data': {
+                     'type': 'appPricePoints', 'id': free_pp}}}}
+        body = {'data': {'type': 'appPriceSchedules', 'relationships': {
+            'app': {'data': {'type': 'apps', 'id': app}},
+            'baseTerritory': {'data': {'type': 'territories', 'id': 'USA'}},
+            'manualPrices': {'data': [{'type': 'appPrices',
+                                       'id': '${price1}'}]}}},
+            'included': [price]}
+        st, d = call('POST', '/v1/appPriceSchedules', body)
+        print('APP_PRICE_SCHEDULE_SET', st)
 rs_id = None
 for rs in subs:
     if rs['attributes'].get('state') == 'READY_FOR_REVIEW':

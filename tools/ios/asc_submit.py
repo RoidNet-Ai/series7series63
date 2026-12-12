@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Submit the App Store version + IAP/subscription versions for review.
+Owner explicitly ordered submission 2026-12-12. Modes: inspect | submit.
+Uses reviewSubmissions: create, add items (appStoreVersion,
+inAppPurchaseVersion, subscriptionVersion, subscriptionGroupVersion),
+PATCH submitted=true. Prints store errors verbatim."""
+import os, sys, time, json
+import jwt, requests
+MODE = sys.argv[1] if len(sys.argv) > 1 else 'inspect'
+VERSION = sys.argv[2] if len(sys.argv) > 2 else '1.0.1'
+API = 'https://api.appstoreconnect.apple.com'
+BUNDLE = os.environ['BUNDLE_ID']
+def token():
+    now = int(time.time())
+    return jwt.encode({'iss': os.environ['ASC_ISSUER_ID'], 'iat': now,
+                       'exp': now + 900, 'aud': 'appstoreconnect-v1'},
+                      os.environ['ASC_KEY_P8'], algorithm='ES256',
+                      headers={'kid': os.environ['ASC_KEY_ID'], 'typ': 'JWT'})
+def call(method, path, body=None, **params):
+    h = {'Authorization': 'Bearer ' + token()}
+    if body is not None:
+        h['Content-Type'] = 'application/json'
+    r = requests.request(method, API + path, headers=h, params=params, json=body)
+    d = r.json() if r.content else {}
+    print(method, path, '->', r.status_code)
+    if r.status_code >= 300:
+        print(json.dumps(d)[:1200])
+    return r.status_code, d
+def getall(path, **params):
+    out, url, first = [], path, True
+    while url:
+        if first:
+            _, d = call('GET', url, **params); first = False
+        else:
+            d = requests.get(url, headers={'Authorization': 'Bearer ' + token()}).json()
+        out += d.get('data', [])
+        url = (d.get('links') or {}).get('next')
+    return out
+
+app = getall('/v1/apps', **{'filter[bundleId]': BUNDLE})[0]['id']
+print('APP', app)
+versions = getall(f'/v1/apps/{app}/appStoreVersions',
+                  **{'filter[platform]': 'IOS', 'limit': 20})
+ver = None
+for v in versions:
+    a = v['attributes']
+    print('VERSION', a.get('versionString'), a.get('appStoreState'), v['id'])
+    if a.get('versionString') == VERSION:
+        ver = v
+if not ver:
+    print('BLOCKER version not found'); sys.exit(1)
+st, bd = call('GET', f"/v1/appStoreVersions/{ver['id']}/build")
+bdata = bd.get('data') or {}
+print('BUILD attached', bdata.get('id'),
+      (bdata.get('attributes') or {}).get('version'),
+      (bdata.get('attributes') or {}).get('processingState'))
+
+items = [('appStoreVersion', 'appStoreVersions', ver['id'], VERSION)]
+for iap in getall(f'/v1/apps/{app}/inAppPurchasesV2'):
+    pid = iap['attributes']['productId']
+    print('IAP', pid, iap['attributes'].get('state'))
+    for iv in getall(f"/v2/inAppPurchases/{iap['id']}/versions"):
+        print(' IAPVERSION', iv['id'], iv['attributes'])
+        if iv['attributes'].get('state') == 'READY_TO_SUBMIT':
+            items.append(('inAppPurchaseVersion', 'inAppPurchaseVersions',
+                          iv['id'], pid))
+for g in getall(f'/v1/apps/{app}/subscriptionGroups'):
+    for gv in getall(f"/v1/subscriptionGroups/{g['id']}/versions"):
+        print('GROUPVERSION', gv['id'], gv['attributes'])
+        if gv['attributes'].get('state') == 'READY_TO_SUBMIT':
+            items.append(('subscriptionGroupVersion',
+                          'subscriptionGroupVersions', gv['id'], 'group'))
+    for sub in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions"):
+        pid = sub['attributes']['productId']
+        print('SUB', pid, sub['attributes'].get('state'))
+        for sv in getall(f"/v1/subscriptions/{sub['id']}/versions"):
+            print(' SUBVERSION', sv['id'], sv['attributes'])
+            if sv['attributes'].get('state') == 'READY_TO_SUBMIT':
+                items.append(('subscriptionVersion', 'subscriptionVersions',
+                              sv['id'], pid))
+print('ITEMS', [(i[0], i[3]) for i in items])
+subs = getall(f'/v1/apps/{app}/reviewSubmissions',
+              **{'filter[platform]': 'IOS', 'limit': 20})
+for rs in subs:
+    print('REVIEW_SUBMISSION', rs['id'], rs['attributes'])
+if MODE != 'submit':
+    sys.exit(0)
+st, d = call('POST', '/v1/reviewSubmissions', {'data': {
+    'type': 'reviewSubmissions', 'attributes': {'platform': 'IOS'},
+    'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
+if st >= 300:
+    sys.exit(1)
+rs_id = d['data']['id']
+print('CREATED reviewSubmission', rs_id, d['data']['attributes'])
+failed = 0
+for rel, typ, rid, label in items:
+    st, _ = call('POST', '/v1/reviewSubmissionItems', {'data': {
+        'type': 'reviewSubmissionItems',
+        'relationships': {
+            'reviewSubmission': {'data': {'type': 'reviewSubmissions', 'id': rs_id}},
+            rel: {'data': {'type': typ, 'id': rid}}}}})
+    print('ADD ITEM', rel, label, st)
+    failed += 1 if st >= 300 else 0
+st, d = call('PATCH', f'/v1/reviewSubmissions/{rs_id}', {'data': {
+    'type': 'reviewSubmissions', 'id': rs_id,
+    'attributes': {'submitted': True}}})
+print('SUBMITTED', st, (d.get('data') or {}).get('attributes'))
+st, d = call('GET', f'/v1/reviewSubmissions/{rs_id}')
+print('FINAL reviewSubmission', (d.get('data') or {}).get('attributes'))
+for v in getall(f'/v1/apps/{app}/appStoreVersions',
+                **{'filter[platform]': 'IOS', 'limit': 20}):
+    print('VERSION AFTER', v['attributes'].get('versionString'),
+          v['attributes'].get('appStoreState'))
+sys.exit(0 if st < 300 and not failed else 1)

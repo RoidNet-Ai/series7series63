@@ -190,6 +190,14 @@ class SettingsPage extends ConsumerWidget {
                       content: Text(ctx.tr('settingsPrivacyBody')),
                       actions: [
                         TextButton(
+                            onPressed: () =>
+                                _openUrl(AppConfig.privacyPolicyUrl),
+                            child: Text(ctx.tr('privacyPolicy'))),
+                        TextButton(
+                            onPressed: () =>
+                                _openUrl(AppConfig.termsOfUseUrl),
+                            child: Text(ctx.tr('termsOfUse'))),
+                        TextButton(
                             onPressed: () => Navigator.pop(ctx),
                             child: Text(ctx.tr('ok'))),
                       ],

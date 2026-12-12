@@ -44,10 +44,11 @@ class BillingConfig {
   static const String yearlyDiscount = 'pro_yrdisc';
   static const String lifetimeDiscount = 'pro_lifetime_discount';
 
-  /// Decided console price points (USD), reference only: the UI always shows
-  /// the store price from the offering, never these values. Evidence and
-  /// rationale live in store/listing/play_console_notes.md (2026-11-30):
-  /// weekly $4.99, monthly $9.99, yearly $49.99, lifetime $99.99.
+  /// Unified store price points (USD, Play = Apple), reference only: the UI
+  /// always shows the store price from the offering, never these values.
+  /// Evidence: store/pricing-study-2026-12-12.md. Weekly $3.99, monthly
+  /// $9.99, yearly $39.99, yearly welcome $29.99, lifetime $79.99,
+  /// lifetime welcome $59.99.
 }
 
 class BillingState {

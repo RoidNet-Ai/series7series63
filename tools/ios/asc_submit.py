@@ -55,6 +55,36 @@ print('BUILD attached', bdata.get('id'),
       (bdata.get('attributes') or {}).get('version'),
       (bdata.get('attributes') or {}).get('processingState'))
 
+# Screenshot audit: every localization, display type, asset + delivery state.
+shot_problems = []
+for loc in getall(f"/v1/appStoreVersions/{ver['id']}/appStoreVersionLocalizations", **{'limit': 50}):
+    locale = loc['attributes'].get('locale')
+    sets = getall(f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets", **{'limit': 50})
+    if not sets:
+        print('SCREENSHOTS', locale, 'NO_SETS')
+        shot_problems.append(f'{locale}: no screenshot sets')
+    for sset in sets:
+        dtype = sset['attributes'].get('screenshotDisplayType')
+        shots = getall(f"/v1/appScreenshotSets/{sset['id']}/appScreenshots", **{'limit': 50})
+        complete = 0
+        for shot in shots:
+            a = shot['attributes']
+            state = (a.get('assetDeliveryState') or {}).get('state')
+            img = a.get('imageAsset') or {}
+            print('SCREENSHOT', locale, dtype, a.get('fileName'),
+                  f"{img.get('width')}x{img.get('height')}", state,
+                  'errors=', (a.get('assetDeliveryState') or {}).get('errors'))
+            complete += 1 if state == 'COMPLETE' else 0
+        print('SCREENSHOT_SET', locale, dtype, 'count=', len(shots),
+              'complete=', complete)
+        if dtype == 'APP_IPHONE_67' and (len(shots) < 8 or complete < len(shots)):
+            shot_problems.append(f'{locale} {dtype}: {complete}/{len(shots)} complete')
+    if locale in ('en-US', 'ar-SA') and not any(
+            x['attributes'].get('screenshotDisplayType') == 'APP_IPHONE_67'
+            for x in sets):
+        shot_problems.append(f'{locale}: APP_IPHONE_67 set missing')
+print('SCREENSHOT_PROBLEMS', shot_problems if shot_problems else 'none')
+
 items = [('appStoreVersion', 'appStoreVersions', ver['id'], VERSION)]
 for iap in getall(f'/v1/apps/{app}/inAppPurchasesV2'):
     pid = iap['attributes']['productId']
@@ -84,7 +114,7 @@ subs = getall(f'/v1/apps/{app}/reviewSubmissions',
 for rs in subs:
     print('REVIEW_SUBMISSION', rs['id'], rs['attributes'])
 if MODE != 'submit':
-    sys.exit(0)
+    sys.exit(1 if shot_problems else 0)
 # Original questions: no third-party content (Apple required attribute).
 st, d = call('PATCH', f'/v1/apps/{app}', {'data': {
     'type': 'apps', 'id': app,
@@ -165,3 +195,4 @@ for v in getall(f'/v1/apps/{app}/appStoreVersions',
     print('VERSION AFTER', v['attributes'].get('versionString'),
           v['attributes'].get('appStoreState'))
 sys.exit(0 if st < 300 and not failed else 1)
+

@@ -1,6 +1,6 @@
 # Store listing notes: Series & SIE Prep
 
-Texts live in `store/fastlane/metadata`. English (en-US) and Arabic (android/ar, ar-SA). The app UI is in English and Arabic; questions, choices and explanations stay English.
+Texts live in `fastlane/metadata` (android + ios) - the single source the upload workflows read. English (en-US) and Arabic (android/ar, ar-SA). The app UI is in English and Arabic; questions, choices and explanations stay English.
 
 Demand data, UNVERIFIED (from the thirty-app research, batch 2, idea 12; Google Ads web
 search volume, US, used as a proxy for store demand; not re-opened by the build agent): "series 63" about 8.1k a

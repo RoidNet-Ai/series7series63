@@ -49,7 +49,12 @@ class AppConfig {
 
   /// Banner ads show only when AdMob unit ids are passed at build time.
   static const bool adsEnabled = true;
-  static const bool iapEnabled = false;
+  static const bool iapEnabled = true;
+
+  /// Numeric App Store id, filled once App Store Connect confirms the app
+  /// (ios_publish dry-run prints it). Empty keeps the rate button on the
+  /// in-app review prompt only.
+  static const String appStoreId = '';
 
   // Links (all external links carry UTM tracking).
   static const String website =

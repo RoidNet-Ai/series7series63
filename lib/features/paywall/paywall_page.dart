@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/billing/billing.dart';
 import '../../core/config/app_config.dart';
@@ -210,6 +211,23 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                     ? null
                     : () => ref.read(billingProvider.notifier).restore(),
                 child: Text(context.tr('restorePurchases')),
+              ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  TextButton(
+                    onPressed: () => launchUrl(
+                        Uri.parse(AppConfig.termsOfUseUrl),
+                        mode: LaunchMode.externalApplication),
+                    child: Text(context.tr('termsOfUse')),
+                  ),
+                  TextButton(
+                    onPressed: () => launchUrl(
+                        Uri.parse(AppConfig.privacyPolicyUrl),
+                        mode: LaunchMode.externalApplication),
+                    child: Text(context.tr('privacyPolicy')),
+                  ),
+                ],
               ),
               Text(
                 sel != null && _kind(sel) == BillingConfig.lifetime

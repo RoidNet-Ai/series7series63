@@ -336,6 +336,8 @@ class Strings {
       'purchaseFailed':
           'The purchase did not go through. You have not been charged.',
       'restorePurchases': 'Restore purchases',
+      'termsOfUse': 'Terms of Use',
+      'privacyPolicy': 'Privacy Policy',
       'restoreOk': 'Purchases restored',
       'restoreNone': 'No purchases found to restore',
       'legalSub': 'Weekly, monthly and yearly plans are subscriptions. They renew automatically at the price shown, in the same period, until you cancel. Payment is charged to your store account at confirmation and again at each renewal. If the store shows an introductory price or free period, its terms and the date of the first full charge appear before you confirm. Manage or cancel any time in your store account settings; deleting the app does not cancel a subscription.',
@@ -561,6 +563,8 @@ class Strings {
       'ctaContinue': 'متابعة',
       'purchaseFailed': 'لم تكتمل عملية الشراء. لم يُخصم منك شيء.',
       'restorePurchases': 'استعادة المشتريات',
+      'termsOfUse': 'شروط الاستخدام',
+      'privacyPolicy': 'سياسة الخصوصية',
       'restoreOk': 'تمت استعادة المشتريات',
       'restoreNone': 'لا توجد مشتريات لاستعادتها',
       'legalSub': 'الخطط الأسبوعية والشهرية والسنوية اشتراكات. تتجدد تلقائياً بالسعر المعروض ولنفس المدة حتى تلغيهما. يُخصم المبلغ من حسابك في المتجر عند التأكيد ثم عند كل تجديد. إذا عرض المتجر سعراً تمهيدياً أو فترة مجانية فستظهر شروطه وتاريخ أول خصم كامل قبل أن تؤكد. يمكنك الإدارة أو الإلغاء في أي وقت من إعدادات حسابك في المتجر، وحذف التطبيق لا يلغي الاشتراك.',

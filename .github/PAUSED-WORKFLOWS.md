@@ -2,7 +2,7 @@
 
 ## ios-screenshots.yml
 
-**Status: paused.** The file is `ios-screenshots.yml.disabled`; nothing can dispatch it.
+**Status: NOT paused (corrected 2026-12-12).** The file is live `ios-screenshots.yml` and dispatchable; an earlier note claimed it was `.disabled`, which was not true in the repo.
 
 **Why:** the iOS simulator screenshot workflow spends macOS runner minutes and, while the
 capture pipeline is still being built, most of its runs produce nothing. The pipeline is

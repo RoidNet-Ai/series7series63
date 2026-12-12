@@ -41,6 +41,8 @@ class BillingConfig {
   static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
   static const String lifetime = 'pro_lifetime';
+  static const String yearlyDiscount = 'pro_yrdisc';
+  static const String lifetimeDiscount = 'pro_lifetime_discount';
 
   /// Decided console price points (USD), reference only: the UI always shows
   /// the store price from the offering, never these values. Evidence and
@@ -130,8 +132,10 @@ class BillingNotifier extends Notifier<BillingState> {
       if (id.contains(BillingConfig.lifetime)) lifetime = true;
     }
     for (final id in info.activeSubscriptions) {
-      if (id.contains(BillingConfig.monthly) ||
-          id.contains(BillingConfig.yearly)) {
+      if (id.contains(BillingConfig.weekly) ||
+          id.contains(BillingConfig.monthly) ||
+          id.contains(BillingConfig.yearly) ||
+          id.contains(BillingConfig.yearlyDiscount)) {
         sub = true;
       }
     }

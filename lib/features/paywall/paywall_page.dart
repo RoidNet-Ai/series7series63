@@ -39,6 +39,14 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
 
   String? _kind(Package p) {
     final id = p.storeProduct.identifier;
+    // Welcome discount products map onto their base plan kind so both
+    // welcome packages render (pro_yrdisc contains none of _order).
+    if (id.contains(BillingConfig.yearlyDiscount)) {
+      return BillingConfig.yearly;
+    }
+    if (id.contains(BillingConfig.lifetimeDiscount)) {
+      return BillingConfig.lifetime;
+    }
     for (final k in _order) {
       if (id.contains(k)) return k;
     }

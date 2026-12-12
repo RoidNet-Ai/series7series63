@@ -48,9 +48,11 @@ jobs:
         run: yes | flutter doctor --android-licenses || true
 
       - name: Build release APK (x86_64 for emulator; R8 + same keep rules)
+        env:
+          RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
         run: |
           flutter pub get
-          flutter build apk --release --target-platform android-x64
+          flutter build apk --release --target-platform android-x64 --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY" --dart-define=ADMOB_BANNER_ANDROID="${{ secrets.ADMOB_BANNER_ANDROID }}" --dart-define=ADMOB_INTERSTITIAL_ANDROID="${{ secrets.ADMOB_INTERSTITIAL_ANDROID }}" --dart-define=ADMOB_APPOPEN_ANDROID="${{ secrets.ADMOB_APPOPEN_ANDROID }}" --dart-define=ADMOB_REWARDED_ANDROID="${{ secrets.ADMOB_REWARDED_ANDROID }}" --dart-define=ADMOB_NATIVE_ANDROID="${{ secrets.ADMOB_NATIVE_ANDROID }}" -PADMOB_APP_ID="${{ secrets.ADMOB_APP_ID_ANDROID }}"
 
       - name: Enable KVM
         run: |

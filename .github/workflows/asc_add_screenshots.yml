@@ -1,0 +1,27 @@
+name: ASC add screenshots to 10 (additive)
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        required: true
+        default: '1.0.1'
+permissions:
+  contents: read
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BUNDLE_ID: com.roidnet.series7series63
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: Top up screenshots to 10 per set (never deletes)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/ios/asc_add_screenshots.py ${{ inputs.version }}

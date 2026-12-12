@@ -24,7 +24,7 @@ def call(method, path, body=None, **params):
     d = r.json() if r.content else {}
     print(method, path, '->', r.status_code)
     if r.status_code >= 300:
-        print(json.dumps(d)[:1200])
+        print(json.dumps(d)[:6000])
     return r.status_code, d
 def getall(path, **params):
     out, url, first = [], path, True
@@ -85,15 +85,38 @@ for rs in subs:
     print('REVIEW_SUBMISSION', rs['id'], rs['attributes'])
 if MODE != 'submit':
     sys.exit(0)
-st, d = call('POST', '/v1/reviewSubmissions', {'data': {
-    'type': 'reviewSubmissions', 'attributes': {'platform': 'IOS'},
-    'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
-if st >= 300:
-    sys.exit(1)
-rs_id = d['data']['id']
-print('CREATED reviewSubmission', rs_id, d['data']['attributes'])
+# Original questions: no third-party content (Apple required attribute).
+st, d = call('PATCH', f'/v1/apps/{app}', {'data': {
+    'type': 'apps', 'id': app,
+    'attributes': {'contentRightsDeclaration':
+                   'DOES_NOT_USE_THIRD_PARTY_CONTENT'}}})
+print('CONTENT_RIGHTS', st)
+rs_id = None
+for rs in subs:
+    if rs['attributes'].get('state') == 'READY_FOR_REVIEW':
+        rs_id = rs['id']
+        print('REUSE reviewSubmission', rs_id)
+        break
+if not rs_id:
+    st, d = call('POST', '/v1/reviewSubmissions', {'data': {
+        'type': 'reviewSubmissions', 'attributes': {'platform': 'IOS'},
+        'relationships': {'app': {'data': {'type': 'apps', 'id': app}}}}})
+    if st >= 300:
+        sys.exit(1)
+    rs_id = d['data']['id']
+    print('CREATED reviewSubmission', rs_id, d['data']['attributes'])
+existing = set()
+for it in getall(f'/v1/reviewSubmissions/{rs_id}/items', **{'limit': 50}):
+    for rel, rv in (it.get('relationships') or {}).items():
+        dd = rv.get('data') or {}
+        if dd.get('id'):
+            existing.add(dd['id'])
+print('EXISTING ITEM IDS', existing)
 failed = 0
 for rel, typ, rid, label in items:
+    if rid in existing:
+        print('ADD ITEM (already)', rel, label)
+        continue
     st, _ = call('POST', '/v1/reviewSubmissionItems', {'data': {
         'type': 'reviewSubmissionItems',
         'relationships': {

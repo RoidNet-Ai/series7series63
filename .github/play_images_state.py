@@ -40,47 +40,50 @@ for d in sorted(os.listdir(M)):
         continue
     local = f'{M}/{d}/images/featureGraphic.png'
     r = s.get(f'{B}/edits/{eid}/listings/{code}/featureGraphic')
-    if not r.ok:
-        print(f'STATE {code} featureGraphic: GET FAIL {r.status_code} {r.text[:200]!r}')
+    imgs = r.json().get('images', []) if r.ok else []
+    print(f'STATE {code} featureGraphic: {len(imgs)} images')
+    if not r.ok or not imgs:
+        print(f'STATE {code} featureGraphic: MISSING/GET FAIL {r.status_code}')
         bad += 1
-        continue
-    imgs = r.json().get('images', [])
-    if not imgs:
-        print(f'STATE {code} featureGraphic: none live')
+    elif not os.path.exists(local):
+        print(f'STATE {code} featureGraphic: none in repo')
         bad += 1
-        continue
-    url = imgs[0]['url']
-    live = requests.get(url + '=s0' if '=' not in url.split('/')[-1] else url, timeout=60)
-    live.raise_for_status()
-    if not os.path.exists(local):
-        print(f'STATE {code} featureGraphic: none in repo (live {len(live.content)} B)')
-        bad += 1
-        continue
-    A = np.asarray(Image.open(io.BytesIO(live.content)).convert('RGB'), dtype=float)
-    Bp = np.asarray(Image.open(local).convert('RGB'), dtype=float)
-    if A.shape != Bp.shape:
-        print(f'STATE {code} featureGraphic: SIZE {A.shape[1]}x{A.shape[0]} live vs '
-              f'{Bp.shape[1]}x{Bp.shape[0]} repo')
-        bad += 1
-        continue
-    diff = np.abs(A - Bp).max(axis=2)
-    n = int((diff > 0).sum())
-    if n == 0:
-        ok += 1
-        print(f'STATE {code} featureGraphic: pixel-identical 0.0000  '
-              f'{A.shape[1]}x{A.shape[0]}')
     else:
-        bad += 1
-        ys, xs = np.where(diff > 0)
-        print(f'STATE {code} featureGraphic: DIFFERS max {diff.max():.0f}  {n} px  '
-              f'rows {ys.min()}-{ys.max()} cols {xs.min()}-{xs.max()}')
-
-    r = s.get(f'{B}/edits/{eid}/listings/{code}/phoneScreenshots')
-    if r.ok:
-        shots = [i.get('sha256', '') for i in r.json().get('images', [])]
-        agg = hashlib.sha256(''.join(shots).encode()).hexdigest()[:12]
-        print(f'STATE {code} phoneScreenshots: {len(shots)} images sha {agg}')
+        url = imgs[0]['url']
+        live = requests.get(url + '=s0' if '=' not in url.split('/')[-1] else url, timeout=60)
+        live.raise_for_status()
+        A = np.asarray(Image.open(io.BytesIO(live.content)).convert('RGB'), dtype=float)
+        Bp = np.asarray(Image.open(local).convert('RGB'), dtype=float)
+        if A.shape != Bp.shape:
+            print(f'STATE {code} featureGraphic: SIZE {A.shape[1]}x{A.shape[0]} live vs {Bp.shape[1]}x{Bp.shape[0]} repo')
+            bad += 1
+        else:
+            diff = np.abs(A - Bp).max(axis=2)
+            n = int((diff > 0).sum())
+            if n == 0:
+                ok += 1
+                print(f'STATE {code} featureGraphic: pixel-identical 0.0000  {A.shape[1]}x{A.shape[0]}')
+            else:
+                bad += 1
+                print(f'STATE {code} featureGraphic: DIFFERS {n} px')
+    for itype in ('icon', 'phoneScreenshots', 'sevenInchScreenshots',
+                  'tenInchScreenshots'):
+        r = s.get(f'{B}/edits/{eid}/listings/{code}/{itype}')
+        if not r.ok:
+            print(f'STATE {code} {itype}: GET FAIL {r.status_code}')
+            bad += 1
+            continue
+        imgs2 = r.json().get('images', [])
+        agg = hashlib.sha256(
+            ''.join(i.get('sha256', '') for i in imgs2).encode()
+        ).hexdigest()[:12]
+        print(f'STATE {code} {itype}: {len(imgs2)} images sha {agg}')
+        if itype == 'icon' and len(imgs2) < 1:
+            bad += 1
+        if itype == 'phoneScreenshots' and len(imgs2) < 8:
+            bad += 1
 
 s.delete(f'{B}/edits/{eid}')
 print(f'SUMMARY: {ok} of {ok + bad} live feature graphics pixel-identical')
 sys.exit(0 if bad == 0 else 1)
+

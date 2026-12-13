@@ -45,15 +45,6 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b || sleep 30
           xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
 
-      # Warm the native build so the recorded flutter-test run launches the
-      # app quickly; the head trim below removes whatever build time is left.
-      - name: Prebuild (simulator, debug)
-        env:
-          RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
-        run: |
-          if [ -z "$RC_IOS_KEY" ]; then echo "::warning::RC_IOS_KEY secret is empty; paywall plans cannot load"; fi
-          flutter build ios --simulator --debug --dart-define=RC_IOS_KEY="$RC_IOS_KEY"
-
       - name: Record walk
         env:
           RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}

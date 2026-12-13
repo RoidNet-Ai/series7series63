@@ -48,6 +48,7 @@ jobs:
       - name: Install idb (external tap/swipe driver)
         run: |
           brew tap facebook/fb
+          brew trust facebook/fb || brew trust --formula facebook/fb/idb-companion || true
           brew install idb-companion
           pip3 install --quiet fb-idb || pip3 install --quiet --break-system-packages fb-idb
           which idb idb_companion

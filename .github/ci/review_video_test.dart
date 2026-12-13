@@ -36,7 +36,7 @@ Future<bool> waitFor(WidgetTester t, bool Function() cond, String label,
       debugPrint('STEP visible: $label');
       return true;
     }
-    await hold(t, 250);
+    await hold(t, 700);
   }
   debugPrint('STEP TIMEOUT waiting for: $label');
   return false;
@@ -51,6 +51,33 @@ Future<void> tapText(WidgetTester t, String s, {int settleMs = 1200}) async {
   await t.tap(f.first, warnIfMissed: false);
   debugPrint('STEP tap: $s');
   await hold(t, settleMs);
+}
+
+
+/// Scroll (slowly) until [s] is inside the viewport, then tap it. A plain
+/// tap on a below-the-fold finder silently misses, which is how the first
+/// recording never opened the quiz.
+Future<bool> tapVisibleText(WidgetTester t, String s,
+    {int settleMs = 1400}) async {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  for (var i = 0; i < 8; i++) {
+    final f = find.text(s);
+    if (f.evaluate().isNotEmpty) {
+      try {
+        final c = t.getCenter(f.first);
+        if (c.dy > 130 && c.dy < size.height - 190) {
+          await t.tap(f.first, warnIfMissed: false);
+          debugPrint('STEP tap-visible: $s at dy=${c.dy.round()}');
+          await hold(t, settleMs);
+          return true;
+        }
+      } catch (_) {}
+    }
+    await scrollUp(t, dy: -280, ms: 700);
+    await hold(t, 700);
+  }
+  debugPrint('STEP tap-visible FAILED: $s');
+  return false;
 }
 
 /// Slow human scroll: a timed drag from mid-screen.
@@ -130,37 +157,36 @@ void main() {
 
     // 1) Home: readiness hero, quick actions, category banks.
     await waitFor(t, () => hasText('Ready for your exam?'), 'home');
-    await hold(t, 4200);
+    debugPrint('HOME_EPOCH_MS=${DateTime.now().millisecondsSinceEpoch}');
+    await hold(t, 2856);
     await scrollUp(t, dy: -420);
-    await hold(t, 3200);
+    await hold(t, 2176);
     await scrollUp(t, dy: -420);
-    await hold(t, 2800);
+    await hold(t, 1904);
 
     // Practice banks: free summary line and per-bank free/Pro lock rows.
     await tapText(t, 'Practice', settleMs: 1600);
     await waitFor(t, () => hasContaining('Free '), 'practice free line');
-    await hold(t, 3800);
+    await hold(t, 2584);
     await scrollUp(t, dy: -400);
-    await hold(t, 3600);
+    await hold(t, 2448);
     await scrollUp(t, dy: -340);
-    await hold(t, 2600);
+    await hold(t, 1768);
     await scrollDown(t, dy: 520);
-    await hold(t, 1200);
+    await hold(t, 816);
     await scrollDown(t, dy: 520);
-    await hold(t, 1600);
+    await hold(t, 1088);
 
     // 2) Open a free bank and answer one question, then read the explanation.
-    await scrollUp(t, dy: -330);
-    await hold(t, 900);
-    await tapText(t, 'Capital Markets', settleMs: 1600);
-    await hold(t, 1400);
-    if (!hasText('All questions')) {
-      await scrollUp(t, dy: -300);
-      await hold(t, 900);
+    await tapVisibleText(t, 'Capital Markets', settleMs: 1600);
+    await hold(t, 816);
+    await tapVisibleText(t, 'All questions', settleMs: 2200);
+    final quizOpen =
+        await waitFor(t, () => hasContaining('Question 1 of'), 'quiz question');
+    if (!quizOpen) {
+      throw StateError('quiz did not open; refusing to record a bad walk');
     }
-    await tapText(t, 'All questions', settleMs: 2200);
-    await waitFor(t, () => hasContaining('Question 1 of'), 'quiz question');
-    await hold(t, 5200);
+    await hold(t, 3536);
 
     // Tap the second answer choice (choice tiles are the wide InkWells in
     // the body, above the Check button).
@@ -181,15 +207,19 @@ void main() {
       await t.tapAt(centers.first);
       debugPrint('STEP tap: answer choice A (fallback)');
     }
-    await hold(t, 2100);
+    await hold(t, 1428);
     await tapText(t, 'Check', settleMs: 1800);
-    await waitFor(t, () => hasText('Explanation'), 'explanation',
+    final explained = await waitFor(
+        t, () => hasText('Explanation'), 'explanation',
         seconds: 10);
-    await hold(t, 3200);
+    if (!explained) {
+      throw StateError('explanation did not appear after Check');
+    }
+    await hold(t, 2176);
     await scrollUp(t, dy: -360);
-    await hold(t, 5200);
+    await hold(t, 3536);
     await scrollUp(t, dy: -300);
-    await hold(t, 3200);
+    await hold(t, 2176);
 
     // Leave the session (quit confirmation), back to the banks.
     var backTapped = false;
@@ -203,18 +233,18 @@ void main() {
     }
     if (!backTapped) await t.tapAt(const Offset(28, 108));
     debugPrint('STEP tap: back from quiz');
-    await hold(t, 2000);
+    await hold(t, 1360);
     if (hasText('End session')) {
-      await hold(t, 1600);
+      await hold(t, 1088);
       await tapText(t, 'End session', settleMs: 2000);
     }
 
     // 3) Locked/limit boundary: today's free mock is used, so starting
     // another full mock shows the limit and opens the paywall.
-    await hold(t, 1800);
+    await hold(t, 1224);
     await tapText(t, 'Exam', settleMs: 1800);
     await waitFor(t, () => hasText('Exam simulator'), 'exam tab');
-    await hold(t, 3600);
+    await hold(t, 2448);
     await tapText(t, 'Full mock exam', settleMs: 2600);
 
     // 4) Paywall: give RevenueCat/StoreKit time to load the plans.
@@ -225,13 +255,13 @@ void main() {
             hasText('Unlock everything for your exam'),
         'paywall',
         seconds: 20);
-    await hold(t, 6500);
+    await hold(t, 4420);
     logPlans('main');
     await scrollUp(t, dy: -420);
-    await hold(t, 4200);
+    await hold(t, 2856);
     logPlans('main-scrolled');
     await scrollDown(t, dy: 520);
-    await hold(t, 3000);
+    await hold(t, 2040);
     if (hasText('Monthly')) {
       await tapText(t, 'Monthly', settleMs: 2000);
     }
@@ -241,45 +271,46 @@ void main() {
       await t.tap(close1.first, warnIfMissed: false);
       debugPrint('STEP tap: close paywall');
     }
-    await hold(t, 2600);
+    await hold(t, 1768);
     final welcome = await waitFor(
         t, () => hasText('One-time welcome offer'), 'welcome offer',
         seconds: 6);
     if (welcome) {
-      await hold(t, 5200);
+      await hold(t, 3536);
       logPlans('welcome');
       await scrollUp(t, dy: -380);
-      await hold(t, 3600);
+      await hold(t, 2448);
       await scrollDown(t, dy: 460);
-      await hold(t, 2200);
+      await hold(t, 1496);
       final close2 = find.byIcon(Icons.close);
       if (close2.evaluate().isNotEmpty) {
         await t.tap(close2.first, warnIfMissed: false);
         debugPrint('STEP tap: close welcome offer');
       }
-      await hold(t, 2200);
+      await hold(t, 1496);
     }
 
     // 5) Settings and the language picker (English -> Arabic -> English).
     await tapText(t, 'Settings', settleMs: 1800);
     await waitFor(t, () => hasText('Language'), 'settings');
-    await hold(t, 4200);
+    await hold(t, 2856);
     await tapText(t, 'English', settleMs: 2200);
-    await hold(t, 1800);
+    await hold(t, 1224);
     if (hasText('العربية')) {
       await tapText(t, 'العربية', settleMs: 2600);
-      await hold(t, 3600);
+      await hold(t, 2448);
       // Back to English: the dropdown now shows العربية.
       await tapText(t, 'العربية', settleMs: 2200);
-      await hold(t, 1400);
+      await hold(t, 952);
       if (hasText('English')) {
         await tapText(t, 'English', settleMs: 2600);
       }
     }
-    await hold(t, 2400);
+    await hold(t, 1632);
     await scrollUp(t, dy: -420);
-    await hold(t, 3800);
+    await hold(t, 2584);
     debugPrint('STEP walk complete');
-    await hold(t, 3200);
+    await hold(t, 1632);
+    debugPrint('END_EPOCH_MS=${DateTime.now().millisecondsSinceEpoch}');
   });
 }

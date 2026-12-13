@@ -65,18 +65,6 @@ jobs:
           REC_START=$(date +%s)
           echo "recording pid=$REC_PID start=$REC_START"
           sleep 2
-          # Poll for the app process so the head trim can start the video
-          # just before the app opens instead of showing build time.
-          (
-            for i in $(seq 1 600); do
-              if xcrun simctl spawn "$UDID" launchctl list 2>/dev/null | grep -q "com.roidnet.series7series63"; then
-                date +%s > /tmp/launch_epoch.txt
-                break
-              fi
-              sleep 0.5
-            done
-          ) &
-          POLL_PID=$!
           set +e
           perl -e 'alarm 900; exec @ARGV' flutter test integration_test/review_video_test.dart -d "$UDID" --dart-define=RC_IOS_KEY="$RC_IOS_KEY" 2>&1 | tee out/walk.log
           TEST_RC=${PIPESTATUS[0]}
@@ -85,10 +73,8 @@ jobs:
           sleep 2
           kill -INT "$REC_PID" || true
           wait "$REC_PID" || true
-          kill "$POLL_PID" 2>/dev/null || true
           ls -la /tmp/review_raw.mov
           echo "REC_START=$REC_START" >> "$GITHUB_ENV"
-          if [ -f /tmp/launch_epoch.txt ]; then echo "LAUNCH_EPOCH=$(cat /tmp/launch_epoch.txt)" >> "$GITHUB_ENV"; fi
           grep -E "STEP|PAYWALL" out/walk.log || true
           if [ "$TEST_RC" != "0" ]; then echo "::error::walk test failed rc=$TEST_RC"; exit 1; fi
 
@@ -97,21 +83,22 @@ jobs:
           command -v ffmpeg >/dev/null || brew install ffmpeg
           RAW_DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/review_raw.mov)
           echo "raw duration=$RAW_DUR"
-          START=0
-          if [ -n "${LAUNCH_EPOCH:-}" ]; then
-            START=$((LAUNCH_EPOCH - REC_START - 1))
-            if [ "$START" -lt 0 ]; then START=0; fi
-          fi
-          echo "trim start=${START}s"
-          # Drop the last 1.5s (test teardown) and scale to a readable,
-          # upload-friendly size.
-          ffmpeg -y -ss "$START" -i /tmp/review_raw.mov -vf "scale=720:-2" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -movflags +faststart -an out/series7series63-app-review.mp4
+          # Trim by the walk's own epoch markers: start 2.5s before the
+          # home screen appeared (the launch), end 1s after the final hold.
+          HOME_MS=$(grep -oE "HOME_EPOCH_MS=[0-9]+" out/walk.log | tail -1 | cut -d= -f2)
+          END_MS=$(grep -oE "END_EPOCH_MS=[0-9]+" out/walk.log | tail -1 | cut -d= -f2)
+          echo "home_ms=$HOME_MS end_ms=$END_MS rec_start=$REC_START"
+          read START CLIP_DUR <<EOF
+          $(python3 -c "home=$HOME_MS/1000; end=$END_MS/1000; start=max(0, home-$REC_START-2.5); print(f'{start:.2f} {end-home+3.5:.2f}')")
+          EOF
+          echo "trim start=${START}s clip=${CLIP_DUR}s"
+          ffmpeg -y -ss "$START" -i /tmp/review_raw.mov -t "$CLIP_DUR" -vf "scale=720:-2" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -movflags +faststart -an out/series7series63-app-review.mp4
           DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/series7series63-app-review.mp4)
           SIZE=$(stat -f%z out/series7series63-app-review.mp4)
           echo "VIDEO duration=${DUR}s size=${SIZE} bytes"
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 out/series7series63-app-review.mp4
           # Frames across the walk so the content can be verified at a glance.
-          for t in 5 20 40 60 80 100; do
+          for t in 5 25 45 65 85 100; do
             ffmpeg -y -v error -ss "$t" -i out/series7series63-app-review.mp4 -frames:v 1 "out/frame-${t}s.jpg" || true
           done
           ls -la out/

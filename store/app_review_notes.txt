@@ -25,3 +25,6 @@ EXTERNAL SERVICES
 
 REGIONAL DIFFERENCES
 None. The same content, features, and products are offered in all regions; only store-localized pricing differs.
+
+REGULATED CONTENT / ORIGINAL MATERIAL (Guideline 2.1, point 6)
+Although the app prepares users for securities licensing exams, all 1,205 questions and explanations are original practice material written for this app. They are not FINRA, NASAA, or any exam provider's questions, and no protected or copyrighted exam content is reproduced. The app is not affiliated with or endorsed by FINRA or NASAA. It provides no financial advice, no investment recommendations, no trading, no brokerage or account services, and no user-generated content. There are no accounts, no login, and no way for users to post or share content. Prices (USD): pro_weekly $3.99/week, pro_monthly $9.99/month, pro_yearly $39.99/year, pro_yrdisc $29.99/year (welcome discount), pro_lifetime $79.99 one-time, pro_lifetime_discount $59.99 one-time (welcome discount).

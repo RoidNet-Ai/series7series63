@@ -66,6 +66,9 @@ Future<bool> tapVisibleText(WidgetTester t, String s,
       try {
         final c = t.getCenter(f.first);
         if (c.dy > 130 && c.dy < size.height - 190) {
+          // Let scroll momentum die first: a tap during momentum is
+          // absorbed to stop the list and never reaches the button.
+          await hold(t, 1300);
           await t.tap(f.first, warnIfMissed: false);
           debugPrint('STEP tap-visible: $s at dy=${c.dy.round()}');
           await hold(t, settleMs);
@@ -181,8 +184,30 @@ void main() {
     await tapVisibleText(t, 'Capital Markets', settleMs: 1600);
     await hold(t, 816);
     await tapVisibleText(t, 'All questions', settleMs: 2200);
-    final quizOpen =
-        await waitFor(t, () => hasContaining('Question 1 of'), 'quiz question');
+    var quizOpen = await waitFor(
+        t, () => hasContaining('Question 1 of'), 'quiz question',
+        seconds: 8);
+    if (!quizOpen) {
+      // One retry, then the Home Continue entry, which opens the same
+      // free practice session.
+      debugPrint('STEP quiz retry via All questions');
+      await tapVisibleText(t, 'All questions', settleMs: 2200);
+      quizOpen = await waitFor(
+          t, () => hasContaining('Question 1 of'), 'quiz question retry',
+          seconds: 8);
+    }
+    if (!quizOpen) {
+      debugPrint('STEP quiz fallback via Home Continue');
+      await tapText(t, 'Home', settleMs: 1600);
+      await scrollDown(t, dy: 600);
+      await hold(t, 900);
+      await scrollDown(t, dy: 600);
+      await hold(t, 900);
+      await tapVisibleText(t, 'Continue', settleMs: 2200);
+      quizOpen = await waitFor(
+          t, () => hasContaining('Question 1 of'), 'quiz question fallback',
+          seconds: 10);
+    }
     if (!quizOpen) {
       throw StateError('quiz did not open; refusing to record a bad walk');
     }

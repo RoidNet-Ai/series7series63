@@ -101,7 +101,7 @@ jobs:
           rm -f /tmp/review_raw.mov
           # Go to the Home Screen first so the recording opens on the
           # springboard with the app icon, not on a blank screen.
-          idb --udid "$UDID" ui button HOME || idb ui button HOME --udid "$UDID" || true
+          idb ui button HOME --udid "$UDID" || true
           sleep 2
           xcrun simctl io "$UDID" recordVideo --codec=h264 /tmp/review_raw.mov &
           REC_PID=$!

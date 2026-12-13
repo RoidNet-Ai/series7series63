@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""External walk driver for the App Review screen recording.
+"""External walk driver for the App Review screen recording (v2).
 
-Drives the installed app on the iOS simulator from OUTSIDE the app with
-idb (tap / swipe / accessibility describe), while the workflow records
-with `xcrun simctl io recordVideo`. No integration test runs inside the
-app, so the recording contains no test banners, no debug overlays and no
-host mouse cursor -- it starts on the Home Screen, taps the app icon,
-and walks: home/banks -> free question + explanation -> locked/Pro
-boundary -> paywall (and welcome offer) -> Settings/language.
+Drives the installed app on the iOS simulator from OUTSIDE with idb
+tap/swipe while the workflow records with `simctl io recordVideo`.
+No integration test runs inside the app: no test banners, no debug
+overlays, no host cursor. Starts on the Home Screen, taps the app icon.
 
-Pacing is deliberately human: varied reading holds and slow swipes.
+v1 lesson: `idb ui describe-all` takes seconds per call on this app's
+semantics tree, so polling it made the walk crawl. This version drives
+by fixed layout coordinates (iPhone Pro Max, 440x956 pt) with human
+holds, and uses describe-all only at a few checkpoints (quiz choices,
+paywall plans, language menu) with substring label matching.
 """
 import json
 import os
@@ -18,31 +19,26 @@ import sys
 import time
 
 UDID = os.environ["UDID"]
+W, H = 440, 956
 
 
-def run(cmd, timeout=60):
+def run(cmd, timeout=90):
     return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
 
 
-def idb(*args, timeout=60):
-    r = run(["idb", "--udid", UDID, *args], timeout=timeout)
-    if r.returncode != 0:
-        # Older fb-idb wants --udid after the subcommand.
-        r2 = run(["idb", *args, "--udid", UDID], timeout=timeout)
-        if r2.returncode == 0:
-            return r2
-    return r
+def idb(*args, timeout=90):
+    # fb-idb wants --udid after the subcommand.
+    return run(["idb", *args, "--udid", UDID], timeout=timeout)
 
 
 def describe():
-    r = idb("ui", "describe-all", timeout=90)
+    r = idb("ui", "describe-all")
     if r.returncode != 0:
-        print("describe failed:", r.stdout[-300:], r.stderr[-300:], flush=True)
+        print("describe failed:", (r.stdout + r.stderr)[-300:], flush=True)
         return []
     try:
         data = json.loads(r.stdout)
     except Exception:
-        # describe-all may print one JSON object per line.
         data = []
         for line in r.stdout.splitlines():
             line = line.strip()
@@ -71,106 +67,62 @@ def center(e):
     return x + w / 2, y + h / 2
 
 
-def find(elements, text, contains=False):
+def find(elements, text):
+    """Substring match: AX labels are often composite
+    ('Practice, tab, 2 of 5', 'Capital Markets, 34 questions')."""
     out = []
     for e in elements:
-        lab = label_of(e)
-        if (text in lab) if contains else (lab == text):
+        if text in label_of(e):
             x, y, w, h = frame_of(e)
             if w > 0 and h > 0:
                 out.append(e)
     return out
 
 
-def screen_size(elements):
-    w = h = 0
-    for e in elements:
-        x, y, fw, fh = frame_of(e)
-        w = max(w, x + fw)
-        h = max(h, y + fh)
-    return (w or 440), (h or 956)
-
-
 def hold(sec):
     time.sleep(sec)
 
 
-def tap_xy(x, y, settle=1.2, what=""):
+def tap_xy(x, y, settle=1.3, what=""):
     print(f"STEP tap {what} at {x:.0f},{y:.0f}", flush=True)
     r = idb("ui", "tap", str(int(x)), str(int(y)))
     if r.returncode != 0:
-        print("tap failed:", r.stdout[-200:], r.stderr[-200:], flush=True)
+        print("tap failed:", (r.stdout + r.stderr)[-200:], flush=True)
     hold(settle)
 
 
-def tap_label(text, settle=1.4, contains=False, timeout=20):
-    deadline = time.time() + timeout
-    while time.time() < deadline:
-        els = describe()
-        hits = find(els, text, contains)
-        if hits:
-            x, y = center(hits[0])
-            tap_xy(x, y, settle=settle, what=text)
-            return True
-        hold(0.7)
-    print(f"STEP tap-missing: {text}", flush=True)
-    return False
-
-
-def wait_label(text, contains=False, timeout=25):
-    deadline = time.time() + timeout
-    while time.time() < deadline:
-        if find(describe(), text, contains):
-            print(f"STEP visible: {text}", flush=True)
-            return True
-        hold(0.7)
-    print(f"STEP TIMEOUT waiting for: {text}", flush=True)
-    return False
-
-
-def swipe_up(elements=None, dist=380, duration=0.95):
-    w, h = screen_size(elements or describe())
-    x = w / 2
-    y1 = h * 0.68
-    print(f"STEP swipe up {dist} over {duration}s", flush=True)
+def swipe(dist, duration, up=True):
+    x = W / 2
+    y1 = H * 0.68 if up else H * 0.32
+    y2 = y1 - dist if up else y1 + dist
+    print(f"STEP swipe {'up' if up else 'down'} {dist} over {duration}s",
+          flush=True)
     r = idb("ui", "swipe", "--duration", str(duration),
-            str(int(x)), str(int(y1)), str(int(x)), str(int(y1 - dist)))
+            str(int(x)), str(int(y1)), str(int(x)), str(int(y2)))
     if r.returncode != 0:
-        r = idb("ui", "swipe", str(int(x)), str(int(y1)),
-                str(int(x)), str(int(y1 - dist)), "--duration", str(duration))
-    hold(1.1)
+        print("swipe failed:", (r.stdout + r.stderr)[-200:], flush=True)
+    hold(1.15)
 
 
-def swipe_down(dist=480, duration=0.9):
-    w, h = screen_size(describe())
-    x = w / 2
-    y1 = h * 0.32
-    print(f"STEP swipe down {dist} over {duration}s", flush=True)
-    idb("ui", "swipe", "--duration", str(duration),
-        str(int(x)), str(int(y1)), str(int(x)), str(int(y1 + dist)))
-    hold(1.1)
+# Tab bar (440pt wide, 5 tabs).
+TAB = {"Home": (44, 914), "Practice": (132, 914), "Exam": (220, 914),
+       "Review": (308, 914), "Settings": (396, 914)}
 
 
-def tap_visible(text, settle=1.6, contains=False):
-    """Slow-scroll until the label is comfortably in the viewport, tap it."""
-    for _ in range(8):
+def checkpoint(text, timeout=30):
+    """Poll describe (slow) until a label containing text appears."""
+    deadline = time.time() + timeout
+    while time.time() < deadline:
         els = describe()
-        w, h = screen_size(els)
-        hits = find(els, text, contains)
-        if hits:
-            x, y = center(hits[0])
-            if 130 < y < h - 190:
-                hold(1.3)  # let scroll momentum die
-                tap_xy(x, y, settle=settle, what=text)
-                return True
-        swipe_up(els, dist=280, duration=0.8)
-        hold(0.6)
-    print(f"STEP tap-visible FAILED: {text}", flush=True)
-    return False
+        if find(els, text):
+            print(f"STEP checkpoint visible: {text}", flush=True)
+            return els
+        hold(0.5)
+    print(f"STEP checkpoint TIMEOUT: {text}", flush=True)
+    return []
 
 
-def log_plans(where):
-    els = describe()
+def log_plans(els, where):
     plans = [p for p in ["Weekly", "Monthly", "Yearly", "Lifetime"]
              if find(els, p)]
     prices = sorted({label_of(e) for e in els if "$" in label_of(e)})
@@ -178,143 +130,154 @@ def log_plans(where):
           f"welcome={bool(find(els, 'One-time welcome offer'))}", flush=True)
 
 
+def tap_from(els, text, settle=1.6):
+    hits = find(els, text)
+    if not hits:
+        print(f"STEP tap-missing in checkpoint: {text}", flush=True)
+        return False
+    x, y = center(hits[0])
+    tap_xy(x, y, settle=settle, what=text)
+    return True
+
+
 def main():
-    # Start on the Home Screen and tap the app icon, like a person.
+    # Home Screen -> tap the app icon (3rd column, 2nd row on this sim).
     idb("ui", "button", "HOME")
-    hold(2.0)
-    els = describe()
-    print("STEP springboard labels:",
-          [label_of(e) for e in els if label_of(e)][:25], flush=True)
-    if not tap_label("Series 7 & 63", settle=0.5, timeout=15):
-        # Icon label may differ; fall back to launching by bundle id.
-        print("STEP icon not found, launching by bundle id", flush=True)
-        run(["xcrun", "simctl", "launch", UDID,
-             "com.roidnet.series7series63"])
-    if not wait_label("Ready for your exam?", timeout=40):
+    hold(1.6)
+    tap_xy(268, 238, settle=0.4, what="app icon Series 7 & 63")
+    els = checkpoint("Ready for your exam?", timeout=45)
+    if not els:
         print("FATAL home not reached", flush=True)
         return 1
 
     # 1) Home and the category banks.
-    hold(3.4)
-    swipe_up(dist=420, duration=1.0)
-    hold(2.6)
-    swipe_up(dist=400, duration=0.9)
-    hold(2.4)
+    hold(3.2)
+    swipe(420, 1.0)
+    hold(2.5)
+    swipe(400, 0.9)
+    hold(2.3)
 
     # Practice banks: free summary + per-bank free/Pro lock rows.
-    tap_label("Practice", settle=1.8)
-    wait_label("Free ", contains=True, timeout=15)
-    hold(3.2)
-    swipe_up(dist=400, duration=1.0)
-    hold(3.0)
-    swipe_up(dist=330, duration=0.85)
-    hold(2.2)
-    swipe_down(dist=520, duration=0.9)
-    hold(1.0)
-    swipe_down(dist=520, duration=0.95)
-    hold(1.4)
+    tap_xy(*TAB["Practice"], settle=1.9, what="Practice tab")
+    hold(3.1)
+    swipe(400, 1.0)
+    hold(2.9)
+    swipe(330, 0.85)
+    hold(2.1)
 
-    # 2) Open a free bank, answer one question, read the explanation.
-    tap_visible("Capital Markets", settle=1.8)
-    hold(1.2)
-    tap_visible("All questions", settle=2.4)
-    if not wait_label("Question 1 of", contains=True, timeout=10):
-        print("STEP quiz retry", flush=True)
-        tap_visible("All questions", settle=2.4)
-        if not wait_label("Question 1 of", contains=True, timeout=10):
-            print("FATAL quiz did not open", flush=True)
-            return 1
-    hold(4.6)
+    # 2) Free question via Home Continue (same free practice session),
+    # answer it and read the explanation.
+    tap_xy(*TAB["Home"], settle=1.7, what="Home tab")
+    swipe(560, 0.9, up=False)
+    hold(0.9)
+    swipe(560, 0.95, up=False)
+    hold(1.3)
+    tap_xy(220, 333, settle=2.4, what="Continue")
+    els = checkpoint("Question 1 of", timeout=25)
+    if not els:
+        print("FATAL quiz did not open", flush=True)
+        return 1
+    hold(4.2)
 
-    els = describe()
-    w, h = screen_size(els)
     check = find(els, "Check")
-    check_y = center(check[0])[1] if check else h - 120
+    check_y = center(check[0])[1] if check else H - 120
     choices = []
     for e in els:
         x, y, fw, fh = frame_of(e)
         lab = label_of(e)
-        if fw > w * 0.62 and 170 < y < check_y - 50 and lab \
+        if fw > W * 0.62 and 170 < y < check_y - 50 and lab \
                 and not lab.startswith("Question "):
             choices.append((y, e))
     choices.sort(key=lambda t: t[0])
     print("STEP choice candidates:",
           [(round(y), label_of(e)[:40]) for y, e in choices], flush=True)
-    # First wide element is the question text; choices follow it.
     pick = choices[2] if len(choices) >= 3 else (choices[-1] if choices else None)
     if pick is None:
         print("FATAL no answer choices found", flush=True)
         return 1
     x, y = center(pick[1])
     tap_xy(x, y, settle=1.9, what="answer choice")
-    tap_label("Check", settle=2.0)
-    if not wait_label("Explanation", timeout=12):
+    if check:
+        cx, cy = center(check[0])
+        tap_xy(cx, cy, settle=2.0, what="Check")
+    els = checkpoint("Explanation", timeout=20)
+    if not els:
         print("FATAL explanation did not appear", flush=True)
         return 1
-    hold(2.8)
-    swipe_up(dist=360, duration=0.95)
-    hold(4.4)
-    swipe_up(dist=290, duration=0.85)
-    hold(2.8)
+    hold(2.6)
+    swipe(360, 0.95)
+    hold(4.2)
+    swipe(290, 0.85)
+    hold(2.6)
 
-    # Leave the session.
-    if not tap_label("Back", settle=1.8, timeout=6):
-        tap_xy(28, 108, settle=1.8, what="back fallback")
-    hold(1.4)
-    if find(describe(), "End session"):
-        tap_label("End session", settle=2.0)
-    hold(1.6)
+    # Leave the session (back arrow, then End session in the dialog).
+    tap_xy(28, 108, settle=1.9, what="back")
+    hold(1.2)
+    els = describe()
+    if find(els, "End session"):
+        tap_from(els, "End session", settle=2.0)
+    hold(1.5)
 
-    # 3) Locked/limit boundary: today's free mock is used, so starting
-    # another full mock shows the limit and opens the paywall.
-    tap_label("Exam", settle=1.9)
-    wait_label("Exam simulator", timeout=15)
-    hold(3.0)
-    tap_label("Full mock exam", settle=2.8)
-
-    # 4) Paywall with the real plans, then the welcome offer on close.
-    if not (wait_label("free mock exam", contains=True, timeout=12)
-            or wait_label("Unlock everything for your exam", timeout=8)):
+    # 3) Locked/limit: today's free mock is used, so another full mock
+    # shows the limit and opens the paywall.
+    tap_xy(*TAB["Exam"], settle=1.9, what="Exam tab")
+    hold(2.9)
+    # First 'Full mock exam' tile sits under the SIE track header.
+    tap_xy(220, 300, settle=2.8, what="Full mock exam")
+    els = checkpoint("free mock exam", timeout=20)
+    if not els:
+        els = checkpoint("Unlock everything", timeout=12)
+    if not els:
         print("FATAL paywall did not open", flush=True)
         return 1
-    hold(5.2)
-    log_plans("main")
-    swipe_up(dist=420, duration=1.0)
-    hold(3.6)
-    log_plans("main-scrolled")
-    swipe_down(dist=520, duration=0.95)
-    hold(2.6)
-    if find(describe(), "Monthly"):
-        tap_label("Monthly", settle=1.9)
-    tap_label("Close", settle=2.4)
-    if wait_label("One-time welcome offer", timeout=8):
-        hold(4.4)
-        log_plans("welcome")
-        swipe_up(dist=380, duration=0.95)
-        hold(3.2)
-        swipe_down(dist=460, duration=0.9)
-        hold(2.0)
-        tap_label("Close", settle=2.2)
-    hold(1.6)
+
+    # 4) Paywall plans, then the welcome offer on close.
+    hold(4.6)
+    log_plans(els, "main")
+    swipe(420, 1.0)
+    hold(3.4)
+    swipe(520, 0.95, up=False)
+    hold(2.4)
+    els = describe()
+    log_plans(els, "main-top")
+    if find(els, "Monthly"):
+        tap_from(els, "Monthly", settle=1.9)
+        els = describe()
+    if not tap_from(els, "Close", settle=2.4):
+        tap_xy(36, 108, settle=2.4, what="close paywall fallback")
+    els = checkpoint("One-time welcome offer", timeout=14)
+    if els:
+        hold(4.2)
+        log_plans(els, "welcome")
+        swipe(380, 0.95)
+        hold(3.0)
+        swipe(460, 0.9, up=False)
+        hold(1.9)
+        els = describe()
+        if not tap_from(els, "Close", settle=2.2):
+            tap_xy(36, 108, settle=2.2, what="close welcome fallback")
+    hold(1.5)
 
     # 5) Settings and the language picker (English -> Arabic -> English).
-    tap_label("Settings", settle=1.9)
-    wait_label("Language", timeout=15)
-    hold(3.6)
-    tap_label("English", settle=2.2)
-    hold(1.6)
-    if find(describe(), "العربية"):
-        tap_label("العربية", settle=2.6)
-        hold(3.2)
-        tap_label("العربية", settle=2.2)
-        hold(1.3)
-        if find(describe(), "English"):
-            tap_label("English", settle=2.6)
-    hold(2.2)
-    swipe_up(dist=420, duration=1.0)
-    hold(3.6)
+    tap_xy(*TAB["Settings"], settle=1.9, what="Settings tab")
+    els = checkpoint("Language", timeout=20)
+    hold(3.4)
+    if els and tap_from(els, "English", settle=2.2):
+        hold(1.5)
+        els = describe()
+        if find(els, "العربية"):
+            tap_from(els, "العربية", settle=2.6)
+            hold(3.0)
+            els = describe()
+            if tap_from(els, "العربية", settle=2.2):
+                hold(1.2)
+                els = describe()
+                tap_from(els, "English", settle=2.6)
+    hold(2.0)
+    swipe(420, 1.0)
+    hold(3.4)
     print("STEP walk complete", flush=True)
-    hold(2.6)
+    hold(2.4)
     return 0
 
 

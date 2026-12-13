@@ -179,41 +179,38 @@ def main():
         print("STEP icon not found, launching by bundle id", flush=True)
         run(["xcrun", "simctl", "launch", UDID,
              "com.roidnet.series7series63"])
-    els = checkpoint("Ready for your exam?", timeout=45)
+    hold(5.0)  # launch + splash; home is up long before AX answers
+    els = describe()
+    if not find(els, "Ready for your exam?"):
+        els = checkpoint("Ready for your exam?", timeout=30)
     if not els:
         print("FATAL home not reached", flush=True)
         stop_recording()
         return 1
 
     # 1) Home and the category banks.
-    hold(3.2)
-    swipe(420, 1.0)
-    hold(2.5)
-    swipe(400, 0.9)
-    hold(2.3)
+    hold(2.8)
+    swipe(460, 0.85)
+    hold(2.6)
 
     # Practice banks: free summary + per-bank free/Pro lock rows.
-    tap_xy(*TAB["Practice"], settle=1.9, what="Practice tab")
-    hold(3.1)
-    swipe(400, 1.0)
+    tap_xy(*TAB["Practice"], settle=1.6, what="Practice tab")
     hold(2.9)
-    swipe(330, 0.85)
-    hold(2.1)
+    swipe(430, 0.9)
+    hold(2.8)
 
     # 2) Free question via Home Continue (same free practice session),
     # answer it and read the explanation.
     tap_xy(*TAB["Home"], settle=1.7, what="Home tab")
-    swipe(560, 0.9, up=False)
-    hold(0.9)
-    swipe(560, 0.95, up=False)
-    hold(1.3)
+    swipe(620, 0.85, up=False)
+    hold(1.1)
     tap_xy(220, 333, settle=2.4, what="Continue")
     els = checkpoint("Question 1 of", timeout=25)
     if not els:
         print("FATAL quiz did not open", flush=True)
         stop_recording()
         return 1
-    hold(4.2)
+    hold(3.6)
 
     check = find(els, "Check")
     check_y = center(check[0])[1] if check else H - 120
@@ -242,11 +239,9 @@ def main():
         print("FATAL explanation did not appear", flush=True)
         stop_recording()
         return 1
-    hold(2.6)
-    swipe(360, 0.95)
-    hold(4.2)
-    swipe(290, 0.85)
-    hold(2.6)
+    hold(2.2)
+    swipe(400, 0.9)
+    hold(4.0)
 
     # Leave the session (back arrow, then End session in the dialog).
     tap_xy(28, 108, settle=1.9, what="back")
@@ -258,10 +253,13 @@ def main():
 
     # 3) Locked/limit: today's free mock is used, so another full mock
     # shows the limit and opens the paywall.
-    tap_xy(*TAB["Exam"], settle=1.9, what="Exam tab")
-    hold(2.9)
-    # First 'Full mock exam' tile sits under the SIE track header.
-    tap_xy(220, 300, settle=2.8, what="Full mock exam")
+    tap_xy(*TAB["Exam"], settle=1.7, what="Exam tab")
+    hold(2.6)
+    els = describe()
+    print("STEP exam labels:",
+          [label_of(e)[:50] for e in els if label_of(e)][:20], flush=True)
+    if not tap_from(els, "Full mock exam", settle=2.8):
+        tap_xy(220, 340, settle=2.8, what="Full mock exam fallback")
     els = checkpoint("free mock exam", timeout=20)
     if not els:
         els = checkpoint("Unlock everything", timeout=12)
@@ -271,10 +269,10 @@ def main():
         return 1
 
     # 4) Paywall plans, then the welcome offer on close.
-    hold(4.6)
+    hold(3.8)
     log_plans(els, "main")
-    swipe(420, 1.0)
-    hold(3.4)
+    swipe(430, 0.9)
+    hold(3.0)
     swipe(520, 0.95, up=False)
     hold(2.4)
     els = describe()
@@ -286,10 +284,10 @@ def main():
         tap_xy(36, 108, settle=2.4, what="close paywall fallback")
     els = checkpoint("One-time welcome offer", timeout=14)
     if els:
-        hold(4.2)
+        hold(3.6)
         log_plans(els, "welcome")
-        swipe(380, 0.95)
-        hold(3.0)
+        swipe(390, 0.9)
+        hold(2.7)
         swipe(460, 0.9, up=False)
         hold(1.9)
         els = describe()
@@ -313,8 +311,8 @@ def main():
                 els = describe()
                 tap_from(els, "English", settle=2.6)
     hold(2.0)
-    swipe(420, 1.0)
-    hold(3.4)
+    swipe(430, 0.9)
+    hold(3.0)
     print("STEP walk complete", flush=True)
     hold(2.4)
     stop_recording()

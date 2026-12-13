@@ -140,14 +140,49 @@ def tap_from(els, text, settle=1.6):
     return True
 
 
+REC = None
+
+
+def start_recording():
+    global REC
+    REC = subprocess.Popen(
+        ["xcrun", "simctl", "io", UDID, "recordVideo", "--codec=h264",
+         "/tmp/review_raw.mov"])
+    hold(1.4)
+    print("STEP recording started", flush=True)
+
+
+def stop_recording():
+    if REC is not None:
+        REC.send_signal(2)  # SIGINT finalizes the .mov
+        try:
+            REC.wait(timeout=30)
+        except Exception:
+            REC.kill()
+    print("STEP recording stopped", flush=True)
+
+
 def main():
-    # Home Screen -> tap the app icon (3rd column, 2nd row on this sim).
+    # Locate the app icon on the Home Screen BEFORE recording starts, so
+    # the video opens on the springboard and taps the right icon.
     idb("ui", "button", "HOME")
-    hold(1.6)
-    tap_xy(268, 238, settle=0.4, what="app icon Series 7 & 63")
+    hold(1.8)
+    els = describe()
+    print("STEP springboard labels:",
+          [label_of(e) for e in els if label_of(e)][:25], flush=True)
+    icon = find(els, "Series 7")
+    start_recording()
+    if icon:
+        x, y = center(icon[0])
+        tap_xy(x, y, settle=0.4, what="app icon Series 7 & 63")
+    else:
+        print("STEP icon not found, launching by bundle id", flush=True)
+        run(["xcrun", "simctl", "launch", UDID,
+             "com.roidnet.series7series63"])
     els = checkpoint("Ready for your exam?", timeout=45)
     if not els:
         print("FATAL home not reached", flush=True)
+        stop_recording()
         return 1
 
     # 1) Home and the category banks.
@@ -176,6 +211,7 @@ def main():
     els = checkpoint("Question 1 of", timeout=25)
     if not els:
         print("FATAL quiz did not open", flush=True)
+        stop_recording()
         return 1
     hold(4.2)
 
@@ -194,6 +230,7 @@ def main():
     pick = choices[2] if len(choices) >= 3 else (choices[-1] if choices else None)
     if pick is None:
         print("FATAL no answer choices found", flush=True)
+        stop_recording()
         return 1
     x, y = center(pick[1])
     tap_xy(x, y, settle=1.9, what="answer choice")
@@ -203,6 +240,7 @@ def main():
     els = checkpoint("Explanation", timeout=20)
     if not els:
         print("FATAL explanation did not appear", flush=True)
+        stop_recording()
         return 1
     hold(2.6)
     swipe(360, 0.95)
@@ -229,6 +267,7 @@ def main():
         els = checkpoint("Unlock everything", timeout=12)
     if not els:
         print("FATAL paywall did not open", flush=True)
+        stop_recording()
         return 1
 
     # 4) Paywall plans, then the welcome offer on close.
@@ -278,6 +317,7 @@ def main():
     hold(3.4)
     print("STEP walk complete", flush=True)
     hold(2.4)
+    stop_recording()
     return 0
 
 

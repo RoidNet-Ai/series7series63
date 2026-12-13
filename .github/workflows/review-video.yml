@@ -1,0 +1,141 @@
+name: App Review screen recording (iOS simulator)
+
+# Records a human-paced walk of the app for the App Review Resolution
+# Center (Guideline 2.1 information request): home/banks, a free question
+# answered with its explanation, the locked/Pro boundary, the paywall, and
+# Settings/language. The walk itself is .github/ci/review_video_test.dart;
+# this workflow records the simulator screen around it, trims the build
+# time off the head, compresses to MP4, uploads it as an artifact and sends
+# it to the Telegram group with the same mechanism as send_apk.yml.
+# It changes no store state and submits nothing.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  record:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Prepare walk test
+        run: |
+          mkdir -p integration_test
+          cp .github/ci/review_video_test.dart integration_test/review_video_test.dart
+          flutter pub get
+
+      # Same ad-host block as ios-screenshots.yml, minus api.revenuecat.com:
+      # ads/UMP/ATT stay out of the recording, but RevenueCat must be
+      # reachable so the paywall can load the real plans.
+      - name: Block ad hosts (not RevenueCat)
+        run: |
+          sudo sh -c 'printf "127.0.0.1 googleads.g.doubleclick.net\n127.0.0.1 pagead2.googlesyndication.com\n127.0.0.1 googleads4.g.doubleclick.net\n127.0.0.1 www.googleadservices.com\n127.0.0.1 admob-gmats.uc.r.appspot.com\n127.0.0.1 fundingchoicesmessages.google.com\n" >> /etc/hosts'
+
+      - name: Boot iPhone simulator
+        run: |
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone [0-9]+ Pro Max" | tail -1 | sed -E 's/^ *(.*) \(([0-9A-F-]{36})\).*/\2/')
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl list devices available | grep -E "iPhone [0-9]+ Pro Max" | tail -1
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b || sleep 30
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
+
+      # Warm the native build so the recorded flutter-test run launches the
+      # app quickly; the head trim below removes whatever build time is left.
+      - name: Prebuild (simulator, debug)
+        env:
+          RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
+        run: |
+          if [ -z "$RC_IOS_KEY" ]; then echo "::warning::RC_IOS_KEY secret is empty; paywall plans cannot load"; fi
+          flutter build ios --simulator --debug --dart-define=RC_IOS_KEY="$RC_IOS_KEY"
+
+      - name: Record walk
+        env:
+          RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
+        run: |
+          mkdir -p out
+          rm -f /tmp/review_raw.mov /tmp/launch_epoch.txt
+          xcrun simctl io "$UDID" recordVideo --codec=h264 /tmp/review_raw.mov &
+          REC_PID=$!
+          REC_START=$(date +%s)
+          echo "recording pid=$REC_PID start=$REC_START"
+          sleep 2
+          # Poll for the app process so the head trim can start the video
+          # just before the app opens instead of showing build time.
+          (
+            for i in $(seq 1 600); do
+              if xcrun simctl spawn "$UDID" launchctl list 2>/dev/null | grep -q "com.roidnet.series7series63"; then
+                date +%s > /tmp/launch_epoch.txt
+                break
+              fi
+              sleep 0.5
+            done
+          ) &
+          POLL_PID=$!
+          set +e
+          perl -e 'alarm 900; exec @ARGV' flutter test integration_test/review_video_test.dart -d "$UDID" --dart-define=RC_IOS_KEY="$RC_IOS_KEY" 2>&1 | tee out/walk.log
+          TEST_RC=${PIPESTATUS[0]}
+          set -e
+          echo "flutter test rc=$TEST_RC"
+          sleep 2
+          kill -INT "$REC_PID" || true
+          wait "$REC_PID" || true
+          kill "$POLL_PID" 2>/dev/null || true
+          ls -la /tmp/review_raw.mov
+          echo "REC_START=$REC_START" >> "$GITHUB_ENV"
+          if [ -f /tmp/launch_epoch.txt ]; then echo "LAUNCH_EPOCH=$(cat /tmp/launch_epoch.txt)" >> "$GITHUB_ENV"; fi
+          grep -E "STEP|PAYWALL" out/walk.log || true
+          if [ "$TEST_RC" != "0" ]; then echo "::error::walk test failed rc=$TEST_RC"; exit 1; fi
+
+      - name: Trim, compress, verify
+        run: |
+          command -v ffmpeg >/dev/null || brew install ffmpeg
+          RAW_DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/review_raw.mov)
+          echo "raw duration=$RAW_DUR"
+          START=0
+          if [ -n "${LAUNCH_EPOCH:-}" ]; then
+            START=$((LAUNCH_EPOCH - REC_START - 1))
+            if [ "$START" -lt 0 ]; then START=0; fi
+          fi
+          echo "trim start=${START}s"
+          # Drop the last 1.5s (test teardown) and scale to a readable,
+          # upload-friendly size.
+          ffmpeg -y -ss "$START" -i /tmp/review_raw.mov -vf "scale=720:-2" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -movflags +faststart -an out/series7series63-app-review.mp4
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/series7series63-app-review.mp4)
+          SIZE=$(stat -f%z out/series7series63-app-review.mp4)
+          echo "VIDEO duration=${DUR}s size=${SIZE} bytes"
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 out/series7series63-app-review.mp4
+          # Frames across the walk so the content can be verified at a glance.
+          for t in 5 20 40 60 80 100; do
+            ffmpeg -y -v error -ss "$t" -i out/series7series63-app-review.mp4 -frames:v 1 "out/frame-${t}s.jpg" || true
+          done
+          ls -la out/
+          echo "VIDEO_DUR=$DUR" >> "$GITHUB_ENV"
+          echo "VIDEO_SIZE=$SIZE" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: app-review-video
+          path: out/
+          if-no-files-found: error
+          retention-days: 14
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Send video to Telegram
+        env:
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          TELEGRAM_SESSION: ${{ secrets.TELEGRAM_SESSION }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install --quiet telethon
+          python .github/scripts/send_to_telegram.py "out/series7series63-app-review.mp4" "🎬 series7series63 1.0.1+18 — App Review screen recording (Guideline 2.1) · ${VIDEO_DUR}s · home/banks → free question + explanation → locked/Pro → paywall → settings/language. Upload this file in Resolution Center."

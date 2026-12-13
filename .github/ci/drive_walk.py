@@ -149,6 +149,7 @@ def start_recording():
         ["xcrun", "simctl", "io", UDID, "recordVideo", "--codec=h264",
          "/tmp/review_raw.mov"])
     hold(1.4)
+    print(f"REC_START_EPOCH={time.time():.2f}", flush=True)
     print("STEP recording started", flush=True)
 
 
@@ -183,6 +184,7 @@ def main():
     els = describe()
     if not find(els, "Ready for your exam?"):
         els = checkpoint("Ready for your exam?", timeout=30)
+    print(f"HOME_EPOCH={time.time():.2f}", flush=True)
     if not els:
         print("FATAL home not reached", flush=True)
         stop_recording()
@@ -247,9 +249,27 @@ def main():
     tap_xy(28, 108, settle=1.9, what="back")
     hold(1.2)
     els = describe()
-    if find(els, "End session"):
-        tap_from(els, "End session", settle=2.0)
+    print("STEP quit dialog elements:",
+          [(label_of(e)[:40], [round(v) for v in frame_of(e)])
+           for e in els if label_of(e)], flush=True)
+    exact = [e for e in els if label_of(e) == "End session"]
+    if exact:
+        x, y = center(exact[0])
+        tap_xy(x, y, settle=2.0, what="End session exact")
+    elif find(els, "End session"):
+        # Dialog actions sit side by side; End session is the right one.
+        tap_xy(332, 538, settle=2.0, what="End session dialog button")
     hold(1.5)
+    els = describe()
+    if find(els, "Question 1 of"):
+        print("STEP still in quiz after End session, retrying back", flush=True)
+        tap_xy(28, 108, settle=1.9, what="back retry")
+        hold(1.2)
+        els = describe()
+        exact = [e for e in els if label_of(e) == "End session"]
+        if exact:
+            x, y = center(exact[0])
+            tap_xy(x, y, settle=2.0, what="End session exact retry")
 
     # 3) Locked/limit: today's free mock is used, so another full mock
     # shows the limit and opens the paywall.
@@ -313,6 +333,7 @@ def main():
     hold(2.0)
     swipe(430, 0.9)
     hold(3.0)
+    print(f"END_EPOCH={time.time():.2f}", flush=True)
     print("STEP walk complete", flush=True)
     hold(2.4)
     stop_recording()

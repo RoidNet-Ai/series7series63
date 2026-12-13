@@ -116,7 +116,18 @@ jobs:
           command -v ffmpeg >/dev/null || brew install ffmpeg
           RAW_DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/review_raw.mov)
           echo "raw duration=$RAW_DUR"
-          ffmpeg -y -i /tmp/review_raw.mov -vf "scale=720:-2" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -movflags +faststart -an out/series7series63-app-review.mp4
+          # Trim the head to just before the app opened (springboard +
+          # launch), using the driver's epoch markers, so there is no
+          # blank/static head however long AX took to answer.
+          REC_MS=$(grep -oE "REC_START_EPOCH=[0-9.]+" out/walk.log | tail -1 | cut -d= -f2)
+          HOME_MS=$(grep -oE "HOME_EPOCH=[0-9.]+" out/walk.log | tail -1 | cut -d= -f2)
+          END_MS=$(grep -oE "END_EPOCH=[0-9.]+" out/walk.log | tail -1 | cut -d= -f2)
+          echo "rec=$REC_MS home=$HOME_MS end=$END_MS"
+          read START CLIP_DUR <<EOF
+          $(python3 -c "rec=float('$REC_MS'); home=float('$HOME_MS'); end=float('$END_MS'); start=max(0, home-rec-7); print(f'{start:.2f} {end-home+9:.2f}')")
+          EOF
+          echo "trim start=${START}s clip=${CLIP_DUR}s"
+          ffmpeg -y -ss "$START" -i /tmp/review_raw.mov -t "$CLIP_DUR" -vf "scale=720:-2" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -movflags +faststart -an out/series7series63-app-review.mp4
           DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/series7series63-app-review.mp4)
           SIZE=$(stat -f%z out/series7series63-app-review.mp4)
           echo "VIDEO duration=${DUR}s size=${SIZE} bytes"

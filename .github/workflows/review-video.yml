@@ -45,6 +45,17 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b || sleep 30
           xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
 
+      # Warm the native build so the recorded flutter-test run launches the
+      # app quickly; the epoch trim removes whatever build time is left.
+      # (Without it the test build alone exceeded the alarm in run
+      # 49114928432.)
+      - name: Prebuild (simulator, debug)
+        env:
+          RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
+        run: |
+          if [ -z "$RC_IOS_KEY" ]; then echo "::warning::RC_IOS_KEY secret is empty; paywall plans cannot load"; fi
+          flutter build ios --simulator --debug --dart-define=RC_IOS_KEY="$RC_IOS_KEY"
+
       - name: Record walk
         env:
           RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}
@@ -57,7 +68,7 @@ jobs:
           echo "recording pid=$REC_PID start=$REC_START"
           sleep 2
           set +e
-          perl -e 'alarm 900; exec @ARGV' flutter test integration_test/review_video_test.dart -d "$UDID" --dart-define=RC_IOS_KEY="$RC_IOS_KEY" 2>&1 | tee out/walk.log
+          perl -e 'alarm 1500; exec @ARGV' flutter test integration_test/review_video_test.dart -d "$UDID" --dart-define=RC_IOS_KEY="$RC_IOS_KEY" 2>&1 | tee out/walk.log
           TEST_RC=${PIPESTATUS[0]}
           set -e
           echo "flutter test rc=$TEST_RC"

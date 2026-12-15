@@ -61,14 +61,23 @@ def desc_ok(locale, desc):
 
 def availability(app):
     """Return (exists, total, available, tur, usa, new_territories)."""
-    st, d = call('GET', f'/v2/apps/{app}/appAvailability')
-    data = d.get('data')
-    if st != 200 or not data:
+    data = None
+    for path in (f'/v2/appAvailabilities/{app}',
+                 f'/v1/apps/{app}/appAvailabilityV2',
+                 f'/v2/apps/{app}/appAvailability'):
+        st, d = call('GET', path)
+        if st == 200 and d.get('data'):
+            data = d['data']; print('AVAILABILITY_PATH', path); break
+    if not data:
         return (False, 0, 0, False, False, None)
     attrs = data.get('attributes') or {}
     print('AVAILABILITY id=', data['id'], 'attrs=', attrs)
-    tas = getall(f"/v2/appAvailabilities/{data['id']}/territoryAvailabilities",
-                 limit=200)
+    tas = []
+    for path in (f"/v2/appAvailabilities/{data['id']}/territoryAvailabilities",
+                 f"/v1/appAvailabilities/{data['id']}/territoryAvailabilities"):
+        tas = getall(path, limit=200)
+        if tas:
+            print('TA_PATH', path); break
     total = len(tas)
     avail = [t for t in tas if (t.get('attributes') or {}).get('available')]
     codes = set()
@@ -76,7 +85,6 @@ def availability(app):
         rel = ((t.get('relationships') or {}).get('territory') or {}).get('data') or {}
         if rel.get('id'):
             codes.add(rel['id'])
-    # territory id may only be in attributes on some shapes; print sample
     if tas:
         print('TA_SAMPLE', json.dumps(tas[0])[:600])
     return (True, total, len(avail), 'TUR' in codes, 'USA' in codes,
@@ -148,9 +156,9 @@ for kind, detail in problems:
         rel_data = []
         for t in terrs:
             tid = t['id']
-            rel_data.append({'type': 'territoryAvailabilities', 'id': tid})
+            rel_data.append({'type': 'territoryAvailabilities', 'id': '${' + tid + '}'})
             included.append({
-                'type': 'territoryAvailabilities', 'id': tid,
+                'type': 'territoryAvailabilities', 'id': '${' + tid + '}',
                 'attributes': {'available': True},
                 'relationships': {'territory': {
                     'data': {'type': 'territories', 'id': tid}}}})

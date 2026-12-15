@@ -7,7 +7,7 @@ appAvailability. Verifies on the current version, via ASC API only:
    (incl. TUR/USA); 3) releaseType == MANUAL.
 Modes: inspect | apply. Apply fixes only those gaps, never withdraws the
 version, never touches prices/products; prints Apple errors verbatim."""
-import os, sys, time, json
+import os, sys, time, json, base64
 import jwt, requests
 MODE = sys.argv[1] if len(sys.argv) > 1 else 'inspect'
 VERSION = sys.argv[2] if len(sys.argv) > 2 else '1.0.1'
@@ -85,6 +85,12 @@ def availability(app):
         rel = ((t.get('relationships') or {}).get('territory') or {}).get('data') or {}
         if rel.get('id'):
             codes.add(rel['id'])
+        else:  # id is base64 JSON {s: appId, t: territory}
+            try:
+                pad = '=' * (-len(t['id']) % 4)
+                codes.add(json.loads(base64.b64decode(t['id'] + pad))['t'])
+            except Exception:
+                pass
     if tas:
         print('TA_SAMPLE', json.dumps(tas[0])[:600])
     return (True, total, len(avail), 'TUR' in codes, 'USA' in codes,

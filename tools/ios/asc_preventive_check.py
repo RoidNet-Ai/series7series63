@@ -61,13 +61,13 @@ def desc_ok(locale, desc):
 
 def availability(app):
     """Return (exists, total, available, tur, usa, new_territories)."""
-    st, d = call('GET', f'/v1/apps/{app}/appAvailability')
+    st, d = call('GET', f'/v2/apps/{app}/appAvailability')
     data = d.get('data')
     if st != 200 or not data:
         return (False, 0, 0, False, False, None)
     attrs = data.get('attributes') or {}
     print('AVAILABILITY id=', data['id'], 'attrs=', attrs)
-    tas = getall(f"/v1/appAvailabilities/{data['id']}/territoryAvailabilities",
+    tas = getall(f"/v2/appAvailabilities/{data['id']}/territoryAvailabilities",
                  limit=200)
     total = len(tas)
     avail = [t for t in tas if (t.get('attributes') or {}).get('available')]
@@ -154,7 +154,7 @@ for kind, detail in problems:
                 'attributes': {'available': True},
                 'relationships': {'territory': {
                     'data': {'type': 'territories', 'id': tid}}}})
-        st, _ = call('POST', '/v1/appAvailabilities', {
+        st, _ = call('POST', '/v2/appAvailabilities', {
             'data': {'type': 'appAvailabilities',
                      'attributes': {'availableInNewTerritories': True},
                      'relationships': {

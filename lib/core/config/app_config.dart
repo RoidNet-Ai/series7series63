@@ -1,3 +1,5 @@
+import '../ads/ad_config.dart';
+
 /// One FINRA / NASAA exam the app prepares for. Figures come from the
 /// official exam pages (finra.org qualification exams).
 class ExamTrack {
@@ -48,7 +50,7 @@ class AppConfig {
   static const int freePracticePerDay = 25;
 
   /// Banner ads show only when AdMob unit ids are passed at build time.
-  static const bool adsEnabled = true;
+  static bool get adsEnabled => AdConfig.isConfigured;
   static const bool iapEnabled = true;
 
   /// Numeric App Store id, filled once App Store Connect confirms the app

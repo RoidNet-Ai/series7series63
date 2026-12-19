@@ -1,6 +1,5 @@
 import 'dart:io' show Platform;
 
-import 'package:app_tracking_transparency/app_tracking_transparency.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
@@ -67,11 +66,7 @@ Future<void> main() async {
       if (attempt == 0 && Platform.isIOS) {
         // Apple needs the app active before the tracking prompt; ask once.
         await Future<void>.delayed(const Duration(milliseconds: 1200));
-        try {
-          await AppTrackingTransparency.requestTrackingAuthorization();
-        } catch (_) {
-          // Not available on this iOS version: ads still start.
-        }
+
       }
       try {
         await MobileAds.instance.initialize();

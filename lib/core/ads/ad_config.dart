@@ -8,11 +8,6 @@ import 'package:flutter/foundation.dart';
 class AdConfig {
   AdConfig._();
 
-  // Google's public test banner unit IDs.
-  static const String _testBannerAndroid =
-      'ca-app-pub-3940256099942544/6300978111';
-  static const String _testBannerIos = 'ca-app-pub-3940256099942544/2934735716';
-
   static const String _prodBannerAndroid = String.fromEnvironment(
     'ADMOB_BANNER_ANDROID',
   );
@@ -28,7 +23,7 @@ class AdConfig {
   /// Empty when no unit id is configured for this build.
   static String get bannerUnitId => kReleaseMode
       ? (_ios ? _prodBannerIos : _prodBannerAndroid)
-      : (_ios ? _testBannerIos : _testBannerAndroid);
+      : (_testBannerIos);
 
   // Interstitial, app open, rewarded, native: real ids from CI secrets via
   // dart-define; debug builds use Google's test units; empty = format off.
@@ -49,43 +44,33 @@ class AdConfig {
   static const String _prodNativeIos =
       String.fromEnvironment('ADMOB_NATIVE_IOS');
 
-  static const String _testInterAndroid =
-      'ca-app-pub-3940256099942544/1033173712';
-  static const String _testInterIos = 'ca-app-pub-3940256099942544/4411468910';
-  static const String _testAppopenAndroid =
-      'ca-app-pub-3940256099942544/9257395921';
-  static const String _testAppopenIos =
-      'ca-app-pub-3940256099942544/5575463023';
-  static const String _testRewardedAndroid =
-      'ca-app-pub-3940256099942544/5224354917';
-  static const String _testRewardedIos =
-      'ca-app-pub-3940256099942544/1712485313';
-  static const String _testNativeAndroid =
-      'ca-app-pub-3940256099942544/2247696110';
-  static const String _testNativeIos = 'ca-app-pub-3940256099942544/3986624511';
-
   static String get interstitialUnitId {
     if (kReleaseMode) return _ios ? _prodInterIos : _prodInterAndroid;
-    return _ios ? _testInterIos : _testInterAndroid;
+    return _testInterIos;
   }
 
   static String get appOpenUnitId {
     if (kReleaseMode) return _ios ? _prodAppopenIos : _prodAppopenAndroid;
-    return _ios ? _testAppopenIos : _testAppopenAndroid;
+    return _testAppopenIos;
   }
 
   static String get rewardedUnitId {
     if (kReleaseMode) return _ios ? _prodRewardedIos : _prodRewardedAndroid;
-    return _ios ? _testRewardedIos : _testRewardedAndroid;
+    return _testRewardedIos;
   }
 
   static String get nativeUnitId {
     if (kReleaseMode) return _ios ? _prodNativeIos : _prodNativeAndroid;
-    return _ios ? _testNativeIos : _testNativeAndroid;
+    return _testNativeIos;
   }
 
   static bool get hasInterstitial => interstitialUnitId.isNotEmpty;
   static bool get hasAppOpen => appOpenUnitId.isNotEmpty;
   static bool get hasRewarded => rewardedUnitId.isNotEmpty;
   static bool get hasNative => nativeUnitId.isNotEmpty;
+
+  /// True only when a real unit id is configured for this build.
+  /// No test id is ever used as a fallback: without a real unit the app
+  /// shows no ads at all.
+  static bool get isConfigured => bannerUnitId.isNotEmpty;
 }

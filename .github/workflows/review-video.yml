@@ -15,6 +15,10 @@ name: App Review screen recording (iOS simulator, external drive)
 on:
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
 jobs:
   record:
     runs-on: macos-latest

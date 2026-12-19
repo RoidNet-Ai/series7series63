@@ -21,9 +21,7 @@ class AdConfig {
   static bool get _ios => defaultTargetPlatform == TargetPlatform.iOS;
 
   /// Empty when no unit id is configured for this build.
-  static String get bannerUnitId => kReleaseMode
-      ? (_ios ? _prodBannerIos : _prodBannerAndroid)
-      : (_testBannerIos);
+  static String get bannerUnitId => _ios ? _prodBannerIos : _prodBannerAndroid;
 
   // Interstitial, app open, rewarded, native: real ids from CI secrets via
   // dart-define; debug builds use Google's test units; empty = format off.
@@ -46,22 +44,22 @@ class AdConfig {
 
   static String get interstitialUnitId {
     if (kReleaseMode) return _ios ? _prodInterIos : _prodInterAndroid;
-    return _testInterIos;
+    return '';
   }
 
   static String get appOpenUnitId {
     if (kReleaseMode) return _ios ? _prodAppopenIos : _prodAppopenAndroid;
-    return _testAppopenIos;
+    return '';
   }
 
   static String get rewardedUnitId {
     if (kReleaseMode) return _ios ? _prodRewardedIos : _prodRewardedAndroid;
-    return _testRewardedIos;
+    return '';
   }
 
   static String get nativeUnitId {
     if (kReleaseMode) return _ios ? _prodNativeIos : _prodNativeAndroid;
-    return _testNativeIos;
+    return '';
   }
 
   static bool get hasInterstitial => interstitialUnitId.isNotEmpty;

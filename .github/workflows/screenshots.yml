@@ -24,12 +24,32 @@ jobs:
           mkdir -p test/fonts
           curl -sL -o test/fonts/Roboto-Regular.ttf \
             https://github.com/googlefonts/roboto/raw/main/src/hinted/Roboto-Regular.ttf || true
+      # Every language the app declares, in one run, with the count checked.
+      # This job used to run the harness with neither STORE_SHOTS set nor a
+      # language named: the harness is skipped without STORE_SHOTS, so the job
+      # succeeded having shot nothing, and a run that did shoot would have
+      # produced English whatever the app ships.
       - name: Render screenshots
-        run: flutter test test/screenshot_test.dart --update-goldens
+        run: |
+          set -e
+          for LANG in en ar; do
+            echo "::group::capture $LANG"
+            STORE_SHOTS=1 flutter test test/screenshot_test.dart --update-goldens \
+              --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log
+            grep -q "store shots: lang=$LANG frames=10" /tmp/shots_$LANG.log || {
+              echo "::error::the $LANG capture did not report ten frames for lang=$LANG"
+              exit 1
+            }
+            echo "::endgroup::"
+          done
+      - name: Frame the captures
+        run: python3 store/make_framed.py
       - uses: actions/upload-artifact@v4
         with:
           name: series7series63-screenshots
-          path: test/screenshots/
+          path: |
+            test/screenshots/
+            store/screenshots/framed/
       - name: Send screenshots to Telegram
         if: ${{ inputs.send_telegram }}
         env:

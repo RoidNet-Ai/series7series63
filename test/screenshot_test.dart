@@ -25,6 +25,22 @@ import 'package:shared_preferences/shared_preferences.dart';
 const _lang = String.fromEnvironment('SHOT_LANG', defaultValue: 'en');
 final _dir = _lang == 'en' ? 'screenshots' : 'screenshots/$_lang';
 
+/// Frames this run wrote. Printed at the end, so a run that drew one language
+/// or stopped halfway cannot read as a complete set.
+var _frames = 0;
+
+/// What a choice looks like once the app has rendered it. A Latin run inside
+/// an RTL paragraph is wrapped in U+2066...U+2069 by isolateRun, so the
+/// rendered string is not the bank string and find.text cannot match it.
+/// Strip the isolates and compare the words.
+String _stripIsolates(String s) =>
+    s.replaceAll(RegExp('[\u2066-\u2069\u200e\u200f]'), '');
+
+Finder _choice(String text) => find.byWidgetPredicate(
+      (w) => w is Text && _stripIsolates(w.data ?? '') == text,
+      description: 'choice "$text"',
+    );
+
 Future<void> _loadFonts() async {
   final files = {
     'Roboto': 'test/fonts/Roboto-Regular.ttf',
@@ -79,12 +95,42 @@ Future<void> _pumpScreen(
       ),
     ),
   );
-  // Question bank loads over real async IO; give it time before settling.
-  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 6)));
-  await tester.pumpAndSettle();
-  await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 4)));
-  await tester.pumpAndSettle();
+  await _settle(tester);
 }
+
+/// A store frame is taken from a settled app.
+///
+/// The bank loads over real async IO and one provider reads every category
+/// asset, so a fixed delay can settle the screen while a provider is still in
+/// flight: that is how a frame ended up showing "25 of 0 questions answered"
+/// beside a 0% ring. Wait until the text has stopped changing, and fail the
+/// run if that never happens rather than photograph a loading state.
+///
+/// Text, not spinners: the ad card keeps one forever in a test with no ad to
+/// fill it, and that spinner says nothing about the app's own state.
+Future<void> _settle(WidgetTester tester, {int rounds = 60}) async {
+  var previous = '';
+  var stable = 0;
+  for (var i = 0; i < rounds; i++) {
+    await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 200)));
+    await tester.pumpAndSettle();
+    final now = _textTree(tester);
+    if (now == previous) {
+      if (++stable >= 2) return;
+    } else {
+      stable = 0;
+    }
+    previous = now;
+  }
+  fail('screen did not settle after ${rounds * 200}ms: a frame taken now '
+      'would photograph a loading state');
+}
+
+String _textTree(WidgetTester tester) => tester
+    .widgetList<Text>(find.byType(Text))
+    .map((t) => t.data ?? '')
+    .join('\u0001');
 
 Future<void> _snap(
   WidgetTester tester,
@@ -94,10 +140,15 @@ Future<void> _snap(
   Brightness brightness = Brightness.light,
 }) async {
   await _pumpScreen(tester, child, prefs, brightness: brightness);
+  await _write(tester, name);
+}
+
+Future<void> _write(WidgetTester tester, String name) async {
   await expectLater(
     find.byType(MaterialApp),
     matchesGoldenFile('$_dir/$name.png'),
   );
+  _frames++;
 }
 
 void main() {
@@ -174,22 +225,16 @@ void main() {
     await _pumpScreen(tester, QuizPage(config: quiz), prefs);
     final q = qs.first;
     final wrong = (q.answerIndex + 1) % q.choices.length;
-    await tester.tap(find.text(q.choices[wrong]));
+    await tester.tap(_choice(q.choices[wrong]));
     await tester.pumpAndSettle();
     await tester.tap(find.byType(FilledButton));
     await tester.pumpAndSettle();
-    await expectLater(
-      find.byType(MaterialApp),
-      matchesGoldenFile('$_dir/02_quiz_answered.png'),
-    );
+    await _write(tester, '02_quiz_answered');
 
     // Scroll the body so the explanation card and source chip lead the frame.
     await tester.drag(find.byType(ListView).first, const Offset(0, -560));
     await tester.pumpAndSettle();
-    await expectLater(
-      find.byType(MaterialApp),
-      matchesGoldenFile('$_dir/03_explanation.png'),
-    );
+    await _write(tester, '03_explanation');
 
     // Series 7 calculation question, answered correctly.
     final opts = await repo.questionsFor('s7_options');
@@ -201,14 +246,11 @@ void main() {
       categoryId: 's7_options',
     );
     await _pumpScreen(tester, QuizPage(key: UniqueKey(), config: calcQuiz), prefs);
-    await tester.tap(find.text(calc.first.choices[calc.first.answerIndex]));
+    await tester.tap(_choice(calc.first.choices[calc.first.answerIndex]));
     await tester.pumpAndSettle();
     await tester.tap(find.byType(FilledButton));
     await tester.pumpAndSettle();
-    await expectLater(
-      find.byType(MaterialApp),
-      matchesGoldenFile('$_dir/06_series7_options.png'),
-    );
+    await _write(tester, '06_series7_options');
 
     await _snap(tester, const ExamPage(), prefs, '04_exam');
     await _snap(tester, const StatsPage(), prefs, '05_stats');
@@ -216,10 +258,7 @@ void main() {
     // Dark quiz question (settings page overflows in golden layout).
     await _pumpScreen(tester, QuizPage(key: UniqueKey(), config: quiz), prefs,
         brightness: Brightness.dark);
-    await expectLater(
-      find.byType(MaterialApp),
-      matchesGoldenFile('$_dir/08_dark_quiz.png'),
-    );
+    await _write(tester, '08_dark_quiz');
 
     // Search with a real query so results lead the frame.
     await _pumpScreen(tester, const SearchPage(), prefs);
@@ -227,13 +266,18 @@ void main() {
     await tester.pumpAndSettle();
     await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 1)));
     await tester.pumpAndSettle();
-    await expectLater(
-      find.byType(MaterialApp),
-      matchesGoldenFile('$_dir/09_search.png'),
-    );
+    await _write(tester, '09_search');
 
     await _snap(tester, const HomePage(), prefs, '10_home_dark',
         brightness: Brightness.dark);
+
+    // What this run produced, in the run's own output: the language it drew
+    // and how many frames it wrote. A default in a harness is a language
+    // nobody asked for, and "produced frames" is true of a partial set.
+    // ignore: avoid_print
+    print('store shots: lang=$_lang frames=$_frames dir=$_dir');
+    expect(_frames, 10,
+        reason: 'a run that wrote fewer frames is a partial set');
     },
   );
 }

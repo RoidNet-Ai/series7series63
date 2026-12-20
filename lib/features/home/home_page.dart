@@ -49,14 +49,29 @@ class HomePage extends ConsumerWidget {
             icon: const Icon(Icons.search),
             onPressed: () => context.push('/search'),
           ),
-          IconButton(
-            tooltip: context.tr('glossary'),
-            icon: const Icon(Icons.menu_book_outlined),
-            onPressed: () => context.push('/glossary'),
-          ),
-          IconButton(
-            icon: const Icon(Icons.bar_chart),
-            onPressed: () => context.push('/stats'),
+          // Two icons, not three: with a third the bar had no room left for the
+          // app's own name in either language, and it ellipsized "Prep" and
+          // "٦٣ وSIE" out of it. The name is what the store listing shows, so
+          // the bar gives up the actions instead. Do not add a third icon back.
+          PopupMenuButton<String>(
+            icon: const Icon(Icons.more_vert),
+            onSelected: (route) => context.push(route),
+            itemBuilder: (context) => [
+              PopupMenuItem(
+                value: '/glossary',
+                child: ListTile(
+                  leading: const Icon(Icons.menu_book_outlined),
+                  title: Text(context.tr('glossary')),
+                ),
+              ),
+              PopupMenuItem(
+                value: '/stats',
+                child: ListTile(
+                  leading: const Icon(Icons.bar_chart),
+                  title: Text(context.tr('statsTitle')),
+                ),
+              ),
+            ],
           ),
         ],
       ),

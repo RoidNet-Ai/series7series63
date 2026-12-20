@@ -111,6 +111,10 @@ void main() {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
+    // The exam in the history row was taken on a past date, so it carries one.
+    // Seeding it as "today" made the frame move with the clock for no reason a
+    // reader could see; a fixed past date is both true and repeatable.
+    const examTaken = '2026-12-18';
     final demoAttempts = <String, int>{
       for (var i = 1; i <= 22; i++)
         'sie_markets-${i.toString().padLeft(3, '0')}': 1,
@@ -134,7 +138,7 @@ void main() {
             'total': 50,
             'passed': true,
             'secondsUsed': 1500,
-            'dateIso': today,
+            'dateIso': examTaken,
           },
         ],
         'daily': {today: 14},

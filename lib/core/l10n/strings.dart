@@ -17,24 +17,41 @@ class Strings {
       final forms = formMap == null ? null : formMap[k];
       final n = forms == null ? null : int.tryParse(v);
       if (forms != null && n != null) {
-        var f = n == 1
-            ? forms[0]
-            : n == 2
-                ? forms[1]
-                : (n >= 3 && n <= 10)
-                    ? forms[2]
-                    : forms[3];
-        if (n == 2 &&
-            forms.length > 4 &&
-            _arObliqueContext(value, '{$k}')) {
-          f = forms[4];
+        if (n == 0) {
+          value = value.replaceAll('{$k}', _zeroPhrase(forms));
+        } else {
+  var f = n == 1
+              ? forms[0]
+              : n == 2
+                  ? forms[1]
+                  : (n >= 3 && n <= 10)
+                      ? forms[2]
+                      : forms[3];
+          if (n == 2 &&
+              forms.length > 4 &&
+              _arObliqueContext(value, '{$k}')) {
+            f = forms[4];
+          }
+          value = value.replaceAll('{$k}', f.replaceAll('N', '$n'));
         }
-        value = value.replaceAll('{$k}', f.replaceAll('N', '$n'));
       } else {
         value = value.replaceAll('{$k}', v);
       }
     });
     return value;
+  }
+
+  /// A count of nothing is a sentence, not a numeral with a noun.
+  ///
+  /// Zero is not in the three-to-ten bucket and not in the eleven-plus bucket,
+  /// so the picker used to hand it the many form, which is the accusative
+  /// singular a count above ten takes. Arabic says "لا توجد أسئلة بعد" instead,
+  /// and the plural comes from the table's own few form so the wording stays
+  /// inside the table rather than being written again here.
+  static String _zeroPhrase(List<String> forms) {
+    final few = forms.length > 2 ? forms[2] : '';
+    final noun = few.replaceFirst(RegExp(r'^N\s*'), '');
+    return noun.isEmpty ? 'لا شيء بعد' : 'لا توجد $noun بعد';
   }
 
   /// Arabic prepositions and construct (idafa) heads that put a following
@@ -121,6 +138,7 @@ class Strings {
       'homeGreeting': 'Ready for your exam?',
       'homeReadiness': 'Question bank covered',
       'homeOfBank': '{done} of {total} questions answered',
+      'homeOfBankNone': 'No questions answered yet',
       'homeContinue': 'Continue',
       'homeDailyGoal': 'Daily goal',
       'homeAccuracy': 'Accuracy: {acc}% (pass mark {pass})',
@@ -384,6 +402,7 @@ class Strings {
       'homeGreeting': 'هل أنت جاهز لاختبارك؟',
       'homeReadiness': 'نسبة بنك الأسئلة التي غطيتها',
       'homeOfBank': 'أجبت عن {done} من {total}',
+      'homeOfBankNone': 'لم تحل أي سؤال بعد',
       'homeContinue': 'متابعة',
       'homeDailyGoal': 'الهدف اليومي',
       'homeAccuracy': 'الدقة: {acc}% (درجة النجاح {pass})',

@@ -32,7 +32,7 @@ jobs:
       - name: Render screenshots
         run: |
           set -e
-          for LANG in en ar; do
+          for LANG in $(bash tool/app_langs.sh); do
             echo "::group::capture $LANG"
             STORE_SHOTS=1 flutter test test/screenshot_test.dart --update-goldens \
               --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log

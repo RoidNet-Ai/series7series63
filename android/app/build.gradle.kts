@@ -9,8 +9,8 @@ plugins {
 // Firebase plugins apply only when google-services.json is present (CI fetches it;
 // it is never committed).
 if (file("google-services.json").exists()) {
-    apply(plugin = "com.google.gms.google-services")
-    apply(plugin = "com.google.firebase.crashlytics")
+    // apply(plugin = "com.google.gms.google-services")  // no Firebase in this app
+    // apply(plugin = "com.google.firebase.crashlytics")  // no Firebase in this app
 }
 
 val keystoreProperties = Properties()

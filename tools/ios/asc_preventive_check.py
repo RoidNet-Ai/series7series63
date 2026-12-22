@@ -153,7 +153,7 @@ for kind, detail in problems:
     elif kind == 'releaseType':
         st, _ = call('PATCH', f"/v1/appStoreVersions/{ver['id']}",
                      {'data': {'type': 'appStoreVersions', 'id': ver['id'],
-                               'attributes': {'releaseType': 'MANUAL'}}})
+                               'attributes': {'releaseType': 'AFTER_APPROVAL'}}})
         print('PATCH_RELEASE_TYPE ->', st)
     elif kind == 'availability' and not exists:
         terrs = getall('/v1/territories', limit=200)

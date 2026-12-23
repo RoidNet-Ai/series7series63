@@ -8,10 +8,38 @@ B=f'{R}/assets/fonts/almarai/Almarai-ExtraBold.ttf'; Rg=f'{R}/assets/fonts/almar
 LB=f'{R}/assets/fonts/ubuntu/Ubuntu-Bold.ttf'; LR=f'{R}/assets/fonts/ubuntu/Ubuntu-Regular.ttf'
 S=f'{R}/test/screenshots'
 files=['01_home','02_quiz_answered','06_series7_options','04_exam','07_practice','05_stats','09_search','08_dark_quiz']
-caps={
-'en-US':[('Know where you stand','Question bank progress at a glance'),('See the answer, learn why','An explanation on every question'),('Series 7 questions','Options, bonds, suitability and more'),('Timed mock exams','Practice like the real test'),('Practice your way','Random, missed and saved questions'),('Track your accuracy','Category by category'),('Search any topic','Find a question fast'),('Dark theme','Comfortable for night study')],
-'ar':[('اعرف مستواك','تقدمك في بنك الأسئلة بنظرة'),('اعرف الإجابة وافهم السبب','شرح لكل سؤال'),('أسئلة Series 7','الخيارات والسندات والملاءمة وغيرها'),('اختبارات تجريبية موقوتة','تدرب كأنه الامتحان الحقيقي'),('تدرب بطريقتك','أسئلة عشوائية ومخطئة ومحفوظة'),('تابع دقتك','فئة بفئة'),('ابحث في أي موضوع','صل إلى السؤال بسرعة'),('الوضع الداكن','مريح للدراسة ليلاً')]}
-ft={'en-US':('Series 7, 63 & SIE Prep','Explained questions and timed mock exams'),'ar':('تحضير Series 7 و63 وSIE','أسئلة بالشرح واختبارات تجريبية موقوتة')}
+import importlib.util as _ilu
+_spec = _ilu.spec_from_file_location(
+    "set_config", os.path.join(R, "store", "screenshots", "tools", "set_config.py"))
+_cfg = _ilu.module_from_spec(_spec)
+_spec.loader.exec_module(_cfg)
+caps = {k: list(v) for k, v in _cfg.CAPTIONS.items()}
+
+
+def refuse_claims():
+    """Run the fleet's copy gates before drawing anything.
+
+    Refuses rather than skipping when the sheet is not importable: a gate that
+    silently skips is how a free claim shipped in another app's art.
+    """
+    sheet = os.environ.get("SHEET_DIR") or os.path.abspath(
+        os.path.join(R, "..", "roidnet-workflows", "store-sheet"))
+    if os.path.isdir(os.path.join(sheet, "store-sheet")):
+        sheet = os.path.join(sheet, "store-sheet")
+    if not os.path.isdir(os.path.join(sheet, "sheet")):
+        raise SystemExit("copy gates not importable: set SHEET_DIR to a "
+                         "roidnet-workflows checkout (looked in %s)" % sheet)
+    sys.path.insert(0, sheet)
+    from sheet import gates
+    bad = gates.no_price_claims(_cfg.as_frames()) or []
+    if bad:
+        for x in (bad if isinstance(bad, (list, tuple)) else [bad]):
+            print("REFUSED:", x)
+        raise SystemExit(1)
+    print("copy gates: clean")
+
+refuse_claims()
+ft = _cfg.FEATURE
 # Only the locales this listing actually publishes. tr-TR was pulled on
 # purpose (a US securities exam with no Turkish market), so the compositor must
 # not invent art for it: files for a locale nobody ships get found later and

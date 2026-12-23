@@ -31,6 +31,7 @@ jobs:
       # produced English whatever the app ships.
       - name: Render screenshots
         run: |
+          set -o pipefail
           set -e
           for LANG in $(bash tool/app_langs.sh); do
             echo "::group::capture $LANG"

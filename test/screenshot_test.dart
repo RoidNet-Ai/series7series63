@@ -231,10 +231,16 @@ void main() {
     await tester.pumpAndSettle();
     await _write(tester, '02_quiz_answered');
 
-    // Scroll the body so the explanation card and source chip lead the frame.
-    await tester.drag(find.byType(ListView).first, const Offset(0, -560));
-    await tester.pumpAndSettle();
-    await _write(tester, '03_explanation');
+    // There is no 03_explanation, and there cannot be one.
+    //
+    // This block used to drag the body by 560 px and write a second frame called
+    // '03_explanation'. The drag moved the page by 0 px - the answered question,
+    // its explanation card and the source chip all fit the viewport - so the
+    // frame it wrote was byte-identical to 02_quiz_answered, and the store set
+    // shipped one screen twice under two captions. The explanation the caption
+    // promises is already in 02: the card reads "Incorrect", "Explanation" and
+    // the source line. A second frame of the same picture was never going to
+    // show more, so the frame is gone rather than duplicated.
 
     // Series 7 calculation question, answered correctly.
     final opts = await repo.questionsFor('s7_options');
@@ -276,7 +282,12 @@ void main() {
     // nobody asked for, and "produced frames" is true of a partial set.
     // ignore: avoid_print
     print('store shots: lang=$_lang frames=$_frames dir=$_dir');
-    expect(_frames, 10,
+    // Nine, not ten: 03_explanation is gone. It was a second copy of the
+    // answered-question frame - the drag that was supposed to scroll the
+    // explanation into view moved the page by 0 px, because the answered
+    // question, the explanation card and the source chip all fit the viewport.
+    // The explanation the caption promises is in 02.
+    expect(_frames, 9,
         reason: 'a run that wrote fewer frames is a partial set');
     },
   );

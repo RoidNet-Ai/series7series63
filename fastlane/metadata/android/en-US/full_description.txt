@@ -9,7 +9,7 @@ Studying for the Series 7 exam, the SIE exam or the Series 63 exam? Series & SIE
 
 🎯 Series 7 Practice Questions and Mock Exams
 
-The Series 7 is a long exam, so short and focused sessions work well. Pick a topic such as equities, debt, options, packaged products, accounts, margin or settlement, answer a set of questions, and read the explanation for each one. When you are ready, switch to the timed mock: 125 scored questions in 3 hours 45 minutes, the length FINRA publishes for the exam.
+The Series 7 is a long exam, so short and focused sessions work well. Pick a topic such as equities, debt, options, packaged products, accounts, margin or settlement, answer a set of questions, and read the explanation for each one. When you are ready, switch to the timed mock: 125 scored questions in 3 hours 45 minutes, the length FINRA publishes for the exam, with the 72 percent pass mark FINRA publishes.
 
 The Series 7 also tests numbers. Calculation questions on yields, margin and options breakeven have their answers computed by code, so the math is checked.
 

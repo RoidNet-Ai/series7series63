@@ -17,8 +17,24 @@ FONTS = {
     "ar": ("/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf", "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf"),
 }
 
+# Fallbacks, in order. The first entry is the face the shipped frames were drawn
+# with; the rest keep the script runnable where that face is not installed,
+# which is what a CI runner without fonts-noto is.
+FALLBACK = {
+    "en": ("test/fonts/Roboto-Regular.ttf",),
+    "ar": ("test/fonts/NotoSansArabic.ttf",),
+}
+
+
 def F(lang, size, heavy=True):
-    return ImageFont.truetype(FONTS[lang][0 if heavy else 1], size)
+    tried = []
+    for path in (FONTS[lang][0 if heavy else 1],) + FALLBACK[lang]:
+        tried.append(path)
+        if os.path.exists(path):
+            return ImageFont.truetype(path, size)
+    raise SystemExit(
+        "no usable font for %s at size %d; tried: %s" % (lang, size, ", ".join(tried))
+    )
 
 def bg(top=NAVY, mid=BLUE, bot=BRIGHT):
     img = Image.new("RGB", (W, H)); d = ImageDraw.Draw(img)

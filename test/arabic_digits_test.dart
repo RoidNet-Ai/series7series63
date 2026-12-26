@@ -8,6 +8,7 @@
 //   - ${...} interpolation and {n} placeholders (filled at runtime)
 //   - %s / %d format specifiers
 //   - identifiers, version strings and hex colours (letters touch the digits)
+//   - comment lines (a doc comment is read by a developer, not shown to a user)
 // An entry in _allow is a promise that Latin digits on that line are read, not
 // shown. Keep it short and say why.
 import 'dart:io';
@@ -36,6 +37,13 @@ void main() {
     final lines = entity.readAsLinesSync();
     for (var i = 0; i < lines.length; i++) {
       final line = lines[i];
+      // A comment is not shipped text, and this guard is about shipped text: a
+      // doc comment that quotes a date to explain what a formatter does put
+      // Latin digits in an Arabic sentence without putting them on a screen.
+      final t = line.trimLeft();
+      if (t.startsWith('//') || t.startsWith('/*') || t.startsWith('*')) {
+        continue;
+      }
       if (_arabic.allMatches(line).length < 3) continue;
       if (_latinRun.hasMatch(line.replaceAll(_exempt, ''))) {
         final locale = _urduOrPersian.hasMatch(path) ? 'Urdu/Persian (۰۱۲۳۴۵۶۷۸۹)' : 'Arabic (٠١٢٣٤٥٦٧٨٩)';

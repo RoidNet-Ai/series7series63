@@ -33,7 +33,13 @@ class TrackHeader extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(track.name, style: theme.textTheme.titleMedium),
+          // The title scales down rather than breaking: a single Arabic word has no
+          // space to wrap at, and Flutter breaks it between letters instead.
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: AlignmentDirectional.centerStart,
+            child: Text(track.name, style: theme.textTheme.titleMedium),
+          ),
           Text(
             context.tr('trackExamInfo', {
               'n': '${track.questions}',

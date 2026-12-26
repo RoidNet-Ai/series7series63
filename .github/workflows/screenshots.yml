@@ -37,10 +37,19 @@ jobs:
             echo "::group::capture $LANG"
             STORE_SHOTS=1 flutter test test/screenshot_test.dart --update-goldens \
               --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log
-            grep -q "store shots: lang=$LANG frames=10" /tmp/shots_$LANG.log || {
-              echo "::error::the $LANG capture did not report ten frames for lang=$LANG"
+            # The harness prints the count it wrote and the count it expects, so
+            # the frame count lives in the test and the job cannot drift from it.
+            # It was hard-coded to ten here after the harness stopped writing ten.
+            GOT=$(sed -n "s/.*store shots: lang=$LANG frames=\([0-9]*\) expected=\([0-9]*\).*/\1 \2/p" /tmp/shots_$LANG.log | tail -1)
+            if [ -z "$GOT" ]; then
+              echo "::error::the $LANG capture did not report a frame count"
               exit 1
-            }
+            fi
+            if [ "${GOT% *}" != "${GOT#* }" ]; then
+              echo "::error::the $LANG capture wrote ${GOT% *} frames, the harness expects ${GOT#* }"
+              exit 1
+            fi
+            echo "capture $LANG ok: ${GOT% *} frames" 
             echo "::endgroup::"
           done
       - name: Frame the captures

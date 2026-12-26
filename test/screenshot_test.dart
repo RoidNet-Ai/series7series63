@@ -29,6 +29,10 @@ final _dir = _lang == 'en' ? 'screenshots' : 'screenshots/$_lang';
 /// or stopped halfway cannot read as a complete set.
 var _frames = 0;
 
+/// The number of frames a complete run writes. The workflow reads this from the
+/// run's own output, so the count lives in one place and cannot drift from it.
+const _expectedFrames = 9;
+
 /// What a choice looks like once the app has rendered it. A Latin run inside
 /// an RTL paragraph is wrapped in U+2066...U+2069 by isolateRun, so the
 /// rendered string is not the bank string and find.text cannot match it.
@@ -281,13 +285,13 @@ void main() {
     // and how many frames it wrote. A default in a harness is a language
     // nobody asked for, and "produced frames" is true of a partial set.
     // ignore: avoid_print
-    print('store shots: lang=$_lang frames=$_frames dir=$_dir');
+    print('store shots: lang=$_lang frames=$_frames expected=$_expectedFrames dir=$_dir');
     // Nine, not ten: 03_explanation is gone. It was a second copy of the
     // answered-question frame - the drag that was supposed to scroll the
     // explanation into view moved the page by 0 px, because the answered
     // question, the explanation card and the source chip all fit the viewport.
     // The explanation the caption promises is in 02.
-    expect(_frames, 9,
+    expect(_frames, _expectedFrames,
         reason: 'a run that wrote fewer frames is a partial set');
     },
   );

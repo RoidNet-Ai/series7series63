@@ -188,6 +188,31 @@ class StackTop {
 // When pages is empty the stack is read from the routes themselves. A route is on
 // the stack while it is active, and the one on top is the current one, so counting
 // the active routes is the depth and naming the current route is the top.
+/// Which screen the frame just taken is on: the current route, and the first
+/// real title drawn near the top of it.
+String screenMarker(WidgetTester t) {
+  final top = stackTop(t)?.top ?? '';
+  final route = top.replaceFirst(RegExp(r'#[^#]*$'), '');
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  final cutoff = size.height * 0.22;
+  final looksNumeric = RegExp(r'^[0-9:.,/ %+-]+$');
+  var title = '';
+  var bestY = double.infinity;
+  for (final e in find.byType(Text).evaluate().take(40)) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim();
+    if (s.length < 4 || looksNumeric.hasMatch(s)) continue;
+    final ro = e.renderObject;
+    if (ro is! RenderBox || !ro.hasSize) continue;
+    final y = ro.localToGlobal(Offset.zero).dy;
+    if (y > cutoff || y >= bestY) continue;
+    bestY = y;
+    title = s.length > 48 ? s.substring(0, 48) : s;
+  }
+  if (title.isEmpty) return route;
+  return route.isEmpty ? title : '$route :: $title';
+}
+
 StackTop? stackTop(WidgetTester t) {
   final f = find.byType(Navigator);
   if (f.evaluate().isEmpty) return null;
@@ -309,7 +334,17 @@ void main() {
     // already holds an earlier pass is how a manifest ends up naming every screen
     // twice while only half of them exist as files.
     final manifestLines = <String>[];
-    File('$dirPath/manifest.txt').writeAsStringSync('');
+    // Which device kind this set was drawn on. The verifier matches a set to a
+    // table row by this line, and without it the whole set is unmeasurable: a
+    // complete capture that nothing can compare, which is what happened on the
+    // first dispatch. The workflow declares the kind because it booted the
+    // simulator and cannot be wrong about it, and there is deliberately no
+    // default here - a run that forgot to say which device writes no line at
+    // all, and the verifier keeps refusing that set rather than filing it under
+    // a guess.
+    const shotKind = String.fromEnvironment('SHOT_KIND');
+    File('$dirPath/manifest.txt')
+        .writeAsStringSync(shotKind.isEmpty ? '' : '# kind: $shotKind\n');
     var n = 0;
     // Frames already captured in this pass, by their bytes. Two shots that
     // produce the same image are the same screen however the widget tree got
@@ -343,8 +378,11 @@ void main() {
         capturedBytes.add(bytes);
         final p = '$dirPath/${(++n).toString().padLeft(2, '0')}.png';
         File(p).writeAsBytesSync(bytes);
-        // The guard reads this: which screen each file is.
-        manifestLines.add('$p $label#$n');
+        // The guard reads this: which screen each file is. The marker is the
+        // screen the walker is standing on, read from the tree at the moment the
+        // frame was taken.
+        final mk = screenMarker(t);
+        manifestLines.add('$p $label#$n${mk.isEmpty ? '' : ' marker=$mk'}');
         File('$dirPath/manifest.txt')
             .writeAsStringSync('${manifestLines.join('\n')}\n');
         debugPrint('SHOT $n $label');

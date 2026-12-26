@@ -53,7 +53,12 @@ jobs:
             echo "::endgroup::"
           done
       - name: Frame the captures
-        run: python3 store/make_framed.py
+        run: |
+          # The framing step draws with Pillow, which a bare runner does not
+          # ship. Without this the captures render and then the job dies on
+          # "No module named 'PIL'", which is how it read on 26 December.
+          python3 -m pip install --quiet --disable-pip-version-check pillow
+          python3 store/make_framed.py
       - uses: actions/upload-artifact@v4
         with:
           name: series7series63-screenshots

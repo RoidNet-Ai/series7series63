@@ -8,8 +8,14 @@ PKG="${ANDROID_PACKAGE:-com.roidnet.series7series63}"
 KEY="$(mktemp)"
 trap 'rm -f "$KEY"' EXIT
 printf '%s' "$FIREBASE_SA_JSON" > "$KEY"
-gcloud auth activate-service-account --key-file="$KEY" >/dev/null 2>&1
-TOKEN=$(gcloud auth print-access-token)
+command -v gcloud >/dev/null || { echo "gcloud is not on this runner"; exit 1; }
+if ! gcloud auth activate-service-account --key-file="$KEY" 2>/tmp/gcloud.err; then
+  echo "the FIREBASE_SA_JSON secret could not authenticate: $(head -3 /tmp/gcloud.err | tr '\n' ' ')"
+  exit 1
+fi
+if ! TOKEN=$(gcloud auth print-access-token); then
+  echo "gcloud authenticated but printed no access token"; exit 1
+fi
 echo "::add-mask::$TOKEN"
 API=https://firebase.googleapis.com/v1beta1
 APP=$(curl -fsS -H "Authorization: Bearer $TOKEN" "$API/projects/$PROJECT/androidApps" \

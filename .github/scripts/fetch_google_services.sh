@@ -23,5 +23,10 @@ APP=$(curl -fsS -H "Authorization: Bearer $TOKEN" "$API/projects/$PROJECT/androi
 [ -n "$APP" ] || { echo "Android app $PKG is not registered in Firebase project $PROJECT"; exit 1; }
 curl -fsS -H "Authorization: Bearer $TOKEN" "$API/projects/$PROJECT/androidApps/$APP/config" \
   | jq -r '.configFileContents' | base64 -d > android/app/google-services.json
-jq -e --arg p "$PKG" '.client[0].client_info.android_client_info.package_name == $p' android/app/google-services.json >/dev/null
+# A config can carry more than one client, and client[0] is not always this
+# app's - the trace on 27 December showed the write succeeding and this check
+# failing on a file that was correct. Ask whether the package is in the file,
+# not whether it is first.
+jq -e --arg p "$PKG" '[.client[]? | select(.client_info.android_client_info.package_name == $p)] | length > 0' android/app/google-services.json >/dev/null \
+  || { echo "google-services.json was written but carries no client for $PKG"; exit 1; }
 echo "google-services.json written for $PKG (project $PROJECT)"

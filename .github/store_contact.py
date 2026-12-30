@@ -16,7 +16,9 @@ MODE = sys.argv[1] if len(sys.argv) > 1 else 'inspect'
 PKG = 'com.roidnet.series7series63'
 PRIVACY = 'https://roidnet.com/links/app-privacy.html'
 TERMS = 'https://roidnet.com/links/app-terms.html'
-PHONE = '+905510185488'
+# Store-contact/review phone = the Syrian WhatsApp number from skills
+# (Muhammad, 2026-12-30); the Turkish number is superseded.
+PHONE = '+963933025098'
 EMAIL = 'info@roidnet.com'
 WEBSITE = 'https://roidnet.com/'
 

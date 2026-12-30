@@ -27,6 +27,10 @@ class SettingsPage extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
+    // Contact by market (2026-12-18): Arabic UI leads with WhatsApp,
+    // English/US UI leads with support email. The phone number is
+    // never shown as text.
+    final isArabic = Localizations.localeOf(context).languageCode == 'ar';
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('settingsTitle'))),
       body: ListView(
@@ -214,15 +218,24 @@ class SettingsPage extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.code),
                   title: Text(context.tr('developedBy')),
-                  subtitle: Text(context.tr('customAppPitch')),
+                  subtitle: Text(context.tr('contactSubtitle')),
                 ),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                Wrap(
+                  alignment: WrapAlignment.center,
+                  spacing: 8,
                   children: [
+                    if (!isArabic)
+                      TextButton.icon(
+                        icon: const Icon(Icons.mail_outline),
+                        label: Text(context.tr('contactEmail')),
+                        onPressed: () =>
+                            _openUrl(AppConfig.getSupportEmailUrl()),
+                      ),
                     TextButton.icon(
                       icon: const Icon(Icons.chat),
                       label: Text(context.tr('contactWhatsapp')),
-                      onPressed: () => _openUrl(AppConfig.whatsapp),
+                      onPressed: () => _openUrl(AppConfig.getWhatsappUrl(
+                          isArabic ? 'ar' : 'en')),
                     ),
                     TextButton.icon(
                       icon: const Icon(Icons.language),

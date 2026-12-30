@@ -87,7 +87,9 @@ else:
                  {'data': {'type': 'appStoreReviewDetails',
                            'attributes': {'notes': new_notes,
                                           'demoAccountRequired': False,
-                                          'contactPhone': '+905510185488',
+                                          # Review phone = Syrian WhatsApp number from skills
+                                          # (2026-12-30); Turkish superseded.
+                                          'contactPhone': '+963933025098',
                                           'contactEmail': 'info@roidnet.com'},
                            'relationships': {'appStoreVersion': {
                                'data': {'type': 'appStoreVersions',

@@ -1,9 +1,10 @@
-// Contact-by-market guard (Muhammad, 2026-12-18; store/review phone
-// 2026-12-30). English/US UI leads with the support email (mailto),
-// Arabic UI leads with the WhatsApp button carrying the development
-// message, the number is never shown as text, no English development
-// pitch anywhere, and store/review scripts use the Syrian WhatsApp
-// number from AppConfig/skills, never the superseded Turkish number.
+// Contact-by-market guard (Muhammad, 2026-12-18; correction
+// 2026-12-30 21:03). English/US UI leads with the support email
+// (mailto), Arabic UI leads with the Syrian WhatsApp button carrying
+// the development message, the number is never shown as text, no
+// English development pitch anywhere, and the Turkish phone is the
+// published store-contact/review phone in store scripts only, never
+// in lib/UI.
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -74,21 +75,27 @@ void main() {
         reason: 'phone number rendered as text');
   });
 
-  test('store/review scripts use Syrian number, no Turkish anywhere', () {
-    final number =
+  test('store/review scripts use Turkish phone, never in lib/UI', () {
+    const storePhone = '+905510185488';
+    final whatsapp =
         RegExp(r"whatsappNumber = '([^']+)'").firstMatch(config)!.group(1)!;
-    for (final path in [
+    expect(whatsapp.startsWith('+963'), isTrue,
+        reason: 'in-app WhatsApp must stay the Syrian number');
+    const allowed = {
       '.github/store_contact.py',
       'tools/ios/asc_review_notes.py',
-    ]) {
+    };
+    for (final path in allowed) {
       final src = read(path);
-      expect(src.contains(number), isTrue,
-          reason: '$path must use the Syrian store/review phone '
-              '(2026-12-30)');
+      expect(src.contains(storePhone), isTrue,
+          reason: '$path must use the Turkish published store/review '
+              'phone (correction 2026-12-30 21:03)');
+      expect(src.contains(whatsapp), isFalse,
+          reason: '$path must not use the in-app Syrian WhatsApp '
+              'number as the store phone');
     }
     final turkish = RegExp(r'\+90[\s\-]?5|9055\d|0090');
-    final roots = ['lib', 'tools', '.github'];
-    for (final root in roots) {
+    for (final root in ['lib', 'tools', '.github']) {
       for (final f in Directory(root)
           .listSync(recursive: true)
           .whereType<File>()
@@ -97,8 +104,10 @@ void main() {
               f.path.endsWith('.py') ||
               f.path.endsWith('.yml') ||
               f.path.endsWith('.md'))) {
+        if (allowed.contains(f.path)) continue;
         expect(turkish.hasMatch(f.readAsStringSync()), isFalse,
-            reason: '${f.path} contains the superseded Turkish number');
+            reason: '${f.path} contains the Turkish store phone '
+                'outside the store scripts (never lib/UI)');
       }
     }
   });

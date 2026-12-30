@@ -61,8 +61,6 @@ class AppConfig {
   // Links (all external links carry UTM tracking).
   static const String website =
       'https://roidnet.com/?utm_source=$packageSuffix';
-  static const String whatsapp =
-      'https://wa.me/963933025098?utm_source=$packageSuffix';
   static const String playStoreUrl =
       'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
 
@@ -118,13 +116,20 @@ class AppConfig {
   static const String roidnetUrl = 'https://roidnet.com/';
   static const String supportEmail = 'info@roidnet.com';
   static const String whatsappNumber = '+963933025098';
-  static const String contactPhone = '+963 933 025 098';
   static String getWhatsappUrl(String languageCode) {
     final isArabic = languageCode == 'ar';
     final waName = appName;
     final message = isArabic
         ? 'السلام عليكم، أنا قادم من تطبيق ($waName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.'
-        : 'Hello, I am coming from ($waName) app and I want to inquire about custom app development services.';
+        : 'Hello, I need help with the ($waName) app.';
     return 'https://wa.me/${whatsappNumber.replaceAll('+', '').replaceAll(' ', '')}?text=${Uri.encodeComponent(message)}';
+  }
+
+  // English/US UI: support email is the primary contact (2026-12-18).
+  // Arabic UI keeps the WhatsApp button above; the number itself is
+  // never shown as text in either language.
+  static String getSupportEmailUrl() {
+    final subject = Uri.encodeComponent('$appName support');
+    return 'mailto:$supportEmail?subject=$subject';
   }
 }
